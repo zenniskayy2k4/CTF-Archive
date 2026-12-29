@@ -1,0 +1,4 @@
+<image>
+  <read filename="/etc/passwd"/>
+  <write filename="/tmp/leak.png"/>
+</image>

