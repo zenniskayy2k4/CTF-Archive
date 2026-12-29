@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnablePressuredExit</key>
+	<true/>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>Label</key>
+	<string>com.apple.amsaccountsd</string>
+	<key>LaunchEvents</key>
+	<dict>
+		<key>com.apple.distnoted.matching</key>
+		<dict>
+			<key>AppleLanguagePreferencesChangedNotification</key>
+			<dict>
+				<key>Name</key>
+				<string>AppleLanguagePreferencesChangedNotification</string>
+			</dict>
+		</dict>
+	</dict>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.amsaccountsd.multiuser</key>
+		<true/>
+		<key>com.apple.aps.amsaccountsd</key>
+		<true/>
+		<key>com.apple.private.alloy.amsaccountsync-idswake</key>
+		<true/>
+		<key>com.apple.xpc.amsaccountsd</key>
+		<true/>
+	</dict>
+	<key>ProcessType</key>
+	<string>Adaptive</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+</dict>
+</plist>

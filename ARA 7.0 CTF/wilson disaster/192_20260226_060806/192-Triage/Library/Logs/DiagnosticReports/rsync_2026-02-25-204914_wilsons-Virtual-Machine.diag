@@ -1,0 +1,198 @@
+Date/Time:        2026-02-25 20:39:10.000 -0800
+End time:         2026-02-25 20:48:55.655 -0800
+OS Version:       macOS 13.0 (Build 22A380)
+Architecture:     arm64e
+Report Version:   40
+Incident Identifier: 2AED5EA8-05CC-4BF2-B766-65C328782417
+
+Data Source:      Microstackshots
+Shared Cache:     5667EB2D-1398-3B38-AFFF-A929572D4B88 slid base address 0x190ffc000, slide 0x10ffc000
+
+Command:          rsync
+Path:             /usr/bin/rsync
+Codesigning ID:   com.apple.rsync
+Resource Coalition ID: 1462
+Architecture:     arm64e
+Parent:           UNKNOWN [8717]
+PID:              8737
+
+Event:            disk writes
+Action taken:     none
+Writes:           2147.72 MB of file backed memory dirtied over 586 seconds (3667.21 KB per second average), exceeding limit of 24.86 KB per second over 86400 seconds
+Writes limit:     2147.48 MB
+Limit duration:   86400s
+Writes caused:    2147.72 MB
+Writes duration:  586s
+Duration:         585.65s
+Duration Sampled: 583.14s
+Steps:            369 (10.49 MB/step)
+
+Hardware model:   VirtualMac2,1
+Active cpus:      4
+HW page size:     16384
+VM page size:     16384
+
+Advisory levels:  Battery -> 3, User -> 2, ThermalPressure -> 0, Combined -> 2
+Free disk space:  31.65 GB/58.51 GB, low space threshold 3072 MB
+Vnodes Available: 50.83% (32883/64695)
+
+Preferred User Language: en-ID, id-ID
+Country Code:     ID
+OS Cryptex File Extents: 2
+
+Heaviest stack for the target process:
+  94  start + 2544 (dyld + 24144) [0x19109fe50]
+  94  ??? (rsync + 16372) [0x102e07ff4]
+  94  ??? (rsync + 124840) [0x102e227a8]
+  94  ??? (rsync + 7364) [0x102e05cc4]
+  94  ??? (rsync + 7496) [0x102e05d48]
+  94  ??? (rsync + 8912) [0x102e062d0]
+  94  ??? (rsync + 13244) [0x102e073bc]
+  92  ??? (rsync + 131992) [0x102e24398]
+  71  ??? (rsync + 134464) [0x102e24d40]
+  71  ??? (rsync + 63484) [0x102e137fc]
+  71  write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+
+
+Powerstats for:   rsync [8737]
+UUID:             7EB5AFCB-C37B-3EB2-898E-7ED27CCC7F9D
+Path:             /usr/bin/rsync
+Codesigning ID:   com.apple.rsync
+Resource Coalition ID: 1462
+Architecture:     arm64e
+Parent:           UNKNOWN [8717]
+UID:              0
+Footprint:        1456 KB -> 2944 KB (+1488 KB)
+Start time:       2026-02-25 20:47:28.353 -0800
+End time:         2026-02-25 20:48:55.400 -0800
+Num samples:      94 (25%)
+Primary state:    94 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Unspecified, Requested Thread QoS Unspecified, Override Thread QoS Unspecified
+User Activity:    0 samples Idle, 94 samples Active
+Power Source:     0 samples on Battery, 94 samples on AC
+  94  start + 2544 (dyld + 24144) [0x19109fe50]
+    94  ??? (rsync + 16372) [0x102e07ff4]
+      94  ??? (rsync + 124840) [0x102e227a8]
+        94  ??? (rsync + 7364) [0x102e05cc4]
+          94  ??? (rsync + 7496) [0x102e05d48]
+            94  ??? (rsync + 8912) [0x102e062d0]
+              94  ??? (rsync + 13244) [0x102e073bc]
+                92  ??? (rsync + 131992) [0x102e24398]
+                  71  ??? (rsync + 134464) [0x102e24d40]
+                    71  ??? (rsync + 63484) [0x102e137fc]
+                      71  write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                  21  ??? (rsync + 134856) [0x102e24ec8]
+                    21  write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                1   ??? (rsync + 132416) [0x102e24540]
+                  1   ??? (rsync + 185392) [0x102e31430]
+                    1   ??? (rsync + 160376) [0x102e2b278]
+                      1   ??? (rsync + 145076) [0x102e276b4]
+                        1   copyfile + 5504 (libcopyfile.dylib + 11688) [0x19c9beda8]
+                          1   fsetxattr + 8 (libsystem_kernel.dylib + 25168) [0x191390250]
+                1   ??? (rsync + 131540) [0x102e241d4]
+                  1   __fcntl + 8 (libsystem_kernel.dylib + 6484) [0x19138b954]
+
+  Binary Images:
+           0x102e04000 -        0x102e53fff  rsync (57)                         <7EB5AFCB-C37B-3EB2-898E-7ED27CCC7F9D>  /usr/bin/rsync
+           0x19109a000 -        0x1911244af  dyld (1042.1)                      <1F56AB4E-F398-3A9C-BFBA-FBBD17808963>  /usr/lib/dyld
+           0x19138a000 -        0x1913c2ffb  libsystem_kernel.dylib (8792.41.9) <6D6644D3-3DB3-34C4-B1E3-C675EC5360F0>  /usr/lib/system/libsystem_kernel.dylib
+           0x19c9bc000 -        0x19c9c5fff  libcopyfile.dylib (191)            <79AD0FC1-4F88-3589-A602-45F2AA482B59>  /usr/lib/system/libcopyfile.dylib
+
+
+Powerstats for:   com.apple.StreamingUnzipService (com.apple.StreamingUnzipService)
+UUID:             8462D6A2-C798-3CD3-ACDA-DEA09875FA0D
+Path:             /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService
+Identifier:       com.apple.StreamingUnzipService
+Version:          1.0 (1)
+Build Version:    1333
+Project Name:     StreamingZip
+Source Version:   196000000000000
+Resource Coalition ID: 187
+Architecture:     arm64e
+Start time:       2026-02-25 20:39:12.257 -0800
+End time:         2026-02-25 20:45:18.898 -0800
+Num samples:      148 (40%)
+Primary state:    148 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Background, Requested Thread QoS Background, Override Thread QoS Unspecified
+User Activity:    0 samples Idle, 148 samples Active
+Power Source:     0 samples on Battery, 148 samples on AC
+  148  start_wqthread + 8 (libsystem_pthread.dylib + 7712) [0x1913c4e20]
+    148  _pthread_wqthread + 288 (libsystem_pthread.dylib + 12544) [0x1913c6100]
+      148  _dispatch_workloop_worker_thread + 652 (libdispatch.dylib + 95052) [0x19125634c]
+        148  _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x19124b73c]
+          148  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x19124aa94]
+            148  _dispatch_mach_invoke + 448 (libdispatch.dylib + 138500) [0x191260d04]
+              148  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x19124aa94]
+                148  _dispatch_mach_msg_invoke + 468 (libdispatch.dylib + 135144) [0x19125ffe8]
+                  148  _dispatch_client_callout4 + 20 (libdispatch.dylib + 17860) [0x1912435c4]
+                    148  _xpc_connection_mach_event + 1380 (libxpc.dylib + 51276) [0x19113684c]
+                      148  _xpc_connection_call_event_handler + 152 (libxpc.dylib + 56908) [0x191137e4c]
+                        148  message_handler + 152 (Foundation + 7296992) [0x192a487e0]
+                          148  message_handler_message + 88 (Foundation + 7298420) [0x192a48d74]
+                            148  -[NSXPCConnection _decodeAndInvokeMessageWithEvent:reply:flags:] + 1604 (Foundation + 7292268) [0x192a4756c]
+                              148  __NSXPCCONNECTION_IS_CALLING_OUT_TO_EXPORTED_OBJECT_S2__ + 16 (Foundation + 415968) [0x1923b88e0]
+                                148  ??? (com.apple.StreamingUnzipService + 78168) [0x104bf7158]
+                                  148  -[NSData(NSData) enumerateByteRangesUsingBlock:] + 120 (Foundation + 273816) [0x192395d98]
+                                    148  ??? (com.apple.StreamingUnzipService + 78552) [0x104bf72d8]
+                                      130  ??? (com.apple.StreamingUnzipService + 66096) [0x104bf4230]
+                                        130  write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                                      14   ??? (com.apple.StreamingUnzipService + 65868) [0x104bf414c]
+                                        14   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                                      2    mkdir + 8 (libsystem_kernel.dylib + 10292) [0x19138c834]
+                                      2    ??? (com.apple.StreamingUnzipService + 64048) [0x104bf3a30]
+                                        2    ??? (com.apple.StreamingUnzipService + 43504) [0x104bee9f0]
+                                          2    __open + 8 (libsystem_kernel.dylib + 6216) [0x19138b848]
+
+  Binary Images:
+           0x104be4000 -        0x104c0bfff  com.apple.StreamingUnzipService 1.0 (1) <8462D6A2-C798-3CD3-ACDA-DEA09875FA0D>  /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService
+           0x19112a000 -        0x19116cfff  libxpc.dylib (2462.41.2)                <44992A1E-D222-3D40-841D-E2CF9E26F67E>  /usr/lib/system/libxpc.dylib
+           0x19123f000 -        0x191286fff  libdispatch.dylib (1412)                <40C9C98C-00D6-3E8E-9AD3-2ED6CF0D0CFE>  /usr/lib/system/libdispatch.dylib
+           0x19138a000 -        0x1913c2ffb  libsystem_kernel.dylib (8792.41.9)      <6D6644D3-3DB3-34C4-B1E3-C675EC5360F0>  /usr/lib/system/libsystem_kernel.dylib
+           0x1913c3000 -        0x1913cfffb  libsystem_pthread.dylib (514)           <886CACA0-5762-3640-8DB2-3FA3B911C062>  /usr/lib/system/libsystem_pthread.dylib
+           0x192353000 -        0x192d8bfff  com.apple.Foundation 6.9 (1953.1)       <52B2F83F-586D-32A2-8B66-CE651400AC8C>  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+
+Powerstats for:   diskimages-helper
+UUID:             B446FCAA-B8E3-3036-987C-00A12BFD6220
+Path:             /System/Library/PrivateFrameworks/DiskImages.framework/Versions/A/Resources/diskimages-helper
+Codesigning ID:   com.apple.diskimages-helper
+Resource Coalition ID: 1462
+Architecture:     arm64
+Start time:       2026-02-25 20:45:37.038 -0800
+End time:         2026-02-25 20:48:55.029 -0800
+Num samples:      104 (28%)
+Primary state:    104 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Default, Requested Thread QoS Default, Override Thread QoS Unspecified
+User Activity:    0 samples Idle, 104 samples Active
+Power Source:     0 samples on Battery, 104 samples on AC
+  104  thread_start + 8 (libsystem_pthread.dylib + 7724) [0x1913c4e2c]
+    104  _pthread_start + 148 (libsystem_pthread.dylib + 28780) [0x1913ca06c]
+      104  __NSThread__start__ + 716 (Foundation + 353392) [0x1923a9470]
+        104  ??? (diskimages-helper + 57008) [0x100075eb0]
+          104  ??? (diskimages-helper + 59024) [0x100076690]
+            104  ??? (diskimages-helper + 60436) [0x100076c14]
+              102  CSparseDiskImage::writeSectors(long long, long long, long long*, void const*) + 316 (DiskImages + 297940) [0x1a61abbd4]
+                102  CSparseFile::writeSparseSectors(long long, long long, long long*, void const*) + 320 (DiskImages + 299968) [0x1a61ac3c0]
+                  102  CCachedBackingStore::writeDataFork(long long, unsigned long, unsigned long*, void const*) + 492 (DiskImages + 128204) [0x1a61824cc]
+                    102  pwrite + 8 (libsystem_kernel.dylib + 17672) [0x19138e508]
+              2    CSparseDiskImage::writeSectors(long long, long long, long long*, void const*) + 256 (DiskImages + 297880) [0x1a61abb98]
+                2    CSparseFile::writeHeaderAndIndexNodes() + 28 (DiskImages + 275212) [0x1a61a630c]
+                  2    CSparseFile::writeHeaderNode() + 96 (DiskImages + 275432) [0x1a61a63e8]
+                    2    CSparseFile::writeHeaderNode(CBackingStore*, SparseFileHeaderNode const*, unsigned long) + 172 (DiskImages + 297472) [0x1a61aba00]
+                      2    CCachedBackingStore::writeDataFork(long long, unsigned long, unsigned long*, void const*) + 492 (DiskImages + 128204) [0x1a61824cc]
+                        2    pwrite + 8 (libsystem_kernel.dylib + 17672) [0x19138e508]
+
+  Binary Images:
+           0x100068000 -        0x1000cbfff  diskimages-helper (628.40.2)                      <B446FCAA-B8E3-3036-987C-00A12BFD6220>  /System/Library/PrivateFrameworks/DiskImages.framework/Versions/A/Resources/diskimages-helper
+           0x19138a000 -        0x1913c2ffb  libsystem_kernel.dylib (8792.41.9)                <6D6644D3-3DB3-34C4-B1E3-C675EC5360F0>  /usr/lib/system/libsystem_kernel.dylib
+           0x1913c3000 -        0x1913cfffb  libsystem_pthread.dylib (514)                     <886CACA0-5762-3640-8DB2-3FA3B911C062>  /usr/lib/system/libsystem_pthread.dylib
+           0x192353000 -        0x192d8bfff  com.apple.Foundation 6.9 (1953.1)                 <52B2F83F-586D-32A2-8B66-CE651400AC8C>  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+           0x1a6163000 -        0x1a6222fff  com.apple.DiskImagesFramework 628.40.2 (628.40.2) <1324D126-8482-33D3-A504-EA5BAE8C2E7D>  /System/Library/PrivateFrameworks/DiskImages.framework/Versions/A/DiskImages
+
+System Profile:
+Boot Volume File System Type: apfs
+Memory Module: unknown, Unknown
+USB Device: USB31Bus
+USB Device: Virtual USB Keyboard
+USB Device: USB31Bus
+Thunderbolt Bus: 
+Model: VirtualMac2,1, BootROM 8419.41.10, 4 processors, 4 GB, SMC 
+Network Service: Ethernet, Ethernet, en0
+Bluetooth: Version (null), 0 services, 0 devices, 0 incoming serial ports

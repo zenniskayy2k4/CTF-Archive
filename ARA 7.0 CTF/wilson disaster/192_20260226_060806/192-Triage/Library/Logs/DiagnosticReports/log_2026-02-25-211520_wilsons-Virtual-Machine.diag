@@ -1,0 +1,128 @@
+Date/Time:        2026-02-25 19:58:20.703 -0800
+End time:         2026-02-25 21:11:49.914 -0800
+OS Version:       macOS 13.0 (Build 22A380)
+Architecture:     arm64e
+Report Version:   40
+Incident Identifier: 94CFFA19-7ABA-47F0-8F2F-7F481E6E3466
+
+Data Source:      Microstackshots
+Shared Cache:     5667EB2D-1398-3B38-AFFF-A929572D4B88 slid base address 0x190ffc000, slide 0x10ffc000
+
+Command:          log
+Path:             /usr/bin/log
+Codesigning ID:   com.apple.log
+Resource Coalition ID: 447
+Architecture:     arm64
+PID:              9021
+
+Event:            disk writes
+Action taken:     none
+Writes:           2149.48 MB of file backed memory dirtied over 4409 seconds (487.50 KB per second average), exceeding limit of 24.86 KB per second over 86400 seconds
+Writes limit:     2147.48 MB
+Limit duration:   86400s
+Writes caused:    2149.48 MB
+Writes duration:  4409s
+Duration:         4409.21s
+Duration Sampled: 25.77s
+Steps:            28 (10.49 MB/step)
+
+Hardware model:   VirtualMac2,1
+Active cpus:      4
+HW page size:     16384
+VM page size:     16384
+
+Advisory levels:  Battery -> 3, User -> 2, ThermalPressure -> 0, Combined -> 2
+Free disk space:  21.56 GB/58.51 GB, low space threshold 3072 MB
+Vnodes Available: 64.98% (42037/64695)
+
+Preferred User Language: en-ID, id-ID
+Country Code:     ID
+OS Cryptex File Extents: 2
+
+Heaviest stack for the target process:
+  28  start + 2544 (dyld + 24144) [0x19109fe50]
+  28  ??? (log + 70356) [0x1044d12d4]
+  28  ??? (log + 21816) [0x1044c5538]
+  28  OSLogCreateArchive + 164 (LoggingSupport + 200480) [0x1b2805f20]
+  28  OSLogCreateArchiveWithDictionary + 1720 (LoggingSupport + 202244) [0x1b2806604]
+  13  OSLogConstructArchive + 5708 (LoggingSupport + 209300) [0x1b2808194]
+  12  ___OSLogUUIDMapCopySet_block_invoke + 308 (LoggingSupport + 216548) [0x1b2809de4]
+  12  _OSLogUUIDMapCopyUUID + 504 (LoggingSupport + 217544) [0x1b280a1c8]
+  12  __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+  12  fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+  12  write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+
+
+Powerstats for:   log [9021]
+UUID:             0567BC6C-5116-3E39-915B-50D23C86F071
+Path:             /usr/bin/log
+Codesigning ID:   com.apple.log
+Resource Coalition ID: 447
+Architecture:     arm64
+Footprint:        6864 KB -> 3008 KB (-3856 KB) (max 8368 KB )
+Pageins:          6348 pages
+Start time:       2026-02-25 21:11:23.911 -0800
+End time:         2026-02-25 21:11:49.685 -0800
+Num samples:      28 (100%)
+Primary state:    28 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Default, Requested Thread QoS User Interactive, Override Thread QoS Unspecified
+User Activity:    0 samples Idle, 28 samples Active
+Power Source:     0 samples on Battery, 28 samples on AC
+  28  start + 2544 (dyld + 24144) [0x19109fe50]
+    28  ??? (log + 70356) [0x1044d12d4]
+      28  ??? (log + 21816) [0x1044c5538]
+        28  OSLogCreateArchive + 164 (LoggingSupport + 200480) [0x1b2805f20]
+          28  OSLogCreateArchiveWithDictionary + 1720 (LoggingSupport + 202244) [0x1b2806604]
+            13  OSLogConstructArchive + 5708 (LoggingSupport + 209300) [0x1b2808194]
+              12  ___OSLogUUIDMapCopySet_block_invoke + 308 (LoggingSupport + 216548) [0x1b2809de4]
+                12  _OSLogUUIDMapCopyUUID + 504 (LoggingSupport + 217544) [0x1b280a1c8]
+                  12  __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+                    12  fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+                      12  write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+              1   ___OSLogUUIDMapCopySet_block_invoke + 184 (LoggingSupport + 216424) [0x1b2809d68]
+                1   _OSLogUUIDMapCopyUUID + 504 (LoggingSupport + 217544) [0x1b280a1c8]
+                  1   __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+                    1   fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+                      1   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+            9   OSLogConstructArchive + 4512 (LoggingSupport + 208104) [0x1b2807ce8]
+              9   _OSLogCopyBook + 792 (LoggingSupport + 214936) [0x1b2809798]
+                9   _OSLogEnumerateFiles + 192 (LoggingSupport + 218704) [0x1b280a650]
+                  6   ___OSLogCopyBook_block_invoke + 628 (LoggingSupport + 219592) [0x1b280a9c8]
+                    6   __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+                      6   fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+                        6   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                  2   ___OSLogCopyBook_block_invoke + 1400 (LoggingSupport + 220364) [0x1b280accc]
+                    2   ___OSLogCopyTraceFile_block_invoke + 344 (LoggingSupport + 222072) [0x1b280b378]
+                      2   writev + 8 (libsystem_kernel.dylib + 19556) [0x19138ec64]
+                  1   ___OSLogCopyBook_block_invoke + 2180 (LoggingSupport + 221144) [0x1b280afd8]
+                    1   __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+                      1   fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+                        1   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+            3   OSLogConstructArchive + 4652 (LoggingSupport + 208244) [0x1b2807d74]
+              3   _OSLogCopyBook + 792 (LoggingSupport + 214936) [0x1b2809798]
+                3   _OSLogEnumerateFiles + 192 (LoggingSupport + 218704) [0x1b280a650]
+                  3   ___OSLogCopyBook_block_invoke + 628 (LoggingSupport + 219592) [0x1b280a9c8]
+                    3   __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+                      3   fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+                        3   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+            2   OSLogConstructArchive + 4584 (LoggingSupport + 208176) [0x1b2807d30]
+              2   _OSLogCopyBook + 792 (LoggingSupport + 214936) [0x1b2809798]
+                2   _OSLogEnumerateFiles + 192 (LoggingSupport + 218704) [0x1b280a650]
+                  1   ___OSLogCopyBook_block_invoke + 2180 (LoggingSupport + 221144) [0x1b280afd8]
+                    1   __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+                      1   fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+                        1   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                  1   ___OSLogCopyBook_block_invoke + 628 (LoggingSupport + 219592) [0x1b280a9c8]
+                    1   __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+                      1   fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+                        1   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+            1   OSLogConstructArchive + 5176 (LoggingSupport + 208768) [0x1b2807f80]
+              1   __OSLogCreateArchiveWithDictionary_block_invoke + 400 (LoggingSupport + 202840) [0x1b2806858]
+                1   fcopyfile + 416 (libcopyfile.dylib + 26088) [0x19c9c25e8]
+                  1   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+
+  Binary Images:
+           0x1044c0000 -        0x1044f7fff  log (1406.0.15)                          <0567BC6C-5116-3E39-915B-50D23C86F071>  /usr/bin/log
+           0x19109a000 -        0x1911244af  dyld (1042.1)                            <1F56AB4E-F398-3A9C-BFBA-FBBD17808963>  /usr/lib/dyld
+           0x19138a000 -        0x1913c2ffb  libsystem_kernel.dylib (8792.41.9)       <6D6644D3-3DB3-34C4-B1E3-C675EC5360F0>  /usr/lib/system/libsystem_kernel.dylib
+           0x19c9bc000 -        0x19c9c5fff  libcopyfile.dylib (191)                  <79AD0FC1-4F88-3589-A602-45F2AA482B59>  /usr/lib/system/libcopyfile.dylib
+           0x1b27d5000 -        0x1b2842fff  com.apple.LoggingSupport 1.0 (1406.0.15) <E325D117-6114-3250-934E-3556CD59404F>  /System/Library/PrivateFrameworks/LoggingSupport.framework/Versions/A/LoggingSupport
