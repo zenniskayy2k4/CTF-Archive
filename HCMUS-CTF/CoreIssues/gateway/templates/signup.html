@@ -1,0 +1,12 @@
+{% extends "auth.html" %}
+{% set title = "Create Account" %}
+
+{% block auth_content %}
+<form method="post" class="form-stack">
+  <label>Username<input name="username" autocomplete="username" value="{{ form.username or '' }}" required></label>
+  <label>Email<input name="email" type="email" autocomplete="email" value="{{ form.email or '' }}" required></label>
+  <label>Password<input name="password" type="password" autocomplete="new-password" required></label>
+  <button type="submit">Create account</button>
+  <p class="muted">Already registered? <a href="{{ url_for('login') }}">Sign in</a>.</p>
+</form>
+{% endblock %}

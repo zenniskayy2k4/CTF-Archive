@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} - Northdesk Support Gateway</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='gateway.css') }}">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand-row" href="{{ url_for('dashboard') }}">
+        <span class="brand-mark">N</span>
+        <span><strong>Northdesk</strong><small>Support Gateway</small></span>
+      </a>
+      <nav>
+        <a href="{{ url_for('dashboard') }}">Overview</a>
+        <a href="{{ url_for('tickets') }}">Tickets</a>
+      </nav>
+      <form method="post" action="{{ url_for('logout') }}"><button class="ghost" type="submit">Sign out</button></form>
+    </aside>
+    <main class="workspace">
+      <header class="topbar">
+        <div><span class="eyebrow">Workspace</span><h1>{{ title }}</h1></div>
+        <div class="user-chip">{{ user.username }}</div>
+      </header>
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          <div class="flash-stack">
+            {% for category, message in messages %}
+              <p class="{{ category }}">{{ message }}</p>
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% endwith %}
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+</body>
+</html>

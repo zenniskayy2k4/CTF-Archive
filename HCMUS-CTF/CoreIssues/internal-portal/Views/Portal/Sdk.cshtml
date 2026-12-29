@@ -1,0 +1,103 @@
+<section class="panel">
+  <div class="panel-heading">
+    <div>
+      <h2>Connector SDK Preview</h2>
+      <p>Validate partner contracts and run the generated client smoke test.</p>
+    </div>
+    <span class="count-pill">C#</span>
+  </div>
+  <form id="sdk-form" class="sdk-form">
+    <fieldset class="sdk-meta">
+      <label>Connector name<input id="connectorName" value="Partner Inventory" maxlength="80" required></label>
+      <label>Environment
+        <select id="environment">
+          <option value="sandbox">Sandbox</option>
+          <option value="staging" selected>Staging</option>
+          <option value="production">Production</option>
+        </select>
+      </label>
+      <label>Owner email<input id="ownerEmail" value="integrations@example.test" maxlength="120" required></label>
+      <button type="submit" id="submit">Run Preview</button>
+    </fieldset>
+    <div class="sdk-workspace">
+      <label>OpenAPI contract
+        <textarea id="spec" spellcheck="false">{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Partner Inventory",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/items": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "ok",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogItem"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CatalogItem": {
+        "type": "object",
+        "description": "Inventory model used by the connector smoke test.",
+        "properties": {
+          "sku": {
+            "type": "string",
+            "description": "Partner SKU used when the item has not been normalized yet.",
+            "default": "SKU-001"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}</textarea>
+      </label>
+      <label>Preview result
+        <pre id="output">No preview has been run.</pre>
+      </label>
+    </div>
+  </form>
+</section>
+
+<script>
+  const form = document.getElementById("sdk-form");
+  const output = document.getElementById("output");
+  const submit = document.getElementById("submit");
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    submit.disabled = true;
+    output.textContent = "Running preview...";
+    try {
+      const response = await fetch("/api/admin/sdk/preview", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          connectorName: document.getElementById("connectorName").value,
+          environment: document.getElementById("environment").value,
+          ownerEmail: document.getElementById("ownerEmail").value,
+          openApi: JSON.parse(document.getElementById("spec").value)
+        })
+      });
+      const data = await response.json();
+      output.textContent = JSON.stringify(data, null, 2);
+    } catch (error) {
+      output.textContent = error.message;
+    } finally {
+      submit.disabled = false;
+    }
+  });
+</script>

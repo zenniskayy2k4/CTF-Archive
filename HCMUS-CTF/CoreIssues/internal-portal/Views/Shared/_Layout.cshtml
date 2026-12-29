@@ -1,0 +1,62 @@
+@{
+    var principal = ViewData["Principal"] as ClaimsPrincipal ?? User;
+    var title = ViewData["Title"] as string ?? "Dashboard";
+    var active = ViewData["Active"] as string ?? "dashboard";
+    var name = principal.FindFirstValue(ClaimTypes.Name) ?? "unknown";
+    var role = string.Equals(name, "admin", StringComparison.OrdinalIgnoreCase) ? "admin" : PortalAuth.EffectiveRole(principal);
+    var isAdmin = PortalAuth.IsAdmin(principal);
+    Func<string, string> navClass = id => active == id ? "active" : "";
+}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>@title - Portal</title>
+  <link rel="stylesheet" href="/css/portal.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side">
+      <a class="brand" href="/">
+        <span class="brand-mark">P</span>
+        <span>
+          <strong>Portal</strong>
+          <small>Operations Portal</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a class="@navClass("dashboard")" href="/"><span class="nav-dot blue"></span>Dashboard</a>
+        <a class="@navClass("cases")" href="/cases"><span class="nav-dot amber"></span>Review Queue</a>
+        <a class="@navClass("reports")" href="/reports"><span class="nav-dot green"></span>Reports</a>
+        <a class="@navClass("integrations")" href="/integrations"><span class="nav-dot violet"></span>Integrations</a>
+        <a class="@navClass("profile")" href="/profile"><span class="nav-dot slate"></span>Profile</a>
+        @if (isAdmin)
+        {
+          <a class="@navClass("admin")" href="/admin"><span class="nav-dot red"></span>Administration</a>
+        }
+      </nav>
+      <div class="side-footer">
+        <span>Region</span>
+        <strong>APAC Review</strong>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">Workspace</span>
+          <h1>@title</h1>
+        </div>
+        <div class="identity">
+          <span class="avatar">@name[..1].ToUpperInvariant()</span>
+          <span>
+            <strong>@name</strong>
+            <small>@role</small>
+          </span>
+        </div>
+      </header>
+      @RenderBody()
+    </main>
+  </div>
+</body>
+</html>
