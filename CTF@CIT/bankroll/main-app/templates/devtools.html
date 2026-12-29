@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SecureVault — Diagnostics</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #060a12; --surface: #0d1420; --surface2: #111827;
+    --border: #1a2535; --accent: #3b82f6; --gold: #f59e0b;
+    --text: #e2e8f0; --muted: #64748b; --success: #10b981; --danger: #ef4444;
+    --mono: 'JetBrains Mono', monospace;
+  }
+  body { background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; min-height: 100vh; }
+  .bg-grid { position: fixed; inset: 0; background-image: linear-gradient(rgba(59,130,246,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(59,130,246,0.03) 1px, transparent 1px); background-size: 40px 40px; z-index: 0; pointer-events: none; }
+  nav { position: relative; z-index: 100; background: rgba(13,20,32,0.98); border-bottom: 1px solid var(--border); padding: 0 32px; display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .nav-brand { font-family: 'Playfair Display', serif; font-size: 1.3rem; }
+  .nav-brand span { color: var(--gold); }
+  .nav-links { display: flex; align-items: center; gap: 6px; }
+  .nav-link { padding: 6px 14px; border-radius: 6px; font-size: 0.87rem; color: var(--muted); text-decoration: none; transition: color 0.2s, background 0.2s; }
+  .nav-link:hover { color: var(--text); background: rgba(255,255,255,0.06); }
+  .nav-link.dev-tools { color: var(--gold); border: 1px solid rgba(245,158,11,0.25); background: rgba(245,158,11,0.06); }
+  .logout-btn { padding: 5px 12px; font-size: 0.82rem; background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.2); color: #fca5a5; border-radius: 6px; text-decoration: none; }
+  .avatar { width: 32px; height: 32px; background: linear-gradient(135deg, var(--accent), var(--gold)); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; color: #fff; }
+  .nav-user { display: flex; align-items: center; gap: 10px; }
+  
+  .main { position: relative; z-index: 1; padding: 40px 32px; max-width: 900px; margin: 0 auto; }
+  .page-header { margin-bottom: 32px; }
+  .page-header h1 { font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 6px; }
+  .page-header p { color: var(--muted); font-size: 0.9rem; }
+  .warning-bar { background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.2); border-radius: 8px; padding: 12px 16px; font-size: 0.85rem; color: #fcd34d; margin-bottom: 28px; }
+  
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px; margin-bottom: 24px; }
+  .card-title { font-size: 0.95rem; font-weight: 500; margin-bottom: 18px; display: flex; align-items: center; gap: 8px; }
+  .card-title .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+
+  .url-row { display: flex; gap: 10px; margin-bottom: 12px; }
+  .url-input { flex: 1; padding: 11px 16px; background: rgba(0,0,0,0.3); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-family: var(--mono); font-size: 0.88rem; outline: none; transition: border-color 0.2s; }
+  .url-input:focus { border-color: var(--accent); }
+  .fetch-btn { padding: 11px 22px; background: linear-gradient(135deg, var(--accent), #1d4ed8); color: #fff; border: none; border-radius: 8px; font-family: 'DM Sans', sans-serif; font-size: 0.88rem; font-weight: 500; cursor: pointer; white-space: nowrap; }
+  .fetch-btn:hover { opacity: 0.9; }
+
+  .response-panel { background: #060a12; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .response-header { padding: 10px 16px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; }
+  .response-status { font-size: 0.78rem; font-family: var(--mono); }
+  .response-status.ok { color: var(--success); }
+  .response-status.err { color: var(--danger); }
+  .response-body { padding: 16px; font-family: var(--mono); font-size: 0.82rem; color: #94a3b8; white-space: pre-wrap; word-break: break-all; max-height: 500px; overflow-y: auto; min-height: 80px; line-height: 1.6; }
+  .response-body:empty::after { content: 'No response yet. Enter a URL and click Fetch.'; color: var(--muted); font-style: italic; }
+
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .info-item { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+  .info-label { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+  .info-value { font-family: var(--mono); font-size: 0.85rem; color: var(--accent); }
+  .spinner { display: none; width: 16px; height: 16px; border: 2px solid rgba(59,130,246,0.3); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.7s linear infinite; margin-left: 8px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<div class="bg-grid"></div>
+<nav>
+  <div class="nav-brand">Secure<span>Vault</span></div>
+  <div class="nav-links">
+    <a class="nav-link" href="/dashboard">Dashboard</a>
+    <a class="nav-link" href="/dashboard">Transactions</a>
+    <a class="nav-link dev-tools">⚙ Dev Tools</a>
+  </div>
+  <div class="nav-user">
+    <div class="avatar">{{ username[0].upper() }}</div>
+    <span style="font-size:0.88rem;color:var(--muted)">{{ username }}</span>
+    <a class="logout-btn" href="/logout">Sign Out</a>
+  </div>
+</nav>
+
+<div class="main">
+  <div class="page-header">
+    <h1>Diagnostics</h1>
+    <p>Restricted connectivity panel for administrative accounts.</p>
+  </div>
+
+  <div class="warning-bar">
+    ⚠ This panel is for internal use only. All requests are logged.
+  </div>
+
+  <div class="card">
+    <div class="card-title"><span class="dot"></span>Connection Tester</div>
+    <div class="url-row">
+      <input id="urlInput" class="url-input" type="text" placeholder="URL address" autocomplete="off" />
+      <button class="fetch-btn" onclick="doFetch()">Fetch</button>
+      <div class="spinner" id="spinner"></div>
+    </div>
+    <div class="response-panel">
+      <div class="response-header">
+        <span>Response</span>
+        <span id="statusBadge" class="response-status"></span>
+      </div>
+      <pre id="responseBody" class="response-body"></pre>
+    </div>
+  </div>
+
+<script>
+async function doFetch() {
+  const url = document.getElementById('urlInput').value.trim();
+  if (!url) return;
+  const spinner = document.getElementById('spinner');
+  const responseBody = document.getElementById('responseBody');
+  const statusBadge = document.getElementById('statusBadge');
+  spinner.style.display = 'inline-block';
+  responseBody.textContent = '';
+  statusBadge.textContent = '';
+  try {
+    const res = await fetch('/devtools/fetch', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({url})
+    });
+    const data = await res.json();
+    spinner.style.display = 'none';
+    if (res.ok && data.status === 'ok') {
+      statusBadge.textContent = '200 OK';
+      statusBadge.className = 'response-status ok';
+      responseBody.textContent = data.body;
+    } else {
+      statusBadge.textContent = 'Error';
+      statusBadge.className = 'response-status err';
+      responseBody.textContent = data.message || 'Unknown error';
+    }
+  } catch(e) {
+    spinner.style.display = 'none';
+    statusBadge.textContent = 'Error';
+    statusBadge.className = 'response-status err';
+    responseBody.textContent = String(e);
+  }
+}
+document.addEventListener('keydown', e => { if (e.key === 'Enter') doFetch(); });
+</script>
+</body>
+</html>
