@@ -1,0 +1,2 @@
+KeyName,KeyLastWriteTimestamp,Date,Class,Directory,DriverInBox,Hwids,Inf,Provider,SubmissionId,SYSFILE,Version
+vmci.inf_amd64_faf39406c404b481,2026-03-09 19:37:53,2025-03-17 00:00:00,system,c:\windows\system32\driverstore\filerepository\vmci.inf_amd64_faf39406c404b481,False,"pci\ven_15ad&dev_0740&subsys_074015ad,pci\ven_15ad&dev_0740,root\vmwvmcihostdev",oem2.inf,Broadcom Inc.,68764040_14245428645653444_1152921505699053349,vmci.sys,9.8.30.0
