@@ -1,0 +1,13 @@
+services:
+  service-target:
+    privileged: true
+    build:
+      context: service-target
+  service-entry:
+    privileged: true
+    build:
+      context: service-entry
+    ports:
+      - "1024:1024"
+    depends_on:
+      - service-target

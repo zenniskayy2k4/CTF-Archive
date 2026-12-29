@@ -1,0 +1,8 @@
+version: "3"
+services:
+  zipper:
+    image: dach2026-cry-zipper:latest
+    build:
+      context: .
+    ports:
+      - "1337:1337"
