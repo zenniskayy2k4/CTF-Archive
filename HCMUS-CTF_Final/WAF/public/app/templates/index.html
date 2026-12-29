@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HCMUS Evidence Console</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <aside class="shell-nav">
+    <div class="brand">HCMUS Evidence</div>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/evidence">Evidence</a>
+    <a href="/iocs">IOCs</a>
+    <a href="/reports">Reports</a>
+    <a href="/cases">Cases</a>
+    <a href="/assets">Assets</a>
+    <a href="/analysts">Analysts</a>
+    <a href="/help">Lab</a>
+  </aside>
+  <main class="workspace">
+    <header class="topbar">
+      <div>
+        <h1>Evidence Console</h1>
+        <p>Investigation queue, scanner state, reports, and incident context.</p>
+      </div>
+      <button id="refresh" type="button">Refresh</button>
+    </header>
+    <section class="stats" aria-label="Summary">
+      <article>
+        <span>Evidence</span>
+        <strong id="stat-evidence">0</strong>
+      </article>
+      <article>
+        <span>Scanned</span>
+        <strong id="stat-scanned">0</strong>
+      </article>
+      <article>
+        <span>IOCs</span>
+        <strong id="stat-iocs">0</strong>
+      </article>
+      <article>
+        <span>Users</span>
+        <strong id="stat-users">0</strong>
+      </article>
+    </section>
+    <section class="grid">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Recent Evidence</h2>
+          <a href="/api/v1/evidence">JSON</a>
+        </div>
+        <div id="evidence-list" class="table"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Operational Alerts</h2>
+          <a href="/api/v1/dashboard/alerts">JSON</a>
+        </div>
+        <div id="alerts" class="stack"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Cases</h2>
+          <a href="/api/v1/cases">JSON</a>
+        </div>
+        <div id="cases" class="stack"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Rules</h2>
+          <a href="/api/v1/triage/rules">JSON</a>
+        </div>
+        <div id="rules" class="stack"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Lab Rabbit Holes</h2>
+          <a href="/api/v1/lab">JSON</a>
+        </div>
+        <div id="lab" class="stack"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Knowledge Base</h2>
+          <a href="/api/v1/knowledge">JSON</a>
+        </div>
+        <div id="knowledge" class="stack"></div>
+      </div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

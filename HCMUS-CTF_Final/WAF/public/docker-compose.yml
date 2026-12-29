@@ -1,0 +1,7 @@
+services:
+  web:
+    build: ./app
+    container_name: sqli_waf_app
+    ports:
+      - "5000:5000"
+    restart: always
