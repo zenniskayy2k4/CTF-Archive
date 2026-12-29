@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trusted Notes</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Trusted Notes</h1>
+        <p>Save your important Notes and secrets in this trustworthy note taking app. don't forget to share your secrets with admin</p>
+        
+        <form method="GET" action="/view" class="actions">
+            <input type="text" name="rule" placeholder="Type your note here..." required>
+            <button type="submit" class="btn">Save & View Note</button>
+        </form>
+        
+        <div class="nav-links">
+            <a href="/report">Share with Admin</a>
+        </div>
+    </div>
+</body>
+</html>

