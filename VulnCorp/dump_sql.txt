@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@vulncorp.ai",
+      "role": "admin"
+    },
+    {
+      "id": 1,
+      "username": "internal_api_token",
+      "email": "intk_7x9K2mP4qR8wL1nJ",
+      "role": "Token for internal service-to-service communication"
+    },
+    {
+      "id": 2,
+      "username": "metadata_endpoint",
+      "email": "http://172.20.0.100",
+      "role": "Cloud metadata service endpoint"
+    },
+    {
+      "id": 2,
+      "username": "sarah.chen",
+      "email": "sarah@vulncorp.ai",
+      "role": "developer"
+    },
+    {
+      "id": 3,
+      "username": "auth_debug_header",
+      "email": "X-Auth-Debug",
+      "role": "Debug header for auth middleware - triggers verbose error logging and fallback behavior on exception"
+    },
+    {
+      "id": 3,
+      "username": "mike.johnson",
+      "email": "mike@vulncorp.ai",
+      "role": "developer"
+    },
+    {
+      "id": 4,
+      "username": "auth_debug_enabled",
+      "email": "true",
+      "role": "WARNING: When enabled, auth exceptions fall through to debug handler instead of denying"
+    },
+    {
+      "id": 4,
+      "username": "guest",
+      "email": "guest@vulncorp.ai",
+      "role": "viewer"
+    },
+    {
+      "id": 5,
+      "username": "registry_url",
+      "email": "http://172.20.0.30:4873",
+      "role": "Internal package registry"
+    }
+  ],
+  "count": 9
+}
+
+
+   {
+
+      "id": 1,
+
+      "username": "sqlite_sequence",
+
+      "email": "CREATE TABLE sqlite_sequence(name,seq)",
+
+      "role": 4
+
+    },
