@@ -1,0 +1,9 @@
+[project]
+name = "trikdf"
+version = "1.0.0"
+description = "TriKDF Enterprise cryptographic alignment platform"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography==50.0.0",
+    "numpy==2.5.2",
+]

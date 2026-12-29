@@ -1,0 +1,1142 @@
+ADDRESS          | BYTES                | INSTRUCTION / DATA                       | COMMENT
+----------------------------------------------------------------------------------------------------
+segment_2.1:0000000000100000 | 7F 45 4C 46 02 01 .. | Elf64_Ehdr                               | // 
+
+Elf64_Phdr_ARRAY_00100040:
+segment_2.1:0000000000100040 | 06 00 00 00 04 00 .. | Elf64_Phdr[14]                           | // PT_PHDR - Program header table
+
+GnuBuildId_00100350:
+.note.gnu.build-id:0000000000100350 | 04 00 00 00 14 00 .. | GnuBuildId                               | // Length of name field
+
+s_/lib64/ld-linux-x86-64.so.2_00100374:
+.interp:0000000000100374 | 2F 6C 69 62 36 34 .. | ds "/lib64/ld-linux-x86-64.so.2"         | // Initial Elf program interpreter
+
+__DT_GNU_HASH:
+.gnu.hash:0000000000100390 | 03 00 00 00          | ddw 3h                                   | // GNU Hash Table - nbucket
+.gnu.hash:0000000000100394 | 12 00 00 00          | ddw 12h                                  | // GNU Hash Table - symbase
+.gnu.hash:0000000000100398 | 01 00 00 00          | ddw 1h                                   | // GNU Hash Table - bloom_size
+.gnu.hash:000000000010039c | 06 00 00 00          | ddw 6h                                   | // GNU Hash Table - bloom_shift
+.gnu.hash:00000000001003a0 | 00 01 A1 00 80 01 .. | dq[1]                                    | // GNU Hash Table - bloom
+.gnu.hash:00000000001003a8 | 12 00 00 00 14 00 .. | ddw[3]                                   | // GNU Hash Table - buckets
+.gnu.hash:00000000001003b4 | 28 1D 8C 1C D1 65 .. | ddw[4]                                   | // GNU Hash Table - chain
+
+__DT_SYMTAB:
+.dynsym:00000000001003c8 | 00 00 00 00 00 00 .. | Elf64_Sym[22]                            | // 
+
+__DT_STRTAB:
+.dynstr:00000000001005d8 | 00                   | ?? 00h                                   | // 
+.dynstr:00000000001005d9 | 66 67 65 74 73 00    | utf8 u8"fgets"                           | // 
+.dynstr:00000000001005df | 73 65 74 76 62 75 .. | utf8 u8"setvbuf"                         | // 
+.dynstr:00000000001005e7 | 73 74 64 69 6E 00    | utf8 u8"stdin"                           | // 
+.dynstr:00000000001005ed | 70 75 74 73 00       | utf8 u8"puts"                            | // 
+.dynstr:00000000001005f2 | 5F 5F 73 74 61 63 .. | utf8 u8"__stack_chk_fail"                | // 
+.dynstr:0000000000100603 | 66 6F 70 65 6E 00    | utf8 u8"fopen"                           | // 
+.dynstr:0000000000100609 | 74 69 6D 65 00       | utf8 u8"time"                            | // 
+.dynstr:000000000010060e | 72 65 61 64 00       | utf8 u8"read"                            | // 
+.dynstr:0000000000100613 | 73 74 64 6F 75 74 .. | utf8 u8"stdout"                          | // 
+.dynstr:000000000010061a | 61 74 6F 69 00       | utf8 u8"atoi"                            | // 
+.dynstr:000000000010061f | 5F 5F 6C 69 62 63 .. | utf8 u8"__libc_start_main"               | // 
+.dynstr:0000000000100631 | 73 74 64 65 72 72 .. | utf8 u8"stderr"                          | // 
+.dynstr:0000000000100638 | 73 72 61 6E 64 00    | utf8 u8"srand"                           | // 
+.dynstr:000000000010063e | 5F 5F 63 78 61 5F .. | utf8 u8"__cxa_finalize"                  | // 
+.dynstr:000000000010064d | 66 63 6C 6F 73 65 .. | utf8 u8"fclose"                          | // 
+.dynstr:0000000000100654 | 6D 65 6D 73 65 74 .. | utf8 u8"memset"                          | // 
+.dynstr:000000000010065b | 70 72 69 6E 74 66 .. | utf8 u8"printf"                          | // 
+.dynstr:0000000000100662 | 6C 69 62 63 2E 73 .. | utf8 u8"libc.so.6"                       | // 
+.dynstr:000000000010066c | 47 4C 49 42 43 5F .. | utf8 u8"GLIBC_2.4"                       | // 
+.dynstr:0000000000100676 | 47 4C 49 42 43 5F .. | utf8 u8"GLIBC_2.2.5"                     | // 
+.dynstr:0000000000100682 | 47 4C 49 42 43 5F .. | utf8 u8"GLIBC_2.34"                      | // 
+.dynstr:000000000010068d | 5F 49 54 4D 5F 64 .. | utf8 u8"_ITM_deregisterTMCloneTable"     | // 
+.dynstr:00000000001006a9 | 5F 5F 67 6D 6F 6E .. | utf8 u8"__gmon_start__"                  | // 
+.dynstr:00000000001006b8 | 5F 49 54 4D 5F 72 .. | utf8 u8"_ITM_registerTMCloneTable"       | // 
+
+__DT_VERSYM:
+.gnu.version:00000000001006d2 | 00 00                | dw 0h                                    | // 0
+.gnu.version:00000000001006d4 | 02 00                | dw 2h                                    | // __libc_start_main
+.gnu.version:00000000001006d6 | 00 00                | dw 0h                                    | // _ITM_deregisterTMCloneTable
+.gnu.version:00000000001006d8 | 03 00                | dw 3h                                    | // puts
+.gnu.version:00000000001006da | 03 00                | dw 3h                                    | // fclose
+.gnu.version:00000000001006dc | 04 00                | dw 4h                                    | // __stack_chk_fail
+.gnu.version:00000000001006de | 03 00                | dw 3h                                    | // printf
+.gnu.version:00000000001006e0 | 03 00                | dw 3h                                    | // memset
+.gnu.version:00000000001006e2 | 03 00                | dw 3h                                    | // read
+.gnu.version:00000000001006e4 | 03 00                | dw 3h                                    | // srand
+.gnu.version:00000000001006e6 | 03 00                | dw 3h                                    | // fgets
+.gnu.version:00000000001006e8 | 00 00                | dw 0h                                    | // __gmon_start__
+.gnu.version:00000000001006ea | 03 00                | dw 3h                                    | // time
+.gnu.version:00000000001006ec | 03 00                | dw 3h                                    | // setvbuf
+.gnu.version:00000000001006ee | 03 00                | dw 3h                                    | // fopen
+.gnu.version:00000000001006f0 | 03 00                | dw 3h                                    | // atoi
+.gnu.version:00000000001006f2 | 00 00                | dw 0h                                    | // _ITM_registerTMCloneTable
+.gnu.version:00000000001006f4 | 03 00                | dw 3h                                    | // rand
+.gnu.version:00000000001006f6 | 03 00                | dw 3h                                    | // stdout
+.gnu.version:00000000001006f8 | 03 00                | dw 3h                                    | // __cxa_finalize
+.gnu.version:00000000001006fa | 03 00                | dw 3h                                    | // stdin
+.gnu.version:00000000001006fc | 03 00                | dw 3h                                    | // stderr
+
+__DT_VERNEED:
+.gnu.version_r:0000000000100700 | 01                   | ?? 01h                                   | // 
+.gnu.version_r:0000000000100701 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100702 | 03                   | ?? 03h                                   | // 
+.gnu.version_r:0000000000100703 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100704 | 8A                   | ?? 8Ah                                   | // 
+.gnu.version_r:0000000000100705 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100706 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100707 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100708 | 10                   | ?? 10h                                   | // 
+.gnu.version_r:0000000000100709 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010070a | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010070b | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010070c | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010070d | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010070e | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010070f | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100710 | 14                   | ?? 14h                                   | // 
+.gnu.version_r:0000000000100711 | 69                   | ?? 69h    i                              | // 
+.gnu.version_r:0000000000100712 | 69                   | ?? 69h    i                              | // 
+.gnu.version_r:0000000000100713 | 0D                   | ?? 0Dh                                   | // 
+.gnu.version_r:0000000000100714 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100715 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100716 | 04                   | ?? 04h                                   | // 
+.gnu.version_r:0000000000100717 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100718 | 94                   | ?? 94h                                   | // 
+.gnu.version_r:0000000000100719 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010071a | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010071b | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010071c | 10                   | ?? 10h                                   | // 
+.gnu.version_r:000000000010071d | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010071e | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010071f | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100720 | 75                   | ?? 75h    u                              | // 
+.gnu.version_r:0000000000100721 | 1A                   | ?? 1Ah                                   | // 
+.gnu.version_r:0000000000100722 | 69                   | ?? 69h    i                              | // 
+.gnu.version_r:0000000000100723 | 09                   | ?? 09h                                   | // 
+.gnu.version_r:0000000000100724 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100725 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100726 | 03                   | ?? 03h                                   | // 
+.gnu.version_r:0000000000100727 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100728 | 9E                   | ?? 9Eh                                   | // 
+.gnu.version_r:0000000000100729 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010072a | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010072b | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010072c | 10                   | ?? 10h                                   | // 
+.gnu.version_r:000000000010072d | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010072e | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010072f | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100730 | B4                   | ?? B4h                                   | // 
+.gnu.version_r:0000000000100731 | 91                   | ?? 91h                                   | // 
+.gnu.version_r:0000000000100732 | 96                   | ?? 96h                                   | // 
+.gnu.version_r:0000000000100733 | 06                   | ?? 06h                                   | // 
+.gnu.version_r:0000000000100734 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100735 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100736 | 02                   | ?? 02h                                   | // 
+.gnu.version_r:0000000000100737 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:0000000000100738 | AA                   | ?? AAh                                   | // 
+.gnu.version_r:0000000000100739 | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010073a | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010073b | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010073c | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010073d | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010073e | 00                   | ?? 00h                                   | // 
+.gnu.version_r:000000000010073f | 00                   | ?? 00h                                   | // 
+
+__DT_RELA:
+.rela.dyn:0000000000100740 | C8 3D 00 00 00 00 .. | Elf64_Rela[12]                           | // location to apply the relocation action
+
+__DT_JMPREL:
+.rela.plt:0000000000100860 | 00 40 00 00 00 00 .. | Elf64_Rela[13]                           | // location to apply the relocation action
+
+_init:
+.init:0000000000101000 | 48 83 EC 08          | SUB RSP,0x8                              | // 
+.init:0000000000101004 | 48 8B 05 C5 2F 00 .. | MOV RAX,qword ptr [0x00103fd0]           | // 
+.init:000000000010100b | 48 85 C0             | TEST RAX,RAX                             | // 
+.init:000000000010100e | 74 02                | JZ 0x00101012                            | // 
+.init:0000000000101010 | FF D0                | CALL RAX                                 | // 
+
+LAB_00101012:
+.init:0000000000101012 | 48 83 C4 08          | ADD RSP,0x8                              | // 
+.init:0000000000101016 | C3                   | RET                                      | // 
+
+FUN_00101020:
+.plt:0000000000101020 | FF 35 CA 2F 00 00    | PUSH qword ptr [0x00103ff0]              | // 
+.plt:0000000000101026 | FF 25 CC 2F 00 00    | JMP qword ptr [0x00103ff8]               | // 
+.plt:000000000010102c | 0F                   | ?? 0Fh                                   | // 
+.plt:000000000010102d | 1F                   | ?? 1Fh                                   | // 
+.plt:000000000010102e | 40                   | ?? 40h    @                              | // 
+.plt:000000000010102f | 00                   | ?? 00h                                   | // 
+
+puts:
+.plt:0000000000101030 | FF 25 CA 2F 00 00    | JMP qword ptr [0x00104000]               | // 
+.plt:0000000000101036 | 68 00 00 00 00       | PUSH 0x0                                 | // 
+.plt:000000000010103b | E9 E0 FF FF FF       | JMP 0x00101020                           | // 
+
+fclose:
+.plt:0000000000101040 | FF 25 C2 2F 00 00    | JMP qword ptr [0x00104008]               | // 
+.plt:0000000000101046 | 68 01 00 00 00       | PUSH 0x1                                 | // 
+.plt:000000000010104b | E9 D0 FF FF FF       | JMP 0x00101020                           | // 
+
+__stack_chk_fail:
+.plt:0000000000101050 | FF 25 BA 2F 00 00    | JMP qword ptr [0x00104010]               | // 
+.plt:0000000000101056 | 68 02 00 00 00       | PUSH 0x2                                 | // 
+.plt:000000000010105b | E9 C0 FF FF FF       | JMP 0x00101020                           | // 
+
+printf:
+.plt:0000000000101060 | FF 25 B2 2F 00 00    | JMP qword ptr [0x00104018]               | // 
+.plt:0000000000101066 | 68 03 00 00 00       | PUSH 0x3                                 | // 
+.plt:000000000010106b | E9 B0 FF FF FF       | JMP 0x00101020                           | // 
+
+memset:
+.plt:0000000000101070 | FF 25 AA 2F 00 00    | JMP qword ptr [0x00104020]               | // 
+.plt:0000000000101076 | 68 04 00 00 00       | PUSH 0x4                                 | // 
+.plt:000000000010107b | E9 A0 FF FF FF       | JMP 0x00101020                           | // 
+
+read:
+.plt:0000000000101080 | FF 25 A2 2F 00 00    | JMP qword ptr [0x00104028]               | // 
+.plt:0000000000101086 | 68 05 00 00 00       | PUSH 0x5                                 | // 
+.plt:000000000010108b | E9 90 FF FF FF       | JMP 0x00101020                           | // 
+
+srand:
+.plt:0000000000101090 | FF 25 9A 2F 00 00    | JMP qword ptr [0x00104030]               | // 
+.plt:0000000000101096 | 68 06 00 00 00       | PUSH 0x6                                 | // 
+.plt:000000000010109b | E9 80 FF FF FF       | JMP 0x00101020                           | // 
+
+fgets:
+.plt:00000000001010a0 | FF 25 92 2F 00 00    | JMP qword ptr [0x00104038]               | // 
+.plt:00000000001010a6 | 68 07 00 00 00       | PUSH 0x7                                 | // 
+.plt:00000000001010ab | E9 70 FF FF FF       | JMP 0x00101020                           | // 
+
+time:
+.plt:00000000001010b0 | FF 25 8A 2F 00 00    | JMP qword ptr [0x00104040]               | // 
+.plt:00000000001010b6 | 68 08 00 00 00       | PUSH 0x8                                 | // 
+.plt:00000000001010bb | E9 60 FF FF FF       | JMP 0x00101020                           | // 
+
+setvbuf:
+.plt:00000000001010c0 | FF 25 82 2F 00 00    | JMP qword ptr [0x00104048]               | // 
+.plt:00000000001010c6 | 68 09 00 00 00       | PUSH 0x9                                 | // 
+.plt:00000000001010cb | E9 50 FF FF FF       | JMP 0x00101020                           | // 
+
+fopen:
+.plt:00000000001010d0 | FF 25 7A 2F 00 00    | JMP qword ptr [0x00104050]               | // 
+.plt:00000000001010d6 | 68 0A 00 00 00       | PUSH 0xa                                 | // 
+.plt:00000000001010db | E9 40 FF FF FF       | JMP 0x00101020                           | // 
+
+atoi:
+.plt:00000000001010e0 | FF 25 72 2F 00 00    | JMP qword ptr [0x00104058]               | // 
+.plt:00000000001010e6 | 68 0B 00 00 00       | PUSH 0xb                                 | // 
+.plt:00000000001010eb | E9 30 FF FF FF       | JMP 0x00101020                           | // 
+
+rand:
+.plt:00000000001010f0 | FF 25 6A 2F 00 00    | JMP qword ptr [0x00104060]               | // 
+.plt:00000000001010f6 | 68 0C 00 00 00       | PUSH 0xc                                 | // 
+.plt:00000000001010fb | E9 20 FF FF FF       | JMP 0x00101020                           | // 
+
+__cxa_finalize:
+.plt.got:0000000000101100 | FF 25 DA 2E 00 00    | JMP qword ptr [0x00103fe0]               | // 
+.plt.got:0000000000101106 | 66                   | ?? 66h    f                              | // 
+.plt.got:0000000000101107 | 90                   | ?? 90h                                   | // 
+
+_start:
+.text:0000000000101110 | 31 ED                | XOR EBP,EBP                              | // 
+.text:0000000000101112 | 49 89 D1             | MOV R9,RDX                               | // 
+.text:0000000000101115 | 5E                   | POP RSI                                  | // 
+.text:0000000000101116 | 48 89 E2             | MOV RDX,RSP                              | // 
+.text:0000000000101119 | 48 83 E4 F0          | AND RSP,-0x10                            | // 
+.text:000000000010111d | 50                   | PUSH RAX                                 | // 
+.text:000000000010111e | 54                   | PUSH RSP                                 | // 
+.text:000000000010111f | 45 31 C0             | XOR R8D,R8D                              | // 
+.text:0000000000101122 | 31 C9                | XOR ECX,ECX                              | // 
+.text:0000000000101124 | 48 8D 3D 78 02 00 .. | LEA RDI,[0x1013a3]                       | // 
+.text:000000000010112b | FF 15 8F 2E 00 00    | CALL qword ptr [0x00103fc0]              | // 
+.text:0000000000101131 | F4                   | HLT                                      | // 
+.text:0000000000101132 | 66                   | ?? 66h    f                              | // 
+.text:0000000000101133 | 2E                   | ?? 2Eh    .                              | // 
+.text:0000000000101134 | 0F                   | ?? 0Fh                                   | // 
+.text:0000000000101135 | 1F                   | ?? 1Fh                                   | // 
+.text:0000000000101136 | 84                   | ?? 84h                                   | // 
+.text:0000000000101137 | 00                   | ?? 00h                                   | // 
+.text:0000000000101138 | 00                   | ?? 00h                                   | // 
+.text:0000000000101139 | 00                   | ?? 00h                                   | // 
+.text:000000000010113a | 00                   | ?? 00h                                   | // 
+.text:000000000010113b | 00                   | ?? 00h                                   | // 
+.text:000000000010113c | 0F                   | ?? 0Fh                                   | // 
+.text:000000000010113d | 1F                   | ?? 1Fh                                   | // 
+.text:000000000010113e | 40                   | ?? 40h    @                              | // 
+.text:000000000010113f | 00                   | ?? 00h                                   | // 
+
+deregister_tm_clones:
+.text:0000000000101140 | 48 8D 3D 31 2F 00 .. | LEA RDI,[0x104078]                       | // 
+.text:0000000000101147 | 48 8D 05 2A 2F 00 .. | LEA RAX,[0x104078]                       | // 
+.text:000000000010114e | 48 39 F8             | CMP RAX,RDI                              | // 
+.text:0000000000101151 | 74 15                | JZ 0x00101168                            | // 
+.text:0000000000101153 | 48 8B 05 6E 2E 00 .. | MOV RAX,qword ptr [0x00103fc8]           | // 
+.text:000000000010115a | 48 85 C0             | TEST RAX,RAX                             | // 
+.text:000000000010115d | 74 09                | JZ 0x00101168                            | // 
+.text:000000000010115f | FF E0                | JMP RAX                                  | // 
+.text:0000000000101161 | 0F                   | ?? 0Fh                                   | // 
+.text:0000000000101162 | 1F                   | ?? 1Fh                                   | // 
+.text:0000000000101163 | 80                   | ?? 80h                                   | // 
+.text:0000000000101164 | 00                   | ?? 00h                                   | // 
+.text:0000000000101165 | 00                   | ?? 00h                                   | // 
+.text:0000000000101166 | 00                   | ?? 00h                                   | // 
+.text:0000000000101167 | 00                   | ?? 00h                                   | // 
+
+LAB_00101168:
+.text:0000000000101168 | C3                   | RET                                      | // 
+.text:0000000000101169 | 0F                   | ?? 0Fh                                   | // 
+.text:000000000010116a | 1F                   | ?? 1Fh                                   | // 
+.text:000000000010116b | 80                   | ?? 80h                                   | // 
+.text:000000000010116c | 00                   | ?? 00h                                   | // 
+.text:000000000010116d | 00                   | ?? 00h                                   | // 
+.text:000000000010116e | 00                   | ?? 00h                                   | // 
+.text:000000000010116f | 00                   | ?? 00h                                   | // 
+
+register_tm_clones:
+.text:0000000000101170 | 48 8D 3D 01 2F 00 .. | LEA RDI,[0x104078]                       | // 
+.text:0000000000101177 | 48 8D 35 FA 2E 00 .. | LEA RSI,[0x104078]                       | // 
+.text:000000000010117e | 48 29 FE             | SUB RSI,RDI                              | // 
+.text:0000000000101181 | 48 89 F0             | MOV RAX,RSI                              | // 
+.text:0000000000101184 | 48 C1 EE 3F          | SHR RSI,0x3f                             | // 
+.text:0000000000101188 | 48 C1 F8 03          | SAR RAX,0x3                              | // 
+.text:000000000010118c | 48 01 C6             | ADD RSI,RAX                              | // 
+.text:000000000010118f | 48 D1 FE             | SAR RSI,0x1                              | // 
+.text:0000000000101192 | 74 14                | JZ 0x001011a8                            | // 
+.text:0000000000101194 | 48 8B 05 3D 2E 00 .. | MOV RAX,qword ptr [0x00103fd8]           | // 
+.text:000000000010119b | 48 85 C0             | TEST RAX,RAX                             | // 
+.text:000000000010119e | 74 08                | JZ 0x001011a8                            | // 
+.text:00000000001011a0 | FF E0                | JMP RAX                                  | // 
+.text:00000000001011a2 | 66                   | ?? 66h    f                              | // 
+.text:00000000001011a3 | 0F                   | ?? 0Fh                                   | // 
+.text:00000000001011a4 | 1F                   | ?? 1Fh                                   | // 
+.text:00000000001011a5 | 44                   | ?? 44h    D                              | // 
+.text:00000000001011a6 | 00                   | ?? 00h                                   | // 
+.text:00000000001011a7 | 00                   | ?? 00h                                   | // 
+
+LAB_001011a8:
+.text:00000000001011a8 | C3                   | RET                                      | // 
+.text:00000000001011a9 | 0F                   | ?? 0Fh                                   | // 
+.text:00000000001011aa | 1F                   | ?? 1Fh                                   | // 
+.text:00000000001011ab | 80                   | ?? 80h                                   | // 
+.text:00000000001011ac | 00                   | ?? 00h                                   | // 
+.text:00000000001011ad | 00                   | ?? 00h                                   | // 
+.text:00000000001011ae | 00                   | ?? 00h                                   | // 
+.text:00000000001011af | 00                   | ?? 00h                                   | // 
+
+__do_global_dtors_aux:
+.text:00000000001011b0 | F3 0F 1E FA          | ENDBR64                                  | // 
+.text:00000000001011b4 | 80 3D ED 2E 00 00 .. | CMP byte ptr [0x001040a8],0x0            | // 
+.text:00000000001011bb | 75 2B                | JNZ 0x001011e8                           | // 
+.text:00000000001011bd | 55                   | PUSH RBP                                 | // 
+.text:00000000001011be | 48 83 3D 1A 2E 00 .. | CMP qword ptr [0x00103fe0],0x0           | // 
+.text:00000000001011c6 | 48 89 E5             | MOV RBP,RSP                              | // 
+.text:00000000001011c9 | 74 0C                | JZ 0x001011d7                            | // 
+.text:00000000001011cb | 48 8B 3D 9E 2E 00 .. | MOV RDI,qword ptr [0x00104070]           | // 
+.text:00000000001011d2 | E8 29 FF FF FF       | CALL 0x00101100                          | // 
+
+LAB_001011d7:
+.text:00000000001011d7 | E8 64 FF FF FF       | CALL 0x00101140                          | // 
+.text:00000000001011dc | C6 05 C5 2E 00 00 .. | MOV byte ptr [0x001040a8],0x1            | // 
+.text:00000000001011e3 | 5D                   | POP RBP                                  | // 
+.text:00000000001011e4 | C3                   | RET                                      | // 
+.text:00000000001011e5 | 0F                   | ?? 0Fh                                   | // 
+.text:00000000001011e6 | 1F                   | ?? 1Fh                                   | // 
+.text:00000000001011e7 | 00                   | ?? 00h                                   | // 
+
+LAB_001011e8:
+.text:00000000001011e8 | C3                   | RET                                      | // 
+.text:00000000001011e9 | 0F                   | ?? 0Fh                                   | // 
+.text:00000000001011ea | 1F                   | ?? 1Fh                                   | // 
+.text:00000000001011eb | 80                   | ?? 80h                                   | // 
+.text:00000000001011ec | 00                   | ?? 00h                                   | // 
+.text:00000000001011ed | 00                   | ?? 00h                                   | // 
+.text:00000000001011ee | 00                   | ?? 00h                                   | // 
+.text:00000000001011ef | 00                   | ?? 00h                                   | // 
+
+frame_dummy:
+.text:00000000001011f0 | F3 0F 1E FA          | ENDBR64                                  | // 
+.text:00000000001011f4 | E9 77 FF FF FF       | JMP 0x00101170                           | // 
+
+disable_buffering:
+.text:00000000001011f9 | 55                   | PUSH RBP                                 | // 
+.text:00000000001011fa | 48 89 E5             | MOV RBP,RSP                              | // 
+.text:00000000001011fd | 48 83 EC 10          | SUB RSP,0x10                             | // 
+.text:0000000000101201 | 64 48 8B 04 25 28 .. | MOV RAX,qword ptr FS:[0x28]              | // 
+.text:000000000010120a | 48 89 45 F8          | MOV qword ptr [RBP + -0x8],RAX           | // 
+.text:000000000010120e | 31 C0                | XOR EAX,EAX                              | // 
+.text:0000000000101210 | 48 8B 05 79 2E 00 .. | MOV RAX,qword ptr [0x00104090]           | // 
+.text:0000000000101217 | B9 00 00 00 00       | MOV ECX,0x0                              | // 
+.text:000000000010121c | BA 02 00 00 00       | MOV EDX,0x2                              | // 
+.text:0000000000101221 | BE 00 00 00 00       | MOV ESI,0x0                              | // 
+.text:0000000000101226 | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:0000000000101229 | E8 92 FE FF FF       | CALL 0x001010c0                          | // 
+.text:000000000010122e | 48 8B 05 4B 2E 00 .. | MOV RAX,qword ptr [0x00104080]           | // 
+.text:0000000000101235 | B9 00 00 00 00       | MOV ECX,0x0                              | // 
+.text:000000000010123a | BA 02 00 00 00       | MOV EDX,0x2                              | // 
+.text:000000000010123f | BE 00 00 00 00       | MOV ESI,0x0                              | // 
+.text:0000000000101244 | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:0000000000101247 | E8 74 FE FF FF       | CALL 0x001010c0                          | // 
+.text:000000000010124c | 48 8B 05 4D 2E 00 .. | MOV RAX,qword ptr [0x001040a0]           | // 
+.text:0000000000101253 | B9 00 00 00 00       | MOV ECX,0x0                              | // 
+.text:0000000000101258 | BA 02 00 00 00       | MOV EDX,0x2                              | // 
+.text:000000000010125d | BE 00 00 00 00       | MOV ESI,0x0                              | // 
+.text:0000000000101262 | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:0000000000101265 | E8 56 FE FF FF       | CALL 0x001010c0                          | // 
+.text:000000000010126a | 90                   | NOP                                      | // 
+.text:000000000010126b | 48 8B 45 F8          | MOV RAX,qword ptr [RBP + -0x8]           | // 
+.text:000000000010126f | 64 48 2B 04 25 28 .. | SUB RAX,qword ptr FS:[0x28]              | // 
+.text:0000000000101278 | 74 05                | JZ 0x0010127f                            | // 
+.text:000000000010127a | E8 D1 FD FF FF       | CALL 0x00101050                          | // 
+
+LAB_0010127f:
+.text:000000000010127f | C9                   | LEAVE                                    | // 
+.text:0000000000101280 | C3                   | RET                                      | // 
+
+play:
+.text:0000000000101281 | 55                   | PUSH RBP                                 | // 
+.text:0000000000101282 | 48 89 E5             | MOV RBP,RSP                              | // 
+.text:0000000000101285 | 48 83 EC 20          | SUB RSP,0x20                             | // 
+.text:0000000000101289 | 64 48 8B 04 25 28 .. | MOV RAX,qword ptr FS:[0x28]              | // 
+.text:0000000000101292 | 48 89 45 F8          | MOV qword ptr [RBP + -0x8],RAX           | // 
+.text:0000000000101296 | 31 C0                | XOR EAX,EAX                              | // 
+.text:0000000000101298 | C7 45 F4 04 00 00 .. | MOV dword ptr [RBP + -0xc],0x4           | // 
+.text:000000000010129f | BF 00 00 00 00       | MOV EDI,0x0                              | // 
+.text:00000000001012a4 | E8 07 FE FF FF       | CALL 0x001010b0                          | // 
+.text:00000000001012a9 | 89 C7                | MOV EDI,EAX                              | // 
+.text:00000000001012ab | E8 E0 FD FF FF       | CALL 0x00101090                          | // 
+.text:00000000001012b0 | E8 3B FE FF FF       | CALL 0x001010f0                          | // 
+.text:00000000001012b5 | 48 63 D0             | MOVSXD RDX,EAX                           | // 
+.text:00000000001012b8 | 48 69 D2 AD 8B DB .. | IMUL RDX,RDX,0x68db8bad                  | // 
+.text:00000000001012bf | 48 C1 EA 20          | SHR RDX,0x20                             | // 
+.text:00000000001012c3 | C1 FA 0C             | SAR EDX,0xc                              | // 
+.text:00000000001012c6 | 89 C1                | MOV ECX,EAX                              | // 
+.text:00000000001012c8 | C1 F9 1F             | SAR ECX,0x1f                             | // 
+.text:00000000001012cb | 29 CA                | SUB EDX,ECX                              | // 
+.text:00000000001012cd | 69 CA 10 27 00 00    | IMUL ECX,EDX,0x2710                      | // 
+.text:00000000001012d3 | 29 C8                | SUB EAX,ECX                              | // 
+.text:00000000001012d5 | 89 C2                | MOV EDX,EAX                              | // 
+.text:00000000001012d7 | 89 15 CF 2D 00 00    | MOV dword ptr [0x001040ac],EDX           | // 
+.text:00000000001012dd | E9 A0 00 00 00       | JMP 0x00101382                           | // 
+
+LAB_001012e2:
+.text:00000000001012e2 | 48 8D 45 EC          | LEA RAX,[RBP + -0x14]                    | // 
+.text:00000000001012e6 | BA 05 00 00 00       | MOV EDX,0x5                              | // 
+.text:00000000001012eb | BE 00 00 00 00       | MOV ESI,0x0                              | // 
+.text:00000000001012f0 | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:00000000001012f3 | E8 78 FD FF FF       | CALL 0x00101070                          | // 
+.text:00000000001012f8 | 48 8D 05 05 0D 00 .. | LEA RAX,[0x102004]                       | // 
+.text:00000000001012ff | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:0000000000101302 | B8 00 00 00 00       | MOV EAX,0x0                              | // 
+.text:0000000000101307 | E8 54 FD FF FF       | CALL 0x00101060                          | // 
+.text:000000000010130c | 48 8D 45 EC          | LEA RAX,[RBP + -0x14]                    | // 
+.text:0000000000101310 | BA 20 00 00 00       | MOV EDX,0x20                             | // 
+.text:0000000000101315 | 48 89 C6             | MOV RSI,RAX                              | // 
+.text:0000000000101318 | BF 00 00 00 00       | MOV EDI,0x0                              | // 
+.text:000000000010131d | E8 5E FD FF FF       | CALL 0x00101080                          | // 
+.text:0000000000101322 | C6 45 F0 00          | MOV byte ptr [RBP + -0x10],0x0           | // 
+.text:0000000000101326 | 48 8D 45 EC          | LEA RAX,[RBP + -0x14]                    | // 
+.text:000000000010132a | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:000000000010132d | E8 AE FD FF FF       | CALL 0x001010e0                          | // 
+.text:0000000000101332 | 89 C2                | MOV EDX,EAX                              | // 
+.text:0000000000101334 | 8B 05 72 2D 00 00    | MOV EAX,dword ptr [0x001040ac]           | // 
+.text:000000000010133a | 39 C2                | CMP EDX,EAX                              | // 
+.text:000000000010133c | 75 11                | JNZ 0x0010134f                           | // 
+.text:000000000010133e | 48 8D 05 D2 0C 00 .. | LEA RAX,[0x102017]                       | // 
+.text:0000000000101345 | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:0000000000101348 | E8 E3 FC FF FF       | CALL 0x00101030                          | // 
+.text:000000000010134d | EB 3E                | JMP 0x0010138d                           | // 
+
+LAB_0010134f:
+.text:000000000010134f | 8B 45 F4             | MOV EAX,dword ptr [RBP + -0xc]           | // 
+.text:0000000000101352 | 83 E8 01             | SUB EAX,0x1                              | // 
+.text:0000000000101355 | 89 45 F4             | MOV dword ptr [RBP + -0xc],EAX           | // 
+.text:0000000000101358 | 48 8D 45 EC          | LEA RAX,[RBP + -0x14]                    | // 
+.text:000000000010135c | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:000000000010135f | B8 00 00 00 00       | MOV EAX,0x0                              | // 
+.text:0000000000101364 | E8 F7 FC FF FF       | CALL 0x00101060                          | // 
+.text:0000000000101369 | 8B 45 F4             | MOV EAX,dword ptr [RBP + -0xc]           | // 
+.text:000000000010136c | 48 8D 15 BF 0C 00 .. | LEA RDX,[0x102032]                       | // 
+.text:0000000000101373 | 89 C6                | MOV ESI,EAX                              | // 
+.text:0000000000101375 | 48 89 D7             | MOV RDI,RDX                              | // 
+.text:0000000000101378 | B8 00 00 00 00       | MOV EAX,0x0                              | // 
+.text:000000000010137d | E8 DE FC FF FF       | CALL 0x00101060                          | // 
+
+LAB_00101382:
+.text:0000000000101382 | 8B 45 F4             | MOV EAX,dword ptr [RBP + -0xc]           | // 
+.text:0000000000101385 | 85 C0                | TEST EAX,EAX                             | // 
+.text:0000000000101387 | 0F 8F 55 FF FF FF    | JG 0x001012e2                            | // 
+
+LAB_0010138d:
+.text:000000000010138d | 48 8B 45 F8          | MOV RAX,qword ptr [RBP + -0x8]           | // 
+.text:0000000000101391 | 64 48 2B 04 25 28 .. | SUB RAX,qword ptr FS:[0x28]              | // 
+.text:000000000010139a | 74 05                | JZ 0x001013a1                            | // 
+.text:000000000010139c | E8 AF FC FF FF       | CALL 0x00101050                          | // 
+
+LAB_001013a1:
+.text:00000000001013a1 | C9                   | LEAVE                                    | // 
+.text:00000000001013a2 | C3                   | RET                                      | // 
+
+main:
+.text:00000000001013a3 | 55                   | PUSH RBP                                 | // 
+.text:00000000001013a4 | 48 89 E5             | MOV RBP,RSP                              | // 
+.text:00000000001013a7 | 48 83 EC 10          | SUB RSP,0x10                             | // 
+.text:00000000001013ab | 64 48 8B 04 25 28 .. | MOV RAX,qword ptr FS:[0x28]              | // 
+.text:00000000001013b4 | 48 89 45 F8          | MOV qword ptr [RBP + -0x8],RAX           | // 
+.text:00000000001013b8 | 31 C0                | XOR EAX,EAX                              | // 
+.text:00000000001013ba | E8 C2 FE FF FF       | CALL 0x00101281                          | // 
+.text:00000000001013bf | B8 00 00 00 00       | MOV EAX,0x0                              | // 
+.text:00000000001013c4 | 48 8B 55 F8          | MOV RDX,qword ptr [RBP + -0x8]           | // 
+.text:00000000001013c8 | 64 48 2B 14 25 28 .. | SUB RDX,qword ptr FS:[0x28]              | // 
+.text:00000000001013d1 | 74 05                | JZ 0x001013d8                            | // 
+.text:00000000001013d3 | E8 78 FC FF FF       | CALL 0x00101050                          | // 
+
+LAB_001013d8:
+.text:00000000001013d8 | C9                   | LEAVE                                    | // 
+.text:00000000001013d9 | C3                   | RET                                      | // 
+
+win:
+.text:00000000001013da | 55                   | PUSH RBP                                 | // 
+.text:00000000001013db | 48 89 E5             | MOV RBP,RSP                              | // 
+.text:00000000001013de | 48 83 EC 60          | SUB RSP,0x60                             | // 
+.text:00000000001013e2 | 64 48 8B 04 25 28 .. | MOV RAX,qword ptr FS:[0x28]              | // 
+.text:00000000001013eb | 48 89 45 F8          | MOV qword ptr [RBP + -0x8],RAX           | // 
+.text:00000000001013ef | 31 C0                | XOR EAX,EAX                              | // 
+.text:00000000001013f1 | 48 8D 15 56 0C 00 .. | LEA RDX,[0x10204e]                       | // 
+.text:00000000001013f8 | 48 8D 05 51 0C 00 .. | LEA RAX,[0x102050]                       | // 
+.text:00000000001013ff | 48 89 D6             | MOV RSI,RDX                              | // 
+.text:0000000000101402 | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:0000000000101405 | E8 C6 FC FF FF       | CALL 0x001010d0                          | // 
+.text:000000000010140a | 48 89 45 A8          | MOV qword ptr [RBP + -0x58],RAX          | // 
+.text:000000000010140e | EB 1B                | JMP 0x0010142b                           | // 
+
+LAB_00101410:
+.text:0000000000101410 | 48 8D 45 B0          | LEA RAX,[RBP + -0x50]                    | // 
+.text:0000000000101414 | 48 8D 15 3E 0C 00 .. | LEA RDX,[0x102059]                       | // 
+.text:000000000010141b | 48 89 C6             | MOV RSI,RAX                              | // 
+.text:000000000010141e | 48 89 D7             | MOV RDI,RDX                              | // 
+.text:0000000000101421 | B8 00 00 00 00       | MOV EAX,0x0                              | // 
+.text:0000000000101426 | E8 35 FC FF FF       | CALL 0x00101060                          | // 
+
+LAB_0010142b:
+.text:000000000010142b | 48 8B 55 A8          | MOV RDX,qword ptr [RBP + -0x58]          | // 
+.text:000000000010142f | 48 8D 45 B0          | LEA RAX,[RBP + -0x50]                    | // 
+.text:0000000000101433 | BE 40 00 00 00       | MOV ESI,0x40                             | // 
+.text:0000000000101438 | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:000000000010143b | E8 60 FC FF FF       | CALL 0x001010a0                          | // 
+.text:0000000000101440 | 48 85 C0             | TEST RAX,RAX                             | // 
+.text:0000000000101443 | 75 CB                | JNZ 0x00101410                           | // 
+.text:0000000000101445 | 48 8B 45 A8          | MOV RAX,qword ptr [RBP + -0x58]          | // 
+.text:0000000000101449 | 48 89 C7             | MOV RDI,RAX                              | // 
+.text:000000000010144c | E8 EF FB FF FF       | CALL 0x00101040                          | // 
+.text:0000000000101451 | 90                   | NOP                                      | // 
+.text:0000000000101452 | 48 8B 45 F8          | MOV RAX,qword ptr [RBP + -0x8]           | // 
+.text:0000000000101456 | 64 48 2B 04 25 28 .. | SUB RAX,qword ptr FS:[0x28]              | // 
+.text:000000000010145f | 74 05                | JZ 0x00101466                            | // 
+.text:0000000000101461 | E8 EA FB FF FF       | CALL 0x00101050                          | // 
+
+LAB_00101466:
+.text:0000000000101466 | C9                   | LEAVE                                    | // 
+.text:0000000000101467 | C3                   | RET                                      | // 
+
+_fini:
+.fini:0000000000101468 | 48 83 EC 08          | SUB RSP,0x8                              | // 
+.fini:000000000010146c | 48 83 C4 08          | ADD RSP,0x8                              | // 
+.fini:0000000000101470 | C3                   | RET                                      | // 
+
+_IO_stdin_used:
+.rodata:0000000000102000 | 01 00 02 00          | undefined4 00020001h                     | // 
+
+s_Please_enter_PIN:_00102004:
+.rodata:0000000000102004 | 50 6C 65 61 73 65 .. | ds "Please enter PIN: "                  | // 
+
+s_Correct!_Door_is_unlocked._00102017:
+.rodata:0000000000102017 | 43 6F 72 72 65 63 .. | ds "Correct! Door is unlocked."          | // 
+
+s_is_wrong!_%d_tries_left._00102032:
+.rodata:0000000000102032 | 20 69 73 20 77 72 .. | ds " is wrong! %d tries left.\n\n"       | // 
+
+DAT_0010204e:
+.rodata:000000000010204e | 72                   | ?? 72h    r                              | // 
+.rodata:000000000010204f | 00                   | ?? 00h                                   | // 
+
+s_flag.txt_00102050:
+.rodata:0000000000102050 | 66 6C 61 67 2E 74 .. | ds "flag.txt"                            | // 
+
+DAT_00102059:
+.rodata:0000000000102059 | 25                   | ?? 25h    %                              | // 
+.rodata:000000000010205a | 73                   | ?? 73h    s                              | // 
+.rodata:000000000010205b | 00                   | ?? 00h                                   | // 
+
+__GNU_EH_FRAME_HDR:
+.eh_frame_hdr:000000000010205c | 01 1B 03 3B          | eh_frame_hdr                             | // Exception Handler Frame Header Version
+.eh_frame_hdr:0000000000102060 | 40 00 00 00          | ddw 40h                                  | // Encoded eh_frame_ptr
+.eh_frame_hdr:0000000000102064 | 07 00 00 00          | ddw 7h                                   | // Encoded FDE count
+.eh_frame_hdr:0000000000102068 | C4 EF FF FF 8C 00 .. | fde_table_entry                          | // Initial Location
+.eh_frame_hdr:0000000000102070 | A4 F0 FF FF B4 00 .. | fde_table_entry                          | // Initial Location
+.eh_frame_hdr:0000000000102078 | B4 F0 FF FF 5C 00 .. | fde_table_entry                          | // Initial Location
+.eh_frame_hdr:0000000000102080 | 9D F1 FF FF CC 00 .. | fde_table_entry                          | // Initial Location
+.eh_frame_hdr:0000000000102088 | 25 F2 FF FF EC 00 .. | fde_table_entry                          | // Initial Location
+.eh_frame_hdr:0000000000102090 | 47 F3 FF FF 0C 01 .. | fde_table_entry                          | // Initial Location
+.eh_frame_hdr:0000000000102098 | 7E F3 FF FF 2C 01 .. | fde_table_entry                          | // Initial Location
+
+cie_001020a0:
+.eh_frame:00000000001020a0 | 14 00 00 00          | ddw 14h                                  | // (CIE) Length
+.eh_frame:00000000001020a4 | 00 00 00 00          | ddw 0h                                   | // (CIE) ID
+.eh_frame:00000000001020a8 | 01                   | db 1h                                    | // (CIE) Version
+.eh_frame:00000000001020a9 | 7A 52 00             | ds "zR"                                  | // (CIE) Augmentation String
+.eh_frame:00000000001020ac | 01                   | uleb128 1h                               | // (CIE) Code Alignment
+.eh_frame:00000000001020ad | 78                   | sleb128 -8h                              | // (CIE) Data Alignment
+.eh_frame:00000000001020ae | 10                   | db 10h                                   | // (CIE) Return Address Register Column
+.eh_frame:00000000001020af | 01                   | uleb128 1h                               | // (CIE) Augmentation Data Length
+.eh_frame:00000000001020b0 | 1B                   | dwfenc DW_EH_PE_sdata4 | DW_EH_PE_pcrel  | // (CIE Augmentation Data) FDE Encoding
+.eh_frame:00000000001020b1 | 0C 07 08 90 01 07 .. | db[7]                                    | // (CIE) Initial Instructions
+
+fde_001020b8:
+.eh_frame:00000000001020b8 | 14 00 00 00          | ddw 14h                                  | // (FDE) Length
+.eh_frame:00000000001020bc | 1C 00 00 00          | ddw 1Ch                                  | // (FDE) CIE Reference Pointer 
+.eh_frame:00000000001020c0 | 50 F0 FF FF          | ddw FFFFF050h                            | // (FDE) PcBegin
+.eh_frame:00000000001020c4 | 22 00 00 00 00 00 .. | dq 22h                                   | // (FDE) PcRange
+.eh_frame:00000000001020cc | 00                   | uleb128 0h                               | // (FDE) Augmentation Data Length
+.eh_frame:00000000001020cd | 00 00 00             | db[3]                                    | // (FDE) Call Frame Instructions
+
+cie_001020d0:
+.eh_frame:00000000001020d0 | 14 00 00 00          | ddw 14h                                  | // (CIE) Length
+.eh_frame:00000000001020d4 | 00 00 00 00          | ddw 0h                                   | // (CIE) ID
+.eh_frame:00000000001020d8 | 01                   | db 1h                                    | // (CIE) Version
+.eh_frame:00000000001020d9 | 7A 52 00             | ds "zR"                                  | // (CIE) Augmentation String
+.eh_frame:00000000001020dc | 01                   | uleb128 1h                               | // (CIE) Code Alignment
+.eh_frame:00000000001020dd | 78                   | sleb128 -8h                              | // (CIE) Data Alignment
+.eh_frame:00000000001020de | 10                   | db 10h                                   | // (CIE) Return Address Register Column
+.eh_frame:00000000001020df | 01                   | uleb128 1h                               | // (CIE) Augmentation Data Length
+.eh_frame:00000000001020e0 | 1B                   | dwfenc DW_EH_PE_sdata4 | DW_EH_PE_pcrel  | // (CIE Augmentation Data) FDE Encoding
+.eh_frame:00000000001020e1 | 0C 07 08 90 01 00 .. | db[7]                                    | // (CIE) Initial Instructions
+
+fde_001020e8:
+.eh_frame:00000000001020e8 | 24 00 00 00          | ddw 24h                                  | // (FDE) Length
+.eh_frame:00000000001020ec | 1C 00 00 00          | ddw 1Ch                                  | // (FDE) CIE Reference Pointer 
+.eh_frame:00000000001020f0 | 30 EF FF FF          | ddw FFFFEF30h                            | // (FDE) PcBegin
+.eh_frame:00000000001020f4 | E0 00 00 00          | ddw E0h                                  | // (FDE) PcRange
+.eh_frame:00000000001020f8 | 00                   | uleb128 0h                               | // (FDE) Augmentation Data Length
+.eh_frame:00000000001020f9 | 0E 10 46 0E 18 4A .. | db[23]                                   | // (FDE) Call Frame Instructions
+
+fde_00102110:
+.eh_frame:0000000000102110 | 14 00 00 00          | ddw 14h                                  | // (FDE) Length
+.eh_frame:0000000000102114 | 44 00 00 00          | ddw 44h                                  | // (FDE) CIE Reference Pointer 
+.eh_frame:0000000000102118 | E8 EF FF FF          | ddw FFFFEFE8h                            | // (FDE) PcBegin
+.eh_frame:000000000010211c | 08 00 00 00 00 00 .. | dq 8h                                    | // (FDE) PcRange
+.eh_frame:0000000000102124 | 00                   | uleb128 0h                               | // (FDE) Augmentation Data Length
+.eh_frame:0000000000102125 | 00 00 00             | db[3]                                    | // (FDE) Call Frame Instructions
+
+fde_00102128:
+.eh_frame:0000000000102128 | 1C 00 00 00          | ddw 1Ch                                  | // (FDE) Length
+.eh_frame:000000000010212c | 5C 00 00 00          | ddw 5Ch                                  | // (FDE) CIE Reference Pointer 
+.eh_frame:0000000000102130 | C9 F0 FF FF          | ddw FFFFF0C9h                            | // (FDE) PcBegin
+.eh_frame:0000000000102134 | 88 00 00 00          | ddw 88h                                  | // (FDE) PcRange
+.eh_frame:0000000000102138 | 00                   | uleb128 0h                               | // (FDE) Augmentation Data Length
+.eh_frame:0000000000102139 | 41 0E 10 86 02 43 .. | db[15]                                   | // (FDE) Call Frame Instructions
+
+fde_00102148:
+.eh_frame:0000000000102148 | 1C 00 00 00          | ddw 1Ch                                  | // (FDE) Length
+.eh_frame:000000000010214c | 7C 00 00 00          | ddw 7Ch                                  | // (FDE) CIE Reference Pointer 
+.eh_frame:0000000000102150 | 31 F1 FF FF          | ddw FFFFF131h                            | // (FDE) PcBegin
+.eh_frame:0000000000102154 | 22 01 00 00          | ddw 122h                                 | // (FDE) PcRange
+.eh_frame:0000000000102158 | 00                   | uleb128 0h                               | // (FDE) Augmentation Data Length
+.eh_frame:0000000000102159 | 41 0E 10 86 02 43 .. | db[15]                                   | // (FDE) Call Frame Instructions
+
+fde_00102168:
+.eh_frame:0000000000102168 | 1C 00 00 00          | ddw 1Ch                                  | // (FDE) Length
+.eh_frame:000000000010216c | 9C 00 00 00          | ddw 9Ch                                  | // (FDE) CIE Reference Pointer 
+.eh_frame:0000000000102170 | 33 F2 FF FF          | ddw FFFFF233h                            | // (FDE) PcBegin
+.eh_frame:0000000000102174 | 37 00 00 00          | ddw 37h                                  | // (FDE) PcRange
+.eh_frame:0000000000102178 | 00                   | uleb128 0h                               | // (FDE) Augmentation Data Length
+.eh_frame:0000000000102179 | 41 0E 10 86 02 43 .. | db[15]                                   | // (FDE) Call Frame Instructions
+
+fde_00102188:
+.eh_frame:0000000000102188 | 1C 00 00 00          | ddw 1Ch                                  | // (FDE) Length
+.eh_frame:000000000010218c | BC 00 00 00          | ddw BCh                                  | // (FDE) CIE Reference Pointer 
+.eh_frame:0000000000102190 | 4A F2 FF FF          | ddw FFFFF24Ah                            | // (FDE) PcBegin
+.eh_frame:0000000000102194 | 8E 00 00 00          | ddw 8Eh                                  | // (FDE) PcRange
+.eh_frame:0000000000102198 | 00                   | uleb128 0h                               | // (FDE) Augmentation Data Length
+.eh_frame:0000000000102199 | 41 0E 10 86 02 43 .. | db[15]                                   | // (FDE) Call Frame Instructions
+
+__FRAME_END__:
+.eh_frame:00000000001021a8 | 00 00 00 00          | ddw 0h                                   | // End of Frame
+
+NoteGnuProperty_4_001021b0:
+.note.gnu.property:00000000001021b0 | 04 00 00 00 10 00 .. | NoteGnuProperty_4                        | // Length of name field
+.note.gnu.property:00000000001021c0 | 02 80 00 C0 04 00 .. | NoteGnuPropertyElement_4                 | // processor opt 0xc0008002=01 00 00 00
+.note.gnu.property:00000000001021cc | 00                   | ?? 00h                                   | // 
+.note.gnu.property:00000000001021cd | 00                   | ?? 00h                                   | // 
+.note.gnu.property:00000000001021ce | 00                   | ?? 00h                                   | // 
+.note.gnu.property:00000000001021cf | 00                   | ?? 00h                                   | // 
+
+__abi_tag:
+.note.ABI-tag:00000000001021d0 | 04 00 00 00 10 00 .. | NoteAbiTag                               | // Length of name field
+
+__frame_dummy_init_array_entry:
+.init_array:0000000000103dc8 | F0 11 10 00 00 00 .. | addr 001011f0                            | // 
+.init_array:0000000000103dd0 | F9 11 10 00 00 00 .. | addr 001011f9                            | // 
+
+__do_global_dtors_aux_fini_array_entry:
+.fini_array:0000000000103dd8 | B0 11 10 00 00 00 .. | addr 001011b0                            | // 
+
+_DYNAMIC:
+.dynamic:0000000000103de0 | 01 00 00 00 00 00 .. | Elf64_Dyn[26]                            | // DT_NEEDED - Name of needed library
+.dynamic:0000000000103f80 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f81 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f82 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f83 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f84 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f85 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f86 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f87 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f88 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f89 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f8a | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f8b | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f8c | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f8d | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f8e | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f8f | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f90 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f91 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f92 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f93 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f94 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f95 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f96 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f97 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f98 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f99 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f9a | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f9b | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f9c | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f9d | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f9e | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103f9f | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa0 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa1 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa2 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa3 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa4 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa5 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa6 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa7 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa8 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fa9 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103faa | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fab | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fac | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fad | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fae | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103faf | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb0 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb1 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb2 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb3 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb4 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb5 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb6 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb7 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb8 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fb9 | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fba | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fbb | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fbc | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fbd | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fbe | 00                   | ?? 00h                                   | // 
+.dynamic:0000000000103fbf | 00                   | ?? 00h                                   | // 
+
+PTR___libc_start_main_00103fc0:
+.got:0000000000103fc0 | 00 50 10 00 00 00 .. | addr 00105000                            | // 
+
+PTR__ITM_deregisterTMCloneTable_00103fc8:
+.got:0000000000103fc8 | 08 50 10 00 00 00 .. | addr 00105008                            | // 
+
+PTR___gmon_start___00103fd0:
+.got:0000000000103fd0 | 50 50 10 00 00 00 .. | addr 00105050                            | // 
+
+PTR__ITM_registerTMCloneTable_00103fd8:
+.got:0000000000103fd8 | 78 50 10 00 00 00 .. | addr 00105078                            | // 
+
+PTR___cxa_finalize_00103fe0:
+.got:0000000000103fe0 | 88 50 10 00 00 00 .. | addr 00105088                            | // 
+
+_GLOBAL_OFFSET_TABLE_:
+.got.plt:0000000000103fe8 | E0 3D 10 00 00 00 .. | addr 00103de0                            | // 
+
+PTR_00103ff0:
+.got.plt:0000000000103ff0 | 00 00 00 00 00 00 .. | addr 00000000                            | // 
+
+PTR_00103ff8:
+.got.plt:0000000000103ff8 | 00 00 00 00 00 00 .. | addr 00000000                            | // 
+
+PTR_puts_00104000:
+.got.plt:0000000000104000 | 10 50 10 00 00 00 .. | addr 00105010                            | // 
+
+PTR_fclose_00104008:
+.got.plt:0000000000104008 | 18 50 10 00 00 00 .. | addr 00105018                            | // 
+
+PTR___stack_chk_fail_00104010:
+.got.plt:0000000000104010 | 20 50 10 00 00 00 .. | addr 00105020                            | // 
+
+PTR_printf_00104018:
+.got.plt:0000000000104018 | 28 50 10 00 00 00 .. | addr 00105028                            | // 
+
+PTR_memset_00104020:
+.got.plt:0000000000104020 | 30 50 10 00 00 00 .. | addr 00105030                            | // 
+
+PTR_read_00104028:
+.got.plt:0000000000104028 | 38 50 10 00 00 00 .. | addr 00105038                            | // 
+
+PTR_srand_00104030:
+.got.plt:0000000000104030 | 40 50 10 00 00 00 .. | addr 00105040                            | // 
+
+PTR_fgets_00104038:
+.got.plt:0000000000104038 | 48 50 10 00 00 00 .. | addr 00105048                            | // 
+
+PTR_time_00104040:
+.got.plt:0000000000104040 | 58 50 10 00 00 00 .. | addr 00105058                            | // 
+
+PTR_setvbuf_00104048:
+.got.plt:0000000000104048 | 60 50 10 00 00 00 .. | addr 00105060                            | // 
+
+PTR_fopen_00104050:
+.got.plt:0000000000104050 | 68 50 10 00 00 00 .. | addr 00105068                            | // 
+
+PTR_atoi_00104058:
+.got.plt:0000000000104058 | 70 50 10 00 00 00 .. | addr 00105070                            | // 
+
+PTR_rand_00104060:
+.got.plt:0000000000104060 | 80 50 10 00 00 00 .. | addr 00105080                            | // 
+
+data_start:
+.data:0000000000104068 | 00                   | ?? 00h                                   | // 
+.data:0000000000104069 | 00                   | ?? 00h                                   | // 
+.data:000000000010406a | 00                   | ?? 00h                                   | // 
+.data:000000000010406b | 00                   | ?? 00h                                   | // 
+.data:000000000010406c | 00                   | ?? 00h                                   | // 
+.data:000000000010406d | 00                   | ?? 00h                                   | // 
+.data:000000000010406e | 00                   | ?? 00h                                   | // 
+.data:000000000010406f | 00                   | ?? 00h                                   | // 
+
+__dso_handle:
+.data:0000000000104070 | 70 40 10 00 00 00 .. | addr 00104070                            | // 
+
+stdout:
+.bss:0000000000104080 | 00 00 00 00 00 00 .. | undefined8 0000000000000000h             | // 
+.bss:0000000000104088 | 00                   | ?? 00h                                   | // 
+.bss:0000000000104089 | 00                   | ?? 00h                                   | // 
+.bss:000000000010408a | 00                   | ?? 00h                                   | // 
+.bss:000000000010408b | 00                   | ?? 00h                                   | // 
+.bss:000000000010408c | 00                   | ?? 00h                                   | // 
+.bss:000000000010408d | 00                   | ?? 00h                                   | // 
+.bss:000000000010408e | 00                   | ?? 00h                                   | // 
+.bss:000000000010408f | 00                   | ?? 00h                                   | // 
+
+stdin:
+.bss:0000000000104090 | 00 00 00 00 00 00 .. | undefined8 0000000000000000h             | // 
+.bss:0000000000104098 | 00                   | ?? 00h                                   | // 
+.bss:0000000000104099 | 00                   | ?? 00h                                   | // 
+.bss:000000000010409a | 00                   | ?? 00h                                   | // 
+.bss:000000000010409b | 00                   | ?? 00h                                   | // 
+.bss:000000000010409c | 00                   | ?? 00h                                   | // 
+.bss:000000000010409d | 00                   | ?? 00h                                   | // 
+.bss:000000000010409e | 00                   | ?? 00h                                   | // 
+.bss:000000000010409f | 00                   | ?? 00h                                   | // 
+
+stderr:
+.bss:00000000001040a0 | 00 00 00 00 00 00 .. | undefined8 0000000000000000h             | // 
+
+completed.0:
+.bss:00000000001040a8 | 00                   | undefined1 00h                           | // 
+.bss:00000000001040a9 | 00                   | ?? 00h                                   | // 
+.bss:00000000001040aa | 00                   | ?? 00h                                   | // 
+.bss:00000000001040ab | 00                   | ?? 00h                                   | // 
+
+pincode:
+.bss:00000000001040ac | 00 00 00 00          | undefined4 00000000h                     | // 
+
+__libc_start_main:
+EXTERNAL:0000000000105000 | ??                   | ?? ??                                    | // 
+    /* PRE: __libc_start_main@GLIBC_2.34 */
+EXTERNAL:0000000000105001 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105002 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105003 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105004 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105005 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105006 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105007 | ??                   | ?? ??                                    | // 
+
+_ITM_deregisterTMCloneTable:
+EXTERNAL:0000000000105008 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105009 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010500a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010500b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010500c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010500d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010500e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010500f | ??                   | ?? ??                                    | // 
+
+puts:
+EXTERNAL:0000000000105010 | ??                   | ?? ??                                    | // 
+    /* PRE: puts@GLIBC_2.2.5 */
+EXTERNAL:0000000000105011 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105012 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105013 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105014 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105015 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105016 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105017 | ??                   | ?? ??                                    | // 
+
+fclose:
+EXTERNAL:0000000000105018 | ??                   | ?? ??                                    | // 
+    /* PRE: fclose@GLIBC_2.2.5 */
+EXTERNAL:0000000000105019 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010501a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010501b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010501c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010501d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010501e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010501f | ??                   | ?? ??                                    | // 
+
+__stack_chk_fail:
+EXTERNAL:0000000000105020 | ??                   | ?? ??                                    | // 
+    /* PRE: __stack_chk_fail@GLIBC_2.4 */
+EXTERNAL:0000000000105021 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105022 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105023 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105024 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105025 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105026 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105027 | ??                   | ?? ??                                    | // 
+
+printf:
+EXTERNAL:0000000000105028 | ??                   | ?? ??                                    | // 
+    /* PRE: printf@GLIBC_2.2.5 */
+EXTERNAL:0000000000105029 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010502a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010502b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010502c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010502d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010502e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010502f | ??                   | ?? ??                                    | // 
+
+memset:
+EXTERNAL:0000000000105030 | ??                   | ?? ??                                    | // 
+    /* PRE: memset@GLIBC_2.2.5 */
+EXTERNAL:0000000000105031 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105032 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105033 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105034 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105035 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105036 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105037 | ??                   | ?? ??                                    | // 
+
+read:
+EXTERNAL:0000000000105038 | ??                   | ?? ??                                    | // 
+    /* PRE: read@GLIBC_2.2.5 */
+EXTERNAL:0000000000105039 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010503a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010503b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010503c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010503d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010503e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010503f | ??                   | ?? ??                                    | // 
+
+srand:
+EXTERNAL:0000000000105040 | ??                   | ?? ??                                    | // 
+    /* PRE: srand@GLIBC_2.2.5 */
+EXTERNAL:0000000000105041 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105042 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105043 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105044 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105045 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105046 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105047 | ??                   | ?? ??                                    | // 
+
+fgets:
+EXTERNAL:0000000000105048 | ??                   | ?? ??                                    | // 
+    /* PRE: fgets@GLIBC_2.2.5 */
+EXTERNAL:0000000000105049 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010504a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010504b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010504c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010504d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010504e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010504f | ??                   | ?? ??                                    | // 
+
+__gmon_start__:
+EXTERNAL:0000000000105050 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105051 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105052 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105053 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105054 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105055 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105056 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105057 | ??                   | ?? ??                                    | // 
+
+time:
+EXTERNAL:0000000000105058 | ??                   | ?? ??                                    | // 
+    /* PRE: time@GLIBC_2.2.5 */
+EXTERNAL:0000000000105059 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010505a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010505b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010505c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010505d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010505e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010505f | ??                   | ?? ??                                    | // 
+
+setvbuf:
+EXTERNAL:0000000000105060 | ??                   | ?? ??                                    | // 
+    /* PRE: setvbuf@GLIBC_2.2.5 */
+EXTERNAL:0000000000105061 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105062 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105063 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105064 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105065 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105066 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105067 | ??                   | ?? ??                                    | // 
+
+fopen:
+EXTERNAL:0000000000105068 | ??                   | ?? ??                                    | // 
+    /* PRE: fopen@GLIBC_2.2.5 */
+EXTERNAL:0000000000105069 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010506a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010506b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010506c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010506d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010506e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010506f | ??                   | ?? ??                                    | // 
+
+atoi:
+EXTERNAL:0000000000105070 | ??                   | ?? ??                                    | // 
+    /* PRE: atoi@GLIBC_2.2.5 */
+EXTERNAL:0000000000105071 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105072 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105073 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105074 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105075 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105076 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105077 | ??                   | ?? ??                                    | // 
+
+_ITM_registerTMCloneTable:
+EXTERNAL:0000000000105078 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105079 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010507a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010507b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010507c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010507d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010507e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010507f | ??                   | ?? ??                                    | // 
+
+rand:
+EXTERNAL:0000000000105080 | ??                   | ?? ??                                    | // 
+    /* PRE: rand@GLIBC_2.2.5 */
+EXTERNAL:0000000000105081 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105082 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105083 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105084 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105085 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105086 | ??                   | ?? ??                                    | // 
+EXTERNAL:0000000000105087 | ??                   | ?? ??                                    | // 
+
+__cxa_finalize:
+EXTERNAL:0000000000105088 | ??                   | ?? ??                                    | // 
+    /* PRE: __cxa_finalize@GLIBC_2.2.5 */
+EXTERNAL:0000000000105089 | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010508a | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010508b | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010508c | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010508d | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010508e | ??                   | ?? ??                                    | // 
+EXTERNAL:000000000010508f | ??                   | ?? ??                                    | // 
+
+ElfComment[0]:
+.comment:0000000000000000 | 47 43 43 3A 20 28 .. | utf8 u8"GCC: (Debian 15.2.0-14) 15.2.0"  | // 
+
+DAT_.shstrtab__00000000:
+.shstrtab:0000000000000000 | 00                   | ?? 00h                                   | // 
+.shstrtab:0000000000000001 | 2E 73 79 6D 74 61 .. | utf8 u8".symtab"                         | // 
+.shstrtab:0000000000000009 | 2E 73 74 72 74 61 .. | utf8 u8".strtab"                         | // 
+.shstrtab:0000000000000011 | 2E 73 68 73 74 72 .. | utf8 u8".shstrtab"                       | // 
+.shstrtab:000000000000001b | 2E 6E 6F 74 65 2E .. | utf8 u8".note.gnu.build-id"              | // 
+.shstrtab:000000000000002e | 2E 69 6E 74 65 72 .. | utf8 u8".interp"                         | // 
+.shstrtab:0000000000000036 | 2E 67 6E 75 2E 68 .. | utf8 u8".gnu.hash"                       | // 
+.shstrtab:0000000000000040 | 2E 64 79 6E 73 79 .. | utf8 u8".dynsym"                         | // 
+.shstrtab:0000000000000048 | 2E 64 79 6E 73 74 .. | utf8 u8".dynstr"                         | // 
+.shstrtab:0000000000000050 | 2E 67 6E 75 2E 76 .. | utf8 u8".gnu.version"                    | // 
+.shstrtab:000000000000005d | 2E 67 6E 75 2E 76 .. | utf8 u8".gnu.version_r"                  | // 
+.shstrtab:000000000000006c | 2E 72 65 6C 61 2E .. | utf8 u8".rela.dyn"                       | // 
+.shstrtab:0000000000000076 | 2E 72 65 6C 61 2E .. | utf8 u8".rela.plt"                       | // 
+.shstrtab:0000000000000080 | 2E 69 6E 69 74 00    | utf8 u8".init"                           | // 
+.shstrtab:0000000000000086 | 2E 70 6C 74 2E 67 .. | utf8 u8".plt.got"                        | // 
+.shstrtab:000000000000008f | 2E 74 65 78 74 00    | utf8 u8".text"                           | // 
+.shstrtab:0000000000000095 | 2E 66 69 6E 69 00    | utf8 u8".fini"                           | // 
+.shstrtab:000000000000009b | 2E 72 6F 64 61 74 .. | utf8 u8".rodata"                         | // 
+.shstrtab:00000000000000a3 | 2E 65 68 5F 66 72 .. | utf8 u8".eh_frame_hdr"                   | // 
+.shstrtab:00000000000000b1 | 2E 65 68 5F 66 72 .. | utf8 u8".eh_frame"                       | // 
+.shstrtab:00000000000000bb | 2E 6E 6F 74 65 2E .. | utf8 u8".note.gnu.property"              | // 
+.shstrtab:00000000000000ce | 2E 6E 6F 74 65 2E .. | utf8 u8".note.ABI-tag"                   | // 
+.shstrtab:00000000000000dc | 2E 69 6E 69 74 5F .. | utf8 u8".init_array"                     | // 
+.shstrtab:00000000000000e8 | 2E 66 69 6E 69 5F .. | utf8 u8".fini_array"                     | // 
+.shstrtab:00000000000000f4 | 2E 64 79 6E 61 6D .. | utf8 u8".dynamic"                        | // 
+.shstrtab:00000000000000fd | 2E 67 6F 74 2E 70 .. | utf8 u8".got.plt"                        | // 
+.shstrtab:0000000000000106 | 2E 64 61 74 61 00    | utf8 u8".data"                           | // 
+.shstrtab:000000000000010c | 2E 62 73 73 00       | utf8 u8".bss"                            | // 
+.shstrtab:0000000000000111 | 2E 63 6F 6D 6D 65 .. | utf8 u8".comment"                        | // 
+
+DAT_.strtab__00000000:
+.strtab:0000000000000000 | 00                   | ?? 00h                                   | // 
+.strtab:0000000000000001 | 53 63 72 74 31 2E .. | utf8 u8"Scrt1.o"                         | // 
+.strtab:0000000000000009 | 5F 5F 61 62 69 5F .. | utf8 u8"__abi_tag"                       | // 
+.strtab:0000000000000013 | 63 72 74 73 74 75 .. | utf8 u8"crtstuff.c"                      | // 
+.strtab:000000000000001e | 64 65 72 65 67 69 .. | utf8 u8"deregister_tm_clones"            | // 
+.strtab:0000000000000033 | 5F 5F 64 6F 5F 67 .. | utf8 u8"__do_global_dtors_aux"           | // 
+.strtab:0000000000000049 | 63 6F 6D 70 6C 65 .. | utf8 u8"completed.0"                     | // 
+.strtab:0000000000000055 | 5F 5F 64 6F 5F 67 .. | utf8 u8"__do_global_dtors_aux_fini_array_entry" | // 
+.strtab:000000000000007c | 66 72 61 6D 65 5F .. | utf8 u8"frame_dummy"                     | // 
+.strtab:0000000000000088 | 5F 5F 66 72 61 6D .. | utf8 u8"__frame_dummy_init_array_entry"  | // 
+.strtab:00000000000000a7 | 6C 6F 63 6B 65 64 .. | utf8 u8"locked_out.c"                    | // 
+.strtab:00000000000000b4 | 5F 5F 46 52 41 4D .. | utf8 u8"__FRAME_END__"                   | // 
+.strtab:00000000000000c2 | 5F 44 59 4E 41 4D .. | utf8 u8"_DYNAMIC"                        | // 
+.strtab:00000000000000cb | 5F 5F 47 4E 55 5F .. | utf8 u8"__GNU_EH_FRAME_HDR"              | // 
+.strtab:00000000000000de | 5F 47 4C 4F 42 41 .. | utf8 u8"_GLOBAL_OFFSET_TABLE_"           | // 
+.strtab:00000000000000f4 | 5F 5F 6C 69 62 63 .. | utf8 u8"__libc_start_main@GLIBC_2.34"    | // 
+.strtab:0000000000000111 | 5F 49 54 4D 5F 64 .. | utf8 u8"_ITM_deregisterTMCloneTable"     | // 
+.strtab:000000000000012d | 73 74 64 6F 75 74 .. | utf8 u8"stdout@GLIBC_2.2.5"              | // 
+.strtab:0000000000000140 | 70 75 74 73 40 47 .. | utf8 u8"puts@GLIBC_2.2.5"                | // 
+.strtab:0000000000000151 | 73 74 64 69 6E 40 .. | utf8 u8"stdin@GLIBC_2.2.5"               | // 
+.strtab:0000000000000163 | 5F 65 64 61 74 61 .. | utf8 u8"_edata"                          | // 
+.strtab:000000000000016a | 66 63 6C 6F 73 65 .. | utf8 u8"fclose@GLIBC_2.2.5"              | // 
+.strtab:000000000000017d | 5F 66 69 6E 69 00    | utf8 u8"_fini"                           | // 
+.strtab:0000000000000183 | 5F 5F 73 74 61 63 .. | utf8 u8"__stack_chk_fail@GLIBC_2.4"      | // 
+.strtab:000000000000019e | 70 72 69 6E 74 66 .. | utf8 u8"printf@GLIBC_2.2.5"              | // 
+.strtab:00000000000001b1 | 6D 65 6D 73 65 74 .. | utf8 u8"memset@GLIBC_2.2.5"              | // 
+.strtab:00000000000001c4 | 72 65 61 64 40 47 .. | utf8 u8"read@GLIBC_2.2.5"                | // 
+.strtab:00000000000001d5 | 73 72 61 6E 64 40 .. | utf8 u8"srand@GLIBC_2.2.5"               | // 
+.strtab:00000000000001e7 | 66 67 65 74 73 40 .. | utf8 u8"fgets@GLIBC_2.2.5"               | // 
+.strtab:00000000000001f9 | 5F 5F 64 61 74 61 .. | utf8 u8"__data_start"                    | // 
+.strtab:0000000000000206 | 5F 5F 67 6D 6F 6E .. | utf8 u8"__gmon_start__"                  | // 
+.strtab:0000000000000215 | 70 6C 61 79 00       | utf8 u8"play"                            | // 
+.strtab:000000000000021a | 5F 5F 64 73 6F 5F .. | utf8 u8"__dso_handle"                    | // 
+.strtab:0000000000000227 | 5F 49 4F 5F 73 74 .. | utf8 u8"_IO_stdin_used"                  | // 
+.strtab:0000000000000236 | 74 69 6D 65 40 47 .. | utf8 u8"time@GLIBC_2.2.5"                | // 
+.strtab:0000000000000247 | 77 69 6E 00          | utf8 u8"win"                             | // 
+.strtab:000000000000024b | 5F 65 6E 64 00       | utf8 u8"_end"                            | // 
+.strtab:0000000000000250 | 5F 5F 62 73 73 5F .. | utf8 u8"__bss_start"                     | // 
+.strtab:000000000000025c | 6D 61 69 6E 00       | utf8 u8"main"                            | // 
+.strtab:0000000000000261 | 73 65 74 76 62 75 .. | utf8 u8"setvbuf@GLIBC_2.2.5"             | // 
+.strtab:0000000000000275 | 70 69 6E 63 6F 64 .. | utf8 u8"pincode"                         | // 
+.strtab:000000000000027d | 66 6F 70 65 6E 40 .. | utf8 u8"fopen@GLIBC_2.2.5"               | // 
+.strtab:000000000000028f | 61 74 6F 69 40 47 .. | utf8 u8"atoi@GLIBC_2.2.5"                | // 
+.strtab:00000000000002a0 | 5F 5F 54 4D 43 5F .. | utf8 u8"__TMC_END__"                     | // 
+.strtab:00000000000002ac | 64 69 73 61 62 6C .. | utf8 u8"disable_buffering"               | // 
+.strtab:00000000000002be | 5F 49 54 4D 5F 72 .. | utf8 u8"_ITM_registerTMCloneTable"       | // 
+.strtab:00000000000002d8 | 5F 5F 63 78 61 5F .. | utf8 u8"__cxa_finalize@GLIBC_2.2.5"      | // 
+.strtab:00000000000002f3 | 5F 69 6E 69 74 00    | utf8 u8"_init"                           | // 
+.strtab:00000000000002f9 | 73 74 64 65 72 72 .. | utf8 u8"stderr@GLIBC_2.2.5"              | // 
+
+Elf64_Sym_ARRAY_.symtab__00000000:
+.symtab:0000000000000000 | 00 00 00 00 00 00 .. | Elf64_Sym[55]                            | // 
+
+Elf64_Shdr_ARRAY__elfSectionHeaders__00000000:
+_elfSectionHeaders:0000000000000000 | 00 00 00 00 00 00 .. | Elf64_Shdr[31]                           | // SECTION0 - SHT_NULL

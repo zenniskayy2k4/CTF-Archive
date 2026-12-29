@@ -1,0 +1,5 @@
+services:
+  mindbreaker:
+    build: .
+    ports:
+      - "8080:80"
