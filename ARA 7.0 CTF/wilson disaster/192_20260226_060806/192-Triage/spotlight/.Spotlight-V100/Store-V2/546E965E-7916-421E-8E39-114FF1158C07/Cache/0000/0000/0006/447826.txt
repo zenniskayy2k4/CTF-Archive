@@ -1,0 +1,243 @@
+Date/Time:        2026-02-25 05:10:02.289 -0800
+End time:         2026-02-25 05:18:50.494 -0800
+OS Version:       macOS 13.0 (Build 22A380)
+Architecture:     arm64e
+Report Version:   40
+Incident Identifier: 9119C7DC-EE59-4098-89F7-25DC7F154A14
+
+Data Source:      Microstackshots
+Shared Cache:     5667EB2D-1398-3B38-AFFF-A929572D4B88 slid base address 0x1a6064000, slide 0x26064000
+
+Command:          system_installd
+Path:             /System/Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/system_installd
+Resource Coalition ID: 774
+Architecture:     arm64
+PID:              623
+
+Event:            disk writes
+Action taken:     none
+Writes:           2147.49 MB of file backed memory dirtied over 528 seconds (4065.64 KB per second average), exceeding limit of 24.86 KB per second over 86400 seconds
+Writes limit:     2147.48 MB
+Limit duration:   86400s
+Writes caused:    2147.49 MB
+Writes duration:  528s
+Duration:         528.21s
+Duration Sampled: 522.82s
+Steps:            403 (10.49 MB/step)
+
+Hardware model:   VirtualMac2,1
+Active cpus:      4
+HW page size:     16384
+VM page size:     16384
+
+Advisory levels:  Battery -> 3, User -> 2, ThermalPressure -> 0, Combined -> 2
+Free disk space:  40.94 GB/58.51 GB, low space threshold 3072 MB
+Vnodes Available: 64.03% (41348/64575)
+
+Preferred User Language: en-ID, id-ID
+Country Code:     ID
+OS Cryptex File Extents: 2
+
+Heaviest stack for the target process:
+  204  start_wqthread + 8 (libsystem_pthread.dylib + 7712) [0x1a642ce20]
+  197  _pthread_wqthread + 288 (libsystem_pthread.dylib + 12544) [0x1a642e100]
+  197  _dispatch_workloop_worker_thread + 652 (libdispatch.dylib + 95052) [0x1a62be34c]
+  197  _dispatch_lane_invoke + 384 (libdispatch.dylib + 50952) [0x1a62b3708]
+  197  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x1a62b2a94]
+  197  _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x1a62b373c]
+  197  _dispatch_lane_serial_drain + 896 (libdispatch.dylib + 48284) [0x1a62b2c9c]
+  197  _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x1a62ab504]
+  197  _dispatch_call_block_and_release + 32 (libdispatch.dylib + 10716) [0x1a62a99dc]
+  197  ??? (AppleFSCompression + 36860) [0x1b16d9ffc]
+  197  ??? (AppleFSCompression + 36400) [0x1b16d9e30]
+  95   ??? (AppleFSCompression + 40380) [0x1b16dadbc]
+  95   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x1a63f6508]
+
+
+Powerstats for:   system_installd [623]
+UUID:             8050ACEF-7C66-320E-ABA7-769E5BCCB046
+Path:             /System/Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/system_installd
+Resource Coalition ID: 774
+Architecture:     arm64
+Footprint:        212.81 MB -> 141.41 MB (-71.41 MB)
+Pageins:          30 pages
+Start time:       2026-02-25 05:15:58.017 -0800
+End time:         2026-02-25 05:18:47.402 -0800
+Num samples:      204 (51%)
+Primary state:    204 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Utility, Requested Thread QoS Utility, Override Thread QoS Unspecified
+User Activity:    25 samples Idle, 179 samples Active
+Power Source:     0 samples on Battery, 204 samples on AC
+  204  start_wqthread + 8 (libsystem_pthread.dylib + 7712) [0x1a642ce20]
+    197  _pthread_wqthread + 288 (libsystem_pthread.dylib + 12544) [0x1a642e100]
+      197  _dispatch_workloop_worker_thread + 652 (libdispatch.dylib + 95052) [0x1a62be34c]
+        197  _dispatch_lane_invoke + 384 (libdispatch.dylib + 50952) [0x1a62b3708]
+          197  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x1a62b2a94]
+            197  _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x1a62b373c]
+              197  _dispatch_lane_serial_drain + 896 (libdispatch.dylib + 48284) [0x1a62b2c9c]
+                197  _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x1a62ab504]
+                  197  _dispatch_call_block_and_release + 32 (libdispatch.dylib + 10716) [0x1a62a99dc]
+                    197  ??? (AppleFSCompression + 36860) [0x1b16d9ffc]
+                      197  ??? (AppleFSCompression + 36400) [0x1b16d9e30]
+                        95   ??? (AppleFSCompression + 40380) [0x1b16dadbc]
+                          95   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x1a63f6508]
+                        77   ??? (AppleFSCompression + 38444) [0x1b16da62c]
+                          77   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x1a63f6508]
+                        21   ??? (AppleFSCompression + 40316) [0x1b16dad7c]
+                          21   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x1a63f6508]
+                        3    ??? (AppleFSCompression + 42708) [0x1b16db6d4]
+                          3    __fcntl + 8 (libsystem_kernel.dylib + 6484) [0x1a63f3954]
+                        1    ??? (AppleFSCompression + 40172) [0x1b16dacec]
+                          1    ??? (AppleFSCompression + 40612) [0x1b16daea4]
+                            1    __open + 8 (libsystem_kernel.dylib + 6216) [0x1a63f3848]
+    7    _pthread_wqthread + 228 (libsystem_pthread.dylib + 12484) [0x1a642e0c4]
+      7    _dispatch_worker_thread2 + 164 (libdispatch.dylib + 92096) [0x1a62bd7c0]
+        7    _dispatch_root_queue_drain + 684 (libdispatch.dylib + 90292) [0x1a62bd0b4]
+          7    _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x1a62ab504]
+            7    _dispatch_block_async_invoke2 + 148 (libdispatch.dylib + 79420) [0x1a62ba63c]
+              7    -[PKInstall _installMain:] + 2072 (PackageKit + 137524) [0x1c5216934]
+                7    -[PKInstallOperationController run] + 140 (PackageKit + 352632) [0x1c524b178]
+                  7    -[PKInstallOperation start] + 92 (PackageKit + 356648) [0x1c524c128]
+                    7    -[NSOperation start] + 708 (Foundation + 258904) [0x1a73fa358]
+                      7    __NSOPERATION_IS_INVOKING_MAIN__ + 16 (Foundation + 261952) [0x1a73faf40]
+                        7    -[PKExtractInstallOperation main] + 304 (PackageKit + 366628) [0x1c524e824]
+                          6    -[PKExtractInstallOperation _extractAllSpecifiersOnceAndReturnFailingSpecifier:andError:] + 312 (PackageKit + 366108) [0x1c524e61c]
+                            6    -[PKExtractInstallOperation _extractPayloadForPackageSpecifier:error:] + 1260 (PackageKit + 363184) [0x1c524dab0]
+                              6    -[PKPayloadCopier run] + 2420 (PackageKit + 429896) [0x1c525df48]
+                                4    BOMCopierCopyWithOptions + 2192 (Bom + 6928) [0x1b2f73b10]
+                                  4    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                    4    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                      4    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                        4    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                          4    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                            4    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                              4    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                4    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                  4    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                    4    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                      4    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                        4    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                          3    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                            3    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                              3    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                                3    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                                  3    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                                    3    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                                      2    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                                        2    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                                          2    _copyFromCPIO + 1004 (Bom + 187588) [0x1b2f9fcc4]
+                                                                            1    _copyFile + 7284 (Bom + 33684) [0x1b2f7a394]
+                                                                              1    __rename + 8 (libsystem_kernel.dylib + 18788) [0x1a63f6964]
+                                                                            1    _copyFile + 3748 (Bom + 30148) [0x1b2f795c4]
+                                                                              1    BOMFileOpenWithSys + 112 (Bom + 35128) [0x1b2f7a938]
+                                                                                1    _open_with_static_content + 52 (PackageKit + 116588) [0x1c521176c]
+                                                                                  1    __open + 8 (libsystem_kernel.dylib + 6216) [0x1a63f3848]
+                                                                      1    _copyFromCPIO + 1004 (Bom + 187588) [0x1b2f9fcc4]
+                                                                        1    _copyFile + 3748 (Bom + 30148) [0x1b2f795c4]
+                                                                          1    BOMFileOpenWithSys + 112 (Bom + 35128) [0x1b2f7a938]
+                                                                            1    _open_with_static_content + 52 (PackageKit + 116588) [0x1c521176c]
+                                                                              1    __open + 8 (libsystem_kernel.dylib + 6216) [0x1a63f3848]
+                                                          1    _copyFromCPIO + 1028 (Bom + 187612) [0x1b2f9fcdc]
+                                                            1    symlink + 8 (libsystem_kernel.dylib + 26844) [0x1a63f88dc]
+                                2    BOMCopierCopyWithOptions + 2212 (Bom + 6948) [0x1b2f73b24]
+                                  2    _restoreSymlinks + 104 (Bom + 190152) [0x1b2fa06c8]
+                                    2    __rename + 8 (libsystem_kernel.dylib + 18788) [0x1a63f6964]
+                          1    -[PKExtractInstallOperation _extractAllSpecifiersOnceAndReturnFailingSpecifier:andError:] + 248 (PackageKit + 366044) [0x1c524e5dc]
+                            1    -[PKExtractInstallOperation _extractBomForPackageSpecifier:error:] + 132 (PackageKit + 360476) [0x1c524d01c]
+                              1    _NSWriteDataToFileWithExtendedAttributes + 624 (Foundation + 267276) [0x1a73fc40c]
+                                1    -[NSData(NSData) enumerateByteRangesUsingBlock:] + 120 (Foundation + 273816) [0x1a73fdd98]
+                                  1    ___NSWriteDataToFileWithExtendedAttributes_block_invoke + 72 (Foundation + 273968) [0x1a73fde30]
+                                    1    write + 8 (libsystem_kernel.dylib + 18700) [0x1a63f690c]
+
+  Binary Images:
+           0x104414000 -                ???  system_installd                        <8050ACEF-7C66-320E-ABA7-769E5BCCB046>  /System/Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/system_installd
+           0x1a62a7000 -        0x1a62eefff  libdispatch.dylib (1412)               <40C9C98C-00D6-3E8E-9AD3-2ED6CF0D0CFE>  /usr/lib/system/libdispatch.dylib
+           0x1a63f2000 -        0x1a642affb  libsystem_kernel.dylib (8792.41.9)     <6D6644D3-3DB3-34C4-B1E3-C675EC5360F0>  /usr/lib/system/libsystem_kernel.dylib
+           0x1a642b000 -        0x1a6437ffb  libsystem_pthread.dylib (514)          <886CACA0-5762-3640-8DB2-3FA3B911C062>  /usr/lib/system/libsystem_pthread.dylib
+           0x1a73bb000 -        0x1a7df3fff  com.apple.Foundation 6.9 (1953.1)      <52B2F83F-586D-32A2-8B66-CE651400AC8C>  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+           0x1b16d1000 -        0x1b16e1fcf  com.apple.AppleFSCompression 145 (1.0) <7AFC4C39-DFA3-3C47-BB8E-FFDE0A0185ED>  /System/Library/PrivateFrameworks/AppleFSCompression.framework/Versions/A/AppleFSCompression
+           0x1b2f72000 -        0x1b2fdbfff  com.apple.bom 14.0 (244)               <07D1DDF8-E6B6-3DD1-8338-75E3EF6742B3>  /System/Library/PrivateFrameworks/Bom.framework/Versions/A/Bom
+           0x1c51f5000 -        0x1c52b4fff  com.apple.PackageKit 3.0 (1226)        <07FF7270-D9D6-3631-A2F1-77E99B7E66EF>  /System/Library/PrivateFrameworks/PackageKit.framework/Versions/A/PackageKit
+
+
+Powerstats for:   softwareupdated
+UUID:             0D63B35C-72A9-32CC-B1D3-9340EB4B777F
+Path:             /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated
+Resource Coalition ID: 247
+Architecture:     arm64
+Start time:       2026-02-25 05:10:04.581 -0800
+End time:         2026-02-25 05:15:04.057 -0800
+Num samples:      136 (34%)
+Primary state:    134 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Utility, Requested Thread QoS Utility, Override Thread QoS Unspecified
+User Activity:    0 samples Idle, 136 samples Active
+Power Source:     0 samples on Battery, 136 samples on AC
+  136  start_wqthread + 8 (libsystem_pthread.dylib + 7712) [0x1a642ce20]
+    134  _pthread_wqthread + 228 (libsystem_pthread.dylib + 12484) [0x1a642e0c4]
+      134  _dispatch_worker_thread2 + 164 (libdispatch.dylib + 92096) [0x1a62bd7c0]
+        134  _dispatch_root_queue_drain + 396 (libdispatch.dylib + 90004) [0x1a62bcf94]
+          134  _dispatch_queue_override_invoke + 788 (libdispatch.dylib + 30192) [0x1a62ae5f0]
+            134  _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x1a62ab504]
+              134  _dispatch_disk_perform + 508 (libdispatch.dylib + 214608) [0x1a62db650]
+                134  __write_nocancel + 8 (libsystem_kernel.dylib + 19644) [0x1a63f6cbc]
+    2    _pthread_wqthread + 288 (libsystem_pthread.dylib + 12544) [0x1a642e100]
+      2    _dispatch_workloop_worker_thread + 652 (libdispatch.dylib + 95052) [0x1a62be34c]
+        1    _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x1a62b373c]
+          1    _dispatch_lane_serial_drain + 672 (libdispatch.dylib + 48060) [0x1a62b2bbc]
+            1    _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x1a62ab504]
+              1    _dispatch_call_block_and_release + 32 (libdispatch.dylib + 10716) [0x1a62a99dc]
+                1    ??? (CFNetwork + 348164) [0x1aacdc004]
+                  1    ??? (CFNetwork + 794916) [0x1aad49124]
+                    1    __60-[SUProduct(AppleInternal) fetchRemoteMajorProduct:getIcon:]_block_invoke + 332 (SoftwareUpdate + 252676) [0x1b5298b04]
+                      1    -[PKPayloadCopier run] + 2420 (PackageKit + 429896) [0x1c525df48]
+                        1    BOMCopierCopyWithOptions + 2192 (Bom + 6928) [0x1b2f73b10]
+                          1    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                            1    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                              1    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                1    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                  1    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                    1    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                      1    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                        1    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                          1    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                            1    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                              1    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                1    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                  1    _copyFromCPIO + 968 (Bom + 187552) [0x1b2f9fca0]
+                                                    1    _copyDir + 1708 (Bom + 24612) [0x1b2f78024]
+                                                      1    _copyFromCPIO + 1004 (Bom + 187588) [0x1b2f9fcc4]
+                                                        1    _copyFile + 4912 (Bom + 31312) [0x1b2f79a50]
+                                                          1    _executeBomCopySpecification + 1032 (Bom + 37792) [0x1b2f7b3a0]
+                                                            1    _BOMFileDirectWrite + 120 (Bom + 39132) [0x1b2f7b8dc]
+                                                              1    write + 8 (libsystem_kernel.dylib + 18700) [0x1a63f690c]
+                                                                1    <Effective Thread QoS Default, Requested Thread QoS Default>
+        1    _dispatch_lane_invoke + 384 (libdispatch.dylib + 50952) [0x1a62b3708]
+          1    _dispatch_lane_serial_drain + 672 (libdispatch.dylib + 48060) [0x1a62b2bbc]
+            1    _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x1a62ab504]
+              1    _dispatch_call_block_and_release + 32 (libdispatch.dylib + 10716) [0x1a62a99dc]
+                1    __51-[SUCatalogDataManager retrieveCatalogWithHandler:]_block_invoke + 984 (SoftwareUpdate + 67348) [0x1b526b714]
+                  1    _NSWriteDataToFileWithExtendedAttributes + 624 (Foundation + 267276) [0x1a73fc40c]
+                    1    -[NSData(NSData) enumerateByteRangesUsingBlock:] + 120 (Foundation + 273816) [0x1a73fdd98]
+                      1    ___NSWriteDataToFileWithExtendedAttributes_block_invoke + 72 (Foundation + 273968) [0x1a73fde30]
+                        1    write + 8 (libsystem_kernel.dylib + 18700) [0x1a63f690c]
+                          1    <Effective Thread QoS Default, Requested Thread QoS Default>
+
+  Binary Images:
+           0x102900000 -                ???  softwareupdated                                  <0D63B35C-72A9-32CC-B1D3-9340EB4B777F>  /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated
+           0x1a62a7000 -        0x1a62eefff  libdispatch.dylib (1412)                         <40C9C98C-00D6-3E8E-9AD3-2ED6CF0D0CFE>  /usr/lib/system/libdispatch.dylib
+           0x1a63f2000 -        0x1a642affb  libsystem_kernel.dylib (8792.41.9)               <6D6644D3-3DB3-34C4-B1E3-C675EC5360F0>  /usr/lib/system/libsystem_kernel.dylib
+           0x1a642b000 -        0x1a6437ffb  libsystem_pthread.dylib (514)                    <886CACA0-5762-3640-8DB2-3FA3B911C062>  /usr/lib/system/libsystem_pthread.dylib
+           0x1a73bb000 -        0x1a7df3fff  com.apple.Foundation 6.9 (1953.1)                <52B2F83F-586D-32A2-8B66-CE651400AC8C>  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+           0x1aac87000 -        0x1ab046fff  com.apple.CFNetwork 1399.4 (1399.4)              <86C036E0-4A25-3600-A5B5-31B1CAEDBE4A>  /System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork
+           0x1b2f72000 -        0x1b2fdbfff  com.apple.bom 14.0 (244)                         <07D1DDF8-E6B6-3DD1-8338-75E3EF6742B3>  /System/Library/PrivateFrameworks/Bom.framework/Versions/A/Bom
+           0x1b525b000 -        0x1b531afff  com.apple.SoftwareUpdate.framework 6 (1658.41.4) <0D9AE04A-97FF-3B68-A8DA-2FB832AAA753>  /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/SoftwareUpdate
+           0x1c51f5000 -        0x1c52b4fff  com.apple.PackageKit 3.0 (1226)                  <07FF7270-D9D6-3631-A2F1-77E99B7E66EF>  /System/Library/PrivateFrameworks/PackageKit.framework/Versions/A/PackageKit
+
+System Profile:
+Boot Volume File System Type: apfs
+Memory Module: unknown, Unknown
+USB Device: USB31Bus
+USB Device: Virtual USB Keyboard
+USB Device: USB31Bus
+Thunderbolt Bus: 
+Model: VirtualMac2,1, BootROM 8419.41.10, 4 processors, 4 GB, SMC 
+Network Service: Ethernet, Ethernet, en0
+Bluetooth: Version (null), 0 services, 0 devices, 0 incoming serial ports

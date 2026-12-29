@@ -1,0 +1,4 @@
+<Directory "/Users/w1ls0n/Sites/">
+	Options Indexes MultiViews
+	Require all granted
+</Directory>

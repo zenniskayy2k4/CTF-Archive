@@ -1,0 +1,50 @@
+
+Wed Feb 25 20:00:54 PST 2026
+
+Removing old temporary files:
+
+Cleaning out old system announcements:
+/etc/periodic/daily/130.clean-msgs: line 29: msgs: command not found
+
+Removing stale files from /var/rwho:
+
+Disk status:
+Filesystem       Size   Used  Avail Capacity iused      ifree %iused  Mounted on
+/dev/disk3s1s1   59Gi  8.2Gi   40Gi    18%  348619  420950760    0%   /
+/dev/disk3s6     59Gi   20Ki   40Gi     1%       0  420950760    0%   /System/Volumes/VM
+/dev/disk3s2     59Gi  4.0Gi   40Gi    10%     122  420950760    0%   /System/Volumes/Preboot
+/dev/disk3s4     59Gi  868Ki   40Gi     1%      82  420950760    0%   /System/Volumes/Update
+/dev/disk1s2    500Mi   20Ki  495Mi     1%       0    5069680    0%   /System/Volumes/xarts
+/dev/disk1s1    500Mi  108Ki  495Mi     1%      25    5069680    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3    500Mi   44Ki  495Mi     1%      13    5069680    0%   /System/Volumes/Hardware
+/dev/disk3s5     59Gi  5.3Gi   40Gi    12%  167201  420950760    0%   /System/Volumes/Data
+/dev/disk4s1    147Mi  145Mi  2.3Mi    99%    1843 4294965436    0%   /Volumes/VLC media player
+/dev/disk2s1    5.0Gi  680Mi  4.3Gi    14%      19   45273560    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk3s1     59Gi  8.2Gi   40Gi    18%  348621  420950760    0%   /System/Volumes/Update/mnt1
+
+Network interface status:
+Name       Mtu   Network       Address            Ipkts Ierrs    Opkts Oerrs  Coll
+lo0        16384 <Link#1>                          1978     0     1978     0     0
+lo0        16384 127           localhost           1978     -     1978     -     -
+lo0        16384 localhost   ::1                   1978     -     1978     -     -
+lo0        16384 fe80::1%lo0 fe80:1::1             1978     -     1978     -     -
+gif0*      1280  <Link#2>                             0     0        0     0     0
+stf0*      1280  <Link#3>                             0     0        0     0     0
+anpi0      1500  <Link#4>    4e:e6:69:65:45:46        0     0        0     0     0
+anpi0      1500  fe80::4ce6: fe80:4::4ce6:69ff        0     -        0     -     -
+en0        1500  <Link#5>    92:d3:59:15:c5:aa   397764     0    56658     0     0
+en0        1500  fe80::ce4:b fe80:5::ce4:bf0a:   397764     -    56658     -     -
+en0        1500  fdb1:71bb:c fdb1:71bb:c787:cd   397764     -    56658     -     -
+en0        1500  192.168.64    192.168.64.17     397764     -    56658     -     -
+en1        1500  <Link#6>    4e:e6:69:65:45:26        0     0        0     0     0
+utun0      1380  <Link#7>                             0     0        3     0     0
+utun0      1380  fe80::4a95: fe80:7::4a95:81f7        0     -        3     -     -
+utun1      2000  <Link#8>                             0     0        2     0     0
+utun1      2000  fe80::3243: fe80:8::3243:3893        0     -        2     -     -
+utun2      1000  <Link#9>                             0     0        2     0     0
+utun2      1000  fe80::ce81: fe80:9::ce81:b1c:        0     -        2     -     -
+
+Local system status:
+20:02  up 5 mins, 1 user, load averages: 3.08 3.83 2.00
+
+-- End of daily output --
