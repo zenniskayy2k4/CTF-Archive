@@ -1,0 +1,33 @@
+{
+  "target": "https://91b197e548c1764f.live.sbhost.io/index.php",
+  "image": null,
+  "binary": ".work/php-8.2.34-amd64/php",
+  "platform": "linux/amd64",
+  "calibration": {
+    "DTOR_LOW21": "0x15a000",
+    "ZIF_SYSTEM_FROM_DTOR": "-0xe9750",
+    "PHP_VERSION": "PHP/8.2.34",
+    "HEAP_CARRIER_DELTA": "0x8400000",
+    "HEAP_CARRIER_OFFSET": "0x16d1d8",
+    "HEAP_MIN": "0x700000000000",
+    "HEAP_MAX": "0x800000000000",
+    "CODE_MIN": "0x500000000000",
+    "CODE_MAX": "0x700000000000",
+    "CONSUMERS": 4,
+    "COOKIE_PAIRS": 100,
+    "heap_producer": "ProducerShape(depth=57, count=950, field_count=50, field_value_size=1)",
+    "code_producer": "ProducerShape(depth=58, count=935, field_count=65, field_value_size=39)"
+  },
+  "started_utc": "2026-10-29T23:03:58.697486+00:00",
+  "stage_order": [
+    "calc",
+    "health",
+    "heap",
+    "code",
+    "final"
+  ],
+  "output_dir": ".work/martin-remote-82",
+  "error": "RuntimeError: Target returned HTTP 503, expected 200",
+  "success": false,
+  "completed_utc": "2026-10-29T23:03:59.551754+00:00"
+}

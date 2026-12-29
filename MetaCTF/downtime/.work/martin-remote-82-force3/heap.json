@@ -1,0 +1,48 @@
+{
+  "stage": "heap",
+  "producer": {
+    "status": 200,
+    "powered_by": "PHP/8.2.34",
+    "response_bytes": 150,
+    "body_sha256": "3704970715a8d2876815b2d8c921f0a91a4c0cbdfe6cb928a1eddde99c669508",
+    "oom": true,
+    "cookie_bytes": 32
+  },
+  "consumers": [
+    {
+      "status": 503,
+      "powered_by": "PHP/8.2.34",
+      "response_bytes": 832,
+      "body_sha256": "a8b7457079b9929533be6fb9f7522241f1ed06e8a2df8c3f8037188233bb66e8",
+      "oom": false,
+      "cookie_bytes": 0
+    },
+    {
+      "status": 503,
+      "powered_by": "PHP/8.2.34",
+      "response_bytes": 832,
+      "body_sha256": "a8b7457079b9929533be6fb9f7522241f1ed06e8a2df8c3f8037188233bb66e8",
+      "oom": false,
+      "cookie_bytes": 32
+    },
+    {
+      "status": 503,
+      "powered_by": "PHP/8.2.34",
+      "response_bytes": 832,
+      "body_sha256": "a8b7457079b9929533be6fb9f7522241f1ed06e8a2df8c3f8037188233bb66e8",
+      "oom": false,
+      "cookie_bytes": 32
+    },
+    {
+      "status": 503,
+      "powered_by": "PHP/8.2.34",
+      "response_bytes": 832,
+      "body_sha256": "a8b7457079b9929533be6fb9f7522241f1ed06e8a2df8c3f8037188233bb66e8",
+      "oom": false,
+      "cookie_bytes": 32
+    }
+  ],
+  "candidate_addresses": [],
+  "request_sha256": "ea8e3da42a9e873ede3cfdc1bf4c94ada07885b19b146033e0517a013491fb44",
+  "response_sha256": "57d6299bfe4c79b6f1d4c139d77e842c490bd6fed6f346d6d53856b7c7f10fce"
+}

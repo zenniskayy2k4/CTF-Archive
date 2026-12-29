@@ -1,0 +1,150 @@
+Sections:
+  =U&X_
+ va=0x2000 vsize=0x5a00 raw=0x400 raw_size=0x5a00
+  .text    va=0x8000 vsize=0x7c00 raw=0x5e00 raw_size=0x7c00
+  .rsrc    va=0x10000 vsize=0x600 raw=0xda00 raw_size=0x600
+
+== Method row 13 RVA 0x3f00 raw=0x3f00 name=‬⁪‮‬⁪​⁮⁭‭‮‮⁯​‫⁬​‮⁫⁬⁪‏‏‫‍‏‎‏⁪‮‪⁭‮⁫‪‪‫⁮​⁭‬‮ size=0 ==
+
+
+== Method row 17 RVA 0x41d0 raw=0x41d0 name=⁯‎‫‏⁭‏⁯⁮​‪⁯‏⁭‍‍‎‭⁫​‍⁬‬⁮‍‌⁭‫‏‬‪‏⁯‌‍‬‎‫⁭‬‮ size=0 ==
+
+
+== Method row 21 RVA 0x44f4 raw=0x44f4 name=⁭⁬⁮‌‎‬⁬‮​‪‫​⁬‬‫‮⁪‍⁬‪⁫⁬‬⁭‪⁬‬‍‪‬⁮‪⁪‍‏⁫‍‮⁪‍‮ size=23 ==
+0000: switch <truncated switch 8>
+
+== Method row 33 RVA 0x5600 raw=0x5600 name=⁪⁮⁯‮⁮‍‫⁫⁪‫⁬⁭⁬‏⁪‪‮⁭‮​‍‭⁬‪⁯‬‌‏‫‫⁪⁪⁫‎⁫‫‌⁬‎⁬‮ size=3 ==
+0000: ldarg.1
+0001: nop
+0002: nop
+
+== Method row 35 RVA 0x57a8 raw=0x57a8 name=⁭​⁫⁪‏‪‍⁪‫​‌‫⁬​‫⁬‪⁪‎⁪‏⁮​⁪⁪‪‬‏‎‌‎‏‭‌⁭‎‫⁫‪‭‮ size=8 ==
+0000: ldarg.0
+0001: ldarg.1
+0002: call MemberRef:43:Combine
+0007: ret
+
+== Method row 43 RVA 0x5b88 raw=0x5b88 name=‬⁬‫‮‎‌⁭‌⁫‌‭⁬​‏‫‏‍​‬⁪⁫⁫⁯‌⁬‬‌‪⁮​‮⁬‫​‍‭‫⁭⁮‎‮ size=0 ==
+
+
+== Method row 51 RVA 0x6078 raw=0x6078 name=‭‪⁯‎‍⁬⁮⁫‮‮⁮‏⁫⁬‮​‪‫​‪‫⁭⁪‍‍‪⁭‪‫⁭‫⁪‫​‫‌⁭‮⁫⁫‮ size=22 ==
+0000: ldc.i4 774216195
+0005: xor
+0006: br.s -90
+0008: ldarg.0
+0009: ldloc.1
+000a: ldarg.0
+000b: ldlen
+000c: conv.i4
+000d: call MethodDef:99:‬⁯‎​‭⁫⁯‏‪⁪‪⁬‭‫‌‍‭‬⁯⁫‭⁪‮​‎‏‮⁫⁮⁮​‏‏‍⁬‫​⁮⁮⁪‮
+0012: ldarg.0
+0013: ldlen
+0014: conv.i4
+0015: stloc.2
+
+== Method row 62 RVA 0x6444 raw=0x6444 name=​‪‫​‍⁭‪⁭⁮⁭‪‭⁭⁫⁫⁮‎​⁯‍⁬​⁫⁪⁮‌⁫‫⁪‍‭⁬‭‬⁯‪⁫‎⁮⁯‮ size=22 ==
+0000: ldc.i4 -204390625
+0005: xor
+0006: br -152
+000b: ldloc.1
+000c: ldloc.2
+000d: ldloc.0
+000e: call MethodDef:92:‏‫‌⁫‏‌​⁬‪⁫‭⁬⁮‭‭‎‫⁯‪‎‎‬‏‌‬⁮⁪‍‎⁮‍‍‍‬⁮⁯‪⁮​⁮‮
+0013: ldloc.2
+0014: op_1f 16
+
+== Method row 63 RVA 0x6580 raw=0x6580 name=​‌‮⁮⁭⁪‭‌⁫‪​⁫‮⁯‌⁪​‏‮⁬‎‪‍⁮⁯⁭⁫​⁪⁬⁮⁯‏‬⁪‏‍‪‭⁪‮ size=27 ==
+0000: nop
+0001: nop
+0002: ldloc.0
+0003: stloc.1
+0004: ldloc.1
+0005: ldloc.0
+0006: call MethodDef:111:‫⁫​⁪⁪​‪⁮⁬⁯⁯‪‎‬⁮‬⁪‌⁬‮‪⁯‫‬‎‭‪⁯‮‏​⁯‍⁮⁬‏‏‌‮⁫‮
+000b: stloc.2
+000c: leave.s
+000d: beq +540486663
+0012: ldloca.s 48
+0014: sub.ovf.un
+0015: op_bc
+0016: ldc.i4 -1488582744
+
+== Method row 76 RVA 0x6848 raw=0x6848 name=‮⁮⁫⁮‪⁯‍‏⁭‪‍‎‌‌⁭‬‌⁫‏‏‏‪‮‮​‏⁬‌‮‭​‪‏‏‍⁭‪⁮‮⁭‮ size=57 ==
+0000: br.s -103
+0002: ldloc.0
+0003: ldloca.s 1
+0005: ldc.i4 -2113646040
+000a: br.s +0
+000c: call tok:2b000005
+0011: call MemberRef:62:ToString
+0016: call MethodDef:120:‍⁫⁫‎‫⁯⁫⁯‭⁬⁬​‪⁮‍⁬⁪‮⁭⁪⁬‎‫⁮‮‭⁭‭‬‍⁬‌⁯‭⁪‮⁮‫‮
+001b: pop
+001c: ldc.i4 -466587291
+0021: br -139
+0026: ldloc.3
+0027: ldloc.2
+0028: ldlen
+0029: conv.i4
+002a: bge.s +8
+002c: ldc.i4 -333067208
+0031: dup
+0032: br.s +6
+0034: ldc.i4 -1956807464
+
+== Method row 87 RVA 0x6a9c raw=0x6a9c name=​‍‌‫‍​‎‍‌⁯‌‌​⁬‌‌‬‍‏⁬‍‬⁬‎‏‬⁪‎‎⁬⁪‪​⁮‭⁮⁮⁬⁫‍‮ size=0 ==
+
+
+== Method row 88 RVA 0x6bf4 raw=0x6bf4 name=‍⁭‌‭‍​⁬⁫‭‎⁫‭‎⁬⁯‭‌‍‎⁬‪‏‏‍⁫‮‮‬‎‎⁬‭⁪⁭‫‪‏‏⁯‌‮ size=0 ==
+
+
+== Method row 89 RVA 0x6c78 raw=0x6c78 name=‎‭‮‎‬⁫‬⁯⁭‌‫⁮‎⁬‭‭⁪‪‌‌⁪‌‭‌‎‫⁯‫‫⁫⁪‭‏‪​‌⁪​‫‮ size=0 ==
+
+
+== Method row 90 RVA 0x6d18 raw=0x6d18 name=‪⁭⁭⁭‎‭‎⁮‮⁯‫‍⁫⁭‫‬⁪‍‮⁬​‭‌‭‫‭‍‏‌‮‌⁪‮‮⁬‮‏⁮‎⁪‮ size=0 ==
+
+
+== Method row 91 RVA 0x6dbc raw=0x6dbc name=‪‬‮⁬‌‍‬‌⁪⁫⁮⁬‌⁬‭⁮⁫‎‬‏‎⁯​⁪‪‏‪‍⁪‫‏⁯‮‬‏⁭⁬⁯‪‌‮ size=0 ==
+
+
+== Method row 92 RVA 0x6ec0 raw=0x6ec0 name=‏‫‌⁫‏‌​⁬‪⁫‭⁬⁮‭‭‎‫⁯‪‎‎‬‏‌‬⁮⁪‍‎⁮‍‍‍‬⁮⁯‪⁮​⁮‮ size=0 ==
+
+
+== Method row 93 RVA 0x700c raw=0x700c name=‬​​⁮⁭‪⁭‏‫‏⁬⁪‮⁮⁪⁬⁮‭‬⁮‏⁪⁭⁬‎‌‪‬‬‏⁮‍‌‫‎⁫⁬‪⁮⁫‮ size=1 ==
+0000: nop
+
+== Method row 94 RVA 0x70cc raw=0x70cc name=‪‬‏⁯‫⁪‌‍‮⁮‭​‌‮‏‎‫⁮⁮​⁯⁪‭‮⁬⁬‍‍‪‌​‬⁯‏‮‮‎‌‌⁪‮ size=5 ==
+0000: callvirt MemberRef:33:get_Chars
+
+== Method row 106 RVA 0x77c8 raw=0x77c8 name=⁪⁯‌⁬‎⁮⁪‮‭‎​⁭‍‎‌⁮‫‮‮‮‏‮‪⁪‍⁬‏‏‫⁪​‪⁬⁮‫⁫‬‍⁭⁯‮ size=0 ==
+
+
+== Method row 110 RVA 0x6848 raw=0x6848 name=‭‬⁫⁯⁫‭‌⁭‮‫‎‭​‪‎‎⁪⁭⁭⁮⁮⁮⁪‫​‎⁯‬‏⁭‪⁫⁬⁪‌⁬⁬‮⁮‎‮ size=57 ==
+0000: br.s -103
+0002: ldloc.0
+0003: ldloca.s 1
+0005: ldc.i4 -2113646040
+000a: br.s +0
+000c: call tok:2b000005
+0011: call MemberRef:62:ToString
+0016: call MethodDef:120:‍⁫⁫‎‫⁯⁫⁯‭⁬⁬​‪⁮‍⁬⁪‮⁭⁪⁬‎‫⁮‮‭⁭‭‬‍⁬‌⁯‭⁪‮⁮‫‮
+001b: pop
+001c: ldc.i4 -466587291
+0021: br -139
+0026: ldloc.3
+0027: ldloc.2
+0028: ldlen
+0029: conv.i4
+002a: bge.s +8
+002c: ldc.i4 -333067208
+0031: dup
+0032: br.s +6
+0034: ldc.i4 -1956807464
+
+== Method row 115 RVA 0x78fc raw=0x78fc name=⁪⁭‏​​‪‫‏⁯⁪⁪‌‏​⁫‍‎⁪‍‫‌⁭⁫⁭‪⁫⁪⁮​⁪⁮‪‎‪‏‍​⁬‫⁬‮ size=1 ==
+0000: nop
+
+== Method row 116 RVA 0x7914 raw=0x7914 name=​‮​​⁭‪⁬​⁫‫⁯⁪​​‍‏‬‫​‭‍‮​⁬‬‬‎‮‪⁫⁪⁪‎⁬‪‬⁯‫‎⁮‮ size=1 ==
+0000: nop
+
+== Method row 120 RVA 0x7968 raw=0x7968 name=‍⁫⁫‎‫⁯⁫⁯‭⁬⁬​‪⁮‍⁬⁪‮⁭⁪⁬‎‫⁮‮‭⁭‭‬‍⁬‌⁯‭⁪‮⁮‫‮ size=1 ==
+0000: nop

@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #0a0e17;
+  color: #c9d1d9;
+  min-height: 100vh;
+}
+
+nav {
+  background: #161b22;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #30363d;
+}
+
+nav span:first-child {
+  font-weight: 700;
+  font-size: 18px;
+  color: #58a6ff;
+}
+
+nav a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+h1, h2, h3 {
+  color: #f0f6fc;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 28px;
+  text-align: center;
+}
+
+.section {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="url"],
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: #c9d1d9;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #238636;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #2ea043;
+}
+
+.error {
+  background: #3d1419;
+  border: 1px solid #f85149;
+  color: #f85149;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #21262d;
+}
+
+.user-card a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.role-badge {
+  background: #1f6feb;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.bio-content {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 16px;
+  min-height: 60px;
+  line-height: 1.6;
+}
+
+#visitResult {
+  margin-top: 10px;
+  color: #58a6ff;
+}
+
+a {
+  color: #58a6ff;
+}
