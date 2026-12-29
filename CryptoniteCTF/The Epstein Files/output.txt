@@ -1,0 +1,83 @@
+SUPPLEMENTAL RECORDS REVIEW SUMMARY
+Subject: Historical Contact Log & Travel Coordination Archive
+Prepared For: Special Review Subcommittee
+Date: 12 February 2025
+Reference ID: SR-4821-A
+Executive Overview
+This document summarizes communications, flight manifests, contact registries, and financial routing
+data associated with historical records connected to Jeffrey Epstein and known associate Ghislaine
+Maxwell.
+Certain materials remain sealed pursuant to court order.
+Names of individuals not formally charged have been partially redacted pending review.
+Contact Registry (Extract)
+The following names appear within archived address books and scheduling logs:
+• [Senior U.S. Senator]
+• [Former Cabinet Official]
+• Bill Clinton
+• [European Royal Family Member]
+• Prince Andrew
+• [Silicon Valley Executive]
+• Alan Dershowitz
+• [Media Conglomerate Owner]
+Additional contact entries include private numbers associated with “Palm Beach Residence” and
+“Little Saint James Operations”.
+Travel Coordination Log
+Aircraft: Boeing 727-200 (Tail # N908JE)
+Operator: Southern Trust Air LLC
+Destinations referenced in archived manifests:
+• New York City
+• Palm Beach
+• Little Saint James
+• Santa Fe• [European Capital]
+Manifest notes (partial):
+“Guest confirmed via Redaction] office. Accommodation prepared per ‘Level 3’ protocol.”
+“Minor accompaniment noted — clearance authorized by G.M.”
+Financial Activity Review
+Entities referenced in offshore banking records:
+• Southern Country International Ltd.
+• Blue Horizon Trust
+• [Cayman Islands Holding Entity]
+• Helios Asset Preservation Group
+Transactions flagged between 2002–2016 totaling approximately $46,750,000 routed through
+intermediary accounts in [Swiss Financial Institution].
+Internal memo excerpt:
+“Ensure beneficiary trail is obfuscated prior to quarterly disclosure. Reference code: ATHENA-12.”
+Deposition References
+Selected statements extracted from sealed deposition transcripts:
+“I was introduced to Mr. Epstein at a Manhattan residence in [Upper East Side Address]. Present were
+several individuals including [John Doe] and [Doe John].”
+“Travel to Little Saint James was arranged by [Personal Assistant Initials]. I did not inquire into the
+nature of the gathering.”
+“Photographic material was stored in a locked cabinet labeled ‘Insurance Archive’.”
+Digital Evidence Log
+Recovered devices included:
+• Dell Latitude Laptop (Asset Tag # LSJ-4432)
+• External HDD labeled ‘Client Profiles’
+• Encrypted USB device (Serial: 7H2-AX91)
+Forensic notes indicate directories titled:
+• “VIP”
+• “Birthdays”• “Schedule – Europe 2013”
+• “Settlement Draft – Confidential”
+Password reference string recovered from notebook corresponding AES-128 Key:
+3f9c2a7b8d4e1f609a2b3c4d5e6f7081
+Legal Exposure Considerations
+Investigative categories include:
+• Interstate trafficking conspiracy
+• Financial structuring to avoid reporting thresholds
+• Obstruction of justice
+• Witness intimidation through reputational leverage
+Several individuals listed in contact materials maintain that their association was “purely social and
+non-operational.”
+Public Records Cross-Reference
+Media coverage referenced:
+• The New York Times
+• Miami Herald
+• BBC News
+Court filings reviewed from:
+• U.S. District Court, Southern District of New York
+• U.S. District Court, Southern District of Florida
+Appendix A – Partial Index of Associated Properties
+• [Manhattan Townhouse Address]
+• [Palm Beach Waterfront Estate]
+• Little Saint James
+• [New Mexico Ranch Coordinates]
