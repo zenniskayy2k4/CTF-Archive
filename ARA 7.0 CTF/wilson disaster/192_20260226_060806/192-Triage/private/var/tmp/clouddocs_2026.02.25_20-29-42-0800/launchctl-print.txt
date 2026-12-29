@@ -1,0 +1,215 @@
+gui/501/com.apple.bird = {
+	active count = 7
+	path = /System/Library/LaunchAgents/com.apple.bird.plist
+	type = LaunchAgent
+	state = running
+
+	program = /System/Library/PrivateFrameworks/CloudDocsDaemon.framework/Versions/A/Support/bird
+	arguments = {
+		/System/Library/PrivateFrameworks/CloudDocsDaemon.framework/Versions/A/Support/bird
+	}
+
+	inherited environment = {
+		SSH_AUTH_SOCK => /private/tmp/com.apple.launchd.Pbx6DmVZ37/Listeners
+	}
+
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		MallocSpaceEfficient => 1
+		XPC_SERVICE_NAME => com.apple.bird
+	}
+
+	domain = gui/501 [100007]
+	asid = 100007
+	minimum runtime = 10
+	base minimum runtime = 10
+	exit timeout = 5
+	runs = 1
+	pid = 428
+	immediate reason = ipc (mach)
+	forks = 0
+	execs = 1
+	initialized = 1
+	trampolined = 1
+	started suspended = 0
+	proxy started suspended = 0
+	last exit code = (never exited)
+
+	event triggers = {
+		com.apple.bird.configuration-server-update => {
+			keepalive = 0
+			service = com.apple.bird
+			stream = com.apple.xpc.activity
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Repeating" => true
+				"_SequenceNumber" => 1
+				"GracePeriod" => 86400
+				"Interval" => 172800
+				"Delay" => 86400
+				"AllowBattery" => false
+				"Priority" => "Maintenance"
+			}
+		}
+		com.apple.bird.cache-delete.push => {
+			keepalive = 0
+			service = com.apple.bird
+			stream = com.apple.xpc.activity
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Repeating" => true
+				"_SequenceNumber" => 1
+				"RequireScreenSleep" => true
+				"GracePeriod" => 14400
+				"PowerNap" => true
+				"Delay" => 14400
+				"AllowBattery" => false
+				"Priority" => "Maintenance"
+			}
+		}
+		com.apple.bird.fsevents => {
+			keepalive = 0
+			service = com.apple.bird
+			stream = com.apple.fsevents.matching
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Path" => "~/Library/Mobile Documents"
+			}
+		}
+		com.apple.bird.apps.install => {
+			keepalive = 0
+			service = com.apple.bird
+			stream = com.apple.distnoted.matching
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Name" => "com.apple.LaunchServices.applicationRegistered"
+			}
+		}
+		com.apple.bird.apps.uninstall => {
+			keepalive = 0
+			service = com.apple.bird
+			stream = com.apple.distnoted.matching
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Name" => "com.apple.LaunchServices.applicationUnregistered"
+			}
+		}
+		com.apple.bird.app-telemetry => {
+			keepalive = 0
+			service = com.apple.bird
+			stream = com.apple.xpc.activity
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Repeating" => true
+				"Interval" => 604800
+				"RequireScreenSleep" => true
+				"AllowBattery" => false
+				"Priority" => "Maintenance"
+			}
+		}
+		com.apple.bird.analytics-report => {
+			keepalive = 0
+			service = com.apple.bird
+			stream = com.apple.xpc.activity
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Repeating" => true
+				"Interval" => 86400
+				"RequireScreenSleep" => true
+				"AllowBattery" => false
+				"Priority" => "Maintenance"
+			}
+		}
+		com.apple.bird.sync => {
+			keepalive = 0
+			service = com.apple.bird
+			stream = com.apple.xpc.activity
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Repeating" => true
+				"Interval" => 28800
+				"AllowBattery" => false
+				"Priority" => "Maintenance"
+			}
+		}
+	}
+
+	endpoints = {
+		"com.apple.bird.token" = {
+			port = 0x50c9f
+			active = 1
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 0
+		}
+		"com.apple.bird.push" = {
+			port = 0x46f03
+			active = 0
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 0
+		}
+		"com.apple.bird.cache-delete" = {
+			port = 0x50703
+			active = 1
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 0
+		}
+		"com.apple.bird" = {
+			port = 0x46567
+			active = 1
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 0
+		}
+	}
+
+	event channels = {
+		"com.apple.fsevents.matching" = {
+			port = 0x50603
+			active = 1
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 0
+		}
+		"com.apple.distnoted.matching" = {
+			port = 0x47003
+			active = 1
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 0
+		}
+		"com.apple.xpc.activity" = {
+			port = 0x50503
+			active = 1
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 0
+		}
+	}
+
+	spawn type = adaptive (6)
+	jetsam priority = 40
+	jetsam memory limit (active, soft) = 100 MB
+	jetsam memory limit (inactive, soft) = 100 MB
+	jetsamproperties category = daemon
+	jetsam thread limit = 32
+	cpumon = default
+	probabilistic guard malloc policy = {
+		activation rate = 1/1000
+		sample rate = 1/0
+	}
+
+	properties = supports transactions | supports pressured exit | inferred program | system service | exponential throttling
+}

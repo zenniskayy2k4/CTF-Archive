@@ -1,0 +1,1 @@
+ com.apple.LSSharedFileList.FavoriteItems.sfl2 com.apple.LSSharedFileList.FavoriteVolumes.sfl2 com.apple.LSSharedFileList.ProjectsItems.sfl2 com.apple.sharedfilelist RecentItems_Data w1ls0n com.apple.LSSharedFileList.RecentApplications.sfl2 wilson com.apple.LSSharedFileList.ApplicationRecentDocuments

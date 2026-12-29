@@ -1,0 +1,236 @@
+Feb 25 20:02:58: aslmanager starting
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing data store /var/log/asl
+Feb 25 20:02:58: Data Store Size = 40905
+Feb 25 20:02:58: Data Store YMD Files (TTL = 7 days)
+Feb 25 20:02:58:   2026.02.23.G80.asl   10375 (age 1 day 20:02:58)
+Feb 25 20:02:58:   2026.02.25.G80.asl   24387 (age 0)
+Feb 25 20:02:58: Data Store AUX Directories
+Feb 25 20:02:58: Data Store BB.AUX Directories
+Feb 25 20:02:58: Data Store BB Files
+Feb 25 20:02:58:   BB.2027.02.28.G80.asl   6143 (age 0)
+Feb 25 20:02:58: Start YMD File Scan
+Feb 25 20:02:58: Finished YMD File Scan
+Feb 25 20:02:58: Start AUX Directory Scan
+Feb 25 20:02:58: Finished AUX Directory Scan
+Feb 25 20:02:58: Start BB.AUX Directory Scan
+Feb 25 20:02:58: Finished BB.AUX Directory Scan
+Feb 25 20:02:58: Start BB Scan
+Feb 25 20:02:58: Finished BB Scan
+Feb 25 20:02:58: Data Store Size = 40905
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.asl
+Feb 25 20:02:58: Checking file /var/log/system.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     ignore src file system.log since it is internal and syslogd will checkpoint it when it needs to be renamed
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 7 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 52428800
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing data store /var/log/asl
+Feb 25 20:02:58: Data Store Size = 40905
+Feb 25 20:02:58: Data Store YMD Files (TTL = 7 days)
+Feb 25 20:02:58:   2026.02.23.G80.asl   10375 (age 1 day 20:02:58)
+Feb 25 20:02:58:   2026.02.25.G80.asl   24387 (age 0)
+Feb 25 20:02:58: Data Store AUX Directories
+Feb 25 20:02:58: Data Store BB.AUX Directories
+Feb 25 20:02:58: Data Store BB Files
+Feb 25 20:02:58:   BB.2027.02.28.G80.asl   6143 (age 0)
+Feb 25 20:02:58: Start YMD File Scan
+Feb 25 20:02:58: Finished YMD File Scan
+Feb 25 20:02:58: Start AUX Directory Scan
+Feb 25 20:02:58: Finished AUX Directory Scan
+Feb 25 20:02:58: Start BB.AUX Directory Scan
+Feb 25 20:02:58: Finished BB.AUX Directory Scan
+Feb 25 20:02:58: Start BB Scan
+Feb 25 20:02:58: Finished BB Scan
+Feb 25 20:02:58: Data Store Size = 40905
+Feb 25 20:02:58: Checking file /var/log/asl/Logs/aslmanager
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 2 days
+Feb 25 20:02:58:     dst files
+Feb 25 20:02:58:       aslmanager.20260223T191454-08 (age 2 days 00:48:04 - expired)
+Feb 25 20:02:58:       aslmanager.20260225T051225-08 (age 14:50:33)
+Feb 25 20:02:58:       aslmanager.20260225T200254-08 (age 00:00:04)
+Feb 25 20:02:58:   remove /var/log/asl/Logs/aslmanager.20260223T191454-08
+Feb 25 20:02:58: Finished processing module com.apple.asl
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.mkb.internal
+Feb 25 20:02:58: Finished processing module com.apple.mkb.internal
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.cdscheduler
+Feb 25 20:02:58: Checking file /var/log/module/com.apple.cdscheduler/cdscheduler.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 3 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 2097152
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Finished processing module com.apple.cdscheduler
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.install
+Feb 25 20:02:58: Checking file /var/log/install.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     ignore src file install.log since it is internal and syslogd will checkpoint it when it needs to be renamed
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check total storage used - MAX = 157286400
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Finished processing module com.apple.install
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.authd
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing data store /var/log/asl
+Feb 25 20:02:58: Data Store Size = 40905
+Feb 25 20:02:58: Data Store YMD Files (TTL = 7 days)
+Feb 25 20:02:58:   2026.02.23.G80.asl   10375 (age 1 day 20:02:58)
+Feb 25 20:02:58:   2026.02.25.G80.asl   24387 (age 0)
+Feb 25 20:02:58: Data Store AUX Directories
+Feb 25 20:02:58: Data Store BB.AUX Directories
+Feb 25 20:02:58: Data Store BB Files
+Feb 25 20:02:58:   BB.2027.02.28.G80.asl   6143 (age 0)
+Feb 25 20:02:58: Start YMD File Scan
+Feb 25 20:02:58: Finished YMD File Scan
+Feb 25 20:02:58: Start AUX Directory Scan
+Feb 25 20:02:58: Finished AUX Directory Scan
+Feb 25 20:02:58: Start BB.AUX Directory Scan
+Feb 25 20:02:58: Finished BB.AUX Directory Scan
+Feb 25 20:02:58: Start BB Scan
+Feb 25 20:02:58: Finished BB Scan
+Feb 25 20:02:58: Data Store Size = 40905
+Feb 25 20:02:58: Checking file /var/log/authd.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 7 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 20971520
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Finished processing module com.apple.authd
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.eventmonitor
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing data store /var/log/eventmonitor
+Feb 25 20:02:58: Finished processing module com.apple.eventmonitor
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.coreduetd
+Feb 25 20:02:58: Checking file /var/log/CoreDuet/coreduetd.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 1 day
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 16777216
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Finished processing module com.apple.coreduetd
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.mail
+Feb 25 20:02:58: Checking file /var/log/mail.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 7 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 52428800
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Finished processing module com.apple.mail
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.login.guest
+Feb 25 20:02:58: Finished processing module com.apple.login.guest
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.performance
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing data store /var/log/performance
+Feb 25 20:02:58: Finished processing module com.apple.performance
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.iokit.power
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing data store /var/log/powermanagement
+Feb 25 20:02:58: Data Store Size = 61372
+Feb 25 20:02:58: Data Store YMD Files (TTL = 14 days)
+Feb 25 20:02:58:   2026.02.23.asl   36601 (age 1 day 20:02:58)
+Feb 25 20:02:58:   2026.02.25.asl   24771 (age 0)
+Feb 25 20:02:58: Data Store AUX Directories
+Feb 25 20:02:58: Data Store BB.AUX Directories
+Feb 25 20:02:58: Data Store BB Files
+Feb 25 20:02:58: Start YMD File Scan
+Feb 25 20:02:58: Finished YMD File Scan
+Feb 25 20:02:58: Start AUX Directory Scan
+Feb 25 20:02:58: Finished AUX Directory Scan
+Feb 25 20:02:58: Start BB.AUX Directory Scan
+Feb 25 20:02:58: Finished BB.AUX Directory Scan
+Feb 25 20:02:58: Start BB Scan
+Feb 25 20:02:58: Finished BB Scan
+Feb 25 20:02:58: Data Store Size = 61372
+Feb 25 20:02:58: Finished processing module com.apple.iokit.power
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.contacts.ContactsAutocomplete
+Feb 25 20:02:58: Checking file /var/log/com.apple.contacts.ContactsAutocomplete/Probes.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 7 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 209715200
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Checking file /var/log/com.apple.contacts.ContactsAutocomplete/Sorting.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 7 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 209715200
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Checking file /var/log/com.apple.contacts.ContactsAutocomplete/Performance.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 7 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 209715200
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Checking file /var/log/com.apple.contacts.ContactsAutocomplete/Debug.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 7 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 209715200
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Finished processing module com.apple.contacts.ContactsAutocomplete
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.mkb
+Feb 25 20:02:58: Checking file /private/var/log/keybagd.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 5 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: - Check total storage used - MAX = 20971520
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Finished processing module com.apple.mkb
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.MessageTracer
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing data store /var/log/DiagnosticMessages
+Feb 25 20:02:58: Data Store Size = 96881
+Feb 25 20:02:58: Data Store YMD Files (TTL = 30 days)
+Feb 25 20:02:58:   2026.02.23.asl   13752 (age 1 day 20:02:58)
+Feb 25 20:02:58:   2026.02.25.asl   83129 (age 0)
+Feb 25 20:02:58: Data Store AUX Directories
+Feb 25 20:02:58: Data Store BB.AUX Directories
+Feb 25 20:02:58: Data Store BB Files
+Feb 25 20:02:58: Start YMD File Scan
+Feb 25 20:02:58: Finished YMD File Scan
+Feb 25 20:02:58: Start AUX Directory Scan
+Feb 25 20:02:58: Finished AUX Directory Scan
+Feb 25 20:02:58: Start BB.AUX Directory Scan
+Feb 25 20:02:58: Finished BB.AUX Directory Scan
+Feb 25 20:02:58: Start BB Scan
+Feb 25 20:02:58: Finished BB Scan
+Feb 25 20:02:58: Data Store Size = 96881
+Feb 25 20:02:58: Finished processing module com.apple.MessageTracer
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: Processing module com.apple.networking.boringssl
+Feb 25 20:02:58: Checking file /Library/Logs/CrashReporter/com.apple.networking.boringssl.log
+Feb 25 20:02:58: - Rename, move to destination directory, and compress as required
+Feb 25 20:02:58:     no src files
+Feb 25 20:02:58: - Check for expired files - TTL = 7 days
+Feb 25 20:02:58:     no dst files
+Feb 25 20:02:58: Finished processing module com.apple.networking.boringssl
+Feb 25 20:02:58: ----------------------------------------
+Feb 25 20:02:58: aslmanager finished

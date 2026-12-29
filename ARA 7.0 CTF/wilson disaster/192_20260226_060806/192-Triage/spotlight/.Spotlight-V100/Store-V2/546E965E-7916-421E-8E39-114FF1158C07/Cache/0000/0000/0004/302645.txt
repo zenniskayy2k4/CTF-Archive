@@ -1,0 +1,14 @@
+Mon Feb 23 19:10:00 2026 [359] <notice> (0x1efe2a500) main: Reboot detected
+Mon Feb 23 19:10:00 2026 [359] <notice> (0x1efe2a500) MIIsBuildUpgrade: Did not find last build info; we must be upgrading from pre-8.0 or this is an erase install.
+Mon Feb 23 19:10:00 2026 [359] <notice> (0x1efe2a500) MIRecordCurrentBuildVersion: Recorded current system version as 22A380 ((null))
+Mon Feb 23 19:10:00 2026 [359] <notice> (0x16fe67000) _DoEnumerationOfInstalledAppsWithOptions: Enumerate installed apps requested by lsd (pid 92 (0/0)) with options (null)
+Mon Feb 23 19:10:00 2026 [359] <notice> (0x16fe67000) -[MIFilesystemScanner _scanBundleContainersWithClass:withError:ignoredErrorOccurredOnOneOrMoreItems:]: Scanned 0 items in container type 1
+Mon Feb 23 19:10:00 2026 [359] <notice> (0x16fe67000) _DoEnumerationOfInstalledAppsWithOptions_block_invoke: Enumerate installed apps complete for lsd (pid 92 (0/0)) with options (null)
+Mon Feb 23 19:15:16 2026 [359] <notice> (0x16fe67000) _DoEnumerationOfInstalledAppsWithOptions: Enumerate installed apps requested by lsd (pid 857 (501/20)) with options (null)
+Mon Feb 23 19:15:16 2026 [359] <notice> (0x16fe67000) -[MIFilesystemScanner _scanBundleContainersWithClass:withError:ignoredErrorOccurredOnOneOrMoreItems:]: Scanned 0 items in container type 1
+Mon Feb 23 19:15:16 2026 [359] <notice> (0x16fe67000) _DoEnumerationOfInstalledAppsWithOptions_block_invoke: Enumerate installed apps complete for lsd (pid 857 (501/20)) with options (null)
+Wed Feb 25 20:18:39 2026 [1290] <notice> (0x1eca8e500) main: Reboot detected
+Wed Feb 25 20:18:39 2026 [1290] <notice> (0x1eca8e500) MIIsBuildUpgrade: Current build version (22A380 / (null)) equal to last version recorded (22A380 / (null)); skipping upgrade
+Wed Feb 25 20:18:39 2026 [1290] <notice> (0x16f1df000) _DoEnumerationOfInstalledAppsWithOptions: Enumerate installed apps requested by lsd (pid 1281 (502/20)) with options (null)
+Wed Feb 25 20:18:39 2026 [1290] <notice> (0x16f1df000) -[MIFilesystemScanner _scanBundleContainersWithClass:withError:ignoredErrorOccurredOnOneOrMoreItems:]: Scanned 0 items in container type 1
+Wed Feb 25 20:18:39 2026 [1290] <notice> (0x16f1df000) _DoEnumerationOfInstalledAppsWithOptions_block_invoke: Enumerate installed apps complete for lsd (pid 1281 (502/20)) with options (null)

@@ -1,0 +1,40 @@
+
+/dev/rdisk4: fsck_hfs started at Mon Feb 23 19:11:23 2026
+/dev/rdisk4: /dev/rdisk4: ERROR: volume /private/var/setup is mounted with write access. Re-run with (-l) to freeze volume.
+/dev/rdisk4: fsck_hfs completed at Mon Feb 23 19:11:23 2026
+
+
+/dev/rdisk4s1: fsck_hfs started at Wed Feb 25 05:25:38 2026
+/dev/rdisk4s1: /dev/rdisk4s1: ** /dev/rdisk4s1 (NO WRITE)
+/dev/rdisk4s1:    Executing fsck_hfs (version hfs-627.40.1).
+QUICKCHECK ONLY; FILESYSTEM CLEAN
+/dev/rdisk4s1: fsck_hfs completed at Wed Feb 25 05:25:38 2026
+
+
+/dev/rdisk5s1: fsck_hfs started at Wed Feb 25 05:26:50 2026
+/dev/rdisk5s1: /dev/rdisk5s1: ** /dev/rdisk5s1 (NO WRITE)
+/dev/rdisk5s1:    Executing fsck_hfs (version hfs-627.40.1).
+QUICKCHECK ONLY; FILESYSTEM CLEAN
+/dev/rdisk5s1: fsck_hfs completed at Wed Feb 25 05:26:50 2026
+
+
+/dev/rdisk4s1: fsck_hfs started at Wed Feb 25 19:59:05 2026
+/dev/rdisk4s1: /dev/rdisk4s1: ** /dev/rdisk4s1 (NO WRITE)
+/dev/rdisk4s1:    Executing fsck_hfs (version hfs-627.40.1).
+QUICKCHECK ONLY; FILESYSTEM CLEAN
+/dev/rdisk4s1: fsck_hfs completed at Wed Feb 25 19:59:06 2026
+
+
+/dev/rdisk5s1: fsck_hfs started at Wed Feb 25 20:36:43 2026
+/dev/rdisk5s1: /dev/rdisk5s1: ** /dev/rdisk5s1 (NO WRITE)
+/dev/rdisk5s1:    Executing fsck_hfs (version hfs-627.40.1).
+QUICKCHECK ONLY; FILESYSTEM CLEAN
+/dev/rdisk5s1: fsck_hfs completed at Wed Feb 25 20:36:44 2026
+
+
+/dev/rdisk5s1: fsck_hfs started at Wed Feb 25 20:38:54 2026
+/dev/rdisk5s1: /dev/rdisk5s1: ** /dev/rdisk5s1 (NO WRITE)
+/dev/rdisk5s1:    Executing fsck_hfs (version hfs-627.40.1).
+QUICKCHECK ONLY; FILESYSTEM CLEAN
+/dev/rdisk5s1: fsck_hfs completed at Wed Feb 25 20:38:54 2026
+

@@ -1,0 +1,509 @@
+2026-02-24 03:11:26.954274Z [79] (0x16ddc7000) In UMSyncServer: PersonaLoginEvent:ODUUID:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8, uid:248, asid:100004, auid:248
+2026-02-24 03:11:26.955190Z [79] (0x16ddc7000) PERSONA LOGIN for USER:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8, UID:248, asid:100004
+2026-02-24 03:11:26.955240Z [79] (0x16ddc7000) Session Bag Dir path does not exist, Creating path: /private/var/db//keybags
+2026-02-24 03:11:26.955431Z [79] (0x16ddc7000) path /private/var/db//keybags created
+2026-02-24 03:11:26.955751Z [79] (0x16ddc7000) Failed to read contents of file /private/var/db/keybags/persona.kb: Error Domain=NSCocoaErrorDomain Code=260 "The file ‚Äúpersona.kb‚Äù couldn‚Äôt be opened because there is no such file." UserInfo={NSFilePath=/private/var/db/keybags/persona.kb, NSUnderlyingError=0x6000022c84e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or d2026-02-24 03:11:26.955796Z [79] (0x16ddc7000) Failed to load persona manifest: Failed to read persona manifest file from disk
+2026-02-24 03:11:26.955812Z [79] (0x16ddc7000) Failed to load personas: Failed to load persona manifest
+2026-02-24 03:11:26.955825Z [79] (0x16ddc7000) Failed to load persona manifest: No such file or directory
+2026-02-24 03:11:26.955853Z [79] (0x16ddc7000) No personas for user FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8 found, creating new set of default personas
+2026-02-24 03:11:26.955881Z [79] (0x16ddc7000) Creating new persona with ID:1000
+2026-02-24 03:11:26.955984Z [79] (0x16ddc7000) Allocated kernel persona with ID: 1000, Type: 5, UID: 4294967195
+2026-02-24 03:11:26.956009Z [79] (0x16ddc7000) Not an Enerprise Persona so skipping creating APFS volume
+2026-02-24 03:11:26.956026Z [79] (0x16ddc7000) PRINTING ALL 1 Entries of PERSONASESSIONa
+2026-02-24 03:11:26.956095Z [79] (0x16ddc7000) 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "E25356D2-5839-4EAC-A1FA-A5CDC2505190";
+    UserPersonaUserODUUID = "FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8";
+    UserPersonaUserUID = 248;
+}
+2026-02-24 03:11:26.956110Z [79] (0x16ddc7000) Created Personal Persona Successfully
+2026-02-24 03:11:26.956121Z [79] (0x16ddc7000) Found No existing singleton persona, so creating a new one
+2026-02-24 03:11:26.956131Z [79] (0x16ddc7000) Creating System Persona
+2026-02-24 03:11:26.956141Z [79] (0x16ddc7000) Creating new persona with ID:99
+2026-02-24 03:11:26.956157Z [79] (0x16ddc7000) Setup Default Bundles for System
+2026-02-24 03:11:26.956166Z [79] (0x16ddc7000) Allocating kernel persona for System/Default PersonaID:99
+2026-02-24 03:11:26.956195Z [79] (0x16ddc7000) Allocated kernel persona with ID: 99, Type: 4, UID: 4294967195
+2026-02-24 03:11:26.956208Z [79] (0x16ddc7000) PersonaID:99 registered with Kernel
+2026-02-24 03:11:26.956218Z [79] (0x16ddc7000) PRINTING ALL 2 Entries of PERSONASESSIONa
+2026-02-24 03:11:26.956245Z [79] (0x16ddc7000) 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "E25356D2-5839-4EAC-A1FA-A5CDC2505190";
+    UserPersonaUserODUUID = "FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8";
+    UserPersonaUserUID = 248;
+}
+2026-02-24 03:11:26.956281Z [79] (0x16ddc7000) 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "AEC4CE55-4135-4CA7-8B4D-7750FCCFAF1A";
+}
+2026-02-24 03:11:26.956297Z [79] (0x16ddc7000) Created System Persona Successfully
+2026-02-24 03:11:26.956314Z [79] (0x16ddc7000) Found No existing singleton persona, so creating a new one
+2026-02-24 03:11:26.956323Z [79] (0x16ddc7000) Creating Default Persona
+2026-02-24 03:11:26.956334Z [79] (0x16ddc7000) Creating new persona with ID:199
+2026-02-24 03:11:26.956347Z [79] (0x16ddc7000) Allocating kernel persona for System/Default PersonaID:199
+2026-02-24 03:11:26.956377Z [79] (0x16ddc7000) Allocated kernel persona with ID: 199, Type: 6, UID: 4294967195
+2026-02-24 03:11:26.956390Z [79] (0x16ddc7000) PersonaID:199 registered with Kernel
+2026-02-24 03:11:26.956398Z [79] (0x16ddc7000) PRINTING ALL 3 Entries of PERSONASESSIONa
+2026-02-24 03:11:26.956428Z [79] (0x16ddc7000) 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "E25356D2-5839-4EAC-A1FA-A5CDC2505190";
+    UserPersonaUserODUUID = "FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8";
+    UserPersonaUserUID = 248;
+}
+2026-02-24 03:11:26.956481Z [79] (0x16ddc7000) 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "AEC4CE55-4135-4CA7-8B4D-7750FCCFAF1A";
+}
+2026-02-24 03:11:26.956519Z [79] (0x16ddc7000) 2 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "F6EE0ED3-01D8-4B25-A187-BC45DF7044C8";
+}
+2026-02-24 03:11:26.956533Z [79] (0x16ddc7000) Created Default Persona Successfully
+2026-02-24 03:11:26.956549Z [79] (0x16ddc7000) Creating Universal Persona
+2026-02-24 03:11:26.956569Z [79] (0x16ddc7000) Setup Default Bundles for Universal
+2026-02-24 03:11:26.956586Z [79] (0x16ddc7000) PRINTING ALL 4 Entries of PERSONASESSIONa
+2026-02-24 03:11:26.956614Z [79] (0x16ddc7000) 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "E25356D2-5839-4EAC-A1FA-A5CDC2505190";
+    UserPersonaUserODUUID = "FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8";
+    UserPersonaUserUID = 248;
+}
+2026-02-24 03:11:26.956645Z [79] (0x16ddc7000) 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "AEC4CE55-4135-4CA7-8B4D-7750FCCFAF1A";
+}
+2026-02-24 03:11:26.956671Z [79] (0x16ddc7000) 2 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "F6EE0ED3-01D8-4B25-A187-BC45DF7044C8";
+}
+2026-02-24 03:11:26.956693Z [79] (0x16ddc7000) 3 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.mobilecal"
+    );
+    UserPersonaNickName = Universal;
+    UserPersonaType = 4;
+}
+2026-02-24 03:11:26.956701Z [79] (0x16ddc7000) Created Universal Persona Successfully
+2026-02-24 03:11:26.964915Z [79] (0x16ddc7000) PersonaID:1000 is already loaded to kernel, skipping..
+2026-02-24 03:11:26.964937Z [79] (0x16ddc7000) PersonaID:99 is already loaded to kernel, skipping..
+2026-02-24 03:11:26.964949Z [79] (0x16ddc7000) PersonaID:199 is already loaded to kernel, skipping..
+2026-02-24 03:11:26.964961Z [79] (0x16ddc7000) setup kernel personas
+2026-02-24 03:11:26.965010Z [79] (0x16ddc7000) Persona generation darwin notification state set:1
+2026-02-24 03:11:26.965035Z [79] (0x16ddc7000) Persona generation darwin notification posted
+2026-02-24 03:11:26.965054Z [79] (0x16ddc7000) Updating AsidMapping with ODUUID:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8 with asid:100004
+2026-02-24 03:11:26.965073Z [79] (0x16ddc7000) Update asid:100004 to UUID String:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-24 03:11:26.976091Z [79] (0x16ddc7000) Started and loaded Personas Successfully
+2026-02-24 03:11:38.896064Z [79] (0x16dd3b000) OTHER Clients XPC CONN SETUP
+2026-02-24 03:11:38.897852Z [79] (0x16dd3b000) Registering PersonaObserver with machService:com.apple.searchd.personaobserver with asid:100004
+2026-02-24 03:11:38.897962Z [79] (0x16dd3b000) Updated Registered machService list is (
+    "com.apple.searchd.personaobserver"
+)
+2026-02-24 03:11:38.918395Z [79] (0x16dd3b000) Successful Persona Observer registration of machServiceName
+2026-02-24 03:14:50.836404Z [79] (0x16dd3b000) In UMSyncServer: PersonaLoginEvent:ODUUID:66DF0190-1B3B-46C6-B2DD-F8017F007D72, uid:501, asid:100059, auid:501
+2026-02-24 03:14:50.838480Z [79] (0x16dd3b000) PERSONA LOGIN for USER:66DF0190-1B3B-46C6-B2DD-F8017F007D72, UID:501, asid:100059
+2026-02-24 03:14:50.838632Z [79] (0x16dd3b000) Path: /private/var/db//keybags already exists
+2026-02-24 03:14:50.839936Z [79] (0x16dd3b000) Manifest version: 1
+2026-02-24 03:14:50.840525Z [79] (0x16dd3b000) PREEXISTING MANIFEST, may be new user manifest being added
+2026-02-24 03:14:50.840555Z [79] (0x16dd3b000) Loaded Persona Generation ID from manifest:1
+2026-02-24 03:14:50.840576Z [79] (0x16dd3b000) Adding 1000 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-24 03:14:50.840624Z [79] (0x16dd3b000) Adding 0 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-24 03:14:50.840663Z [79] (0x16dd3b000) Adding 199 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-24 03:14:50.840681Z [79] (0x16dd3b000) Adding 99 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-24 03:14:50.840707Z [79] (0x16dd3b000) PersonaType:3 is in the manifest
+2026-02-24 03:14:50.840721Z [79] (0x16dd3b000) PersonaType:5 is in the manifest
+2026-02-24 03:14:50.840733Z [79] (0x16dd3b000) PersonaType:4 is in the manifest
+2026-02-24 03:14:50.840743Z [79] (0x16dd3b000) All default System/System Proxy present
+2026-02-24 03:14:50.861771Z [79] (0x16dd3b000) Loaded persona manifest
+2026-02-24 03:14:50.861896Z [79] (0x16dd3b000) No personas for user 66DF0190-1B3B-46C6-B2DD-F8017F007D72 found, creating new set of default personas
+2026-02-24 03:14:50.863174Z [79] (0x16dd3b000) Creating new persona with ID:1001
+2026-02-24 03:14:50.863504Z [79] (0x16dd3b000) Allocated kernel persona with ID: 1001, Type: 5, UID: 4294967195
+2026-02-24 03:14:50.863561Z [79] (0x16dd3b000) Not an Enerprise Persona so skipping creating APFS volume
+2026-02-24 03:14:50.863585Z [79] (0x16dd3b000) PRINTING ALL 4 Entries of PERSONASESSIONa
+2026-02-24 03:14:50.863801Z [79] (0x16dd3b000) 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaObserverService =     (
+        "com.apple.searchd.personaobserver"
+    );
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "E25356D2-5839-4EAC-A1FA-A5CDC2505190";
+    UserPersonaUserODUUID = "FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8";
+    UserPersonaUserUID = 248;
+}
+2026-02-24 03:14:50.863894Z [79] (0x16dd3b000) 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.mobilecal"
+    );
+    UserPersonaNickName = Universal;
+    UserPersonaType = 4;
+}
+2026-02-24 03:14:50.863937Z [79] (0x16dd3b000) 2 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "F6EE0ED3-01D8-4B25-A187-BC45DF7044C8";
+}
+2026-02-24 03:14:50.863982Z [79] (0x16dd3b000) 3 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "AEC4CE55-4135-4CA7-8B4D-7750FCCFAF1A";
+}
+2026-02-24 03:14:50.863996Z [79] (0x16dd3b000) PRINTING ALL 1 Entries of PERSONASESSIONa
+2026-02-24 03:14:50.864026Z [79] (0x16dd3b000) 0 PersonaSession is {
+    UserPersonaID = 1001;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "87FF040D-54B0-4954-BA1F-F63094FFD424";
+    UserPersonaUserODUUID = "66DF0190-1B3B-46C6-B2DD-F8017F007D72";
+    UserPersonaUserUID = 501;
+}
+2026-02-24 03:14:50.864049Z [79] (0x16dd3b000) Created Personal Persona Successfully
+2026-02-24 03:14:50.864063Z [79] (0x16dd3b000) Added Singleton 3 Persona
+2026-02-24 03:14:50.864075Z [79] (0x16dd3b000) Added Singleton 5 Persona
+2026-02-24 03:14:50.864085Z [79] (0x16dd3b000) Creating Universal Persona
+2026-02-24 03:14:50.864097Z [79] (0x16dd3b000) Setup Default Bundles for Universal
+2026-02-24 03:14:50.864106Z [79] (0x16dd3b000) PRINTING ALL 4 Entries of PERSONASESSIONa
+2026-02-24 03:14:50.864134Z [79] (0x16dd3b000) 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaObserverService =     (
+        "com.apple.searchd.personaobserver"
+    );
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "E25356D2-5839-4EAC-A1FA-A5CDC2505190";
+    UserPersonaUserODUUID = "FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8";
+    UserPersonaUserUID = 248;
+}
+2026-02-24 03:14:50.864154Z [79] (0x16dd3b000) 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.mobilecal"
+    );
+    UserPersonaNickName = Universal;
+    UserPersonaType = 4;
+}
+2026-02-24 03:14:50.864176Z [79] (0x16dd3b000) 2 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "F6EE0ED3-01D8-4B25-A187-BC45DF7044C8";
+}
+2026-02-24 03:14:50.864205Z [79] (0x16dd3b000) 3 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "AEC4CE55-4135-4CA7-8B4D-7750FCCFAF1A";
+}
+2026-02-24 03:14:50.864215Z [79] (0x16dd3b000) PRINTING ALL 4 Entries of PERSONASESSIONa
+2026-02-24 03:14:50.864237Z [79] (0x16dd3b000) 0 PersonaSession is {
+    UserPersonaID = 1001;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "87FF040D-54B0-4954-BA1F-F63094FFD424";
+    UserPersonaUserODUUID = "66DF0190-1B3B-46C6-B2DD-F8017F007D72";
+    UserPersonaUserUID = 501;
+}
+2026-02-24 03:14:50.864264Z [79] (0x16dd3b000) 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "AEC4CE55-4135-4CA7-8B4D-7750FCCFAF1A";
+}
+2026-02-24 03:14:50.864298Z [79] (0x16dd3b000) 2 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "F6EE0ED3-01D8-4B25-A187-BC45DF7044C8";
+}
+2026-02-24 03:14:50.864321Z [79] (0x16dd3b000) 3 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.mobilecal"
+    );
+    UserPersonaNickName = Universal;
+    UserPersonaType = 4;
+}
+2026-02-24 03:14:50.864331Z [79] (0x16dd3b000) Created Universal Persona Successfully
+2026-02-24 03:14:50.875631Z [79] (0x16dd3b000) PersonaID:1001 is already loaded to kernel, skipping..
+2026-02-24 03:14:50.875685Z [79] (0x16dd3b000) PersonaID:99 is already loaded to kernel, skipping..
+2026-02-24 03:14:50.875702Z [79] (0x16dd3b000) PersonaID:199 is already loaded to kernel, skipping..
+2026-02-24 03:14:50.875714Z [79] (0x16dd3b000) setup kernel personas
+2026-02-24 03:14:50.875773Z [79] (0x16dd3b000) Persona generation darwin notification state set:1
+2026-02-24 03:14:50.875803Z [79] (0x16dd3b000) Persona generation darwin notification posted
+2026-02-24 03:14:50.875883Z [79] (0x16dd3b000) Updating AsidMapping with ODUUID:66DF0190-1B3B-46C6-B2DD-F8017F007D72 with asid:100059
+2026-02-24 03:14:50.875913Z [79] (0x16dd3b000) Update asid:100059 to UUID String:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-24 03:14:50.887305Z [79] (0x16dd3b000) Started and loaded Personas Successfully
+2026-02-24 03:15:05.167164Z [79] (0x16dd3b000) OTHER Clients XPC CONN SETUP
+2026-02-24 03:15:05.171137Z [79] (0x16dd3b000) Registering PersonaObserver with machService:com.apple.searchd.personaobserver with asid:100059
+2026-02-24 03:15:05.171262Z [79] (0x16dd3b000) Updated Registered machService list is (
+    "com.apple.searchd.personaobserver"
+)
+2026-02-24 03:15:05.188290Z [79] (0x16dd3b000) Successful Persona Observer registration of machServiceName
+2026-02-24 03:16:11.103125Z [79] (0x16de53000) In UMSyncServer: PersonaLogoutEvent:ODUUID:66DF0190-1B3B-46C6-B2DD-F8017F007D72, uid:501
+2026-02-24 03:16:11.105618Z [79] (0x16de53000) PERSONA LOGOUT for USER:66DF0190-1B3B-46C6-B2DD-F8017F007D72, UID:501
+2026-02-24 03:16:11.105680Z [79] (0x16de53000) Unloading kernel personas for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-24 03:16:11.105740Z [79] (0x16de53000) Setting up persona info to Kernel
+2026-02-24 03:16:11.105791Z [79] (0x16de53000) Removing Persona with id:1001 and type:0, deallocating from kernel
+2026-02-24 03:16:11.105849Z [79] (0x16de53000) Deallocated kernel persona 1001
+2026-02-24 03:16:11.105871Z [79] (0x16de53000) Unloaded PersonaID:1001 from Kernel
+2026-02-24 03:16:11.105884Z [79] (0x16de53000) Skipping unloading of Universal,System, System Proxy
+2026-02-24 03:16:11.105894Z [79] (0x16de53000) Skipping unloading of Universal,System, System Proxy
+2026-02-24 03:16:11.105903Z [79] (0x16de53000) Skipping unloading of Universal,System, System Proxy
+2026-02-24 03:16:11.105912Z [79] (0x16de53000) Saving Persona Manifest during unload
+2026-02-24 03:16:11.126083Z [79] (0x16de53000) All Persona Unload success
+2026-02-24 03:16:11.126191Z [79] (0x16de53000) unLoading All persona Success
+2026-02-25 13:07:05.161730Z [125] (0x201af6500) Manifest version: 1
+2026-02-25 13:07:05.180184Z [125] (0x201af6500) Loaded Persona Generation ID from manifest:1
+2026-02-25 13:07:05.180436Z [125] (0x201af6500) Adding 1000 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-25 13:07:05.180527Z [125] (0x201af6500) Adding 0 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-25 13:07:05.180578Z [125] (0x201af6500) Adding 199 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-25 13:07:05.180625Z [125] (0x201af6500) Adding 99 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-25 13:07:05.180656Z [125] (0x201af6500) Adding 199 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:07:05.180671Z [125] (0x201af6500) Adding 0 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:07:05.180687Z [125] (0x201af6500) Adding 1001 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:07:05.180702Z [125] (0x201af6500) Adding 99 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:07:05.180752Z [125] (0x201af6500) PersonaType:3 is in the manifest
+2026-02-25 13:07:05.180766Z [125] (0x201af6500) PersonaType:3 is in the manifest
+2026-02-25 13:07:05.180778Z [125] (0x201af6500) PersonaType:5 is in the manifest
+2026-02-25 13:07:05.180788Z [125] (0x201af6500) PersonaType:5 is in the manifest
+2026-02-25 13:07:05.180798Z [125] (0x201af6500) PersonaType:4 is in the manifest
+2026-02-25 13:07:05.180807Z [125] (0x201af6500) PersonaType:4 is in the manifest
+2026-02-25 13:07:05.180816Z [125] (0x201af6500) All default System/System Proxy present
+2026-02-25 13:07:05.637400Z [125] (0x201af6500) Loaded persona manifest
+2026-02-25 13:07:05.638913Z [125] (0x201af6500) Persona generation darwin notification state set:1
+2026-02-25 13:07:05.638969Z [125] (0x201af6500) Persona generation darwin notification posted
+2026-02-25 13:07:05.638985Z [125] (0x201af6500) Discovering loaded persona and setting up asid map
+2026-02-25 13:07:05.639049Z [125] (0x201af6500) Failed to retrieve info for kernel persona 1000: No such process
+2026-02-25 13:07:05.639111Z [125] (0x201af6500) Failed to retrieve info for kernel persona 1001: No such process
+2026-02-25 13:08:56.630345Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:08:57.632705Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:08:58.638942Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:08:59.645671Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:00.652036Z [125] (0x16b8c7000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:01.676456Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:02.684409Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:03.692214Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:04.696147Z [125] (0x16b8c7000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:05.700069Z [125] (0x16b8c7000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:06.706804Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:07.719479Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:08.756907Z [125] (0x16b8c7000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:09.768367Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:10.785882Z [125] (0x16b8c7000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:11.796733Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:12.806791Z [125] (0x16b8c7000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:13.864583Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:14.886169Z [125] (0x16b8c7000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:15.896985Z [125] (0x16b953000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:16.902019Z [125] (0x16b8c7000) In UMSyncServer: No persona array OK:369
+2026-02-25 13:09:23.976787Z [125] (0x16b8c7000) In UMSyncServer: PersonaLoginEvent:ODUUID:66DF0190-1B3B-46C6-B2DD-F8017F007D72, uid:501, asid:100005, auid:501
+2026-02-25 13:09:23.976969Z [125] (0x16b8c7000) PERSONA LOGIN for USER:66DF0190-1B3B-46C6-B2DD-F8017F007D72, UID:501, asid:100005
+2026-02-25 13:09:23.977029Z [125] (0x16b8c7000) Path: /private/var/db//keybags already exists
+2026-02-25 13:09:23.977975Z [125] (0x16b8c7000) Manifest version: 1
+2026-02-25 13:09:23.978244Z [125] (0x16b8c7000) PREEXISTING MANIFEST, may be new user manifest being added
+2026-02-25 13:09:23.978270Z [125] (0x16b8c7000) Loaded Persona Generation ID from manifest:1
+2026-02-25 13:09:23.978289Z [125] (0x16b8c7000) Adding 1000 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-25 13:09:23.978327Z [125] (0x16b8c7000) Adding 0 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-25 13:09:23.978359Z [125] (0x16b8c7000) Adding 199 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-25 13:09:23.978376Z [125] (0x16b8c7000) Adding 99 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-25 13:09:23.978401Z [125] (0x16b8c7000) Adding 199 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:09:23.978422Z [125] (0x16b8c7000) Adding 0 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:09:23.978438Z [125] (0x16b8c7000) Adding 1001 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:09:23.978461Z [125] (0x16b8c7000) Adding 99 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:09:23.978483Z [125] (0x16b8c7000) PersonaType:3 is in the manifest
+2026-02-25 13:09:23.978495Z [125] (0x16b8c7000) PersonaType:3 is in the manifest
+2026-02-25 13:09:23.978507Z [125] (0x16b8c7000) PersonaType:5 is in the manifest
+2026-02-25 13:09:23.978527Z [125] (0x16b8c7000) PersonaType:5 is in the manifest
+2026-02-25 13:09:23.978540Z [125] (0x16b8c7000) PersonaType:4 is in the manifest
+2026-02-25 13:09:23.978556Z [125] (0x16b8c7000) PersonaType:4 is in the manifest
+2026-02-25 13:09:23.978571Z [125] (0x16b8c7000) All default System/System Proxy present
+2026-02-25 13:09:24.017249Z [125] (0x16b8c7000) Loaded persona manifest
+2026-02-25 13:09:24.017361Z [125] (0x16b8c7000) Failed to retrieve info for kernel persona 199: No such process
+2026-02-25 13:09:24.017418Z [125] (0x16b8c7000) PersonaID:199 not loaded, loading..
+2026-02-25 13:09:24.017521Z [125] (0x16b8c7000) Allocated kernel persona with ID: 199, Type: 6, UID: 4294967195
+2026-02-25 13:09:24.017546Z [125] (0x16b8c7000) Failed to retrieve info for kernel persona 1001: No such process
+2026-02-25 13:09:24.017558Z [125] (0x16b8c7000) PersonaID:1001 not loaded, loading..
+2026-02-25 13:09:24.059035Z [125] (0x16b8c7000) Allocated kernel persona with ID: 1001, Type: 5, UID: 4294967195
+2026-02-25 13:09:24.059124Z [125] (0x16b8c7000) Failed to retrieve info for kernel persona 99: No such process
+2026-02-25 13:09:24.059140Z [125] (0x16b8c7000) PersonaID:99 not loaded, loading..
+2026-02-25 13:09:24.059175Z [125] (0x16b8c7000) Allocated kernel persona with ID: 99, Type: 4, UID: 4294967195
+2026-02-25 13:09:24.059193Z [125] (0x16b8c7000) setup kernel personas
+2026-02-25 13:09:24.059672Z [125] (0x16b8c7000) Persona generation darwin notification state set:1
+2026-02-25 13:09:24.059718Z [125] (0x16b8c7000) Persona generation darwin notification posted
+2026-02-25 13:09:24.059745Z [125] (0x16b8c7000) Updating AsidMapping with ODUUID:66DF0190-1B3B-46C6-B2DD-F8017F007D72 with asid:100005
+2026-02-25 13:09:24.059811Z [125] (0x16b8c7000) Update asid:100005 to UUID String:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:09:24.093999Z [125] (0x16b8c7000) Started and loaded Personas Successfully
+2026-02-25 13:09:34.950444Z [125] (0x16ba6b000) OTHER Clients XPC CONN SETUP
+2026-02-25 13:09:35.170689Z [125] (0x16ba6b000) Registering PersonaObserver with machService:com.apple.searchd.personaobserver with asid:100005
+2026-02-25 13:09:35.186492Z [125] (0x16ba6b000) Updated Registered machService list is (
+    "com.apple.searchd.personaobserver"
+)
+2026-02-25 13:09:35.895499Z [125] (0x16ba6b000) Successful Persona Observer registration of machServiceName
+2026-02-25 13:31:03.689839Z [125] (0x16b953000) In UMSyncServer: PersonaLogoutEvent:ODUUID:66DF0190-1B3B-46C6-B2DD-F8017F007D72, uid:501
+2026-02-25 13:31:03.693095Z [125] (0x16b953000) PERSONA LOGOUT for USER:66DF0190-1B3B-46C6-B2DD-F8017F007D72, UID:501
+2026-02-25 13:31:03.693168Z [125] (0x16b953000) Unloading kernel personas for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-25 13:31:03.693207Z [125] (0x16b953000) Setting up persona info to Kernel
+2026-02-25 13:31:03.693222Z [125] (0x16b953000) Skipping unloading of Universal,System, System Proxy
+2026-02-25 13:31:03.693233Z [125] (0x16b953000) Skipping unloading of Universal,System, System Proxy
+2026-02-25 13:31:03.693244Z [125] (0x16b953000) Removing Persona with id:1001 and type:0, deallocating from kernel
+2026-02-25 13:31:03.693273Z [125] (0x16b953000) Deallocated kernel persona 1001
+2026-02-25 13:31:03.693284Z [125] (0x16b953000) Unloaded PersonaID:1001 from Kernel
+2026-02-25 13:31:03.693293Z [125] (0x16b953000) Skipping unloading of Universal,System, System Proxy
+2026-02-25 13:31:03.693302Z [125] (0x16b953000) Saving Persona Manifest during unload
+2026-02-25 13:31:03.793630Z [125] (0x16b953000) All Persona Unload success
+2026-02-25 13:31:03.793757Z [125] (0x16b953000) unLoading All persona Success
+2026-02-26 03:57:33.494166Z [129] (0x1eca8e500) Manifest version: 1
+2026-02-26 03:57:33.512135Z [129] (0x1eca8e500) Loaded Persona Generation ID from manifest:1
+2026-02-26 03:57:33.512209Z [129] (0x1eca8e500) Adding 1000 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-26 03:57:33.512255Z [129] (0x1eca8e500) Adding 0 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-26 03:57:33.512302Z [129] (0x1eca8e500) Adding 199 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-26 03:57:33.512328Z [129] (0x1eca8e500) Adding 99 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-26 03:57:33.512353Z [129] (0x1eca8e500) Adding 199 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:57:33.512379Z [129] (0x1eca8e500) Adding 0 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:57:33.512394Z [129] (0x1eca8e500) Adding 1001 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:57:33.512407Z [129] (0x1eca8e500) Adding 99 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:57:33.512455Z [129] (0x1eca8e500) PersonaType:3 is in the manifest
+2026-02-26 03:57:33.512467Z [129] (0x1eca8e500) PersonaType:3 is in the manifest
+2026-02-26 03:57:33.512477Z [129] (0x1eca8e500) PersonaType:5 is in the manifest
+2026-02-26 03:57:33.512485Z [129] (0x1eca8e500) PersonaType:5 is in the manifest
+2026-02-26 03:57:33.512501Z [129] (0x1eca8e500) PersonaType:4 is in the manifest
+2026-02-26 03:57:33.512509Z [129] (0x1eca8e500) PersonaType:4 is in the manifest
+2026-02-26 03:57:33.512517Z [129] (0x1eca8e500) All default System/System Proxy present
+2026-02-26 03:57:33.882096Z [129] (0x1eca8e500) Loaded persona manifest
+2026-02-26 03:57:33.882342Z [129] (0x1eca8e500) Persona generation darwin notification state set:1
+2026-02-26 03:57:33.882375Z [129] (0x1eca8e500) Persona generation darwin notification posted
+2026-02-26 03:57:33.882388Z [129] (0x1eca8e500) Discovering loaded persona and setting up asid map
+2026-02-26 03:57:33.882421Z [129] (0x1eca8e500) Failed to retrieve info for kernel persona 1000: No such process
+2026-02-26 03:57:33.882463Z [129] (0x1eca8e500) Failed to retrieve info for kernel persona 1001: No such process
+2026-02-26 03:58:18.181106Z [129] (0x16de93000) In UMSyncServer: PersonaLoginEvent:ODUUID:66DF0190-1B3B-46C6-B2DD-F8017F007D72, uid:501, asid:100007, auid:501
+2026-02-26 03:58:18.181634Z [129] (0x16de93000) PERSONA LOGIN for USER:66DF0190-1B3B-46C6-B2DD-F8017F007D72, UID:501, asid:100007
+2026-02-26 03:58:18.181677Z [129] (0x16de93000) Path: /private/var/db//keybags already exists
+2026-02-26 03:58:18.181819Z [129] (0x16de93000) Manifest version: 1
+2026-02-26 03:58:18.181955Z [129] (0x16de93000) PREEXISTING MANIFEST, may be new user manifest being added
+2026-02-26 03:58:18.181980Z [129] (0x16de93000) Loaded Persona Generation ID from manifest:1
+2026-02-26 03:58:18.182002Z [129] (0x16de93000) Adding 1000 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-26 03:58:18.182030Z [129] (0x16de93000) Adding 0 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-26 03:58:18.182056Z [129] (0x16de93000) Adding 199 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-26 03:58:18.182070Z [129] (0x16de93000) Adding 99 entry to persona Table for user:FFFFEEEE-DDDD-CCCC-BBBB-AAAA000000F8
+2026-02-26 03:58:18.182087Z [129] (0x16de93000) Adding 199 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:58:18.182099Z [129] (0x16de93000) Adding 0 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:58:18.182113Z [129] (0x16de93000) Adding 1001 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:58:18.182150Z [129] (0x16de93000) Adding 99 entry to persona Table for user:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:58:18.182193Z [129] (0x16de93000) PersonaType:3 is in the manifest
+2026-02-26 03:58:18.182205Z [129] (0x16de93000) PersonaType:3 is in the manifest
+2026-02-26 03:58:18.182216Z [129] (0x16de93000) PersonaType:5 is in the manifest
+2026-02-26 03:58:18.182226Z [129] (0x16de93000) PersonaType:5 is in the manifest
+2026-02-26 03:58:18.182235Z [129] (0x16de93000) PersonaType:4 is in the manifest
+2026-02-26 03:58:18.182244Z [129] (0x16de93000) PersonaType:4 is in the manifest
+2026-02-26 03:58:18.182253Z [129] (0x16de93000) All default System/System Proxy present
+2026-02-26 03:58:18.241931Z [129] (0x16de93000) Loaded persona manifest
+2026-02-26 03:58:18.242020Z [129] (0x16de93000) Failed to retrieve info for kernel persona 199: No such process
+2026-02-26 03:58:18.242039Z [129] (0x16de93000) PersonaID:199 not loaded, loading..
+2026-02-26 03:58:18.242143Z [129] (0x16de93000) Allocated kernel persona with ID: 199, Type: 6, UID: 4294967195
+2026-02-26 03:58:18.242164Z [129] (0x16de93000) Failed to retrieve info for kernel persona 1001: No such process
+2026-02-26 03:58:18.242174Z [129] (0x16de93000) PersonaID:1001 not loaded, loading..
+2026-02-26 03:58:18.283380Z [129] (0x16de93000) Allocated kernel persona with ID: 1001, Type: 5, UID: 4294967195
+2026-02-26 03:58:18.283443Z [129] (0x16de93000) Failed to retrieve info for kernel persona 99: No such process
+2026-02-26 03:58:18.283457Z [129] (0x16de93000) PersonaID:99 not loaded, loading..
+2026-02-26 03:58:18.283470Z [129] (0x16de93000) Allocated kernel persona with ID: 99, Type: 4, UID: 4294967195
+2026-02-26 03:58:18.283480Z [129] (0x16de93000) setup kernel personas
+2026-02-26 03:58:18.283533Z [129] (0x16de93000) Persona generation darwin notification state set:1
+2026-02-26 03:58:18.283560Z [129] (0x16de93000) Persona generation darwin notification posted
+2026-02-26 03:58:18.283573Z [129] (0x16de93000) Updating AsidMapping with ODUUID:66DF0190-1B3B-46C6-B2DD-F8017F007D72 with asid:100007
+2026-02-26 03:58:18.283588Z [129] (0x16de93000) Update asid:100007 to UUID String:66DF0190-1B3B-46C6-B2DD-F8017F007D72
+2026-02-26 03:58:18.319150Z [129] (0x16de93000) Started and loaded Personas Successfully
+2026-02-26 03:58:34.512273Z [129] (0x16de93000) OTHER Clients XPC CONN SETUP
+2026-02-26 03:58:34.521776Z [129] (0x16de07000) Registering PersonaObserver with machService:com.apple.searchd.personaobserver with asid:100007
+2026-02-26 03:58:34.522041Z [129] (0x16de07000) Updated Registered machService list is (
+    "com.apple.searchd.personaobserver"
+)
+2026-02-26 03:58:34.864950Z [129] (0x16de07000) Successful Persona Observer registration of machServiceName
+2026-02-26 04:18:38.978421Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:39.985912Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:40.989005Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:42.000262Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:43.007095Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:44.014415Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:45.020846Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:46.027867Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:47.037708Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:48.046662Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:49.053195Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:50.066701Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:51.075899Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:52.085132Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:53.091672Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:54.125975Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:55.132950Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:56.145561Z [129] (0x16de93000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:57.154829Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:58.160383Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291
+2026-02-26 04:18:59.167326Z [129] (0x16de07000) In UMSyncServer: No persona array OK:1291

@@ -1,0 +1,132 @@
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev= uuid=26E77386-3C4F-4344-BAF4-1E1EF5D49778 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:35 2026
+dev= uuid=26E77386-3C4F-4344-BAF4-1E1EF5D49778 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Mon Feb 23 19:09:58 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=1 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=1 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev= uuid=26E77386-3C4F-4344-BAF4-1E1EF5D49778 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=1 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev= uuid=26E77386-3C4F-4344-BAF4-1E1EF5D49778 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 05:07:07 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:34 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:34 2026
+dev= uuid=26E77386-3C4F-4344-BAF4-1E1EF5D49778 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=1 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev= uuid=26E77386-3C4F-4344-BAF4-1E1EF5D49778 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 19:57:35 2026
+dev= uuid=A92F8A56-506A-4DF4-B6F0-5DC31E9C2FF8 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:27:13 2026
+dev= uuid=A92F8A56-506A-4DF4-B6F0-5DC31E9C2FF8 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:27:13 2026
+dev= uuid=A92F8A56-506A-4DF4-B6F0-5DC31E9C2FF8 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:27:13 2026
+dev= uuid=53B0EDDF-4BB7-45FB-AA19-99F2AC798670 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:27:23 2026
+dev= uuid=53B0EDDF-4BB7-45FB-AA19-99F2AC798670 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:27:23 2026
+dev= uuid=53B0EDDF-4BB7-45FB-AA19-99F2AC798670 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:27:23 2026
+dev= uuid=001A45F0-0474-4D11-98BE-376C2C5F0264 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:28:23 2026
+dev= uuid=001A45F0-0474-4D11-98BE-376C2C5F0264 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:28:23 2026
+dev= uuid=001A45F0-0474-4D11-98BE-376C2C5F0264 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:28:23 2026
+dev= uuid=E9B162A0-E928-485B-AC02-DD415C915205 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=1 iter=1
+fsck_apfs completed at Wed Feb 25 20:33:35 2026
+dev= uuid=E9B162A0-E928-485B-AC02-DD415C915205 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:33:35 2026
+dev= uuid=E9B162A0-E928-485B-AC02-DD415C915205 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:33:35 2026
+dev= uuid=73A0312C-2C6F-434A-AE16-18E0751A3097 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:45:38 2026
+dev= uuid=73A0312C-2C6F-434A-AE16-18E0751A3097 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Wed Feb 25 20:45:40 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev=/dev/rdisk1 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:52 2026
+dev=/dev/rdisk3 uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=65 fp=2 fl=156 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:53 2026
+dev= uuid=26E77386-3C4F-4344-BAF4-1E1EF5D49778 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=1 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:53 2026
+dev= uuid=00000000-0000-0000-0000-000000000000 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:53 2026
+dev= uuid=26E77386-3C4F-4344-BAF4-1E1EF5D49778 vers=2142.41.2 default_ans=n result=0 fp=0 fl=-1 repairs=0 time=0 iter=1
+fsck_apfs completed at Thu Feb 26 06:05:53 2026
