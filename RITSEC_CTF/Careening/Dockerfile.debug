@@ -1,0 +1,16 @@
+FROM ubuntu:24.04
+
+# Cài đặt thư viện cần thiết
+RUN apt-get update && apt-get install -y libgcc-s1 && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# Copy binary bạn đã có sẵn ở máy thật vào container
+COPY secureboard /usr/local/bin/secureboard
+COPY flag.txt /flag.txt
+
+RUN chmod 755 /usr/local/bin/secureboard
+USER root
+
+EXPOSE 8080
+CMD ["/usr/local/bin/secureboard"]
