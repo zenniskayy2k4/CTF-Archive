@@ -1,0 +1,1 @@
+NOOB{jwt_wizardry_unlocked_the_gate}|claim=role| value=admin

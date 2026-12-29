@@ -1,0 +1,1 @@
+NOOB{carved_context_wins}|file=recovered_note.txt|offset=4096
