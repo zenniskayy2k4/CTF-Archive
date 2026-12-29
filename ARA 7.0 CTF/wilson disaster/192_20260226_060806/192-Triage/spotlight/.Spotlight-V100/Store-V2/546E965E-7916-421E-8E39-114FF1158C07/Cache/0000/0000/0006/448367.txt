@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnablePressuredExit</key>
+	<true/>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>KeepAlive</key>
+	<dict>
+		<key>Crashed</key>
+		<true/>
+		<key>SuccessfulExit</key>
+		<false/>
+	</dict>
+	<key>Label</key>
+	<string>com.apple.bluetoothuserd</string>
+	<key>LaunchEvents</key>
+	<dict>
+		<key>com.apple.notifyd.matching</key>
+		<dict>
+			<key>CKIdentityUpdateNotification</key>
+			<dict>
+				<key>Notification</key>
+				<string>CKIdentityUpdateNotification</string>
+			</dict>
+			<key>com.apple.bluetooth.daemonStarted</key>
+			<dict>
+				<key>Notification</key>
+				<string>com.apple.bluetooth.daemonStarted</string>
+			</dict>
+			<key>com.apple.icloudpairing.idslaunchnotification</key>
+			<dict>
+				<key>Notification</key>
+				<string>com.apple.icloudpairing.idslaunchnotification</string>
+			</dict>
+			<key>com.apple.system.hostname</key>
+			<dict>
+				<key>Notification</key>
+				<string>com.apple.system.hostname</string>
+			</dict>
+		</dict>
+	</dict>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.bluetoothuser.xpc</key>
+		<true/>
+	</dict>
+	<key>Program</key>
+	<string>/usr/libexec/bluetoothuserd</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/libexec/bluetoothuserd</string>
+	</array>
+	<key>Umask</key>
+	<integer>23</integer>
+	<key>com.apple.alarm</key>
+	<true/>
+</dict>
+</plist>

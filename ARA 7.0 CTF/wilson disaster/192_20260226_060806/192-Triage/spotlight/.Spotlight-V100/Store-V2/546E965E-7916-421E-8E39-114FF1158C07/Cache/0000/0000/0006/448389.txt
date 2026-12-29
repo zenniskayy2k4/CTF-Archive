@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnablePressuredExit</key>
+	<false/>
+	<key>EnableTransactions</key>
+	<false/>
+	<key>KeepAlive</key>
+	<dict>
+		<key>SuccessfulExit</key>
+		<false/>
+	</dict>
+	<key>Label</key>
+	<string>com.apple.controlcenter</string>
+	<key>LimitLoadToSessionType</key>
+	<array>
+		<string>Aqua</string>
+	</array>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.controlcenter</key>
+		<dict/>
+		<key>com.apple.usernotifications.delegate.com.apple.controlcenter.notifications.airplay</key>
+		<true/>
+		<key>com.apple.controlcenter.show.toggles</key>
+		<dict>
+			<key>HideUntilCheckIn</key>
+			<true/>
+		</dict>
+	</dict>
+	<key>POSIXSpawnType</key>
+	<string>App</string>
+	<key>ProcessType</key>
+	<string>App</string>
+	<key>Program</key>
+	<string>/System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter</string>
+	<key>ThrottleInterval</key>
+	<integer>1</integer>
+    <key>LaunchEvents</key>
+    <dict>
+        <key>com.apple.GameController.events.controllers-changed</key>
+        <dict>
+            <key>com.apple.GameController.events.controllers-changed</key>
+            <dict/>
+        </dict>
+    </dict>
+</dict>
+</plist>
