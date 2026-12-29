@@ -1,0 +1,8 @@
+To obtain the flag, you must obtain the password to the "Checkpoint A"
+zip file. The password is associated with the problem assigned in the briefing.
+
+Find the last base64 in Console_History.txt and convert to md5 and you will get the pass of zip
+
+zenniskayy@ZennisKayy:.../CTF/UTCTF_2026/Landfall$ echo -n "QwA6AFwAVQBzAGUAcgBzAFwAagBvAG4AXABEAG8AdwBuAGwAbwBhAGQAcwBcAG0AaQBtAGkAawBhAHQAegBcAHgANgA0AFwAbQBpAG0AaQBrAGEAdAB6AC4AZQB4AGUAIAAiAHAAcgBpAHYAaQBsAGUAZwBlADoAOgBkAGUAYgB1AGcAIgAgACIAcwBlAGsAdQByAGwAcwBhADoAOgBsAG8AZwBvAG4AcABhAHMAcwB3AG8AcgBkAHMAIgAgACIAZQB4AGkAdAAiAA==" | md5sum
+00c8e4a884db2d90b47a4c64f3aec1a4  -
+zenniskayy@ZennisKayy:.../CTF/UTCTF_2026/Landfall$
