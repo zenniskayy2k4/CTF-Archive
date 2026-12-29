@@ -1,0 +1,1 @@
+CTF{womp_womp_hack_thanh_cong}
