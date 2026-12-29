@@ -1,0 +1,136 @@
+{"app_name":"MTLAssetUpgraderD","timestamp":"2026-02-25 05:27:14.00 -0800","app_version":"","slice_uuid":"5628f772-8b47-30e7-b2a6-48d37dbeed04","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"macOS 13.0 (22A380)","roots_installed":0,"incident_id":"B1EF4CEF-E3F1-426A-A74D-70863AD9576E","name":"MTLAssetUpgraderD"}
+{
+  "uptime" : 1200,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 501,
+  "deployVersion" : 210,
+  "modelCode" : "VirtualMac2,1",
+  "coalitionID" : 914,
+  "osVersion" : {
+    "train" : "macOS 13.0",
+    "build" : "22A380",
+    "releaseType" : "User"
+  },
+  "captureTime" : "2026-02-25 05:26:55.2964 -0800",
+  "incident" : "B1EF4CEF-E3F1-426A-A74D-70863AD9576E",
+  "pid" : 752,
+  "translated" : false,
+  "cpuType" : "ARM-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-02-25 05:12:03.0565 -0800",
+  "procStartAbsTime" : 7450941395,
+  "procExitAbsTime" : 28863663746,
+  "procName" : "MTLAssetUpgraderD",
+  "procPath" : "\/usr\/libexec\/MTLAssetUpgraderD",
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.apple.MTLAssetUpgraderD",
+  "crashReporterKey" : "76D3C63C-2482-9208-0895-1292E90E5A0C",
+  "sip" : "enabled",
+  "exception" : {"codes":"0x0000000000000000, 0x0000000000000000","rawCodes":[0,0],"type":"EXC_CRASH","signal":"SIGABRT"},
+  "extMods" : {"caller":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"system":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"targeted":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"warnings":0},
+  "faultingThread" : 1,
+  "threads" : [{"id":7228,"frames":[{"imageOffset":33096,"symbol":"__sigsuspend_nocancel","symbolLocation":8,"imageIndex":0},{"imageOffset":97456,"symbol":"_dispatch_sigsuspend","symbolLocation":48,"imageIndex":1},{"imageOffset":97408,"symbol":"_dispatch_sig_thread","symbolLocation":60,"imageIndex":1}]},{"triggered":true,"id":14455,"threadState":{"x":[{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":2},{"value":0},{"value":1},{"value":991609763768649183},{"value":1002868759945754079},{"value":14757395258967641293},{"value":10},{"value":0},{"value":54},{"value":88946101258880433,"symbolLocation":88946092640567297,"symbol":"OBJC_CLASS_$___NSCFString"},{"value":8618313136,"symbolLocation":0,"symbol":"OBJC_CLASS_$___NSCFString"},{"value":328},{"value":8700316104},{"value":0},{"value":6},{"value":6137999360},{"value":13831},{"value":6137999584},{"value":18446744073709551615},{"value":8579358720,"symbolLocation":4864,"symbol":"read_memory"},{"value":8580861952,"symbolLocation":112,"symbol":"container_log_handle_for_category.logHandles"},{"value":7239504429,"symbolLocation":9308,"symbol":"_MTLRequestHashToString(MTLUINT256_t)::hexChars"},{"value":8580861952,"symbolLocation":112,"symbol":"container_log_handle_for_category.logHandles"},{"value":8580861952,"symbolLocation":112,"symbol":"container_log_handle_for_category.logHandles"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":7084383468},"cpsr":{"value":1073745920},"fp":{"value":6137992928},"sp":{"value":6137992896},"esr":{"value":1442840704,"description":" Address size fault"},"pc":{"value":7084159524,"matchesCrashFrame":1},"far":{"value":4332519424}},"queue":"com.apple.main-thread","frames":[{"imageOffset":37412,"symbol":"__pthread_kill","symbolLocation":8,"imageIndex":0},{"imageOffset":27884,"symbol":"pthread_kill","symbolLocation":288,"imageIndex":2},{"imageOffset":496328,"symbol":"abort","symbolLocation":180,"imageIndex":3},{"imageOffset":493088,"symbol":"__assert_rtn","symbolLocation":272,"imageIndex":3},{"imageOffset":1221504,"symbol":"MTLReportFailure.cold.1","symbolLocation":48,"imageIndex":4},{"imageOffset":1075588,"symbol":"MTLReportFailure","symbolLocation":464,"imageIndex":4},{"imageOffset":780776,"symbol":"+[MTLLoader sliceIDForDevice:legacyDriverVersion:airntDriverVersion:]","symbolLocation":172,"imageIndex":4},{"imageOffset":434188,"symbol":"+[_MTLBinaryArchive(MTLBinaryArchiveInternal) deserializeBinaryArchiveHeader:fileData:device:]","symbolLocation":100,"imageIndex":4},{"imageOffset":394640,"symbol":"+[_MTLBinaryArchive archiveTypeAtURL:device:error:]","symbolLocation":180,"imageIndex":4},{"imageOffset":30004,"symbol":"MTLAssetUpgraderD::getArchiveType(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, id<MTLDevice>)","symbolLocation":172,"imageIndex":5},{"imageOffset":30628,"symbol":"MTLAssetUpgraderD::addRecompilationWork(MTLWorkQueue<RecompilationWork>&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, RecompilationType, unsigned int, unsigned int)","symbolLocation":276,"imageIndex":5},{"imageOffset":35480,"symbol":"MTLAssetUpgraderD::processAppEvent(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, bool)","symbolLocation":944,"imageIndex":5},{"imageOffset":37492,"symbol":"invocation function for block in MTLAssetUpgraderD::setupAppHandler()","symbolLocation":548,"imageIndex":5},{"imageOffset":71740,"symbol":"__XPC_CONNECTION_EVENT_HANDLER_CALLOUT__","symbolLocation":24,"imageIndex":6},{"imageOffset":56828,"symbol":"_xpc_connection_call_event_handler","symbolLocation":72,"imageIndex":6},{"imageOffset":51276,"symbol":"_xpc_connection_mach_event","symbolLocation":1380,"imageIndex":6},{"imageOffset":17860,"symbol":"_dispatch_client_callout4","symbolLocation":20,"imageIndex":1},{"imageOffset":135144,"symbol":"_dispatch_mach_msg_invoke","symbolLocation":468,"imageIndex":1},{"imageOffset":47764,"symbol":"_dispatch_lane_serial_drain","symbolLocation":376,"imageIndex":1},{"imageOffset":138500,"symbol":"_dispatch_mach_invoke","symbolLocation":448,"imageIndex":1},{"imageOffset":47764,"symbol":"_dispatch_lane_serial_drain","symbolLocation":376,"imageIndex":1},{"imageOffset":51004,"symbol":"_dispatch_lane_invoke","symbolLocation":436,"imageIndex":1},{"imageOffset":93448,"symbol":"_dispatch_kevent_worker_thread","symbolLocation":1280,"imageIndex":1},{"imageOffset":12600,"symbol":"_pthread_wqthread","symbolLocation":344,"imageIndex":2},{"imageOffset":7712,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":2}]},{"id":14934,"frames":[{"imageOffset":7704,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":2}]},{"id":14991,"frames":[{"imageOffset":7704,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":2}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7084122112,
+    "size" : 233468,
+    "uuid" : "6d6644d3-3db3-34c4-b1e3-c675ec5360f0",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7082766336,
+    "size" : 294912,
+    "uuid" : "40c9c98c-00d6-3e8e-9ad3-2ed6cf0d0cfe",
+    "path" : "\/usr\/lib\/system\/libdispatch.dylib",
+    "name" : "libdispatch.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7084355584,
+    "size" : 53244,
+    "uuid" : "886caca0-5762-3640-8db2-3fa3b911c062",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7083073536,
+    "size" : 528372,
+    "uuid" : "a3869999-0792-3e09-b3fb-5e87ae4639be",
+    "path" : "\/usr\/lib\/system\/libsystem_c.dylib",
+    "name" : "libsystem_c.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7238053888,
+    "CFBundleShortVersionString" : "306.2.4",
+    "CFBundleIdentifier" : "com.apple.Metal",
+    "size" : 1884160,
+    "uuid" : "1aff9909-e8a3-32d2-9b31-1a894680f867",
+    "path" : "\/System\/Library\/Frameworks\/Metal.framework\/Versions\/A\/Metal",
+    "name" : "Metal",
+    "CFBundleVersion" : "306.2.4"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4329439232,
+    "size" : 131072,
+    "uuid" : "5628f772-8b47-30e7-b2a6-48d37dbeed04",
+    "path" : "\/usr\/libexec\/MTLAssetUpgraderD",
+    "name" : "MTLAssetUpgraderD"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7081631744,
+    "size" : 274432,
+    "uuid" : "44992a1e-d222-3d40-841d-e2cf9e26f67e",
+    "path" : "\/usr\/lib\/system\/libxpc.dylib",
+    "name" : "libxpc.dylib"
+  }
+],
+  "sharedCache" : {
+  "base" : 7080394752,
+  "size" : 3403612160,
+  "uuid" : "5667eb2d-1398-3b38-afff-a929572d4b88"
+},
+  "vmSummary" : "ReadOnly portion of Libraries: Total=1.0G resident=0K(0%) swapped_out_or_unallocated=1.0G(100%)\nWritable regions: Total=198.5M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=198.5M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nDispatch continuations            32.0M        1 \nKernel Alloc Once                   32K        1 \nMALLOC                            44.1M       15 \nMALLOC guard page                   96K        5 \nMALLOC_MEDIUM (reserved)         120.0M        1         reserved VM address space (unallocated)\nSTACK GUARD                         64K        4 \nStack                             2208K        5 \nStack Guard                       64.0M        2 \nVM_ALLOCATE                         32K        2 \n__AUTH                             868K      212 \n__AUTH_CONST                      13.1M      379 \n__CTF                               756        1 \n__DATA                            3346K      366 \n__DATA_CONST                      17.5M      385 \n__DATA_DIRTY                      1005K      135 \n__FONT_DATA                        2352        1 \n__LINKEDIT                       762.6M        3 \n__OBJC_CONST                      2153K      181 \n__OBJC_RO                         65.1M        1 \n__OBJC_RW                         1981K        1 \n__TEXT                           272.8M      397 \ndyld private memory                256K        1 \nmapped file                       30.1M        6 \nshared memory                      624K        7 \n===========                     =======  ======= \nTOTAL                              1.4G     2113 \nTOTAL, minus reserved VM space     1.3G     2113 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "com.apple.main-thread"
+  }
+},
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "63a0a6cfd1cdb67d083006d0",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 240000003
+    },
+    {
+      "rolloutId" : "5fb4245a1bbfe8005e33a1e1",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 240000021
+    }
+  ],
+  "experiments" : [
+
+  ]
+}
+}

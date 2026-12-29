@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ProcessedActions</key>
+	<array>
+		<dict>
+			<key>Identifier</key>
+			<string>RMMigrationSystemContainer</string>
+			<key>Timestamp</key>
+			<date>2026-02-25T13:10:55Z</date>
+		</dict>
+		<dict>
+			<key>Identifier</key>
+			<string>RMMigrationStatusPath</string>
+			<key>Timestamp</key>
+			<date>2026-02-25T13:10:55Z</date>
+		</dict>
+		<dict>
+			<key>Identifier</key>
+			<string>RMMigrationExcludeFromBackup</string>
+			<key>Timestamp</key>
+			<date>2026-02-25T13:10:55Z</date>
+		</dict>
+	</array>
+</dict>
+</plist>
