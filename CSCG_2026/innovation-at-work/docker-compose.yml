@@ -1,0 +1,10 @@
+version: '3'
+
+services:
+  web:
+    build: .
+    container_name: innovation-at-work-app
+    ports:
+      - "8000:8000"
+    environment:
+      FLAG: dach2026{fake_flag}

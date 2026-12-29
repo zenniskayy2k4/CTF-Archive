@@ -1,0 +1,7 @@
+bin/
+obj/
+out/
+Dockerfile
+compose.yml
+.dockerignore
+.gitignore
