@@ -1,0 +1,1656 @@
+GET /login HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Wget/1.21 (linux-penguin)
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: text/html
+<html><head><title>Penguin HQ</title></head><body><h1>Arctic Operations Center</h1><p>All systems operational.</p><p>Active agents: 42 | Fish reserves: 98%</p></body></html>
+AHW%)
+<#cj
+AHW%)
+<#cj
+GET /api/weather HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Arctic-Intel-Agent/1.3
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"comms_status":"encrypted","channels_active":7,"last_ping_ms":42}
+6nFP
+VV9./
+$~XP
+D5u!=
+uS@#
+BcW5
+&41Yg!b$hO
+bU[l
+#73m
+6pwP
+6pwP
+6pxP
+-,QI
+-8	u
+fish-supply
+fish-supply
+fish-supply
+arctic-ops
+arctic-ops
+arctic-ops
+220 Penguin FTP Server v3.7 Ready
+USER logistics
+331 Password required for user
+PASS kr1ll_supp1y
+230 Login successful
+257 "/" is current directory
+LIST
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin 10240 Apr 20 03:55 intel_dump.bin
+-rw-r--r-- 1 penguin penguin   512 Apr 20 02:00 coordinates.gpx
+226 Transfer complete
+QUIT
+221 Goodbye.
+x`C{
+.zawYH
+1J/G
+B_Zh
+JHGt
+xrcJ
+c2VV
+]Bad-
+mTn=*
+;~@,a
+whg#
+w,\R
+\.J]
+;9Bt
+mLvo
+M}c;
+UPnr
+{gDa
+Ur3g
+<"xb
+&sj/
+z|a]C
+Ze+4,
+TCMJ
+y[8IwR
+:0F !j"u
+aMoD
+tCA]
+RbDl
+z8cW=G
+!vY`L
+MQ%yQ
+jOS_
+|iZl
+zygx=
+^hVcH
+lj*9"Z
+~Jyz
+3$;h
+L"EP
+dx)Q
+G<|2
+,;4=
+	zARe<
+?	()
+cz!v
+r\gx
+q3oP
+q3oP
+Cslx
+<	NG
+rf{=,
+ulbsQyf
+2J;-
+GET /favicon.ico HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Arctic-Intel-Agent/1.3
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"weather":{"temp":-30,"wind":"15km/h","visibility":"good","precipitation":"light_snow"}}
+f-:P
+f-:P
+f-;P
+`5ID#$
+G0?k<.c
+78)%
+kj6}
+Zm~&
+z[&i
+tMmTC
+mCJp
+||i%
+~JJC
+7g*Q
+#9R|
+JBsA
+0Mtg
+7hO$
+qC!9
+Pn!N
+|f1F%bi
+\A0`Q
+Uj}sh
+_UMR
+DkSP
+DkSP
+D:t:
+1u=CY
+~S'J
+-3kk
+<x4l
+sQmS
+IM>QFb*
+c:hcdpn*
+*.}^
+:owX
+^MW	
+w?&K>
+O*MV
+b;&%a
+c-1\\[
+_w7n
+}Yy3be
+DkSP
++ZgeX
+Egz,
+fS]c
+c<>=v
+POST /favicon.ico HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: PenguinBot/2.0 (Arctic Crawler)
+Accept: */*
+Connection: close
+Content-Length: 58
+Content-Type: application/json
+{"user":"agent","action":"checkin","timestamp":1776585606}
+b~oP
+HTTP/1.1 403 Forbidden
+Server: nginx/1.24.0
+Access Denied - Penguin Clearance Required
+HnEP
+comms
+penguin-net
+comms
+penguin-net
+comms
+penguin-net
+C__#
+TxX)
+_~OP
+_~OP
+jGNB
+u>UxS
+;R6v
+focbN
+IA[t9B
+_~PP
+Du+}f
+D#RX)
+o;\L
+Ol2{
+_jst
+<v]r
+i2EO
+m9Bu
+i?c;
++(AV
+~D{2
+k$9j
+X^gj
+1i.s
+;:`J>9xs<
+krill-logistics
+krill-logistics
+krill-logistics
+0'p^
+n2te
+3?%tr
+9{@T
+&U<P
+&U<P
+GET /index.html HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"missions":[{"id":"IM-001","name":"Ice March","status":"in_progress","priority":"critical"},{"id":"FP-042","name":"Fish Patrol","status":"completed"},{"id":"SR-017","name":"Snow Recon","status":"scheduled"}]}
+&VVP
+&VVP
+&VWP
+news	antarctic
+press
+news	antarctic
+press
+news	antarctic
+press
+GET /api/v2/intel HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Wget/1.21 (linux-penguin)
+Accept: */*
+Connection: close
+HTTP/1.1 404 Not Found
+Server: nginx/1.24.0
+Resource not found
+|	@f
+.\$cJ{
+1pW3
+&)&P
+&)&P
+GET /reports/daily HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: PenguinBot/2.0 (Arctic Crawler)
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"missions":[{"id":"IM-001","name":"Ice March","status":"in_progress","priority":"critical"},{"id":"FP-042","name":"Fish Patrol","status":"completed"},{"id":"SR-017","name":"Snow Recon","status":"scheduled"}]}
+&*@P
+&*@P
+&*AP
+_PVP
+^F2#$Cs
+Du`U+
+J-:~v_}x
+Ydh>
+B	|X
+4s>!
+WCLH
+G"O8
+1xI2H
+_RqP
+_RrP
+supply
+fish-market
+supply
+fish-market
+supply
+fish-market
+?rUP
+?rUP
+aaS!
+\`RmD
+M?NL
+^]\'
+2z ;
+O$v:
+KjXs
+YAgX
+&b^$
+JhX3d
+NS5Q+n
+5%,Ev
+&HZU
+2SJx
+_FRy
+S#JI
+LG'X
+rs3Px
+I!\:s
+%DOW
+;7@v
+=Gv)
+"jnz
+S~uRz-
+)P+M
+>O*?
+iceberg-tracker
+iceberg-tracker
+iceberg-tracker
+K}.){
+	a:7
+L1WU)(
+_7x7vm
+g/z_
+a`tp
+YXHWM
+:?^T2
+)i:!UJ>
+1pBK
+Nm%$N1
+-"4p
+fSMH
+fw;`
+:h~h
+Drtm3
+\H*N
+)trrP3i
+`&.q-
+):ZG
+I$s3
+U0Xr
+H&sh
+YAQQ
+_b+8])cl
+xV-)#
+t]hF
+]^kd
+fgpn
+X<> FE
+5B	|
+vMx*
+[:p)
+;>c&8k1
+)&gL
+MNlW-
+zFrp
+sn:^
+O Z4
+rK]C
+H#sa
+usCA`
+\i:a
+H#sa
+usCA`
+\i:a
+K"*~
+`<RJ
+,wW{
+1R`I
+Q`w\~!S
+9Kct
+'X &
+cold-storage
+cold-storage
+cold-storage
+weather
+arctic
+weather
+arctic
+weather
+arctic
+J	N'r$C
+5vUBUT
+V3p_
+W)<##<
+LX-%e
+	cY3
+4]aT9
+X3JP
+u~7|
+VtiR
+9WuEU
+X4.P
+X4.P
++; x
+7?D~]
+X4/P
+weather
+arctic
+weather
+arctic
+weather
+arctic
+GET /api/agents HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: PenguinBot/2.0 (Arctic Crawler)
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"status":"operational","active_agents":42,"fish_reserves":"98%","temperature":"-25C","ice_thickness":"2.5m","next_patrol":"06:00"}
+CuKP
+CuKP
+CuLP
+uwL+G
+_4Up
+bq=')$
+OdDE
+=_Nw
+tP3P
+@z`Z
++\:?
+8%R5d.
+5\e,
+<"F&D:
+/'	\
+pp/P#
+?I\!\	
+*s9H
+220 Penguin FTP Server v3.7 Ready
+USER intel
+331 Password required for user
+PASS s0uth_p0le_99
+230 Login successful
+6G	P
+6G	P
+257 "/" is current directory
+6G'P
+6G'P
+LIST
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin 10240 Apr 20 03:55 intel_dump.bin
+-rw-r--r-- 1 penguin penguin   512 Apr 20 02:00 coordinates.gpx
+226 Transfer complete
+QUIT
+221 Goodbye.
+-OCP
+%n}|
+5,}>
+J83D
+y5|L#I
+m1jKolYx
+%YDj
+sL7%
+gVtq
+ZtG5
+<xOE
+	\y/4
+mw][}
+mail	arctic-hq
+flippers-r-us
+radar
+south-pole
+flippers-r-us
+flippers-r-us
+radar
+south-pole
+radar
+south-pole
+mail	arctic-hq
+mail	arctic-hq
+south-pole-base
+south-pole-base
+south-pole-base
+|+\u
+~g%9'
+X2/P;a
+-;)-
+gw'<
+T&(,
+y\S/
+POST /api/status HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+Content-Length: 58
+Content-Type: application/json
+{"user":"agent","action":"checkin","timestamp":1776585617}
+HTTP/1.1 403 Forbidden
+Server: nginx/1.24.0
+Access Denied - Penguin Clearance Required
+G7/fAYiu
+R3";
+	[M5N
+1l<9
+ED)D
+pI(lu
+c lN
+!MIR}
+MHKPr<
+dqq@A
+:R2P
+:R2P
+:R3P
+arctic-ops
+arctic-ops
+arctic-ops
+1oEz
+=Q+G]
+tRrS
+GET /api/agents HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+HTTP/1.1 500 Internal Server Error
+Server: nginx/1.24.0
+Krill overflow exception
+nI&^i
+NB$\
+%n68#
++Ueo
+'$j:
+myB+
+%bbhUK
+xsu9
+3!\'
+	[_"
+*f%Ceu
+|x4D
+Fg!e
+iKwmN
+7zxx
+;EXR
+;EXR
+kapibarovsk
+kapibarovsk
+kapibarovsk
+Dp3/
+SYZh
+$^eh
+eHdh]
+S(Bt!
+[TSj
+6gZz
+#t(:7
+krill-logistics
+krill-logistics
+krill-logistics
+HhSP
+HhSP
+}4Yg
+=ZU*N
+>qK#
+iMdKD
+8E`&5
+~qy~
+'m<+
+)#V{l</
+P=2l
+rcm}
+!vR.;C
+1?WQ
+277|
+@e&K
+B<C=
+^*)S~7L
+h}Vi5
+o6w+
+Ir$5`
+RA8Yt
+dlDVi
+(f8}W%f
+6[5dc
+IYmB
+a^Ah
+aRl2.-
+:5@*A
+2GIb
+T!	0we6
+zt|V
+HpsP
+HpsP
+$[>Sj
+@Qikq
+:T|b
+HSjP
+PASS:IcyFl1pp3r$2026
+ACK:OK
+x';m
+220 Penguin FTP Server v3.7 Ready
+USER backup
+331 Password required for user
+iq"	
+PASS sn0wfl4ke#1
+ig'	
+230 Login successful
+i%<	
+257 "/" is current directory
+i:I	
+i8O	
+LIST
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin 10240 Apr 20 03:55 intel_dump.bin
+-rw-r--r-- 1 penguin penguin   512 Apr 20 02:00 coordinates.gpx
+226 Transfer complete
+iUr	
+QUIT
+i:w	
+221 Goodbye.
+u*C>N
+v^!H
+v^!H
+|P:7
+0S-0
+G2(}
+G2(}
+6?8a0:
+R3g{R
+@7yHc
+<lWz
+/Xy:
+ 	aO
+cv}q1
+rIx'
+`3	|~3)
+cU`>
+.(o'
+-h7b
+9>uE
+4qC?
+{!M+
+O0uL
+J]P[)
+-ux+
+#mP?
+qZt&
+(V,U
+5NM|
+b=Et	
+$&=_
+M%Gi
+2?*b
+(yuZ>
+GQmXh
+x{y:c
+?3$%
+penguin-assets
+penguin-assets
+penguin-assets
+@ykT
+vW+[
+eeXPd
+Z8GZ
+8/XU
+7 Xhb
+-j$ 
+nJZV
+56VN{q
+FL+VA
+C<rx
+$DHRP
+IzkA
+*sS"
+B?>+
+$,Pz3
+ice-patrol
+arctic
+ice-patrol
+arctic
+ice-patrol
+arctic
+0)|L\
+~IBW%
+220 Penguin FTP Server v3.7 Ready
+USER penguin
+|0 P
+|0 P
+331 Password required for user
+PASS f1sh_l0ver
+|01P
+|01P
+230 Login successful
+|06P
+|06P
+257 "/" is current directory
+LIST
+|0<P
+|0<P
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin 10240 Apr 20 03:55 intel_dump.bin
+-rw-r--r-- 1 penguin penguin   512 Apr 20 02:00 coordinates.gpx
+226 Transfer complete
+QUIT
+|0BP
+|0BP
+221 Goodbye.
+|0CP
+HG_])
+HG_])
+fnc?.
+)v)Old6
+Gd	,
+Es"6
+*-;_
+Ta)3B
+:KOL
+/-"P
+/-"P
+C_1=sO
+2	{}
+jY!>
+GpI#
+"Pxb
+/-MP
+/-MP
+/-NP
+6}@S\
+~OH*
+{-gC
+7krG<]
+n1	A
+%|AS$.
+GET /api/comms/status HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+{.dP
+{.dP
+HTTP/1.1 404 Not Found
+Server: nginx/1.24.0
+Resource not found
+{.eP
+POST /api/v1/keys HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+Content-Length: 58
+Content-Type: application/json
+{"user":"agent","action":"checkin","timestamp":1776585622}
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"weather":{"temp":-30,"wind":"15km/h","visibility":"good","precipitation":"light_snow"}}
+=kQfw
+=kQfw
+qt/P
+qt/P
+GET /dashboard HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: PenguinBot/2.0 (Arctic Crawler)
+Accept: */*
+Connection: close
+HTTP/1.1 500 Internal Server Error
+Server: nginx/1.24.0
+Krill overflow exception
+Wy$=
+penguin-hq
+arctic
+penguin-hq
+arctic
+penguin-hq
+arctic
+iceberg-tracker
+iceberg-tracker
+iceberg-tracker
+=#rh
+q;O[#
+DL8)7S
+d^6D
+8|@9
+V?\y
+JAck
+kPL[
+tg,_
+uVDZ
+L&^c
+bk/[
+oU>%}9C
+0E^.
+0?bc
+F\u<%#
++*5B
+GtVdP
+O zd
+r&WK
+iOE;
+GET /api/v2/intel HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Wget/1.21 (linux-penguin)
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"missions":[{"id":"IM-001","name":"Ice March","status":"in_progress","priority":"critical"},{"id":"FP-042","name":"Fish Patrol","status":"completed"},{"id":"SR-017","name":"Snow Recon","status":"scheduled"}]}
+;{gK
+;{gK
++HA	
+1RK4j
+Z*uH
+S$?"3b
+W)VHT
+fp(C(
+CVSY
+45JK
+2nJ[h
+s|}tM
+,D'd
+ln^(<
+2HhCs
+Q\#XUq
+Q\#XUq
+cPqwc
+'$6BX]
+'pD6g
+B?uB!
+-/AXQ
+98is
+&"pL
+<MmgBX
+Nv=+
+417e	
+cwD,	
+)t[TE<%xQQ
+u/b7
+@c=z
+Y"bZP
+QV}T
+WL`d3$e}
+<~CIO
+uM3]i1
+Zh<&
+bp(_
+^'Dj
+[MBIJ
+/#Qq
+rte>.0Nq
+`dOm9
+~L8;
+~?wF8
+`^d	
+%{*l
+k},I
+1`hZ
+lpB{P
+dSfw
+FCuW
+iOD	
+supply
+fish-market
+supply
+fish-market
+supply
+fish-market
+).IP
+).IP
+d:D7
+va)"5E
+l.ZyQ
+12(_
+O7)|
+/ZQ<
+fXPv
+I8Cr
+#>2+{
+GB.p6
+9B!|
+j4O,7B
+23gkk
+5u.$
+3@_J
+;x"Q
+$[on'
+m%Ol{
+|[BM
+(a_3
+Z;h-\
+E`oqu
+30<|
+L\JF(rv.VC
+!/mL
+RYubP
+)3uP
+)3uP
+y]Epa
+cOf7
+2S(`A
+E_	0
++QLP
+GET /api/v1/keys HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"missions":[{"id":"IM-001","name":"Ice March","status":"in_progress","priority":"critical"},{"id":"FP-042","name":"Fish Patrol","status":"completed"},{"id":"SR-017","name":"Snow Recon","status":"scheduled"}]}
+$S4`
+r,RW
+Z}z8
+"liL
+='E8
+X#,C
+south-pole-base
+south-pole-base
+south-pole-base
+penguin-assets
+penguin-assets
+penguin-assets
+penguin-hq
+arctic
+penguin-hq
+arctic
+penguin-hq
+arctic
+!yUi
++2"N)
+penguin-hq
+arctic
+penguin-hq
+arctic
+penguin-hq
+arctic
+XFERJ
+T^o"
+\{5T[5
+=#DC]
+%>%5
+Ak2y
+lZ7B
+5.7)m"
+B-g`
+i|`E
+Z:=j
+K:QdL"
+j7@-
+R\:r
+kq8R`
+{{w#|-
+J0Y>
+,eQR
+RV|1~
+k&/S4
+lwP[
+bDq?n
+'m@H
+L09?5z
+lG`J8t)
+b(1v
+'8E?
+;'xh
+chb^<~
+-ydQS
+{W&l
+B>Jm+
+DT>J
+:L>Q_
+{Iw+
+U9Jt+
+V_>J
+{Iw+
+RECV:OK
+#uD|
+0DS<R
+n_}a
+GET / HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"weather":{"temp":-30,"wind":"15km/h","visibility":"good","precipitation":"light_snow"}}
+220 Penguin FTP Server v3.7 Ready
+USER operator
+331 Password required for user
+PASS c0ld_st0rage!
+230 Login successful
+257 "/" is current directory
+LIST
+ix7	
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin 10240 Apr 20 03:55 intel_dump.bin
+-rw-r--r-- 1 penguin penguin   512 Apr 20 02:00 coordinates.gpx
+226 Transfer complete
+QUIT
+221 Goodbye.
+i d	
+s937.
+;hg.
+Ot%N
+3*kf
+GET /api/comms/status HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Wget/1.21 (linux-penguin)
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"weather":{"temp":-30,"wind":"15km/h","visibility":"good","precipitation":"light_snow"}}
+?2f/_
+A9&Q1
+aA!_
++tS{u
+A%^T^
+GET /api/status HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+HTTP/1.1 403 Forbidden
+Server: nginx/1.24.0
+Access Denied - Penguin Clearance Required
+:cx>f
+8^-F
+n^ ;
+!|Sk$
+\.a|b
+Q4cK
+e]B1<Q
+cGgU
+.LMwU
+t30#~I
+`:Mqoa
+y#MT
+eK7go
+<9bP
+*oOsH|
+s\$SB-
+;9UM
+D4aI
+gz64
+ONZ)
+ChYt~
+f,#c
+D+J8
+GET / HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: PenguinBot/2.0 (Arctic Crawler)
+Accept: */*
+Connection: close
+HTTP/1.1 404 Not Found
+Server: nginx/1.24.0
+Resource not found
+]@RP
+220 Penguin FTP Server v3.7 Ready
+]@uP
+]@uP
+USER monitor
+331 Password required for user
+PASS fr33z3_fr4m3
+230 Login successful
+257 "/" is current directory
+LIST
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin  4096 Apr 20 04:00 mission_report.enc
+-rw-r--r-- 1 penguin penguin  1024 Apr 19 22:00 roster.txt
+-rw-r--r-- 1 penguin penguin  2048 Apr 19 18:00 map_kapibarovsk.dat
+drw-r--r-- 2 penguin penguin  4096 Apr 18 12:00 classified/
+226 Transfer complete
+QUIT
+221 Goodbye.
+GET /reports/daily HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Wget/1.21 (linux-penguin)
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"missions":[{"id":"IM-001","name":"Ice March","status":"in_progress","priority":"critical"},{"id":"FP-042","name":"Fish Patrol","status":"completed"},{"id":"SR-017","name":"Snow Recon","status":"scheduled"}]}
+iceberg-tracker
+iceberg-tracker
+iceberg-tracker
+r{}G
+JxDOe
+8(RODI
+GET /api/v1/keys HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Wget/1.21 (linux-penguin)
+Accept: */*
+Connection: close
+`1<P
+`1<P
+HTTP/1.1 500 Internal Server Error
+Server: nginx/1.24.0
+Krill overflow exception
+`1=P
+_'O	2
+a<F%N9
+]pw-
+J]sD:
+[=N']h
+ve={Ua
+ /=7
+#qyL
+ON^=
+L:+i3
+B2nVem[}
+GET /reports/daily HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: PenguinBot/2.0 (Arctic Crawler)
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"missions":[{"id":"IM-001","name":"Ice March","status":"in_progress","priority":"critical"},{"id":"FP-042","name":"Fish Patrol","status":"completed"},{"id":"SR-017","name":"Snow Recon","status":"scheduled"}]}
+radar
+south-pole
+radar
+south-pole
+radar
+south-pole
+uUoP
+uUoP
+GET /api/missions HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Arctic-Intel-Agent/1.3
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"missions":[{"id":"IM-001","name":"Ice March","status":"in_progress","priority":"critical"},{"id":"FP-042","name":"Fish Patrol","status":"completed"},{"id":"SR-017","name":"Snow Recon","status":"scheduled"}]}
+M2,\
+radar
+south-pole
+radar
+south-pole
+radar
+south-pole
+penguin-assets
+penguin-assets
+penguin-assets
+frost-command
+frost-command
+frost-command
+POST /admin HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Arctic-Intel-Agent/1.3
+Accept: */*
+Connection: close
+Content-Length: 58
+Content-Type: application/json
+{"user":"agent","action":"checkin","timestamp":1776585640}
+HTTP/1.1 403 Forbidden
+Server: nginx/1.24.0
+Access Denied - Penguin Clearance Required
+Ko&#<
+JL	}
+.MX@
+4".{}
+O]k&
+ZCiOA
+o(6L
+1W(3
+sOW 
+south-pole-base
+south-pole-base
+south-pole-base
+iq/	
+iY3	
+mail	arctic-hq
+mail	arctic-hq
+mail	arctic-hq
+GET /logout HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Arctic-Intel-Agent/1.3
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"comms_status":"encrypted","channels_active":7,"last_ping_ms":42}
+GET /admin HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; Penguin/7.0)
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: text/html
+<html><head><title>Penguin HQ</title></head><body><h1>Arctic Operations Center</h1><p>All systems operational.</p><p>Active agents: 42 | Fish reserves: 98%</p></body></html>
+south-pole-base
+south-pole-base
+south-pole-base
+220 Penguin FTP Server v3.7 Ready
+USER captain
+331 Password required for user
+PASS m4rch_0f_p3ngu1ns
+230 Login successful
+257 "/" is current directory
+LIST
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin 10240 Apr 20 03:55 intel_dump.bin
+-rw-r--r-- 1 penguin penguin   512 Apr 20 02:00 coordinates.gpx
+226 Transfer complete
+QUIT
+iz)	
+221 Goodbye.
+220 Penguin FTP Server v3.7 Ready
+USER admin
+331 Password required for user
+PASS p@ssw0rd123
+230 Login successful
+257 "/" is current directory
+LIST
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin  4096 Apr 20 04:00 mission_report.enc
+-rw-r--r-- 1 penguin penguin  1024 Apr 19 22:00 roster.txt
+-rw-r--r-- 1 penguin penguin  2048 Apr 19 18:00 map_kapibarovsk.dat
+drw-r--r-- 2 penguin penguin  4096 Apr 18 12:00 classified/
+226 Transfer complete
+h&QP
+h&QP
+QUIT
+221 Goodbye.
+h&_P
+h&_P
+h&`P
+SK~RU
+V|E}}	M
+tV%B
+meT@Yt
+aQ7s
+dtwk
+5qs]d#
+!^N_Z
+z[RrT
+''b1.
+&LyT
+)HY)
+)HY)
+220 Penguin FTP Server v3.7 Ready
+USER recon
+331 Password required for user
+PASS 1ce_1ce_b4by
+230 Login successful
+257 "/" is current directory
+LIST
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin 10240 Apr 20 03:55 intel_dump.bin
+-rw-r--r-- 1 penguin penguin   512 Apr 20 02:00 coordinates.gpx
+226 Transfer complete
+QUIT
+221 Goodbye.
+\}tc
+b8gr
+i~|~N~
+#t(=*
+7iGeb/
+rdLx
+Q)Q^
+0P-w
+<|4}
+z4	q
+)n&}>9&W0
+d:)*
+o-]lS
+M:iN
+' fy|
+Bj	pa0#*
+VvN$
+0No-JF
+^/S/my
+EA6e
+E' 1
++bMG
+82ZB
+Kz"Zy
+w=t^qrH
+'|*HT
+H<|Vr&
+|C&K~9
+bI8}
+u+J41D?hcI
+^GI'
+jQO\
+3L`T]"3F
+wRq;
+]:S+
+pYO3
+&!o;q
+n*c,M
+)[#L
+HE;g
+e@)X
+if>	
+kXYF
+e'8Zj
+iJ[	
+*n/z
+\	VE
+uzXh
+6vI~E#
+3}X`<
+(i{L#
+zZr%.
+:0,l
+\I}V
+^PDp4.
+z>|H
+|	UM
+oDZOai2Y
+pBb24
+t-L%
+L>#3
+k%dq
+8T?Hl
+yJ3P
+yJ3P
+GET /api/status HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"comms_status":"encrypted","channels_active":7,"last_ping_ms":42}
+R8*V
+[dG#
+%3ne
+jhH+
+A-%J
+KAe~
+K4{H"
+ycY}dCa
+e<X[xC3
+mZ*+
+4'HH
+BPc,
+qy]!
+81M0UBl~
+DPh}
+8f-IK
+NTO&
+ScJw
+1'v]
+r3}y
+e;bl
+ho@C
+5='lk
+HB_G
+?K}]
+;0vq
+OXE.
+ MhU
+OG+N
+zo_ZpZ
+kgn{
+S$d2`
+[HmJ
+"&qC
+"d\s
+(-Gt
+$\>P
+$\>P
+PW.p
+~#{3KQi
+7h|SCg
+bvW}
+":%3
+X(l"
+)E@9U
+U>#@U
+U>#@U
+.T-(
+.T-(
+S^2Wv^
+<uao
+comms
+penguin-net
+comms
+penguin-net
+comms
+penguin-net
+R4q]?&
+eFY=
+JQD|
+S#Em
+aw'a
+^O	&1
+5DTQ
+=T [
+	i.u
+|,B'
+<.gy
+:QaG
+,oN"QwI
+'*zP
+GET /api/status HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+HTTP/1.1 403 Forbidden
+Server: nginx/1.24.0
+Access Denied - Penguin Clearance Required
+penguin-intel
+penguin-intel
+penguin-intel
+iceberg-tracker
+iceberg-tracker
+iceberg-tracker
+M,MY
+yUnt
+U.uHD
+u{z#
+X9I'
+Oo!c
+VC'p
+-)?_=>
+VC'p
+-)?_=>
+ice-wall
+ice-wall
+ice-wall
+wB^4
+sMyu
++D[GL
++,*2
+*I8O
+y<3jy
+;/lm
+_KV4
+K9vR6
+{%%8
+KFLl{
+b}my
+sJ6g
+hSq>
+`9+h
+<\[Xw
+UUCIz\bS
+egVz,s
+)$wP
+D@US
+s!b>$
+R8d[H
+{IdxW
+xN%b	
+9u&j
+y3{P
+_D\1]
+ice-patrol
+arctic
+ice-patrol
+arctic
+ice-patrol
+arctic
+fish-supply
+fish-supply
+fish-supply
+kapibarovsk
+kapibarovsk
+kapibarovsk
+%wc&
+:EZD
+E}^I
+W|U;C{
+;472T
+UCW^"
+tPKw>
+WStR
+!qHc
+Y92K/
+c;$T&
+vpn	frost-net
+vpn	frost-net
+vpn	frost-net
+M=J#
+5z"J
+91{?
+wNa U
+gT*@
+@V'W
+220 Penguin FTP Server v3.7 Ready
+USER root
+331 Password required for user
+PASS arctic2026
+230 Login successful
+GET /api/weather HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: Arctic-Intel-Agent/1.3
+Accept: */*
+Connection: close
+257 "/" is current directory
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: application/json
+{"weather":{"temp":-30,"wind":"15km/h","visibility":"good","precipitation":"light_snow"}}
+|c'P
+|c'P
+LIST
+|c(P
+150 Opening ASCII mode data connection
+-rw-r--r-- 1 penguin penguin 10240 Apr 20 03:55 intel_dump.bin
+-rw-r--r-- 1 penguin penguin   512 Apr 20 02:00 coordinates.gpx
+226 Transfer complete
+QUIT
+221 Goodbye.
+Dm.w
+w929kS]cVR
+xNC!
+Im/2
+nLKT&J
+q<\`
+q#'\
+sh,/
+vOMU
+penguin-hq
+arctic
+penguin-hq
+arctic
+penguin-hq
+arctic
+m5?T`4;
+ntjl
+2[BP
+BKvJ
+m[I"
+r>d\ 
+-mbv
+*V03
+TAt`
+.5(s$4
+arctic-ops
+arctic-ops
+arctic-ops
+'6OF
+GET /robots.txt HTTP/1.1
+Host: penguin-hq.arctic.mil
+User-Agent: curl/8.5.0
+Accept: */*
+Connection: close
+9/@P
+9/@P
+HTTP/1.1 301 Moved Permanently
+Location: /dashboard
+9/AP
+~j+7
++7~j
+Lmr)`
+>"sF
+fI&8
+4~\ 
+i7or5	
+Y5d'o
+penguin-assets
+penguin-assets
+penguin-assets
+GCAPG
+GCAPG
+kyHP
+kyHP
+whY-S
+NDGI
+3oZ?
+8lb:
+|RbH|
+<`"1x
+9B/#\
+wYM\
+V{L:
+V[qU
+=<!*
+d@W*
+k}zP
+k}zP
+t6zk
+OEL%
+&`0v
+Hoq_
+/A)x
+M>{Z
+Zwkqy
+Oza[D7/
+-Q\<6
+2(SC|!p
+B;\jD
+?;)4
+fbu%1)
+OEfX
+"^*(9
+P?+P
+odN#
+N:bV
+Y{><[U
+NM"E55
+wjJ#@lZ	
+M&"3/
+ne mz
+N&}*
+\XO 
+-ohc[
+l35S$
+V"LN+F
+,fp;
+|x1-I
+A^I6
+SLs%
+(j?rLz
+Q{RRzB
+|$)w
+J@Bn+hyC$
+Hif5
+%@sG
+%TxP
+%V9P
+%V9P
+;Y|P
+%V:P
+qbcU
+)%SY
+WU<91
+0'_5
+ U7S^
+LV\/
+oP !v
+<x'l
+{efh
+sFl<KC
+k*>n
+\:Ok"O
+(V.^
+}*uE
+GZtn
+\~srx
+WU0_
+e +i
+MEO*1
+O)Eh
+kiX/%l
+"qwP
+v=a!
+9/IV
+P:rY?jC[C4
+tNEE*
+Y<^%
+olSK
+r,%p
+R~HQ
+qD$8
+Hjfa
+"t|P
+"t|P
+;TTWM:$	
+$w1!
+!lfB
+NUn[
+!:8f
+qO(9
+6tC!
+^7d){RK

@@ -1,0 +1,1 @@
+{"weather":{"temp":-30,"wind":"15km/h","visibility":"good","precipitation":"light_snow"}}

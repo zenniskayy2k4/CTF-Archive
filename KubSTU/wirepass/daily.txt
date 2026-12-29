@@ -1,0 +1,1 @@
+{"missions":[{"id":"IM-001","name":"Ice March","status":"in_progress","priority":"critical"},{"id":"FP-042","name":"Fish Patrol","status":"completed"},{"id":"SR-017","name":"Snow Recon","status":"scheduled"}]}

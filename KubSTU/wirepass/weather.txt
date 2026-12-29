@@ -1,0 +1,1 @@
+{"comms_status":"encrypted","channels_active":7,"last_ping_ms":42}
