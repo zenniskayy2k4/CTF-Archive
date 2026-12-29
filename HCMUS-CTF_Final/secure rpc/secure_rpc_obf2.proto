@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package cSwAq1SXWh;
+
+service CyhmfsXfve_8 {
+  rpc Enroll (W33kWU) returns (PW_T7IC);
+}
+
+service S4mRdSS {
+  rpc GetFlag (LamRRu0dor) returns (I6_RDsG);
+}
+
+message W33kWU {
+  string enroll_key = 1;
+  string common_name = 2;
+}
+
+message PW_T7IC {
+  string client_cert_pem = 1;
+  string client_key_pem = 2;
+  string ca_cert_pem = 3;
+}
+
+message LamRRu0dor {}
+
+message I6_RDsG {
+  string flag = 1;
+}
