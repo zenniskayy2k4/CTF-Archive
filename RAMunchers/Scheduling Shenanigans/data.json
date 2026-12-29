@@ -1,0 +1,1087 @@
+{
+  "employees": [
+    {
+      "name": "Alice",
+      "meetings": [
+        {
+          "title": "Daily Alignment Sync",
+          "start": "2026-05-10T15:45",
+          "end": "2026-05-10T16:15"
+        },
+        {
+          "title": "Strategic Brainstorm",
+          "start": "2026-05-10T14:15",
+          "end": "2026-05-10T15:00",
+          "recursive_rule": {
+            "after_minutes": 45,
+            "duration": 30,
+            "repeat": 1
+          }
+        },
+        {
+          "title": "AI Compliance Catchup",
+          "start": "2026-05-10T09:45",
+          "end": "2026-05-10T10:45"
+        },
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T13:00",
+          "end": "2026-05-10T13:30",
+          "recursive_rule": {
+            "after_minutes": 15,
+            "duration": 30,
+            "repeat": 2
+          }
+        },
+        {
+          "title": "AI Compliance Catchup",
+          "start": "2026-05-10T11:45",
+          "end": "2026-05-10T12:30",
+          "recursive_rule": {
+            "after_minutes": 30,
+            "duration": 30,
+            "repeat": 2
+          }
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T09:00",
+          "end": "2026-05-10T10:22",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T13:22",
+          "end": "2026-05-10T14:39",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T17:39",
+          "end": "2026-05-10T18:46",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T21:46",
+          "end": "2026-05-10T23:10",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T02:10",
+          "end": "2026-05-11T03:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T06:20",
+          "end": "2026-05-11T08:23",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T11:23",
+          "end": "2026-05-11T12:41",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T15:41",
+          "end": "2026-05-11T17:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T20:00",
+          "end": "2026-05-11T21:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T00:35",
+          "end": "2026-05-12T01:52",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T04:52",
+          "end": "2026-05-12T06:11",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T09:11",
+          "end": "2026-05-12T10:33",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T13:33",
+          "end": "2026-05-12T14:42",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T17:42",
+          "end": "2026-05-12T19:17",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T22:17",
+          "end": "2026-05-12T23:40",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T02:40",
+          "end": "2026-05-13T04:04",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T07:04",
+          "end": "2026-05-13T08:09",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T11:09",
+          "end": "2026-05-13T12:27",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T15:27",
+          "end": "2026-05-13T16:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T19:35",
+          "end": "2026-05-13T21:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T00:00",
+          "end": "2026-05-14T01:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T04:20",
+          "end": "2026-05-14T05:43",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T08:43",
+          "end": "2026-05-14T10:48",
+          "encoded": true
+        }
+      ]
+    },
+    {
+      "name": "Bob",
+      "meetings": [
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T09:30",
+          "end": "2026-05-10T10:30"
+        },
+        {
+          "title": "Quarterly Planning Retro",
+          "start": "2026-05-10T16:45",
+          "end": "2026-05-10T17:45"
+        },
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T12:45",
+          "end": "2026-05-10T13:15"
+        },
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T10:15",
+          "end": "2026-05-10T11:15",
+          "recursive_rule": {
+            "after_minutes": 15,
+            "duration": 45,
+            "repeat": 2
+          }
+        },
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T16:00",
+          "end": "2026-05-10T16:30"
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T09:00",
+          "end": "2026-05-10T10:22",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T13:22",
+          "end": "2026-05-10T14:39",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T17:39",
+          "end": "2026-05-10T18:46",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T21:46",
+          "end": "2026-05-10T23:10",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T02:10",
+          "end": "2026-05-11T03:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T06:20",
+          "end": "2026-05-11T08:23",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T11:23",
+          "end": "2026-05-11T12:41",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T15:41",
+          "end": "2026-05-11T17:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T20:00",
+          "end": "2026-05-11T21:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T00:35",
+          "end": "2026-05-12T01:52",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T04:52",
+          "end": "2026-05-12T06:11",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T09:11",
+          "end": "2026-05-12T10:33",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T13:33",
+          "end": "2026-05-12T14:42",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T17:42",
+          "end": "2026-05-12T19:17",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T22:17",
+          "end": "2026-05-12T23:40",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T02:40",
+          "end": "2026-05-13T04:04",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T07:04",
+          "end": "2026-05-13T08:09",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T11:09",
+          "end": "2026-05-13T12:27",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T15:27",
+          "end": "2026-05-13T16:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T19:35",
+          "end": "2026-05-13T21:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T00:00",
+          "end": "2026-05-14T01:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T04:20",
+          "end": "2026-05-14T05:43",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T08:43",
+          "end": "2026-05-14T10:48",
+          "encoded": true
+        }
+      ]
+    },
+    {
+      "name": "Charlie",
+      "meetings": [
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T14:45",
+          "end": "2026-05-10T15:45"
+        },
+        {
+          "title": "AI Compliance Catchup",
+          "start": "2026-05-10T09:45",
+          "end": "2026-05-10T10:45"
+        },
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T09:30",
+          "end": "2026-05-10T10:15"
+        },
+        {
+          "title": "Productivity Reflection Workshop",
+          "start": "2026-05-10T11:45",
+          "end": "2026-05-10T12:30"
+        },
+        {
+          "title": "Mandatory Optional Standup",
+          "start": "2026-05-10T11:45",
+          "end": "2026-05-10T12:30"
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T09:00",
+          "end": "2026-05-10T10:22",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T13:22",
+          "end": "2026-05-10T14:39",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T17:39",
+          "end": "2026-05-10T18:46",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T21:46",
+          "end": "2026-05-10T23:10",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T02:10",
+          "end": "2026-05-11T03:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T06:20",
+          "end": "2026-05-11T08:23",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T11:23",
+          "end": "2026-05-11T12:41",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T15:41",
+          "end": "2026-05-11T17:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T20:00",
+          "end": "2026-05-11T21:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T00:35",
+          "end": "2026-05-12T01:52",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T04:52",
+          "end": "2026-05-12T06:11",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T09:11",
+          "end": "2026-05-12T10:33",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T13:33",
+          "end": "2026-05-12T14:42",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T17:42",
+          "end": "2026-05-12T19:17",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T22:17",
+          "end": "2026-05-12T23:40",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T02:40",
+          "end": "2026-05-13T04:04",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T07:04",
+          "end": "2026-05-13T08:09",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T11:09",
+          "end": "2026-05-13T12:27",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T15:27",
+          "end": "2026-05-13T16:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T19:35",
+          "end": "2026-05-13T21:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T00:00",
+          "end": "2026-05-14T01:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T04:20",
+          "end": "2026-05-14T05:43",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T08:43",
+          "end": "2026-05-14T10:48",
+          "encoded": true
+        }
+      ]
+    },
+    {
+      "name": "Diana",
+      "meetings": [
+        {
+          "title": "Strategic Brainstorm",
+          "start": "2026-05-10T11:00",
+          "end": "2026-05-10T11:45",
+          "recursive_rule": {
+            "after_minutes": 15,
+            "duration": 30,
+            "repeat": 2
+          }
+        },
+        {
+          "title": "Cross-Team Synergy Meeting",
+          "start": "2026-05-10T11:30",
+          "end": "2026-05-10T12:15",
+          "recursive_rule": {
+            "after_minutes": 45,
+            "duration": 30,
+            "repeat": 2
+          }
+        },
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T11:30",
+          "end": "2026-05-10T12:00"
+        },
+        {
+          "title": "Quarterly Planning Retro",
+          "start": "2026-05-10T09:15",
+          "end": "2026-05-10T10:00",
+          "recursive_rule": {
+            "after_minutes": 15,
+            "duration": 30,
+            "repeat": 1
+          }
+        },
+        {
+          "title": "Mandatory Optional Standup",
+          "start": "2026-05-10T12:15",
+          "end": "2026-05-10T12:45"
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T09:00",
+          "end": "2026-05-10T10:22",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T13:22",
+          "end": "2026-05-10T14:39",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T17:39",
+          "end": "2026-05-10T18:46",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T21:46",
+          "end": "2026-05-10T23:10",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T02:10",
+          "end": "2026-05-11T03:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T06:20",
+          "end": "2026-05-11T08:23",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T11:23",
+          "end": "2026-05-11T12:41",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T15:41",
+          "end": "2026-05-11T17:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T20:00",
+          "end": "2026-05-11T21:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T00:35",
+          "end": "2026-05-12T01:52",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T04:52",
+          "end": "2026-05-12T06:11",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T09:11",
+          "end": "2026-05-12T10:33",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T13:33",
+          "end": "2026-05-12T14:42",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T17:42",
+          "end": "2026-05-12T19:17",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T22:17",
+          "end": "2026-05-12T23:40",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T02:40",
+          "end": "2026-05-13T04:04",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T07:04",
+          "end": "2026-05-13T08:09",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T11:09",
+          "end": "2026-05-13T12:27",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T15:27",
+          "end": "2026-05-13T16:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T19:35",
+          "end": "2026-05-13T21:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T00:00",
+          "end": "2026-05-14T01:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T04:20",
+          "end": "2026-05-14T05:43",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T08:43",
+          "end": "2026-05-14T10:48",
+          "encoded": true
+        }
+      ]
+    },
+    {
+      "name": "Eve",
+      "meetings": [
+        {
+          "title": "Daily Alignment Sync",
+          "start": "2026-05-10T15:30",
+          "end": "2026-05-10T16:30",
+          "recursive_rule": {
+            "after_minutes": 30,
+            "duration": 45,
+            "repeat": 2
+          }
+        },
+        {
+          "title": "Daily Alignment Sync",
+          "start": "2026-05-10T15:00",
+          "end": "2026-05-10T15:30",
+          "recursive_rule": {
+            "after_minutes": 30,
+            "duration": 45,
+            "repeat": 1
+          }
+        },
+        {
+          "title": "Strategic Brainstorm",
+          "start": "2026-05-10T16:15",
+          "end": "2026-05-10T17:15",
+          "recursive_rule": {
+            "after_minutes": 15,
+            "duration": 30,
+            "repeat": 1
+          }
+        },
+        {
+          "title": "Daily Alignment Sync",
+          "start": "2026-05-10T09:30",
+          "end": "2026-05-10T10:00",
+          "recursive_rule": {
+            "after_minutes": 15,
+            "duration": 30,
+            "repeat": 1
+          }
+        },
+        {
+          "title": "Cross-Team Synergy Meeting",
+          "start": "2026-05-10T14:00",
+          "end": "2026-05-10T15:00",
+          "recursive_rule": {
+            "after_minutes": 15,
+            "duration": 30,
+            "repeat": 1
+          }
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T09:00",
+          "end": "2026-05-10T10:22",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T13:22",
+          "end": "2026-05-10T14:39",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T17:39",
+          "end": "2026-05-10T18:46",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T21:46",
+          "end": "2026-05-10T23:10",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T02:10",
+          "end": "2026-05-11T03:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T06:20",
+          "end": "2026-05-11T08:23",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T11:23",
+          "end": "2026-05-11T12:41",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T15:41",
+          "end": "2026-05-11T17:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T20:00",
+          "end": "2026-05-11T21:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T00:35",
+          "end": "2026-05-12T01:52",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T04:52",
+          "end": "2026-05-12T06:11",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T09:11",
+          "end": "2026-05-12T10:33",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T13:33",
+          "end": "2026-05-12T14:42",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T17:42",
+          "end": "2026-05-12T19:17",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T22:17",
+          "end": "2026-05-12T23:40",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T02:40",
+          "end": "2026-05-13T04:04",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T07:04",
+          "end": "2026-05-13T08:09",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T11:09",
+          "end": "2026-05-13T12:27",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T15:27",
+          "end": "2026-05-13T16:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T19:35",
+          "end": "2026-05-13T21:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T00:00",
+          "end": "2026-05-14T01:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T04:20",
+          "end": "2026-05-14T05:43",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T08:43",
+          "end": "2026-05-14T10:48",
+          "encoded": true
+        }
+      ]
+    },
+    {
+      "name": "Mallory",
+      "meetings": [
+        {
+          "title": "Productivity Reflection Workshop",
+          "start": "2026-05-10T12:00",
+          "end": "2026-05-10T12:30",
+          "recursive_rule": {
+            "after_minutes": 15,
+            "duration": 30,
+            "repeat": 1
+          }
+        },
+        {
+          "title": "Efficiency Review Session",
+          "start": "2026-05-10T16:15",
+          "end": "2026-05-10T16:45",
+          "recursive_rule": {
+            "after_minutes": 45,
+            "duration": 30,
+            "repeat": 2
+          }
+        },
+        {
+          "title": "Daily Alignment Sync",
+          "start": "2026-05-10T16:00",
+          "end": "2026-05-10T17:00",
+          "recursive_rule": {
+            "after_minutes": 45,
+            "duration": 30,
+            "repeat": 2
+          }
+        },
+        {
+          "title": "Strategic Brainstorm",
+          "start": "2026-05-10T10:30",
+          "end": "2026-05-10T11:00"
+        },
+        {
+          "title": "Mandatory Optional Standup",
+          "start": "2026-05-10T13:45",
+          "end": "2026-05-10T14:45"
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T09:00",
+          "end": "2026-05-10T10:22",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T13:22",
+          "end": "2026-05-10T14:39",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T17:39",
+          "end": "2026-05-10T18:46",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-10T21:46",
+          "end": "2026-05-10T23:10",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T02:10",
+          "end": "2026-05-11T03:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T06:20",
+          "end": "2026-05-11T08:23",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T11:23",
+          "end": "2026-05-11T12:41",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T15:41",
+          "end": "2026-05-11T17:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-11T20:00",
+          "end": "2026-05-11T21:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T00:35",
+          "end": "2026-05-12T01:52",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T04:52",
+          "end": "2026-05-12T06:11",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T09:11",
+          "end": "2026-05-12T10:33",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T13:33",
+          "end": "2026-05-12T14:42",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T17:42",
+          "end": "2026-05-12T19:17",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-12T22:17",
+          "end": "2026-05-12T23:40",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T02:40",
+          "end": "2026-05-13T04:04",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T07:04",
+          "end": "2026-05-13T08:09",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T11:09",
+          "end": "2026-05-13T12:27",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T15:27",
+          "end": "2026-05-13T16:35",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-13T19:35",
+          "end": "2026-05-13T21:00",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T00:00",
+          "end": "2026-05-14T01:20",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T04:20",
+          "end": "2026-05-14T05:43",
+          "encoded": true
+        },
+        {
+          "title": "Emergency Productivity Review",
+          "start": "2026-05-14T08:43",
+          "end": "2026-05-14T10:48",
+          "encoded": true
+        }
+      ]
+    }
+  ]
+}

