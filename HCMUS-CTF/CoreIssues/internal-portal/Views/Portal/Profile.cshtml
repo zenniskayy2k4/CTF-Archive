@@ -1,0 +1,28 @@
+<section class="content-grid">
+  <article class="panel profile-panel">
+    <div class="profile-head">
+      <span class="avatar large">@((ViewData["Name"] as string ?? "u")[..1].ToUpperInvariant())</span>
+      <div>
+        <h2>@ViewData["Name"]</h2>
+        <p>@ViewData["Department"]</p>
+      </div>
+    </div>
+    <dl class="profile-list">
+      <dt>Email</dt><dd>@ViewData["Email"]</dd>
+      <dt>Role</dt><dd>@ViewData["Role"]</dd>
+      <dt>Region</dt><dd>APAC Review</dd>
+      <dt>Shift</dt><dd>09:00-18:00 ICT</dd>
+    </dl>
+  </article>
+  <article class="panel">
+    <div class="panel-heading compact">
+      <h2>Assignments</h2>
+      <span>This week</span>
+    </div>
+    <ul class="work-list">
+      <li><span>Queue review</span><strong>42 cases</strong></li>
+      <li><span>Partner exceptions</span><strong>8 cases</strong></li>
+      <li><span>Escalation follow-up</span><strong>3 cases</strong></li>
+    </ul>
+  </article>
+</section>

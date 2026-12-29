@@ -1,0 +1,31 @@
+services:
+  chal:
+    build:
+      context: chal
+      dockerfile: Dockerfile
+    hostname: webapp
+    networks:
+      - dyno-network
+    ports:
+      - 9000:80
+    restart: always
+
+  bot:
+    build:
+      context: chal
+      dockerfile: bot/Dockerfile
+    hostname: bot
+    environment:
+      - FLAG=MetaCTF{Fake_Flag_For_Testing}
+      - CHALLENGE_DOMAIN=webapp
+    ports:
+      - 4000:4000
+    networks:
+      - dyno-network
+    restart: always
+    depends_on:
+      - chal
+
+networks:
+  dyno-network:
+    driver: bridge

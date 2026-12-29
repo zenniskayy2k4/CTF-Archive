@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EV3 Program Test Bench</title>
+<style>
+  :root {
+    --paper:#eee8cf; --line:#c7bb8c;
+    --ink:#29271f; --muted:#716b57; --olive:#554d27; --gold:#cba832;
+    --red:#944b45;
+    --desk:#242219;
+    --width:52rem;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; padding:1.5rem 1rem 3rem;
+    background:var(--desk);
+    color:var(--ink);
+    font-family:Georgia,"Times New Roman",serif; line-height:1.55;
+  }
+  .memo-wrap {
+    width:calc(100% - 1rem); max-width:var(--width); margin:0 auto;
+    padding:0.75rem; background:var(--paper);
+    border:1px solid var(--line);
+    box-shadow:0 0 0 1px rgba(0,0,0,.07), 0 10px 28px rgba(0,0,0,.35);
+  }
+  .memo { padding:2.2rem 2.4rem 1.6rem; border:1px solid var(--line); }
+
+  .memo-head {
+    margin-bottom:1.4rem; padding-bottom:1rem;
+    border-bottom:4px double var(--olive);
+  }
+  .kicker {
+    display:block; margin-bottom:.35rem; color:var(--olive);
+    font-family:Arial,Helvetica,sans-serif; font-size:.72rem; font-weight:700;
+    letter-spacing:.14em; text-transform:uppercase;
+  }
+  .title { margin:0; font-size:clamp(1.7rem,3vw,2.35rem); font-weight:700; line-height:1.05; }
+  .tm { color:var(--gold); font-family:Arial,Helvetica,sans-serif; font-size:.35em;
+        font-weight:700; vertical-align:super; margin-left:.1em; }
+
+  .notice {
+    display:grid; grid-template-columns:7.5rem minmax(0,1fr); gap:1.1rem;
+    margin:0 0 1.6rem; padding:1rem 1.1rem;
+    background:rgba(85,77,39,.055); border:1px solid var(--line);
+    border-left:5px solid var(--olive);
+  }
+  .notice-code {
+    display:flex; flex-direction:column; justify-content:center;
+    padding-right:1rem; border-right:1px solid var(--line);
+    font-family:Arial,Helvetica,sans-serif;
+  }
+  .notice-code small { color:var(--muted); font-size:.6rem; font-weight:700;
+                       letter-spacing:.11em; text-transform:uppercase; margin-bottom:.15rem; }
+  .notice-code strong { color:var(--olive); font-size:1.05rem; letter-spacing:.07em;
+                        text-transform:uppercase; }
+  .notice-title { font-family:Arial,Helvetica,sans-serif; font-size:.96rem;
+                  font-weight:700; margin-bottom:.25rem; }
+  .notice p { margin:.3rem 0; font-size:.98rem; }
+  code { font-family:"Courier New",monospace; background:rgba(85,77,39,.1);
+         padding:0 .25rem; border:1px solid var(--line); }
+
+  .submit { margin:0 0 1.4rem; padding:1.1rem 1.15rem; border:1px solid var(--line); }
+  .field-label { display:block; font-family:Arial,Helvetica,sans-serif;
+                 font-size:.66rem; font-weight:700; letter-spacing:.12em;
+                 text-transform:uppercase; color:var(--muted); margin-bottom:.5rem; }
+  input[type=file] { display:block; width:100%; margin-bottom:1rem;
+                     font-family:Arial,Helvetica,sans-serif; font-size:.85rem; color:var(--ink); }
+  button {
+    font-family:Arial,Helvetica,sans-serif; font-size:.8rem; font-weight:700;
+    letter-spacing:.04em; cursor:pointer;
+    padding:.55rem .95rem; color:var(--paper);
+    background:var(--olive); border:1px solid var(--olive);
+  }
+  button:hover { background:var(--ink); }
+
+  .alert { margin:0 0 1.4rem; padding:.7rem 1rem;
+           border:1px solid rgba(148,75,69,.5); border-left:5px solid var(--red);
+           background:rgba(148,75,69,.06); color:var(--red);
+           font-family:Arial,Helvetica,sans-serif; font-size:.9rem; }
+  .alert-label { font-weight:700; text-transform:uppercase; letter-spacing:.08em;
+                 font-size:.66rem; margin-right:.4rem; }
+
+  .capture { margin:0 0 1.4rem; padding:0; border:1px solid var(--line); }
+  .capture figcaption {
+    padding:.5rem .9rem; background:rgba(85,77,39,.055);
+    border-bottom:1px solid var(--line);
+    font-family:Arial,Helvetica,sans-serif; font-size:.72rem; color:var(--muted);
+  }
+  .cap-label { color:var(--olive); font-weight:700; text-transform:uppercase;
+               letter-spacing:.08em; margin-right:.45rem; }
+  .capture img { display:block; margin:1rem auto; max-width:100%;
+                 background:#a7ad9f; padding:2px; border:1px solid var(--ink);
+                 image-rendering:pixelated; }
+
+  @media (max-width:34rem) {
+    .memo { padding:1.5rem 1.2rem; }
+    .notice { grid-template-columns:1fr; }
+    .notice-code { border-right:0; border-bottom:1px solid var(--line);
+                   padding-right:0; padding-bottom:.6rem; }
+  }
+</style>
+</head>
+<body>
+<div class="memo-wrap">
+  <article class="memo">
+
+    <header class="memo-head">
+      <span class="kicker">Brunnerne Inc.™ Automation &amp; Robotics Division</span>
+      <h1 class="title">EV3 Program Test Bench<span class="tm">™</span></h1>
+    </header>
+
+    <div class="notice">
+      <div class="notice-code">
+        <small>Procedure</small>
+        <strong>Submit</strong>
+      </div>
+      <div class="notice-body">
+        <div class="notice-title">Program execution request</div>
+        <p>
+          Upload a compiled <code>.rbf</code> program (or a <code>.lms</code> source and
+          we will assemble it for you). It runs on the shared brick for a few seconds,
+          after which you receive a picture of its 178&times;128 LCD-display.
+        </p>
+      </div>
+    </div>
+
+    <form class="submit" method="post" enctype="multipart/form-data">
+      <label class="field-label" for="program">Program file: .rbf or .lms</label>
+      <input id="program" type="file" name="program" accept=".rbf,.lms" required>
+      <button type="submit">Submit for execution →</button>
+    </form>
+
+    {% if error %}
+      <div class="alert"><span class="alert-label">Rejected</span>{{ error }}</div>
+    {% endif %}
+
+    {% if shot %}
+      <figure class="capture">
+        <figcaption><span class="cap-label">LCD Capture</span></figcaption>
+        <img src="data:image/png;base64,{{ shot }}" alt="EV3 LCD">
+      </figure>
+    {% endif %}
+
+  </article>
+</div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+﻿Created By AccessData® FTK® Imager 4.7.1.2 
+
+Case Information: 
+Acquired using: ADI4.7.1.2
+Case Number: BrunnerCTF 2026
+Evidence Number: Baked In
+Unique Description: 
+Examiner: You!
+Notes:  
+
+--------------------------------------------------------------
+
+Information for forensics_baked-in\disk:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Physical
+[Drive Geometry]
+ Bytes per Sector: 512
+ Sector Count: 41.943.040
+[Image]
+ Image Type: Raw (dd)
+ Source data size: 20480 MB
+ Sector count:    41943040
+[Computed Hashes]
+ MD5 checksum:    f040775269ff81e776a0e68371d63b0a
+ SHA1 checksum:   2c3ebdd70320b6a1165c8a0164cb1f24d16f3582
+
+Image Information:
+ Acquisition started:   Thu Aug 13 17:13:26 2026
+ Acquisition finished:  Thu Aug 13 17:19:06 2026
+ Segment list:
+  forensics_baked-in\disk1.E01
+
+Image Verification Results:
+ Verification started:  Thu Aug 13 17:19:06 2026
+ Verification finished: Thu Aug 13 17:22:19 2026
+ MD5 checksum:    f040775269ff81e776a0e68371d63b0a : verified
+ SHA1 checksum:   2c3ebdd70320b6a1165c8a0164cb1f24d16f3582 : verified

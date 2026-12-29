@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  main-app:
+    build: ./main-app
+    container_name: securevault-main
+    ports:
+      - "5000:5000"
+    volumes:
+      - main-data:/data
+    env_file:
+      - .env
+    networks:
+      - ctf-network
+    restart: unless-stopped
+
+  internal-app:
+    build: ./internal-app
+    container_name: securevault-internal
+    volumes:
+      - internal-data:/data
+    env_file:
+      - .env
+    network_mode: "service:main-app"
+    # Shares the main-app network namespace so loopback forms like 127.0.0.1 / 2130706433 reach port 8080
+    restart: unless-stopped
+
+  svc-admin-bot:
+    build: ./svc_admin_bot
+    container_name: securevault-bot
+    depends_on:
+      - main-app
+    env_file:
+      - .env
+    networks:
+      - ctf-network
+    restart: unless-stopped
+
+volumes:
+  main-data:
+  internal-data:
+
+networks:
+  ctf-network:
+    driver: bridge

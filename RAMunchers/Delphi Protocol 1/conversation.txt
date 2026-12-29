@@ -1,0 +1,6 @@
+    
+    JuniorDev1: Guys! I have finally finished implementing the Delphi protocol gibson recommended to us. All our communications here on Loose are now encrypted.
+    
+    SeniorDev2: Finally. Now we can talk about project S0M3WH4T_S5331N6_0RAC13 in peace.
+    
+    gibson: JuniorDev1. Your alloted typing on Loose time is over. Would you like to purchase some more minutes with your work hours, or return to work?

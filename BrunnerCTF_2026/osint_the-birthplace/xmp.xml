@@ -1,0 +1,20 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.1.2">
+	<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+		<rdf:Description xmlns:Container="http://ns.google.com/photos/1.0/container/" xmlns:Item="http://ns.google.com/photos/1.0/container/item/" xmlns:hdrgm="http://ns.adobe.com/hdr-gain-map/1.0/" hdrgm:Version="1.0">
+			<Container:Directory>
+				<rdf:Seq>
+					<rdf:li rdf:parseType="Resource">
+						<Container:Item Item:Semantic="Primary" Item:Mime="image/jpeg"/>
+					</rdf:li>
+					<rdf:li rdf:parseType="Resource">
+						<Container:Item Item:Semantic="GainMap" Item:Mime="image/jpeg" Item:Length="18656"/>
+					</rdf:li>
+				</rdf:Seq>
+			</Container:Directory>
+		</rdf:Description>
+		<rdf:Description rdf:about="uuid:faf5bdd5-ba3d-11da-ad31-d33d75182f1b" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:creator><rdf:Seq xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:li>Brunner Intern</rdf:li></rdf:Seq>
+			</dc:creator></rdf:Description></rdf:RDF>
+</x:xmpmeta>
+                                                                                                    
+                                                                                                    
+                                                      <?xpacket end='w'?>

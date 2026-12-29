@@ -1,0 +1,7 @@
+services:
+  chal:
+    build: .
+    container_name: local-pwn-chal
+    ports:
+      - "30000:11111"
+    restart: unless-stopped

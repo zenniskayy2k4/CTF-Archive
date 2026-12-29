@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  target:
+    build:
+      context: .
+      platforms:
+        - linux/amd64
+    platform: linux/amd64
+    restart: unless-stopped
+    networks:
+      - no-internet
+
+  nginx:
+    build:
+      context: ./nginx
+      platforms:
+        - linux/amd64
+    platform: linux/amd64
+    ports:
+      - "5555:80"
+    networks:
+      - internet
+      - no-internet
+    depends_on:
+      - target
+    restart: unless-stopped
+
+networks:
+  internet: {}
+  no-internet:
+    internal: true

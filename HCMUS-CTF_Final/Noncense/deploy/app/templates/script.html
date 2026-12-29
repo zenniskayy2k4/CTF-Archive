@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Share a Script | Noncense{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Share a Script</h1>
+<p class="text-muted">Your script will be visible to everyone</p>
+
+<form method="post" action="{{ url_for('script') }}" class="row g-3">
+  <div class="col-md-9">
+    <label for="script" class="form-label visually-hidden">Script</label>
+    <textarea
+      class="form-control"
+      id="script"
+      name="script"
+      placeholder="alert(document.location)"
+      rows="4"
+      required></textarea>
+  </div>
+  <div class="col-md-3 d-flex align-items-end">
+    <button class="btn btn-primary w-100" type="submit">Submit</button>
+  </div>
+</form>
+
+{% endblock %}

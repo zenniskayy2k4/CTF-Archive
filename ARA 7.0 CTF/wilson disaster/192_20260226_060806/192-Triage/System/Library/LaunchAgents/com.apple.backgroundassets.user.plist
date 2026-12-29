@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>LaunchEvents</key>
+	<dict>
+		<key>com.apple.xpc.activity</key>
+		<dict>
+			<key>com.apple.backgroundassets.periodic_check</key>
+			<dict>
+				<key>GracePeriod</key>
+				<integer>360</integer>
+				<key>Repeating</key>
+				<true/>
+				<key>Interval</key>
+				<real>14400</real>
+				<key>Priority</key>
+				<string>Maintenance</string>
+				<key>AllowBattery</key>
+				<false/>
+			</dict>
+		</dict>
+	</dict>
+	<key>EnablePressuredExit</key>
+	<true/>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>LimitLoadToSessionType</key>
+	<array>
+		<string>Aqua</string>
+	</array>
+	<key>Label</key>
+	<string>com.apple.backgroundassets.user</string>
+	<key>POSIXSpawnType</key>
+	<string>Adaptive</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/libexec/backgroundassets.user</string>
+	</array>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.backgroundassets.system</key>
+		<true/>
+		<key>com.apple.backgroundassets.user</key>
+		<true/>
+	</dict>
+</dict>
+</plist>

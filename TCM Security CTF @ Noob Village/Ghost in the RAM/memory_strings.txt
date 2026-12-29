@@ -1,0 +1,61 @@
+MZ....This program cannot be run in DOS mode.
+C:\Windows\System32\kernel32.dll
+C:\Windows\System32\user32.dll
+Microsoft Windows 11 Pro
+BuildLabEx=22631.3155.amd64fre.ni_release
+SESSIONNAME=Console
+USERNAME=mia
+USERDOMAIN=FIRSTSIGNAL
+COMPUTERNAME=WS-23
+TEMP=C:\Users\mia\AppData\Local\Temp
+PATH=C:\Windows\system32;C:\Windows;C:\Program Files\PowerShell\7
+explorer.exe
+svchost.exe
+notepad.exe
+powershell.exe
+chrome.exe
+Teams.exe
+OneDrive.exe
+taskhostw.exe
+RuntimeBroker.exe
+updates.example.com
+login.microsoftonline.com
+cdn.example.net
+ocsp.digicert.com
+api.github.com
+https://windowsupdate.com/check
+GET /health HTTP/1.1
+User-Agent: Microsoft-CryptoAPI/10.0
+Content-Type: application/json
+diagnostic_blob=aGVhbHRoY2hlY2s9b2s7c2VydmljZT1zdmNob3N0LmV4ZTtlbmRwb2ludD13aW5kb3dzdXBkYXRlLmNvbQ==
+service_status=healthy
+last_scan_result=clean
+scheduled_task=OneDrive Standalone Update Task
+random
+notepad.exe
+svchost32.exe
+beacon.first-signal.local
+cached_note=Tk9PQnt0aGlzX2lzX29ubHlfYV9kZWNveX18cHJvY2Vzcz1ub3RlcGFkLmV4ZXxjMj11cGRhdGVzLmV4YW1wbGUuY29t
+PowerShell transcription started
+CommandLine=powershell.exe -NoProfile -WindowStyle Hidden -EncodedCommand <redacted>
+parent_process=svchost32.exe
+pid=1888
+ppid=1337
+network_destination=beacon.first-signal.local:443
+retry_interval=60
+jitter=15
+session_id=8f3d2c1a
+encoded_beacon_note=Tk9PQntnaG9zdF9wcm9jZXNzX2JlYWNvbn18cHJvY2Vzcz1zdmNob3N0MzIuZXhlfGMyPWJlYWNvbi5maXJzdC1zaWduYWwubG9jYWw=
+PowerShell transcription ended
+telemetry_queue_depth=0
+DefenderSignatureVersion=1.417.208.0
+SearchIndexer: crawl completed
+OneDrive: sync complete
+Teams: websocket connected
+Chrome: cache index
+MZ....Rich
+SQLite format 3
+PK
+This is not the flag
+NOOB{false_positive_from_browser_cache}
+EndOfMemoryScan

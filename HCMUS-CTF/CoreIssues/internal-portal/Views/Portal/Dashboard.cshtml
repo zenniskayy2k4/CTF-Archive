@@ -1,0 +1,55 @@
+<section class="metrics">
+  <article class="metric accent-blue">
+    <span>Open reviews</span>
+    <strong>128</strong>
+    <small>23 assigned to your group</small>
+  </article>
+  <article class="metric accent-amber">
+    <span>Escalations</span>
+    <strong>4</strong>
+    <small>Two waiting on partner response</small>
+  </article>
+  <article class="metric accent-green">
+    <span>Partner feeds</span>
+    <strong>17</strong>
+    <small>16 healthy, 1 degraded</small>
+  </article>
+  <article class="metric accent-red">
+    <span>Current role</span>
+    <strong>@ViewData["Role"]</strong>
+    <small>Access is scoped to portal policy</small>
+  </article>
+</section>
+
+<section class="content-grid">
+  <article class="panel span-2">
+    <div class="panel-heading">
+      <div>
+        <h2>Priority Queue</h2>
+        <p>Cases due in the next 60 minutes.</p>
+      </div>
+      <span class="count-pill">4 active</span>
+    </div>
+    <table class="data-table">
+      <thead><tr><th>Case</th><th>Type</th><th>Status</th><th>Owner</th><th>Age</th></tr></thead>
+      <tbody>
+        <tr><td>MR-2841</td><td>Account review</td><td><span class="tag amber">waiting</span></td><td>Admin</td><td>18m</td></tr>
+        <tr><td>MR-2837</td><td>Payment hold</td><td><span class="tag blue">triage</span></td><td>Northdesk</td><td>41m</td></tr>
+        <tr><td>MR-2828</td><td>Partner sync</td><td><span class="tag green">ready</span></td><td>Integrations</td><td>1h 12m</td></tr>
+        <tr><td>MR-2819</td><td>Identity check</td><td><span class="tag red">escalated</span></td><td>Trust Ops</td><td>2h 04m</td></tr>
+      </tbody>
+    </table>
+  </article>
+
+  <article class="panel">
+    <div class="panel-heading compact">
+      <h2>Team Notes</h2>
+      <span>Today</span>
+    </div>
+    <ul class="timeline">
+      <li><strong>09:10</strong><span>Merchant onboarding batch moved to delayed review.</span></li>
+      <li><strong>10:35</strong><span>Partner inventory feed switched to staged rollout.</span></li>
+      <li><strong>13:20</strong><span>Two manual checks remain before the nightly export.</span></li>
+    </ul>
+  </article>
+</section>

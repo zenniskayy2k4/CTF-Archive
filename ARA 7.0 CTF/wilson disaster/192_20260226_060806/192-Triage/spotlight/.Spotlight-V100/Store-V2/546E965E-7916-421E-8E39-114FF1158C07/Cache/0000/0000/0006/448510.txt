@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnablePressuredExit</key>
+	<true/>
+	<key>Label</key>
+	<string>com.apple.peopled</string>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.people.agent</key>
+		<true/>
+		<key>com.apple.corespotlight.daemon.people</key>
+		<true/>
+	</dict>
+	<key>Program</key>
+	<string>/System/Library/PrivateFrameworks/People.framework/peopled</string>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>LimitLoadToSessionType</key>
+	<array>
+		<string>LoginWindow</string>
+		<string>Aqua</string>
+	</array>
+	<key>POSIXSpawnType</key>
+	<string>Adaptive</string>
+	<key>ExitTimeOut</key>
+	<integer>1</integer>
+	<key>LaunchEvents</key>
+	<dict>
+		<key>com.apple.notifyd.matching</key>
+		<dict>
+			<key>__ABDataBaseChangedByOtherProcessNotification</key>
+			<dict>
+				<key>Notification</key>
+				<string>__ABDataBaseChangedByOtherProcessNotification</string>
+			</dict>
+			<key>_CalDatabaseChangedNotification</key>
+			<dict>
+				<key>Notification</key>
+				<string>_CalDatabaseChangedNotification</string>
+			</dict>
+		</dict>
+	</dict>
+	<key>RunAtLoad</key>
+	<true/>
+</dict>
+</plist>

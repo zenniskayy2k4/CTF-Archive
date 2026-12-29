@@ -1,0 +1,27 @@
+1: B4 (Blue)
+
+2: E4 (K)
+
+3: G4 (Yellow)
+
+4: F#4 (Brown)
+
+5: E4 (Hertz - Hz)
+
+6: B4 (North West 8 - NW8)
+
+7: A4 (Banana)
+
+8: F#4 (Blue)
+
+9: E4 (1792)
+
+10: G4 (star)
+
+11: F#4 (ABBA)
+
+12: D#4 (Key)
+
+13: F4 (cat)
+
+14: B4 (Orange)

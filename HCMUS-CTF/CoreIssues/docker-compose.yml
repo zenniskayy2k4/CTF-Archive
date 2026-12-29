@@ -1,0 +1,43 @@
+services:
+  support-gateway:
+    build:
+      context: ./gateway
+      dockerfile: Dockerfile
+    image: support-gateway:latest
+    container_name: support-gateway
+    ports:
+      - "8080:8080"
+    volumes:
+      - gateway-data:/data
+    depends_on:
+      - internal_portal
+    networks:
+      - default
+      - portal_net
+    restart: unless-stopped
+
+  internal_portal:
+    build:
+      context: ./internal-portal
+      dockerfile: Dockerfile
+    image: internal_portal:latest
+    container_name: internal_portal
+    expose:
+      - "8080"
+    networks:
+      portal_net:
+        aliases:
+          - internal
+    environment:
+      ASPNETCORE_URLS: http://0.0.0.0:8080
+      DOTNET_NOLOGO: "1"
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      DOTNET_SKIP_FIRST_TIME_EXPERIENCE: "1"
+    restart: unless-stopped
+
+volumes:
+  gateway-data:
+
+networks:
+  portal_net:
+    internal: true

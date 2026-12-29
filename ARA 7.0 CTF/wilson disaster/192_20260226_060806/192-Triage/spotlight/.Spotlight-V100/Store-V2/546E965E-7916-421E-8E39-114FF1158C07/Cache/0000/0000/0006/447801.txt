@@ -1,0 +1,295 @@
+Date/Time:        2026-02-25 19:57:37.594 -0800
+End time:         2026-02-25 20:06:36.173 -0800
+OS Version:       macOS 13.0 (Build 22A380)
+Architecture:     arm64e
+Report Version:   40
+Incident Identifier: AA4C3A51-D5D6-4B7C-B10A-1D16E9DB3C99
+
+Data Source:      Microstackshots
+Shared Cache:     5667EB2D-1398-3B38-AFFF-A929572D4B88 slid base address 0x190ffc000, slide 0x10ffc000
+
+Command:          com.apple.StreamingUnzipService
+Path:             /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService
+Identifier:       com.apple.StreamingUnzipService
+Version:          1.0 (1)
+Build Version:    1333
+Project Name:     StreamingZip
+Source Version:   196000000000000
+Resource Coalition ID: 187
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+PID:              550
+
+Event:            disk writes
+Action taken:     none
+Writes:           2147.52 MB of file backed memory dirtied over 539 seconds (3987.39 KB per second average), exceeding limit of 24.86 KB per second over 86400 seconds
+Writes limit:     2147.48 MB
+Limit duration:   86400s
+Writes caused:    2147.52 MB
+Writes duration:  539s
+Duration:         538.58s
+Duration Sampled: 532.33s
+Steps:            288 (10.49 MB/step)
+
+Hardware model:   VirtualMac2,1
+Active cpus:      4
+HW page size:     16384
+VM page size:     16384
+
+Advisory levels:  Battery -> 3, User -> 2, ThermalPressure -> 0, Combined -> 2
+Free disk space:  37.99 GB/58.51 GB, low space threshold 3072 MB
+Vnodes Available: 68.87% (44558/64695, 47117 allocated)
+
+Preferred User Language: en-ID, id-ID
+Country Code:     ID
+OS Cryptex File Extents: 2
+
+Heaviest stack for the target process:
+  202  start_wqthread + 8 (libsystem_pthread.dylib + 7712) [0x1913c4e20]
+  202  _pthread_wqthread + 288 (libsystem_pthread.dylib + 12544) [0x1913c6100]
+  202  _dispatch_workloop_worker_thread + 652 (libdispatch.dylib + 95052) [0x19125634c]
+  202  _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x19124b73c]
+  202  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x19124aa94]
+  202  _dispatch_mach_invoke + 448 (libdispatch.dylib + 138500) [0x191260d04]
+  202  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x19124aa94]
+  202  _dispatch_mach_msg_invoke + 468 (libdispatch.dylib + 135144) [0x19125ffe8]
+  202  _dispatch_client_callout4 + 20 (libdispatch.dylib + 17860) [0x1912435c4]
+  202  _xpc_connection_mach_event + 1380 (libxpc.dylib + 51276) [0x19113684c]
+  202  _xpc_connection_call_event_handler + 152 (libxpc.dylib + 56908) [0x191137e4c]
+  202  message_handler + 152 (Foundation + 7296992) [0x192a487e0]
+  202  message_handler_message + 88 (Foundation + 7298420) [0x192a48d74]
+  202  -[NSXPCConnection _decodeAndInvokeMessageWithEvent:reply:flags:] + 1604 (Foundation + 7292268) [0x192a4756c]
+  202  __NSXPCCONNECTION_IS_CALLING_OUT_TO_EXPORTED_OBJECT_S2__ + 16 (Foundation + 415968) [0x1923b88e0]
+  202  ??? (com.apple.StreamingUnzipService + 78168) [0x104bf7158]
+  202  -[NSData(NSData) enumerateByteRangesUsingBlock:] + 120 (Foundation + 273816) [0x192395d98]
+  202  ??? (com.apple.StreamingUnzipService + 78552) [0x104bf72d8]
+  155  ??? (com.apple.StreamingUnzipService + 65868) [0x104bf414c]
+  155  write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+
+
+Powerstats for:   com.apple.StreamingUnzipService (com.apple.StreamingUnzipService) [550]
+UUID:             8462D6A2-C798-3CD3-ACDA-DEA09875FA0D
+Path:             /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService
+Identifier:       com.apple.StreamingUnzipService
+Version:          1.0 (1)
+Build Version:    1333
+Project Name:     StreamingZip
+Source Version:   196000000000000
+Resource Coalition ID: 187
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+UID:              242
+Sudden Term:      Tracked (allows idle exit)
+Footprint:        7024 KB -> 6544 KB (-480 KB)
+Pageins:          32 pages
+Start time:       2026-02-25 19:58:52.628 -0800
+End time:         2026-02-25 20:06:35.668 -0800
+Num samples:      202 (70%)
+Primary state:    199 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Background, Requested Thread QoS Background, Override Thread QoS Unspecified
+User Activity:    0 samples Idle, 202 samples Active
+Power Source:     0 samples on Battery, 202 samples on AC
+  202  start_wqthread + 8 (libsystem_pthread.dylib + 7712) [0x1913c4e20]
+    202  _pthread_wqthread + 288 (libsystem_pthread.dylib + 12544) [0x1913c6100]
+      202  _dispatch_workloop_worker_thread + 652 (libdispatch.dylib + 95052) [0x19125634c]
+        202  _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x19124b73c]
+          202  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x19124aa94]
+            202  _dispatch_mach_invoke + 448 (libdispatch.dylib + 138500) [0x191260d04]
+              202  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x19124aa94]
+                202  _dispatch_mach_msg_invoke + 468 (libdispatch.dylib + 135144) [0x19125ffe8]
+                  202  _dispatch_client_callout4 + 20 (libdispatch.dylib + 17860) [0x1912435c4]
+                    202  _xpc_connection_mach_event + 1380 (libxpc.dylib + 51276) [0x19113684c]
+                      202  _xpc_connection_call_event_handler + 152 (libxpc.dylib + 56908) [0x191137e4c]
+                        202  message_handler + 152 (Foundation + 7296992) [0x192a487e0]
+                          202  message_handler_message + 88 (Foundation + 7298420) [0x192a48d74]
+                            202  -[NSXPCConnection _decodeAndInvokeMessageWithEvent:reply:flags:] + 1604 (Foundation + 7292268) [0x192a4756c]
+                              202  __NSXPCCONNECTION_IS_CALLING_OUT_TO_EXPORTED_OBJECT_S2__ + 16 (Foundation + 415968) [0x1923b88e0]
+                                202  ??? (com.apple.StreamingUnzipService + 78168) [0x104bf7158]
+                                  202  -[NSData(NSData) enumerateByteRangesUsingBlock:] + 120 (Foundation + 273816) [0x192395d98]
+                                    202  ??? (com.apple.StreamingUnzipService + 78552) [0x104bf72d8]
+                                      155  ??? (com.apple.StreamingUnzipService + 65868) [0x104bf414c]
+                                        155  write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                                          2    <Effective Thread QoS Default, Requested Thread QoS Default>
+                                          1    <Requested Thread QoS Default>
+                                      45   ??? (com.apple.StreamingUnzipService + 66096) [0x104bf4230]
+                                        45   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                                      1    ??? (com.apple.StreamingUnzipService + 64160) [0x104bf3aa0]
+                                        1    __fcntl + 8 (libsystem_kernel.dylib + 6484) [0x19138b954]
+                                      1    ??? (com.apple.StreamingUnzipService + 64048) [0x104bf3a30]
+                                        1    ??? (com.apple.StreamingUnzipService + 43504) [0x104bee9f0]
+                                          1    __open + 8 (libsystem_kernel.dylib + 6216) [0x19138b848]
+
+  Binary Images:
+           0x104be4000 -        0x104c0bfff  com.apple.StreamingUnzipService 1.0 (1) <8462D6A2-C798-3CD3-ACDA-DEA09875FA0D>  /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService
+           0x19112a000 -        0x19116cfff  libxpc.dylib (2462.41.2)                <44992A1E-D222-3D40-841D-E2CF9E26F67E>  /usr/lib/system/libxpc.dylib
+           0x19123f000 -        0x191286fff  libdispatch.dylib (1412)                <40C9C98C-00D6-3E8E-9AD3-2ED6CF0D0CFE>  /usr/lib/system/libdispatch.dylib
+           0x19138a000 -        0x1913c2ffb  libsystem_kernel.dylib (8792.41.9)      <6D6644D3-3DB3-34C4-B1E3-C675EC5360F0>  /usr/lib/system/libsystem_kernel.dylib
+           0x1913c3000 -        0x1913cfffb  libsystem_pthread.dylib (514)           <886CACA0-5762-3640-8DB2-3FA3B911C062>  /usr/lib/system/libsystem_pthread.dylib
+           0x192353000 -        0x192d8bfff  com.apple.Foundation 6.9 (1953.1)       <52B2F83F-586D-32A2-8B66-CE651400AC8C>  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+
+Powerstats for:   mds_stores
+UUID:             765A0EB1-FC34-3551-9201-D00E73567275
+Path:             /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+Codesigning ID:   com.apple.mds_stores
+Resource Coalition ID: 281
+Architecture:     arm64e
+Start time:       2026-02-25 20:02:28.073 -0800
+End time:         2026-02-25 20:05:36.229 -0800
+Num samples:      29 (10%)
+Primary state:    18 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Maintenance, Requested Thread QoS Maintenance, Override Thread QoS Unspecified
+User Activity:    0 samples Idle, 29 samples Active
+Power Source:     0 samples on Battery, 29 samples on AC
+  29  start_wqthread + 8 (libsystem_pthread.dylib + 7712) [0x1913c4e20]
+    28  _pthread_wqthread + 228 (libsystem_pthread.dylib + 12484) [0x1913c60c4]
+      28  _dispatch_worker_thread2 + 164 (libdispatch.dylib + 92096) [0x1912557c0]
+        27  _dispatch_root_queue_drain + 396 (libdispatch.dylib + 90004) [0x191254f94]
+          27  _dispatch_async_redirect_invoke + 584 (libdispatch.dylib + 28668) [0x191245ffc]
+            27  _dispatch_continuation_pop + 208 (libdispatch.dylib + 30828) [0x19124686c]
+              27  _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x19124b73c]
+                27  _dispatch_lane_serial_drain + 376 (libdispatch.dylib + 47764) [0x19124aa94]
+                  27  _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x19124b73c]
+                    27  _dispatch_lane_serial_drain + 672 (libdispatch.dylib + 48060) [0x19124abbc]
+                      27  _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x191243504]
+                        27  _dispatch_block_async_invoke2 + 148 (libdispatch.dylib + 79420) [0x19125263c]
+                          27  work_fun + 744 (SpotlightIndex + 230588) [0x1a7bc24bc]
+                            21  compaction_runLoop + 148 (SpotlightIndex + 508972) [0x1a7c0642c]
+                              18  si_mergeIndex + 4164 (SpotlightIndex + 858340) [0x1a7c5b8e4]
+                                18  OuterMerge + 2168 (SpotlightIndex + 869020) [0x1a7c5e29c]
+                                  18  InnerMerge + 2328 (SpotlightIndex + 872608) [0x1a7c5f0a0]
+                                    18  ContentIndexMergeIndexes + 308 (SpotlightIndex + 878292) [0x1a7c606d4]
+                                      18  _ContentIndexMergeIndexes + 324 (SpotlightIndex + 2140364) [0x1a7d948cc]
+                                        6   mergeIndexData + 2968 (SpotlightIndex + 881816) [0x1a7c61498]
+                                          6   iterateTermsForIndexes + 1840 (SpotlightIndex + 911764) [0x1a7c68994]
+                                            6   __mergeIndexData_block_invoke.14 + 124 (SpotlightIndex + 2617656) [0x1a7e09138]
+                                              6   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x19138e508]
+                                        5   mergeIndexData + 16584 (SpotlightIndex + 895432) [0x1a7c649c8]
+                                          5   readDataForOneDocument + 1996 (SpotlightIndex + 934512) [0x1a7c6e270]
+                                            5   _platform_memmove + 448 (libsystem_platform.dylib + 16528) [0x1913f8090]
+                                        3   mergeIndexData + 23412 (SpotlightIndex + 902260) [0x1a7c66474]
+                                          3   iterateTermsForIndexes + 1840 (SpotlightIndex + 911764) [0x1a7c68994]
+                                            3   __mergeIndexData_block_invoke.98 + 1020 (SpotlightIndex + 2623432) [0x1a7e0a7c8]
+                                              2   bt_mergeCallback + 372 (SpotlightIndex + 761444) [0x1a7c43e64]
+                                                2   mergeEntryFlat + 4408 (SpotlightIndex + 768216) [0x1a7c458d8]
+                                                  1   v2_writeVInt64.2441 + 12 (SpotlightIndex + 2158704) [0x1a7d99070]
+                                                  1   FlatStorePageEntryWrite2.2440 + 452 (SpotlightIndex + 2158588) [0x1a7d98ffc]
+                                              1   bt_mergeCallback + 216 (SpotlightIndex + 761288) [0x1a7c43dc8]
+                                                1   bt_mergeEntry + 168 (SpotlightIndex + 761648) [0x1a7c43f30]
+                                                  1   mergeEntryFat + 216 (SpotlightIndex + 762212) [0x1a7c44164]
+                                                    1   mergeEntryFat + 1140 (SpotlightIndex + 763136) [0x1a7c44500]
+                                                      1   mergeEntry + 336 (SpotlightIndex + 950884) [0x1a7c72264]
+                                                        1   burst2 + 108 (SpotlightIndex + 941688) [0x1a7c6fe78]
+                                        3   _platform_memmove + 424 (libsystem_platform.dylib + 16504) [0x1913f8078]
+                                        1   mergeIndexData + 21004 (SpotlightIndex + 899852) [0x1a7c65b0c]
+                                          1   _platform_memmove + 424 (libsystem_platform.dylib + 16504) [0x1913f8078]
+                              2   _swapIndex2 + 1324 (SpotlightIndex + 2756940) [0x1a7e2b14c]
+                                2   OuterMerge + 2168 (SpotlightIndex + 869020) [0x1a7c5e29c]
+                                  2   InnerMerge + 2328 (SpotlightIndex + 872608) [0x1a7c5f0a0]
+                                    2   ContentIndexMergeIndexes + 308 (SpotlightIndex + 878292) [0x1a7c606d4]
+                                      2   _ContentIndexMergeIndexes + 324 (SpotlightIndex + 2140364) [0x1a7d948cc]
+                                        1   mergeIndexData + 20612 (SpotlightIndex + 899460) [0x1a7c65984]
+                                          1   termIdStoreSetNext + 112 (SpotlightIndex + 936436) [0x1a7c6e9f4]
+                                            1   <Effective Thread QoS Background, Requested Thread QoS Background>
+                                        1   mergeIndexData + 6840 (SpotlightIndex + 885688) [0x1a7c623b8]
+                                          1   <Effective Thread QoS Background, Requested Thread QoS Background>
+                              1   _swapIndex2 + 548 (SpotlightIndex + 2756164) [0x1a7e2ae44]
+                                1   _CICompact + 1048 (SpotlightIndex + 2136248) [0x1a7d938b8]
+                                  1   index_compact + 6032 (SpotlightIndex + 2247032) [0x1a7dae978]
+                                    1   _dumpTrie + 816 (SpotlightIndex + 915960) [0x1a7c699f8]
+                                      1   dumpTrieFatData + 880 (SpotlightIndex + 917288) [0x1a7c69f28]
+                                        1   dumpTrieData + 596 (SpotlightIndex + 921812) [0x1a7c6b0d4]
+                                          1   dumpTrieFatData + 800 (SpotlightIndex + 917208) [0x1a7c69ed8]
+                                            1   dumpFlatData + 372 (SpotlightIndex + 917884) [0x1a7c6a17c]
+                                              1   compactTermsCallback + 512 (SpotlightIndex + 2258088) [0x1a7db14a8]
+                                                1   bt_mergeCallback + 216 (SpotlightIndex + 761288) [0x1a7c43dc8]
+                                                  1   bt_mergeEntry + 168 (SpotlightIndex + 761648) [0x1a7c43f30]
+                                                    1   mergeEntryFat + 1140 (SpotlightIndex + 763136) [0x1a7c44500]
+                                                      1   mergeEntry + 796 (SpotlightIndex + 951344) [0x1a7c72430]
+                                                        1   mergeEntry + 796 (SpotlightIndex + 951344) [0x1a7c72430]
+                                                          1   mergeEntry + 796 (SpotlightIndex + 951344) [0x1a7c72430]
+                                                            1   mergeEntry + 396 (SpotlightIndex + 950944) [0x1a7c722a0]
+                                                              1   mergeEntry + 480 (SpotlightIndex + 951028) [0x1a7c722f4]
+                                                                1   _mergeEntryNoFollows + 796 (SpotlightIndex + 954380) [0x1a7c7300c]
+                                                                  1   flatStoreNewBlockForCompact + 172 (SpotlightIndex + 941548) [0x1a7c6fdec]
+                                                                    1   <Effective Thread QoS Background, Requested Thread QoS Background>
+                            6   flush_runLoop + 148 (SpotlightIndex + 637504) [0x1a7c25a40]
+                              3   _flushCache + 544 (SpotlightIndex + 990876) [0x1a7c7be9c]
+                                3   _CIFlushCache + 660 (SpotlightIndex + 993312) [0x1a7c7c820]
+                                  3   index_FlushCache + 1016 (SpotlightIndex + 529904) [0x1a7c0b5f0]
+                                    1   bt_mergeSet + 10040 (SpotlightIndex + 542604) [0x1a7c0e78c]
+                                      1   <Effective Thread QoS Background, Requested Thread QoS Background>
+                                    1   bt_mergeSet + 8240 (SpotlightIndex + 540804) [0x1a7c0e084]
+                                      1   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x19138e508]
+                                        1   <Effective Thread QoS Background, Requested Thread QoS Background>
+                                    1   bt_mergeSet + 3928 (SpotlightIndex + 536492) [0x1a7c0cfac]
+                                      1   bt_mergeCallback + 372 (SpotlightIndex + 761444) [0x1a7c43e64]
+                                        1   _platform_memmove + 608 (libsystem_platform.dylib + 16688) [0x1913f8130]
+                                          1   <Effective Thread QoS Background, Requested Thread QoS Background>
+                              1   _swapIndex + 1820 (SpotlightIndex + 2754528) [0x1a7e2a7e0]
+                                1   syncIndex + 2180 (SpotlightIndex + 639892) [0x1a7c26394]
+                                  1   _ContentIndexSyncIndexBulk + 224 (SpotlightIndex + 521236) [0x1a7c09414]
+                                    1   _CISyncContextSync + 1180 (SpotlightIndex + 525960) [0x1a7c0a688]
+                                      1   sync_datastore + 472 (SpotlightIndex + 794980) [0x1a7c4c164]
+                                        1   db_updateset_iterate + 548 (SpotlightIndex + 803912) [0x1a7c4e448]
+                                          1   __flush_updateset_locked_block_invoke + 1052 (SpotlightIndex + 805600) [0x1a7c4eae0]
+                                            1   _real_page_update_obj + 76 (SpotlightIndex + 807440) [0x1a7c4f210]
+                                              1   _page_update_obj + 120 (SpotlightIndex + 753092) [0x1a7c41dc4]
+                                                1   _page_fetch_with_fd + 2580 (SpotlightIndex + 3131468) [0x1a7e8684c]
+                                                  1   db_cache_flush_entry + 264 (SpotlightIndex + 607804) [0x1a7c1e63c]
+                                                    1   _flush_cache_entry + 3604 (SpotlightIndex + 3126052) [0x1a7e85324]
+                                                      1   fd_pwrite + 116 (SpotlightIndex + 570484) [0x1a7c15474]
+                                                        1   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x19138e508]
+                                                          1   <Effective Thread QoS Background, Requested Thread QoS Background>
+                              1   si_scanEnded + 164 (SpotlightIndex + 852884) [0x1a7c5a394]
+                                1   syncIndex + 2180 (SpotlightIndex + 639892) [0x1a7c26394]
+                                  1   _ContentIndexSyncIndexBulk + 1816 (SpotlightIndex + 522828) [0x1a7c09a4c]
+                                    1   indexCommitShadow + 144 (SpotlightIndex + 595628) [0x1a7c1b6ac]
+                                      1   fd_pwrite + 116 (SpotlightIndex + 570484) [0x1a7c15474]
+                                        1   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x19138e508]
+                                          1   <Effective Thread QoS Background, Requested Thread QoS Background, Override Thread QoS Background>
+                              1   syncIndex + 2180 (SpotlightIndex + 639892) [0x1a7c26394]
+                                1   _ContentIndexSyncIndexBulk + 1192 (SpotlightIndex + 522204) [0x1a7c097dc]
+                                  1   _indexShadowBulk + 832 (SpotlightIndex + 574220) [0x1a7c1630c]
+                                    1   indexShadowFiles + 812 (SpotlightIndex + 575916) [0x1a7c169ac]
+                                      1   termIdStoreShadow + 416 (SpotlightIndex + 588360) [0x1a7c19a48]
+                                        1   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x19138e508]
+                                          1   <Effective Thread QoS Background, Requested Thread QoS Background, Override Thread QoS Background>
+        1   _dispatch_root_queue_drain + 684 (libdispatch.dylib + 90292) [0x1912550b4]
+          1   _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x191243504]
+            1   _dispatch_apply_invoke + 224 (libdispatch.dylib + 98340) [0x191257024]
+              1   _dispatch_client_callout2 + 20 (libdispatch.dylib + 17732) [0x191243544]
+                1   __setAttributesBulk_block_invoke.3686 + 476 (SpotlightIndex + 1663684) [0x1a7d202c4]
+                  1   _setAttributes + 3000 (SpotlightIndex + 1653720) [0x1a7d1dbd8]
+                    1   db2_get_obj_callback + 2888 (SpotlightIndex + 605684) [0x1a7c1ddf4]
+                      1   page_find_oid_with_flags + 300 (SpotlightIndex + 3174060) [0x1a7e90eac]
+                        1   _page_fetch_with_fd + 2580 (SpotlightIndex + 3131468) [0x1a7e8684c]
+                          1   db_cache_flush_entry + 264 (SpotlightIndex + 607804) [0x1a7c1e63c]
+                            1   _flush_cache_entry + 3604 (SpotlightIndex + 3126052) [0x1a7e85324]
+                              1   fd_pwrite + 116 (SpotlightIndex + 570484) [0x1a7c15474]
+                                1   pwrite + 8 (libsystem_kernel.dylib + 17672) [0x19138e508]
+                                  1   <Effective Thread QoS Background, Requested Thread QoS Background, Override Thread QoS Background>
+    1   _pthread_wqthread + 288 (libsystem_pthread.dylib + 12544) [0x1913c6100]
+      1   _dispatch_workloop_worker_thread + 652 (libdispatch.dylib + 95052) [0x19125634c]
+        1   _dispatch_workloop_invoke + 776 (libdispatch.dylib + 54836) [0x19124c634]
+          1   _dispatch_lane_invoke + 436 (libdispatch.dylib + 51004) [0x19124b73c]
+            1   _dispatch_lane_serial_drain + 672 (libdispatch.dylib + 48060) [0x19124abbc]
+              1   _dispatch_client_callout + 20 (libdispatch.dylib + 17668) [0x191243504]
+                1   work_fun + 744 (SpotlightIndex + 230588) [0x1a7bc24bc]
+                  1   runLoop + 148 (SpotlightIndex + 233876) [0x1a7bc3194]
+                    1   ??? (mds_stores + 103772) [0x102a7155c]
+                      1   ??? (mds_stores + 159948) [0x102a7f0cc]
+                        1   mds_execute_block + 44 (SpotlightServerKit + 25460) [0x1a858b374]
+                          1   ??? (mds_stores + 160124) [0x102a7f17c]
+                            1   ??? (mds_stores + 161384) [0x102a7f668]
+                              1   SIBulkSetAttributes + 1104 (SpotlightIndex + 631180) [0x1a7c2418c]
+                                1   fd_write + 104 (SpotlightIndex + 237628) [0x1a7bc403c]
+                                  1   write + 8 (libsystem_kernel.dylib + 18700) [0x19138e90c]
+                                    1   <Effective Thread QoS Background, Requested Thread QoS Background>
+
+  Binary Images:
+           0x102a58000 -        0x102ab3fff  mds_stores (2230.2)                                <765A0EB1-FC34-3551-9201-D00E73567275>  /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+           0x19123f000 -        0x191286fff  libdispatch.dylib (1412)                           <40C9C98C-00D6-3E8E-9AD3-2ED6CF0D0CFE>  /usr/lib/system/libdispatch.dylib
+           0x19138a000 -        0x1913c2ffb  libsystem_kernel.dylib (8792.41.9)                 <6D6644D3-3DB3-34C4-B1E3-C675EC5360F0>  /usr/lib/system/libsystem_kernel.dylib
+           0x1913c3000 -        0x1913cfffb  libsystem_pthread.dylib (514)                      <886CACA0-5762-3640-8DB2-3FA3B911C062>  /usr/lib/system/libsystem_pthread.dylib
+           0x1913f4000 -        0x1913fbffb  libsystem_platform.dylib (288)                     <78189670-2F47-332C-9A59-A210157AA97B>  /usr/lib/system/libsystem_platform.dylib
+           0x1a7b8a000 -        0x1a7f14fff  com.apple.spotlight.index 10.7.0 (2230.2)          <286DC6E8-0D47-346D-B3FB-3A3D8EB90241>  /System/Library/PrivateFrameworks/SpotlightIndex.framework/Versions/A/SpotlightIndex
+           0x1a8585000 -        0x1a8598fff  com.apple.metadata.SpotlightServerKit 1.0 (2230.2) <07C166EC-58CA-37A7-9255-BF288DCC5FAE>  /System/Library/PrivateFrameworks/SpotlightServerKit.framework/Versions/A/SpotlightServerKit

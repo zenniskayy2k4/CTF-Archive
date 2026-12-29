@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+            xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml">
+  <w:body>
+
+    <w:p>
+      <w:pPr><w:pStyle w:val="Title"/></w:pPr>
+      <w:r><w:t>Q3 Infrastructure Audit</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Client: </w:t></w:r>
+      <w:r><w:t>Nexfield Holdings</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Prepared by: </w:t></w:r>
+      <w:r><w:t>Daniel Mercer, Harlow &amp; Dent Consulting</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Date: </w:t></w:r>
+      <w:r><w:t>November 2025</w:t></w:r>
+    </w:p>
+
+    <w:p><w:r><w:t/></w:r></w:p>
+
+    <w:p>
+      <w:pPr><w:pStyle w:val="Heading1"/></w:pPr>
+      <w:r><w:t>Executive Summary</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:t xml:space="preserve">Harlow &amp; Dent completed a review of Nexfield Holdings&#x2025; internal infrastructure
+during the period of September through October 2025. The scope covered network
+segmentation, access control policies, and patch management across the primary
+data center in Austin, TX.</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:t xml:space="preserve">Overall posture is satisfactory. Three medium-severity findings were identified,
+two of which have since been remediated. The outstanding finding relates to
+unpatched firmware on a subset of managed switches and is tracked under
+finding F-03 in this report.</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr><w:pStyle w:val="Heading1"/></w:pPr>
+      <w:r><w:t>Findings</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t>F-01: Weak password policy on legacy VPN gateway (Remediated)</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:t xml:space="preserve">The VPN gateway at gw-austin-01 accepted passwords as short as six characters
+with no complexity requirements. Nexfield updated the policy to require 14+
+character passphrases on October 3rd. Verified closed.</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t>F-02: Unrestricted outbound DNS from server VLAN (Remediated)</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:t xml:space="preserve">Servers in the 10.20.0.0/22 range had direct outbound access to port 53 on
+arbitrary external resolvers. This was closed by routing all DNS through
+the internal resolver at 10.10.1.5 and blocking external port 53 at the perimeter.</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t>F-03: Unpatched firmware on managed switches (Open)</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:t xml:space="preserve">Fourteen Cisco Catalyst switches are running firmware versions from 2021.
+The vendor released updates addressing two CVEs in August 2025. Nexfield has
+scheduled a maintenance window in December for the upgrade.</w:t></w:r>
+    </w:p>
+
+    <w:p><w:r><w:t/></w:r></w:p>
+
+    <!-- Tracked deletion — deleted by Daniel Mercer before sending to client -->
+
+    <w:p>
+      <w:del w:id="3" w:author="Daniel Mercer" w:date="2025-11-14T09:41:00Z">
+        <w:r><w:delText xml:space="preserve">&#x2015;&#x2015;&#x2015; INTERNAL NOTES &#x2015;&#x2015;&#x2015;</w:delText></w:r>
+      </w:del>
+    </w:p>
+
+    <w:p>
+      <w:del w:id="4" w:author="Daniel Mercer" w:date="2025-11-14T09:41:00Z">
+        <w:r><w:delText xml:space="preserve">Staging access token (rotate after handoff): MetaCTF{tr4ck3d_ch4ng3s_4r3nt_r34lly_g0n3}</w:delText></w:r>
+      </w:del>
+    </w:p>
+
+    <w:p>
+      <w:del w:id="5" w:author="Daniel Mercer" w:date="2025-11-14T09:41:00Z">
+        <w:r><w:delText xml:space="preserve">Do not share externally.</w:delText></w:r>
+      </w:del>
+    </w:p>
+
+    <w:p>
+      <w:pPr><w:pStyle w:val="Heading1"/></w:pPr>
+      <w:r><w:t>Recommendations</w:t></w:r>
+    </w:p>
+
+    <w:p>
+      <w:r><w:t xml:space="preserve">Nexfield should prioritize the December firmware update window and consider
+expanding the audit scope to cover the Chicago office in the next engagement cycle.</w:t></w:r>
+    </w:p>
+
+  </w:body>
+</w:document>

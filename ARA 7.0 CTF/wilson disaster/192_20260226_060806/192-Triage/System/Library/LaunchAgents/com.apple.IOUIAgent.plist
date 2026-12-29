@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.apple.IOUIAgent</string>
+	<key>Program</key>
+	<string>/System/Library/CoreServices/IOUIAgent.app/Contents/MacOS/IOUIAgent</string>
+	<key>ProgramArguments</key>
+	<array/>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>EnablePressuredExit</key>
+	<true/>
+	<key>LimitLoadToSessionType</key>
+	<string>Aqua</string>
+	<key>LaunchEvents</key>
+	<dict>
+		<key>com.apple.iokit.matching</key>
+		<dict>
+			<key>port-authorization-pending</key>
+			<dict>
+				<key>IOProviderClass</key>
+				<string>IOPort</string>
+				<key>IOPropertyMatch</key>
+				<dict>
+					<key>AuthorizationRequired</key>
+					<true/>
+					<key>UserAuthorizationPending</key>
+					<true/>
+					<key>BuiltIn</key>
+					<true/>
+				</dict>
+				<key>IOMatchLaunchStream</key>
+				<true/>
+				<key>IOMatchAll</key>
+				<true/>
+			</dict>
+			<key>trm-enrollment-pending</key>
+			<dict>
+				<key>IOProviderClass</key>
+				<string>AppleCredentialManager</string>
+				<key>IOPropertyMatch</key>
+				<dict>
+					<key>TRM_EnrollmentPending</key>
+					<true/>
+				</dict>
+				<key>IOMatchLaunchStream</key>
+				<true/>
+				<key>IOMatchAll</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>

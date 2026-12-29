@@ -1,0 +1,6874 @@
+Sections:
+  =U&X_
+ va=0x2000 vsize=0x5a00 raw=0x400 raw_size=0x5a00
+  .text    va=0x8000 vsize=0x7c00 raw=0x5e00 raw_size=0x7c00
+  .rsrc    va=0x10000 vsize=0x600 raw=0xda00 raw_size=0x600
+
+== Method row 1 RVA 0x8050 raw=0x8050 name=.cctor size=80 ==
+0000: nop
+0001: nop
+0002: starg.s 0
+0004: beq +1057071664
+0009: nop
+000a: op_c8
+000b: conv.i2
+000c: nop
+000d: nop
+000e: nop
+000f: nop
+0010: starg.s 0
+0012: op_fc
+0013: ldc.i4.3
+0014: op_a9
+0015: op_01
+0016: blt +6873088
+001b: nop
+001c: nop
+001d: nop
+001e: starg.s 0
+0020: op_87
+0021: op_44
+0022: op_b3
+0023: op_01
+0024: blt +6878208
+0029: nop
+002a: nop
+002b: nop
+002c: ldelem.u1
+002d: nop
+002e: op_ff
+002f: stind.i4
+0030: conv.i
+0031: op_01
+0032: blt +6908928
+0037: nop
+0038: nop
+0039: nop
+003a: ldelem.u1
+003b: nop
+003c: not
+003d: br.s -39
+003f: op_01
+0040: op_41
+0041: nop
+0042: op_ec
+0043: conv.i4
+0044: nop
+0045: nop
+0046: nop
+0047: nop
+0048: ldelem.u1
+0049: nop
+004a: ldsfld tok:4201d928
+004f: nop
+
+== Method row 3 RVA 0x2548 raw=0x2548 name=‎⁯⁬‍⁬‪⁪‬​‬⁪‏‍⁪⁮‬⁬⁯⁪​⁬⁬‏‪⁭‏‎‏‌⁪​‎‏‪‏⁯⁪‎‬‌‮ size=1308 ==
+0000: nop
+0001: ldloc.0
+0002: ldc.i4.2
+0003: bne.un.s +8
+0005: ldc.i4 -1559305446
+000a: dup
+000b: br.s +6
+000d: ldc.i4 -298201520
+0012: dup
+0013: pop
+0014: ldloc.s 8
+0016: ldc.i4 1372528954
+001b: mul
+001c: xor
+001d: br -553
+0022: ldarg.0
+0023: op_1f 30
+0025: op_64
+0026: stloc.0
+0027: ldloc.s 8
+0029: ldc.i4 -787879689
+002e: mul
+002f: ldc.i4 151574291
+0034: xor
+0035: br -577
+003a: ldarg.0
+003b: ldc.i4 -1193874585
+0040: mul
+0041: ldc.i4 882361943
+0046: xor
+0047: starg.s 0
+0049: ldloc.s 8
+004b: ldc.i4 -752701547
+0050: mul
+0051: ldc.i4 -456239611
+0056: xor
+0057: br -611
+005c: call MemberRef:20:get_UTF8
+0061: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0066: ldarg.0
+0067: ldc.i4.4
+0068: add
+0069: ldloc.2
+006a: callvirt MemberRef:21:GetString
+006f: call MemberRef:22:Intern
+0074: ldelem tok:1b000001
+0079: stloc.1
+007a: ldloc.s 8
+007c: ldc.i4 -124989687
+0081: mul
+0082: ldc.i4 580191637
+0087: xor
+0088: br -660
+008d: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0092: ldarg.0
+0093: ldloc.3
+0094: ldc.i4.0
+0095: fe_1c
+0097: op_01
+0098: nop
+0099: nop
+009a: ldc.i4.5
+009b: call MemberRef:16:BlockCopy
+00a0: ldloc.s 8
+00a2: ldc.i4 -506625698
+00a7: mul
+00a8: ldc.i4 -1904701351
+00ad: xor
+00ae: br -698
+00b3: ldloc.s 6
+00b5: ldelem tok:1b000001
+00ba: stloc.1
+00bb: ldloc.s 8
+00bd: ldc.i4 -1816859981
+00c2: mul
+00c3: ldc.i4 -1838728946
+00c8: xor
+00c9: br -725
+00ce: ldloc.0
+00cf: ldc.i4.3
+00d0: beq.s +8
+00d2: ldc.i4 299442580
+00d7: dup
+00d8: br.s +6
+00da: ldc.i4 1220918357
+00df: dup
+00e0: pop
+00e1: br -749
+00e6: ldloca.s 7
+00e8: fe_15
+00ea: op_01
+00eb: nop
+00ec: nop
+00ed: ldc.i4.5
+00ee: ldloc.s 7
+00f0: ret
+00f1: nop
+00f2: nop
+00f3: nop
+00f4: stloc.s 48
+00f6: ldloc.2
+00f7: nop
+00f8: ldloc.2
+00f9: ldarg.1
+00fa: nop
+00fb: nop
+00fc: ldarg.2
+00fd: nop
+00fe: nop
+00ff: ldloc.s 40
+0101: stloc.3
+0102: nop
+0103: nop
+0104: stloc.0
+0105: call MemberRef:14:GetCallingAssembly
+010a: callvirt MemberRef:15:Equals
+010f: brfalse +172
+0114: ldc.i4 -230175038
+0119: ldc.i4 -1836275568
+011e: xor
+011f: dup
+0120: stloc.s 8
+0122: op_1f 20
+0124: op_5e
+0125: switch -102,+239,+5,+565,+145,+88,+403,+430,+479,+335,+589,+70,+181,+220,+305,+512,+169,+632,+106,+651
+017a: br +646
+017f: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0184: ldarg.0
+0185: ldelem.u1
+0186: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+018b: ldarg.0
+018c: ldc.i4.1
+018d: add
+018e: ldelem.u1
+018f: ldc.i4.8
+0190: shl
+0191: or
+0192: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0197: ldarg.0
+0198: ldc.i4.2
+0199: add
+019a: ldelem.u1
+019b: op_1f 16
+019d: shl
+019e: or
+019f: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+01a4: ldarg.0
+01a5: ldc.i4.3
+01a6: add
+01a7: ldelem.u1
+01a8: op_1f 24
+01aa: shl
+01ab: or
+01ac: stloc.2
+01ad: ldloc.s 8
+01af: ldc.i4 1020910798
+01b4: mul
+01b5: ldc.i4 862131495
+01ba: xor
+01bb: br -167
+01c0: ldloca.s 7
+01c2: fe_15
+01c4: op_01
+01c5: nop
+01c6: nop
+01c7: ldc.i4.5
+01c8: ldc.i4 -218867877
+01cd: br -185
+01d2: ldloca.s 1
+01d4: fe_15
+01d6: op_01
+01d7: nop
+01d8: nop
+01d9: ldc.i4.5
+01da: ldc.i4 -583731060
+01df: br -203
+01e4: ldarg.0
+01e5: ldc.i4 -1045581047
+01ea: mul
+01eb: ldc.i4 1309069191
+01f0: xor
+01f1: starg.s 0
+01f3: ldarg.0
+01f4: op_1f 30
+01f6: op_64
+01f7: stloc.0
+01f8: ldloc.s 8
+01fa: ldc.i4 -735351675
+01ff: mul
+0200: ldc.i4 -1188639820
+0205: xor
+0206: br -242
+020b: ldloc.0
+020c: ldc.i4.1
+020d: bne.un.s +8
+020f: ldc.i4 -1295593099
+0214: dup
+0215: br.s +6
+0217: ldc.i4 -1418313223
+021c: dup
+021d: pop
+021e: br -266
+0223: ldloc.1
+0224: ret
+0225: ldc.i4 -1001979945
+022a: br -278
+022f: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0234: ldarg.0
+0235: ldc.i4.8
+0236: add
+0237: ldloc.s 6
+0239: ldc.i4.0
+023a: ldloc.s 4
+023c: ldc.i4.4
+023d: sub
+023e: call MemberRef:16:BlockCopy
+0243: ldloc.s 8
+0245: ldc.i4 1834954840
+024a: mul
+024b: ldc.i4 1426856238
+0250: xor
+0251: br -317
+0256: ldloc.s 8
+0258: ldc.i4 -1583542356
+025d: mul
+025e: ldc.i4 1406258928
+0263: xor
+0264: br -336
+0269: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+026e: ldarg.0
+026f: ldelem.u1
+0270: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0275: ldarg.0
+0276: ldc.i4.1
+0277: add
+0278: ldelem.u1
+0279: ldc.i4.8
+027a: shl
+027b: or
+027c: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0281: ldarg.0
+0282: ldc.i4.2
+0283: add
+0284: ldelem.u1
+0285: op_1f 16
+0287: shl
+0288: or
+0289: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+028e: ldarg.0
+028f: ldc.i4.3
+0290: add
+0291: ldelem.u1
+0292: op_1f 24
+0294: shl
+0295: or
+0296: stloc.s 4
+0298: ldloc.s 8
+029a: ldc.i4 1486643469
+029f: mul
+02a0: ldc.i4 1680296368
+02a5: xor
+02a6: br -402
+02ab: ldarg.0
+02ac: ldc.i4 1073741823
+02b1: and
+02b2: ldc.i4.2
+02b3: shl
+02b4: starg.s 0
+02b6: ldloc.s 8
+02b8: ldc.i4 1358314534
+02bd: mul
+02be: ldc.i4 1008228964
+02c3: xor
+02c4: br -432
+02c9: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+02ce: ldarg.0
+02cf: ldc.i4.4
+02d0: add
+02d1: ldelem.u1
+02d2: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+02d7: ldarg.0
+02d8: ldc.i4.5
+02d9: add
+02da: ldelem.u1
+02db: ldc.i4.8
+02dc: shl
+02dd: or
+02de: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+02e3: ldarg.0
+02e4: ldc.i4.6
+02e5: add
+02e6: ldelem.u1
+02e7: op_1f 16
+02e9: shl
+02ea: or
+02eb: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+02f0: ldarg.0
+02f1: ldc.i4.7
+02f2: add
+02f3: ldelem.u1
+02f4: op_1f 24
+02f6: shl
+02f7: or
+02f8: stloc.s 5
+02fa: ldloc.s 8
+02fc: ldc.i4 853891752
+0301: mul
+0302: ldc.i4 -951914590
+0307: xor
+0308: br -500
+030d: ldloc.s 6
+030f: ldelem tok:1b000001
+0314: stloc.1
+0315: ldloc.s 8
+0317: ldc.i4 527239870
+031c: mul
+031d: ldc.i4 1506509385
+0322: xor
+0323: br -527
+0328: call MemberRef:20:get_UTF8
+032d: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0332: ldarg.0
+0333: ldc.i4.4
+0334: add
+0335: ldloc.2
+0336: callvirt MemberRef:21:GetString
+033b: call MemberRef:22:Intern
+0340: ldelem tok:1b000001
+0345: stloc.1
+0346: ldloc.s 8
+0348: ldc.i4 1257940551
+034d: mul
+034e: ldc.i4 -546464320
+0353: xor
+0354: br -576
+0359: ldloc.0
+035a: ldc.i4.3
+035b: bne.un.s +8
+035d: ldc.i4 701347778
+0362: dup
+0363: br.s +6
+0365: ldc.i4 168556191
+036a: dup
+036b: pop
+036c: ldloc.s 8
+036e: ldc.i4 442424627
+0373: mul
+0374: xor
+0375: br -609
+037a: ldc.i4.1
+037b: newarr tok:1b000001
+0380: stloc.3
+0381: ldsfld Field:1:‬⁮⁫⁬‭‌⁪‪‫⁯⁯⁭‏‪‍‌‮⁮‫⁫‍⁬‎‏⁮‏‫‫⁮⁮⁭‭‪⁭‎‫‫‬‌‍‮
+0386: ldarg.0
+0387: ldloc.3
+0388: ldc.i4.0
+0389: fe_1c
+038b: op_01
+038c: nop
+038d: nop
+038e: ldc.i4.5
+038f: call MemberRef:16:BlockCopy
+0394: ldloc.3
+0395: ldc.i4.0
+0396: stelem.r8
+0397: op_01
+0398: nop
+0399: nop
+039a: ldc.i4.5
+039b: stloc.1
+039c: ldloc.s 8
+039e: ldc.i4 1753965831
+03a3: mul
+03a4: ldc.i4 83265625
+03a9: xor
+03aa: br -662
+03af: ldloc.0
+03b0: ldc.i4.0
+03b1: beq.s +8
+03b3: ldc.i4 -1186407324
+03b8: dup
+03b9: br.s +6
+03bb: ldc.i4 -951211821
+03c0: dup
+03c1: pop
+03c2: br -686
+03c7: ldtoken tok:1b000001
+03cc: call MemberRef:17:GetTypeFromHandle
+03d1: callvirt MemberRef:18:GetElementType
+03d6: ldloc.s 5
+03d8: call MemberRef:19:CreateInstance
+03dd: stloc.s 6
+03df: ldloc.s 8
+03e1: ldc.i4 1770337782
+03e6: mul
+03e7: ldc.i4 15448668
+03ec: xor
+03ed: br -729
+03f2: ldloc.s 8
+03f4: ldc.i4 -1943480131
+03f9: mul
+03fa: ldc.i4 -1994953307
+03ff: xor
+0400: br -748
+0405: ldloc.s 7
+0407: ret
+0408: stloc.s 48
+040a: ldloc.1
+040b: nop
+040c: ldind.i2
+040d: ldarg.3
+040e: nop
+040f: nop
+0410: ldarg.1
+0411: nop
+0412: nop
+0413: ldloc.s 32
+0415: cpobj MemberRef:0:?
+041a: ldc.i4 974968334
+041f: ldc.i4 1387419888
+0424: xor
+0425: dup
+0426: stloc.s 12
+0428: op_1f 39
+042a: op_5e
+042b: switch +417,+107,+322,+141,+495,+269,+823,+694,+948,+5,+765,+555,+1142,+373,+212,+1020,+873,+243,+41,+300,+856,+1001,+63,+651,+796,+449,+907,+1067,+1033,+720,+521,+339,-178,+739,+620,+589,+970,+1101,+1167
+04cc: br +1162
+04d1: ldloc.s 7
+04d3: call MethodDef:2:‫⁪⁯‫‮⁭⁪⁭⁫​⁬‏‏⁮‪​‪⁫‌⁮⁮‫⁯‍‬⁫‮⁫‭‎⁬⁫⁭⁯‮⁬‫‮⁮‫‮
+04d8: call MemberRef:23:Load
+04dd: stsfld Field:3:⁭⁮‭‫‮​⁭‎‏‏‏‎‍‬‫‭‌‭⁪‫‌⁫⁭⁪‮⁬‎‪⁪​‫⁯‬⁯⁮⁪‎⁭‫⁮‮
+04e2: ldloc.s 12
+04e4: ldc.i4 -1713395789
+04e9: mul
+04ea: ldc.i4 2023453586
+04ef: xor
+04f0: br -214
+04f5: ldc.i4.0
+04f6: stloc.s 8
+04f8: ldloc.s 12
+04fa: ldc.i4 215950385
+04ff: mul
+0500: ldc.i4 508800799
+0505: xor
+0506: br -236
+050b: ldc.i4.0
+050c: stloc.s 4
+050e: ldc.i4.0
+050f: stloc.s 5
+0511: op_1f 16
+0513: newarr tok:0100001b
+0518: stloc.s 6
+051a: ldloc.0
+051b: ldc.i4.4
+
+== Method row 4 RVA 0x2a64 raw=0x2a64 name=‭‎‬‫⁮‮⁮‫‭‮⁮​​‬‬‮⁮‍‮‮‭‭⁫⁫⁯‌‮‍⁮‮‌⁮⁯‬‬‮‪‏‫‏‮ size=716 ==
+0000: mul
+0001: newarr tok:01000019
+0006: stloc.s 7
+0008: ldloc.s 12
+000a: ldc.i4 2037924461
+000f: mul
+0010: ldc.i4 -296403348
+0015: xor
+0016: br -280
+001b: ldloc.s 6
+001d: op_1f 14
+001f: ldloc.s 6
+0021: op_1f 14
+0023: stelem.i1
+0024: ldloc.2
+0025: op_1f 14
+0027: stelem.i1
+0028: xor
+0029: stelem.i1
+002a: ldloc.s 12
+002c: ldc.i4 -1885389312
+0031: mul
+0032: ldc.i4 1202088045
+0037: xor
+0038: br -314
+003d: ldloc.s 7
+003f: ldloc.s 5
+0041: dup
+0042: ldc.i4.1
+0043: add
+0044: stloc.s 5
+0046: ldloc.s 11
+0048: op_1f 16
+004a: op_64
+004b: conv.u1
+004c: ldelem.ref
+004d: ldloc.s 7
+004f: ldloc.s 5
+0051: dup
+0052: ldc.i4.1
+0053: add
+0054: stloc.s 5
+0056: ldloc.s 11
+0058: op_1f 24
+005a: op_64
+005b: conv.u1
+005c: ldelem.ref
+005d: ldloc.2
+005e: ldloc.s 10
+0060: ldelema tok:0100001b
+0065: dup
+0066: ldind.u4
+0067: ldloc.s 11
+0069: xor
+006a: stind.i4
+006b: ldloc.s 10
+006d: ldc.i4.1
+006e: add
+006f: stloc.s 10
+0071: ldloc.s 12
+0073: ldc.i4 1065858047
+0078: mul
+0079: ldc.i4 -118649821
+007e: xor
+007f: br -385
+0084: ldloc.s 6
+0086: ldc.i4.6
+0087: ldloc.s 6
+0089: ldc.i4.6
+008a: stelem.i1
+008b: ldloc.2
+008c: ldc.i4.6
+008d: stelem.i1
+008e: xor
+008f: stelem.i1
+0090: ldloc.s 12
+0092: ldc.i4 -1897214493
+0097: mul
+0098: ldc.i4 -880661999
+009d: xor
+009e: br -416
+00a3: ldloc.s 8
+00a5: op_1f 16
+00a7: blt.s +8
+00a9: ldc.i4 1302081113
+00ae: dup
+00af: br.s +6
+00b1: ldc.i4 1177024420
+00b6: dup
+00b7: pop
+00b8: br -442
+00bd: ldloc.s 6
+00bf: ldc.i4.0
+00c0: ldloc.s 6
+00c2: ldc.i4.0
+00c3: stelem.i1
+00c4: ldloc.2
+00c5: ldc.i4.0
+00c6: stelem.i1
+00c7: xor
+00c8: stelem.i1
+00c9: ldloc.s 12
+00cb: ldc.i4 -1036579926
+00d0: mul
+00d1: ldc.i4 1987061037
+00d6: xor
+00d7: br -473
+00dc: ldc.i4.0
+00dd: stloc.s 10
+00df: ldloc.s 12
+00e1: ldc.i4 1273047705
+00e6: mul
+00e7: ldc.i4 844251386
+00ec: xor
+00ed: br -495
+00f2: ldloc.s 6
+00f4: ldloc.s 10
+00f6: stelem.i1
+00f7: stloc.s 11
+00f9: ldc.i4 288790444
+00fe: br -512
+0103: ldloc.s 6
+0105: op_1f 12
+0107: ldloc.s 6
+0109: op_1f 12
+010b: stelem.i1
+010c: ldloc.2
+010d: op_1f 12
+010f: stelem.i1
+0110: xor
+0111: stelem.i1
+0112: ldloc.s 12
+0114: ldc.i4 -1790992394
+0119: mul
+011a: ldc.i4 1351859952
+011f: xor
+0120: br -546
+0125: ldloc.3
+0126: ldloc.3
+0127: op_1f 25
+0129: shl
+012a: xor
+012b: stloc.3
+012c: ldloc.3
+012d: ldloc.3
+012e: op_1f 27
+0130: op_64
+0131: xor
+0132: stloc.3
+0133: ldloc.2
+0134: ldloc.s 8
+0136: ldloc.3
+0137: stelem.i1
+0138: ldloc.s 8
+013a: ldc.i4.1
+013b: add
+013c: stloc.s 8
+013e: ldloc.s 12
+0140: ldc.i4 1400007733
+0145: mul
+0146: ldc.i4 746232519
+014b: xor
+014c: br -590
+0151: ldloc.s 7
+0153: ldloc.s 5
+0155: dup
+0156: ldc.i4.1
+0157: add
+0158: stloc.s 5
+015a: ldloc.s 11
+015c: conv.u1
+015d: ldelem.ref
+015e: ldloc.s 12
+0160: ldc.i4 -2061367788
+0165: mul
+0166: ldc.i4 -583247853
+016b: xor
+016c: br -622
+0171: ldloc.s 6
+0173: ldc.i4.8
+0174: ldloc.s 6
+0176: ldc.i4.8
+0177: stelem.i1
+0178: ldloc.2
+0179: ldc.i4.8
+017a: stelem.i1
+017b: xor
+017c: stelem.i1
+017d: ldloc.s 6
+017f: op_1f 9
+0181: ldloc.s 6
+0183: op_1f 9
+0185: stelem.i1
+0186: ldloc.2
+0187: op_1f 9
+0189: stelem.i1
+018a: xor
+018b: stelem.i1
+018c: ldloc.s 12
+018e: ldc.i4 -1694588833
+0193: mul
+0194: ldc.i4 -279365798
+0199: xor
+019a: br -668
+019f: ldloc.s 4
+01a1: op_1f 16
+01a3: add
+01a4: stloc.s 4
+01a6: ldloc.s 12
+01a8: ldc.i4 609321017
+01ad: mul
+01ae: ldc.i4 372701462
+01b3: xor
+01b4: br -694
+01b9: ldloc.s 6
+01bb: op_1f 15
+01bd: ldloc.s 6
+01bf: op_1f 15
+01c1: stelem.i1
+01c2: ldloc.2
+01c3: op_1f 15
+01c5: stelem.i1
+01c6: xor
+01c7: stelem.i1
+01c8: ldloc.s 12
+01ca: ldc.i4 -179017787
+01cf: mul
+01d0: ldc.i4 1596295930
+01d5: xor
+01d6: br -728
+01db: ldloc.s 6
+01dd: op_1f 11
+01df: ldloc.s 6
+01e1: op_1f 11
+01e3: stelem.i1
+01e4: ldloc.2
+01e5: op_1f 11
+01e7: stelem.i1
+01e8: xor
+01e9: stelem.i1
+01ea: ldloc.s 12
+01ec: ldc.i4 -1301804108
+01f1: mul
+01f2: ldc.i4 -809834706
+01f7: xor
+01f8: br -762
+01fd: ldloc.s 6
+01ff: ldc.i4.3
+0200: ldloc.s 6
+0202: ldc.i4.3
+0203: stelem.i1
+0204: ldloc.2
+0205: ldc.i4.3
+0206: stelem.i1
+0207: xor
+0208: stelem.i1
+0209: ldloc.s 12
+020b: ldc.i4 744803530
+0210: mul
+0211: ldc.i4 -503034378
+0216: xor
+0217: br -793
+021c: ldloc.s 6
+021e: ldc.i4.2
+021f: ldloc.s 6
+0221: ldc.i4.2
+0222: stelem.i1
+0223: ldloc.2
+0224: ldc.i4.2
+0225: stelem.i1
+0226: xor
+0227: stelem.i1
+0228: ldloc.s 12
+022a: ldc.i4 -1746090300
+022f: mul
+0230: ldc.i4 1230478848
+0235: xor
+0236: br -824
+023b: ldloc.s 6
+023d: ldc.i4.4
+023e: ldloc.s 6
+0240: ldc.i4.4
+0241: stelem.i1
+0242: ldloc.2
+0243: ldc.i4.4
+0244: stelem.i1
+0245: xor
+0246: stelem.i1
+0247: ldloc.s 6
+0249: ldc.i4.5
+024a: ldloc.s 6
+024c: ldc.i4.5
+024d: stelem.i1
+024e: ldloc.2
+024f: ldc.i4.5
+0250: stelem.i1
+0251: xor
+0252: stelem.i1
+0253: ldloc.s 12
+0255: ldc.i4 1459608667
+025a: mul
+025b: ldc.i4 -760387167
+0260: xor
+0261: br -867
+0266: ldloc.s 10
+0268: op_1f 16
+026a: bge.s +8
+026c: ldc.i4 28623725
+0271: dup
+0272: br.s +6
+0274: ldc.i4 2121148296
+0279: dup
+027a: pop
+027b: br -893
+0280: ldloc.s 12
+0282: ldc.i4 -1208181414
+0287: mul
+0288: ldc.i4 -1639064764
+028d: xor
+028e: br -912
+0293: ldloc.s 9
+0295: op_1f 16
+0297: blt.s +8
+0299: ldc.i4 77494291
+029e: dup
+029f: br.s +6
+02a1: ldc.i4 1833835438
+02a6: dup
+02a7: pop
+02a8: br -938
+02ad: ldloc.s 6
+02af: ldc.i4.7
+02b0: ldloc.s 6
+02b2: ldc.i4.7
+02b3: stelem.i1
+02b4: ldloc.2
+02b5: ldc.i4.7
+02b6: stelem.i1
+02b7: xor
+02b8: stelem.i1
+02b9: ldloc.s 12
+02bb: ldc.i4 225845711
+02c0: mul
+02c1: ldc.i4 -608100928
+02c6: xor
+02c7: br -969
+
+== Method row 8 RVA 0x363c raw=0x363c name=⁭​⁯‮‪‪‭‬⁭‮⁭‍‎‌‫​‍⁫‪⁮⁮⁪‮‬‫‍‮⁫‌​⁫​⁬‬⁮​⁪‎⁪‬‮ size=788 ==
+0000: op_44
+0001: op_b0
+0002: ldelem.r4
+0003: blt -10602399
+0008: op_ff
+0009: op_ff
+000a: ldarg.0
+000b: ldfld Field:8:‪⁫‪​‏‮‬​⁫⁬‪‌⁯‏‪⁮‬‏⁮⁭‫⁪‌‌⁬⁯‬‍⁭‏⁫‍‍‭⁭‎‬⁭‮‮‮
+0010: stloc.1
+0011: ldloc.s 5
+0013: ldc.i4 -1762437859
+0018: mul
+0019: ldc.i4 -205201983
+001e: xor
+001f: br -188
+0024: ldarg.0
+0025: ldloc.1
+0026: stfld Field:8:‪⁫‪​‏‮‬​⁫⁬‪‌⁯‏‪⁮‬‏⁮⁭‫⁪‌‌⁬⁯‬‍⁭‏⁫‍‍‭⁭‎‬⁭‮‮‮
+002b: ldloc.s 5
+002d: ldc.i4 86490520
+0032: mul
+0033: ldc.i4 978126322
+0038: xor
+0039: br -214
+003e: ldloc.3
+003f: ldc.i4.1
+0040: sub
+0041: stloc.3
+0042: ldc.i4 742851953
+0047: br -228
+004c: ldloc.3
+004d: ldc.i4.0
+004e: ble.s +8
+0050: ldc.i4 107047459
+0055: dup
+0056: br.s +6
+0058: ldc.i4 1805655222
+005d: dup
+005e: pop
+005f: br -252
+0064: ldloc.s 5
+0066: ldc.i4 1004966326
+006b: mul
+006c: ldc.i4 385136775
+0071: xor
+0072: br -271
+0077: ldc.i4.0
+0078: stloc.2
+0079: ldloc.s 5
+007b: ldc.i4 582227070
+0080: mul
+0081: ldc.i4 -1013745125
+0086: xor
+0087: br -292
+008c: ldloc.0
+008d: ldc.i4 16777216
+0092: op_37
+0093: ldloc.2
+0094: ldc.i4 -573230348
+0099: dup
+009a: br.s +6
+009c: ldc.i4 -1660291280
+00a1: dup
+00a2: pop
+00a3: ldloc.s 5
+00a5: ldc.i4 -2078305118
+00aa: mul
+00ab: xor
+00ac: br -329
+00b1: ldloc.1
+00b2: ldloc.0
+00b3: ldloc.s 4
+00b5: ldc.i4.1
+00b6: sub
+00b7: and
+00b8: sub
+00b9: stloc.1
+00ba: ldloc.s 5
+00bc: ldc.i4 -1816181541
+00c1: mul
+00c2: ldc.i4 -617467131
+00c7: xor
+00c8: br -357
+00cd: ldarg.0
+00ce: ldloc.0
+00cf: stfld Field:9:‫​‏⁭⁬‏‌⁮‍​‮⁫‮⁮⁭⁬⁯⁪‬⁪‍‏‬‌⁫​‬⁬​⁫⁬‎⁮​‪⁮⁭‌‌‏‮
+00d4: ldloc.s 5
+00d6: ldc.i4 -1999849208
+00db: mul
+00dc: ldc.i4 1183633069
+00e1: xor
+00e2: br -383
+00e7: ldloc.2
+00e8: ldc.i4.1
+00e9: shl
+00ea: ldc.i4.1
+00eb: ldloc.s 4
+00ed: sub
+00ee: or
+00ef: stloc.2
+00f0: ldloc.s 5
+00f2: ldc.i4 -343715238
+00f7: mul
+00f8: ldc.i4 -2007877808
+00fd: xor
+00fe: br -411
+0103: ldloc.0
+0104: ldc.i4.8
+0105: shl
+0106: stloc.0
+0107: ldloc.s 5
+0109: ldc.i4 1556491400
+010e: mul
+010f: ldc.i4 -2085768754
+0114: xor
+0115: br -434
+011a: ldloc.2
+011b: ret
+011c: stloc.s 48
+011e: ldarg.1
+011f: nop
+0120: ldloc.1
+0121: nop
+0122: nop
+0123: nop
+0124: op_01
+0125: nop
+0126: nop
+0127: ldloc.s 2
+0129: call MemberRef:38:.ctor
+012e: ret
+012f: nop
+0130: stloc.s 48
+0132: ldarg.3
+0133: nop
+0134: op_43
+0135: op_01
+0136: nop
+0137: nop
+0138: ldloc.3
+0139: nop
+013a: nop
+013b: ldloc.s 2
+013d: ldc.i4 192
+0142: newarr tok:02000002
+0147: stfld Field:11:‮‮‫⁯⁬‭⁭‌‭​⁯‮‬‍​‪‏‭‭⁮‎⁪⁮‬⁫‎⁪‪‌⁪⁫‎⁯⁪​‬‬​‫‎‮
+014c: ldarg.0
+014d: ldc.i4 192
+0152: newarr tok:02000002
+0157: stfld Field:12:‪⁮⁮‬⁯‬‬⁮⁭⁬‭‪‭⁮⁯⁮‭‭​‫⁪‌⁪⁭⁪‭‮⁫⁭‍‍⁪⁭​⁮‪‍‌​⁫‮
+015c: ldarg.0
+015d: op_1f 12
+015f: newarr tok:02000002
+0164: stfld Field:13:‮‬⁪‪‮⁭‫‪⁭‮‪‫⁪‌⁭⁭‭⁭‍⁪‭‮⁫‮‏‏⁭‏‌⁫⁬⁭‪⁪‫‏⁮‍⁪‎‮
+0169: ldarg.0
+016a: op_1f 12
+016c: newarr tok:02000002
+0171: stfld Field:14:‎‌⁬⁭⁯⁬⁬​‎‍‮⁬‎⁬‫‎‮⁬⁬‬‏‪⁬⁭​‬‭‎⁪‭‏‎⁪‪‫‮⁮​‮‌‮
+0176: ldarg.0
+0177: op_1f 12
+0179: newarr tok:02000002
+017e: stfld Field:15:⁮⁮⁬‪‬‍‎‬‭‪⁬‭⁬⁬​‎‎‭‪‌‍‫‮‬⁫‫⁫⁭‮​‍⁪‭⁫‮⁮‏⁬⁫‪‮
+0183: ldarg.0
+0184: op_1f 12
+0186: newarr tok:02000002
+018b: stfld Field:16:⁪‎⁯‭⁭‏‭‪‍‫⁭‪⁪‭‎‫‍⁫⁯‏‭‌‌‫‬​‏‎⁯​⁪‮⁯⁭‬⁬⁪‮‭‍‮
+0190: ldarg.0
+0191: newobj MethodDef:36:.ctor
+0196: stfld Field:17:‍​⁮​⁬⁬‮‪‭‎‏⁬‫⁪‭‭‎‮⁮⁮‮‮⁫⁭⁯‌‮‭‌‌‎‬‏‌‏⁭⁮‏⁯‏‮
+019b: ldarg.0
+019c: newobj MethodDef:42:.ctor
+01a1: stfld Field:18:‍‎‭‫‮‪⁯‮‏⁯⁪‬⁫⁬⁫⁭‍‍‪‪‌‏⁬‎​‮⁯‪‍⁫​‎⁮‬‌‪⁯‭‎⁫‮
+01a6: ldarg.0
+01a7: newobj MethodDef:54:.ctor
+01ac: stfld Field:19:‭‌⁬⁬⁪⁫⁬⁫⁬‫‮⁫​‌‎‮‬⁭‬⁬⁮‎‮‫⁮⁫‍‌‮​⁭‫‌​‌⁫⁪⁪‌‮‮
+01b1: ldarg.0
+01b2: op_1f 114
+01b4: newarr tok:02000002
+01b9: stfld Field:20:‪‪⁭⁭‮‎‭‍⁯‍​‭⁫‬‍⁭‭‫‭‏‫⁬​‬⁬‫‫‫‮⁬​‮‭⁯‬⁯‌‫⁪‌‮
+01be: ldarg.0
+01bf: ldc.i4.4
+01c0: newarr tok:02000003
+01c5: stfld Field:21:‪‮‭‎⁭⁪‬​‫‪⁪‍‎‍‪⁯⁮⁮⁮‏‮‫⁫‏‪‎‪‍‮⁫‮‮⁯‭⁪⁫‫⁯⁪⁯‮
+01ca: ldarg.0
+01cb: newobj MethodDef:24:.ctor
+01d0: stfld Field:22:‌‪⁫‫‮‌⁭‏‍⁫⁫⁬‍‫‍‪‬⁮⁮‪‌‮‭‫‏‬‎⁫‏⁬⁯‌‪‬⁭‪‍‏‌⁪‮
+01d5: ldarg.0
+01d6: newobj MethodDef:36:.ctor
+01db: stfld Field:23:⁫‫‏‭​⁮⁫⁫⁪⁫‎⁮‪​‭‍‭‬⁭‪⁫⁪‭⁬⁪‫⁬​‎⁫‫‌‬‫‭‭⁬⁬‫‫‮
+01e0: ldarg.0
+01e1: ldc.i4.4
+01e2: newobj MethodDef:15:.ctor
+01e7: stfld Field:27:‌‬‍‎⁯‪‏‍⁪‏⁮‍⁬‫‪‪⁮⁯​⁯‭⁯‭⁪‌​⁫⁪‍⁭⁬‍⁫⁪​‬⁬​‪⁪‮
+01ec: ldarg.0
+01ed: call MemberRef:38:.ctor
+01f2: ldc.i4 167140074
+01f7: ldc.i4 1797175033
+01fc: xor
+01fd: dup
+01fe: stloc.1
+01ff: ldc.i4.6
+0200: op_5e
+0201: switch +24,+96,-44,+2,+70,+41
+021e: br.s +94
+0220: ldarg.0
+0221: ldc.i4.m1
+0222: stfld Field:25:⁫⁯⁯⁫‍⁯⁭⁪‮‬‏⁫⁯⁮‏⁭‭⁮⁮‪⁫‭⁬‏‪‍‪‫‬‫‬‭‍‏‏‫‏⁯⁬‭‮
+0227: ldloc.1
+0228: ldc.i4 -1597831465
+022d: mul
+022e: ldc.i4 1268204226
+0233: xor
+0234: br.s -63
+0236: ldc.i4.0
+0237: stloc.0
+0238: ldloc.1
+0239: ldc.i4 -411350207
+023e: mul
+023f: ldc.i4 1478906411
+0244: xor
+0245: br.s -80
+0247: ldarg.0
+0248: ldfld Field:21:‪‮‭‎⁭⁪‬​‫‪⁪‍‎‍‪⁯⁮⁮⁮‏‮‫⁫‏‪‎‪‍‮⁫‮‮⁯‭⁪⁫‫⁯⁪⁯‮
+024d: ldloc.0
+024e: ldc.i4.6
+024f: newobj MethodDef:15:.ctor
+0254: stelem.ref
+0255: ldarg.1
+0256: nop
+0257: nop
+0258: ldarg.0
+0259: ldloc.0
+025a: ldc.i4.1
+025b: add
+025c: stloc.0
+025d: ldc.i4 1003380069
+0262: br.s -109
+0264: ldloc.0
+0265: conv.i8
+0266: ldc.i4.4
+0267: conv.i8
+0268: bge.s +8
+026a: ldc.i4 730884706
+026f: dup
+0270: br.s +6
+0272: ldc.i4 1168976018
+0277: dup
+0278: pop
+0279: br -135
+027e: ret
+027f: nop
+0280: stloc.s 48
+0282: ldarg.3
+0283: nop
+0284: op_b0
+0285: nop
+0286: nop
+0287: nop
+0288: ldloc.0
+0289: nop
+028a: nop
+028b: ldloc.s 2
+028d: ldfld Field:25:⁫⁯⁯⁫‍⁯⁭⁪‮‬‏⁫⁯⁮‏⁭‭⁮⁮‪⁫‭⁬‏‪‍‪‫‬‫‬‭‍‏‏‫‏⁯⁬‭‮
+0292: ldarg.1
+0293: beq +163
+0298: ldc.i4 -902780385
+029d: ldc.i4 -1681185088
+02a2: xor
+02a3: dup
+02a4: stloc.1
+02a5: ldc.i4.6
+02a6: op_5e
+02a7: switch +56,+24,-44,+119,+83,+2
+02c4: br.s +117
+02c6: ldarg.0
+02c7: ldarg.1
+02c8: stfld Field:25:⁫⁯⁯⁫‍⁯⁭⁪‮‬‏⁫⁯⁮‏⁭‭⁮⁮‪⁫‭⁬‏‪‍‪‫‬‫‬‭‍‏‏‫‏⁯⁬‭‮
+02cd: ldloc.1
+02ce: ldc.i4 -1312028158
+02d3: mul
+02d4: ldc.i4 1351539330
+02d9: xor
+02da: br.s -63
+02dc: ldarg.0
+02dd: ldfld Field:26:‍⁮⁫⁬⁯‪⁮‬‌‎⁭‮‪​⁮⁪⁯⁫‭‪​​⁭⁮⁮‍‏⁪‭‏⁯‭‌‮‭‎‪‎⁪⁯‮
+02e2: ldc.i4 4096
+02e7: call MemberRef:39:Max
+02ec: stloc.0
+02ed: ldloc.1
+02ee: ldc.i4 -1999934650
+02f3: mul
+02f4: ldc.i4 2035257946
+02f9: xor
+02fa: br.s -95
+02fc: ldarg.0
+02fd: ldfld Field:19:‭‌⁬⁬⁪⁫⁬⁫⁬‫‮⁫​‌‎‮‬⁭‬⁬⁮‎‮‫⁮⁫‍‌‮​⁭‫‌​‌⁫⁪⁪‌‮‮
+0302: ldloc.0
+0303: callvirt MethodDef:47:⁮​‎⁫⁯‌‫‍⁪⁮⁭‎‏⁪‎‫‭‫‫‬‭‮⁬‬‪‌‫⁭⁮‍⁯‎⁮⁮‫‎‪‫⁮⁯‮
+0308: ldloc.1
+0309: ldc.i4 1319629760
+030e: mul
+030f: ldc.i4 1382411801
+
+== Method row 12 RVA 0x80a0 raw=0x80a0 name=​⁪⁫‫⁪‭⁪‍⁮‬‫‮⁭⁬‬‪⁫‬‎‬‌‎‏⁮‫‮⁬‎‮⁭‬‎‍‫‪‫‫‌⁮‮‮ size=2048 ==
+0000: ldelem.ref
+0001: conv.i8
+0002: nop
+0003: nop
+0004: ldloc.2
+0005: nop
+0006: ldelem.u1
+0007: nop
+0008: ldind.i8
+0009: starg.s 222
+000b: op_01
+000c: op_43
+000d: nop
+000e: op_f4
+000f: conv.r4
+0010: nop
+0011: nop
+0012: nop
+0013: nop
+0014: ldelem.u1
+0015: nop
+0016: op_ee
+0017: stloc.2
+0018: op_e5
+0019: op_01
+001a: op_44
+001b: nop
+001c: op_78
+001d: conv.r8
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: ldelem.u1
+0023: nop
+0024: op_5e
+0025: brfalse.s -21
+0027: op_01
+0028: ldind.i1
+0029: nop
+002a: ldc.i4.2
+002b: conv.u4
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: ldelem.u1
+0031: nop
+0032: stloc.0
+0033: op_27
+0034: op_f2
+0035: op_01
+0036: ldind.i2
+0037: nop
+0038: op_bc
+0039: conv.u4
+003a: nop
+003b: nop
+003c: nop
+003d: nop
+003e: ldelem.u1
+003f: nop
+0040: ldarg.s 9
+0042: op_fa
+0043: op_01
+0044: ldind.u4
+0045: nop
+0046: op_c0
+0047: conv.u8
+0048: nop
+0049: nop
+004a: nop
+004b: nop
+004c: ldelem.u1
+004d: nop
+004e: op_83
+004f: stind.i4
+0050: op_fa
+0051: op_01
+0052: ldind.r4
+0053: nop
+0054: stloc.2
+0055: cpobj tok:00000000
+005a: ldelem.u1
+005b: nop
+005c: conv.i4
+005d: brfalse +5308491
+0062: op_cc
+0063: cpobj tok:00080000
+0068: ldelem.u1
+0069: nop
+006a: stelem.i1
+006b: op_24
+006c: ldind.u4
+006d: nop
+006e: stind.i1
+006f: nop
+0070: op_88
+0071: ldstr tok:00080000
+0076: stelem.i2
+0077: nop
+0078: conv.ovf.u4.un
+0079: bgt.s +3
+007b: ldarg.0
+007c: stind.i2
+007d: nop
+007e: ldelem.ref
+007f: newobj tok:00080000
+0084: stelem.i2
+0085: nop
+0086: op_36
+0087: blt +5636611
+008c: op_cc
+008d: castclass tok:00000000
+0092: ldelem.u1
+0093: ldc.i4.2
+0094: ldc.i4.5
+0095: ldarg.2
+0096: ldind.u1
+0097: nop
+0098: sub
+0099: nop
+009a: op_f4
+009b: castclass tok:00000000
+00a0: starg.s 0
+00a2: op_e4
+00a3: ldc.i4.6
+00a4: ldarga.s 2
+00a6: sub
+00a7: nop
+00a8: ldloc.2
+00a9: isinst tok:00000000
+00ae: starg.s 0
+00b0: op_f2
+00b1: op_29
+00b2: ldc.i4.m1
+00b3: ldarg.0
+00b4: sub
+00b5: nop
+00b6: ldc.i4 117
+00bb: nop
+00bc: starg.s 0
+00be: mul.ovf.un
+00bf: ldc.i4.7
+00c0: ldc.i4.8
+00c1: ldarg.0
+00c2: sub
+00c3: nop
+00c4: op_34
+00c5: isinst tok:00000000
+00ca: starg.s 0
+00cc: stind.i2
+00cd: brtrue.s +36
+00cf: ldarg.0
+00d0: sub
+00d1: nop
+00d2: ldind.i2
+00d3: isinst tok:00000000
+00d8: starg.s 0
+00da: op_eb
+00db: ldind.u1
+00dc: ret
+00dd: ldarg.0
+00de: sub
+00df: nop
+00e0: op_5c
+00e1: isinst tok:00080000
+00e6: stelem.i2
+00e7: nop
+00e8: ldstr tok:5902320c
+00ed: nop
+00ee: endfinally
+00ef: isinst tok:00080000
+00f4: stelem.i2
+00f5: nop
+00f6: ldelem.u1
+00f7: op_34
+00f8: op_37
+00f9: ldarg.0
+00fa: sub
+00fb: nop
+00fc: ldind.i8
+00fd: op_77
+00fe: nop
+00ff: nop
+0100: nop
+0101: nop
+0102: stelem.i2
+0103: nop
+0104: op_b0
+0105: stloc.s 85
+0107: op_01
+0108: mul
+0109: nop
+010a: op_c8
+010b: op_77
+010c: nop
+010d: nop
+010e: ldloc.2
+010f: nop
+0110: stelem.i2
+0111: nop
+0112: op_43
+0113: op_5c
+0114: ble -1140827390
+0119: op_78
+011a: nop
+011b: nop
+011c: ldloc.2
+011d: nop
+011e: ldelem.u1
+011f: ldc.i4.2
+0120: ldc.i4.5
+0121: ldarg.2
+0122: ldind.u1
+0123: nop
+0124: op_5c
+0125: nop
+0126: op_e4
+0127: conv.i1
+0128: nop
+0129: nop
+012a: nop
+012b: nop
+012c: starg.s 0
+012e: ldind.u4
+012f: beq.s +96
+0131: op_01
+0132: op_5c
+0133: nop
+0134: op_f8
+0135: conv.i1
+0136: nop
+0137: nop
+0138: nop
+0139: nop
+013a: starg.s 0
+013c: ldarg.1
+013d: switch <truncated switch 6029669>
+
+== Method row 14 RVA 0x3f18 raw=0x3f18 name=⁬⁫⁮‏‪⁪‬‌‮‮‍‏⁬‮‮⁪‬⁪‮⁪⁯​‏‭‍​‏⁫‪⁭‮⁯‬‮⁫​​⁮​⁫‮ size=500 ==
+0000: castclass tok:253efa74
+0005: pop
+0006: br -582
+000b: ldarg.0
+000c: ldfld Field:18:‍‎‭‫‮‪⁯‮‏⁯⁪‬⁫⁬⁫⁭‍‍‪‪‌‏⁬‎​‮⁯‪‍⁫​‎⁮‬‌‪⁯‭‎⁫‮
+0011: ldarg.0
+0012: ldfld Field:22:‌‪⁫‫‮‌⁭‏‍⁫⁫⁬‍‫‍‪‬⁮⁮‪‌‮‭‫‏‬‎⁫‏⁬⁯‌‪‬⁭‪‍‏‌⁪‮
+0017: ldc.i4.0
+0018: ldc.i4.0
+0019: callvirt MethodDef:40:‮‏⁪‍‍⁭⁬‬‪⁮​‫‭⁫⁭‏‮‬⁫‪‭⁮⁯‬‏‌⁪‮‏⁯⁯‪⁭‏‍‬​‎‎‬‮
+001e: stloc.s 7
+0020: ldarg.0
+0021: ldfld Field:19:‭‌⁬⁬⁪⁫⁬⁫⁬‫‮⁫​‌‎‮‬⁭‬⁬⁮‎‮‫⁮⁫‍‌‮​⁭‫‌​‌⁫⁪⁪‌‮‮
+0026: ldloc.s 7
+0028: callvirt MethodDef:52:‪⁫‮⁭​‪‌⁮‪‪⁯⁪⁫⁫⁭​⁯‎​⁭⁯⁪‮⁫‎⁬‏‫‍⁯‮‮⁯‫‭‬‪‮‌⁯‮
+002d: ldloc.s 15
+002f: ldc.i4 -1193405496
+0034: mul
+0035: ldc.i4 150320056
+003a: xor
+003b: br -635
+0040: ldloca.s 0
+0042: fe_15
+0044: stloc.0
+0045: nop
+0046: nop
+0047: ldarg.0
+0048: ldloc.s 15
+004a: ldc.i4 98385687
+004f: mul
+0050: ldc.i4 -1775205525
+0055: xor
+0056: br -662
+005b: ldarg.0
+005c: ldfld Field:11:‮‮‫⁯⁬‭⁭‌‭​⁯‮‬‍​‪‏‭‭⁮‎⁪⁮‬⁫‎⁪‪‌⁪⁫‎⁯⁪​‬‬​‫‎‮
+0061: ldloc.0
+0062: ldfld Field:45:‌⁬​⁫‌⁬‭⁪‬‭‏‮‏‭‎⁫‪​⁮‮‪‎‍‍‮‌‏‪‮‎‮‫⁯​​‏​‬‌‪‮
+0067: ldc.i4.4
+0068: shl
+0069: ldelema tok:02000002
+006e: ldarg.0
+006f: ldfld Field:22:‌‪⁫‫‮‌⁭‏‍⁫⁫⁬‍‫‍‪‬⁮⁮‪‌‮‭‫‏‬‎⁫‏⁬⁯‌‪‬⁭‪‍‏‌⁪‮
+0074: call MethodDef:14:⁬⁫⁮‏‪⁪‬‌‮‮‍‏⁬‮‮⁪‬⁪‮⁪⁯​‏‭‍​‏⁫‪⁭‮⁯‬‮⁫​​⁮​⁫‮
+0079: pop
+007a: ldloca.s 0
+007c: call MethodDef:56:‍⁪‎‍⁪‌‮⁯⁪⁭⁬‌‪⁪‍‍‭⁭‬​⁫‌⁫‎‬⁮‬‭‌⁬‌⁭‭​‏⁮‪‍⁫‭‮
+0081: ldloc.s 15
+0083: ldc.i4 751341163
+0088: mul
+0089: ldc.i4 1723036947
+008e: xor
+008f: br -719
+0094: ldloc.2
+0095: stloc.3
+0096: ldloc.1
+0097: stloc.2
+0098: ldloc.s 15
+009a: ldc.i4 -1032667257
+009f: mul
+00a0: ldc.i4 -1843516116
+00a5: xor
+00a6: br -742
+00ab: ldloc.1
+00ac: ldc.i4.m1
+00ad: bne.un.s +8
+00af: ldc.i4 878419368
+00b4: dup
+00b5: br.s +6
+00b7: ldc.i4 740676573
+00bc: dup
+00bd: pop
+00be: br -766
+00c3: ldloc.s 5
+00c5: ldloc.s 6
+00c7: op_37
+00c8: ldloc.2
+00c9: ldc.i4 878419368
+00ce: dup
+00cf: br.s +6
+00d1: ldc.i4 1793762086
+00d6: dup
+00d7: pop
+00d8: br -792
+00dd: ldloc.s 13
+00df: stloc.1
+00e0: ldc.i4 441811778
+00e5: br -805
+00ea: ldloca.s 0
+00ec: call MethodDef:59:⁬‌‌⁯‬‭⁭‍⁮‫‏‌⁬‪‎⁬⁭⁪‫‎⁭⁬⁮‍‪‫⁯⁫‬⁮⁬‍‪⁪‏‏‪⁭⁫‪‮
+00f1: ldloc.s 15
+00f3: ldc.i4 1516140485
+00f8: mul
+00f9: ldc.i4 1525586356
+00fe: xor
+00ff: br -831
+0104: ldc.i4.0
+0105: stloc.1
+0106: ldloc.s 15
+0108: ldc.i4 -580234576
+010d: mul
+010e: ldc.i4 -508398180
+0113: xor
+0114: br -852
+0119: ldarg.0
+011a: ldfld Field:19:‭‌⁬⁬⁪⁫⁬⁫⁬‫‮⁫​‌‎‮‬⁭‬⁬⁮‎‮‫⁮⁫‍‌‮​⁭‫‌​‌⁫⁪⁪‌‮‮
+011f: ldloc.s 9
+0121: callvirt MethodDef:52:‪⁫‮⁭​‪‌⁮‪‪⁯⁪⁫⁫⁭​⁯‎​⁭⁯⁪‮⁫‎⁬‏‫‍⁯‮‮⁯‫‭‬‪‮‌⁯‮
+0126: ldc.i4 1754731831
+012b: br -875
+0130: ldarg.0
+0131: ldfld Field:11:‮‮‫⁯⁬‭⁭‌‭​⁯‮‬‍​‪‏‭‭⁮‎⁪⁮‬⁫‎⁪‪‌⁪⁫‎⁯⁪​‬‬​‫‎‮
+0136: ldloc.0
+0137: ldfld Field:45:‌⁬​⁫‌⁬‭⁪‬‭‏‮‏‭‎⁫‪​⁮‮‪‎‍‍‮‌‏‪‮‎‮‫⁯​​‏​‬‌‪‮
+013c: ldc.i4.4
+013d: shl
+013e: ldloc.s 8
+0140: add
+0141: ldelema tok:02000002
+0146: ldarg.0
+0147: ldfld Field:22:‌‪⁫‫‮‌⁭‏‍⁫⁫⁬‍‫‍‪‬⁮⁮‪‌‮‭‫‏‬‎⁫‏⁬⁯‌‪‬⁭‪‍‏‌⁪‮
+014c: call MethodDef:14:⁬⁫⁮‏‪⁪‬‌‮‮‍‏⁬‮‮⁪‬⁪‮⁪⁯​‏‭‍​‏⁫‪⁭‮⁯‬‮⁫​​⁮​⁫‮
+0151: brfalse.s +8
+0153: ldc.i4 1945799157
+0158: dup
+0159: br.s +6
+015b: ldc.i4 1576884380
+0160: dup
+0161: pop
+0162: ldloc.s 15
+0164: ldc.i4 -598221704
+0169: mul
+016a: xor
+016b: br -939
+0170: ldloca.s 0
+0172: call MethodDef:56:‍⁪‎‍⁪‌‮⁯⁪⁭⁬‌‪⁪‍‍‭⁭‬​⁫‌⁫‎‬⁮‬‭‌⁬‌⁭‭​‏⁮‪‍⁫‭‮
+0177: ldloc.s 5
+0179: ldc.i4.1
+017a: conv.i8
+017b: add
+017c: stloc.s 5
+017e: ldloc.s 15
+0180: ldc.i4 -835973890
+0185: mul
+0186: ldc.i4 995593178
+018b: xor
+018c: br -972
+0191: ldloc.1
+0192: ldarg.0
+0193: ldfld Field:20:‪‪⁭⁭‮‎‭‍⁯‍​‭⁫‬‍⁭‭‫‭‏‫⁬​‬⁬‫‫‫‮⁬​‮‭⁯‬⁯‌‫⁪‌‮
+0198: ldloc.1
+0199: ldloc.s 13
+019b: sub
+019c: ldc.i4.1
+019d: sub
+019e: ldarg.0
+019f: ldfld Field:22:‌‪⁫‫‮‌⁭‏‍⁫⁫⁬‍‫‍‪‬⁮⁮‪‌‮‭‫‏‬‎⁫‏⁬⁯‌‪‬⁭‪‍‏‌⁪‮
+01a4: ldloc.s 14
+01a6: call MethodDef:19:‍⁫‌‌⁭‎‏⁭​‌⁫⁭‬‎⁭‍⁪‭‬‫⁫⁫‬‬‍‫‌‌‭‭⁪‌⁪⁮‫​⁬‪⁯⁬‮
+01ab: add
+01ac: stloc.1
+01ad: ldloc.s 15
+01af: ldc.i4 120284483
+01b4: mul
+01b5: ldc.i4 221597791
+01ba: xor
+01bb: br -1019
+01c0: ldloc.1
+01c1: stloc.2
+01c2: ldloc.s 12
+01c4: stloc.1
+01c5: ldc.i4 1158029715
+01ca: br -1034
+01cf: ldc.i4.2
+01d0: ldarg.0
+01d1: ldfld Field:17:‍​⁮​⁬⁬‮‪‭‎‏⁬‫⁪‭‭‎‮⁮⁮‮‮⁫⁭⁯‌‮‭‌‌‎‬‏‌‏⁭⁮‏⁯‏‮
+01d6: ldarg.0
+01d7: ldfld Field:22:‌‪⁫‫‮‌⁭‏‍⁫⁫⁬‍‫‍‪‬⁮⁮‪‌‮‭‫‏‬‎⁫‏⁬⁯‌‪‬⁭‪‍‏‌⁪‮
+01dc: ldloc.s 8
+01de: callvirt MethodDef:35:⁭​⁫⁪‏‪‍⁪‫​‌‫⁬​‫⁬‪⁪‎⁪‏⁮​⁪⁪‪‬‏‎‌‎‏‭‌⁭‎‫⁫‪‭‮
+01e3: add
+01e4: stloc.s 11
+01e6: ldloc.s 15
+01e8: ldc.i4 1059276686
+01ed: mul
+01ee: ldc.i4 2138766016
+01f3: xor
+
+== Method row 15 RVA 0x410c raw=0x410c name=.ctor size=40 ==
+0000: br -1076
+0005: ldloc.s 5
+0007: conv.u4
+0008: ldarg.0
+0009: ldfld Field:28:⁬‌‮⁭‏⁬‍⁯‏‬‏‪⁮‮‎⁮⁮⁫⁪⁮‪⁭⁪‫‪‍​⁬‍⁪‍⁪‮⁫‍​⁮⁭‎⁪‮
+000e: and
+000f: stloc.s 8
+0011: ldc.i4 2000678700
+0016: br -1098
+001b: ldarg.0
+001c: ldfld Field:19:‭‌⁬⁬⁪⁫⁬⁫⁬‫‮⁫​‌‎‮‬⁭‬⁬⁮‎‮‫⁮⁫‍‌‮​⁭‫‌​‌⁫⁪⁪‌‮‮
+0021: callvirt MethodDef:49:‬‭‌⁯‏‪⁫⁭⁯‬⁭‎⁭‎⁪‌‏⁯​⁮‎‎‫⁬‪‮​‏​⁭‍‏‌‬‎⁯‭⁮‮‮‮
+0026: ldloc.s 15
+
+== Method row 16 RVA 0x4134 raw=0x4134 name=⁬‮⁪‍‌⁫‬⁫‭⁮‬‫⁬‫‬‬⁭‎‭‫‮⁮⁪⁪‬‫⁯‮‍‌⁪‪‍‏‭‮‍⁬‮⁯‮ size=156 ==
+0000: ldc.i4 881308944
+0005: mul
+0006: ldc.i4 94364193
+000b: xor
+000c: br -1128
+0011: ldarg.0
+0012: ldfld Field:19:‭‌⁬⁬⁪⁫⁬⁫⁬‫‮⁫​‌‎‮‬⁭‬⁬⁮‎‮‫⁮⁫‍‌‮​⁭‫‌​‌⁫⁪⁪‌‮‮
+0017: ldc.i4.0
+0018: callvirt MethodDef:53:⁭⁪‌‏‭‏​⁪‏⁪‪⁮⁬‌‬‮‎⁯‏⁪‌⁮‭​‎⁯⁯​‫⁮‌⁭⁮⁮‭⁭‭​‭‭‮
+001d: stloc.s 10
+001f: ldloc.s 15
+0021: ldc.i4 567891878
+0026: mul
+0027: ldc.i4 1501854466
+002c: xor
+002d: br -1161
+0032: ldc.i4.0
+0033: stloc.2
+0034: ldloc.s 15
+0036: ldc.i4 1687163761
+003b: mul
+003c: ldc.i4 -1672898366
+0041: xor
+0042: br -1182
+0047: ldloca.s 0
+0049: call MethodDef:57:‭‭‬⁪⁮‍⁭‪‪⁭‌‏‏​‮⁪‮​‫⁫⁮⁫⁯‌⁮‭⁬‫‌⁬‬‬⁬‏‏‏⁬⁬⁬‬‮
+004e: ldloc.s 15
+0050: ldc.i4 -224273817
+0055: mul
+0056: ldc.i4 -1444497397
+005b: xor
+005c: br -1208
+0061: ldarg.0
+0062: ldfld Field:19:‭‌⁬⁬⁪⁫⁬⁫⁬‫‮⁫​‌‎‮‬⁭‬⁬⁮‎‮‫⁮⁫‍‌‮​⁭‫‌​‌⁫⁪⁪‌‮‮
+0067: ldarg.0
+0068: ldfld Field:19:‭‌⁬⁬⁪⁫⁬⁫⁬‫‮⁫​‌‎‮‬⁭‬⁬⁮‎‮‫⁮⁫‍‌‮​⁭‫‌​‌⁫⁪⁪‌‮‮
+006d: ldloc.1
+006e: callvirt MethodDef:53:⁭⁪‌‏‭‏​⁪‏⁪‪⁮⁬‌‬‮‎⁯‏⁪‌⁮‭​‎⁯⁯​‫⁮‌⁭⁮⁮‭⁭‭​‭‭‮
+0073: callvirt MethodDef:52:‪⁫‮⁭​‪‌⁮‪‪⁯⁪⁫⁫⁭​⁯‎​⁭⁯⁪‮⁫‎⁬‏‫‍⁯‮‮⁯‫‭‬‪‮‌⁯‮
+0078: ldloc.s 15
+007a: ldc.i4 -1716984853
+007f: mul
+0080: ldc.i4 45829682
+0085: xor
+0086: br -1250
+008b: ldarg.0
+008c: ldfld Field:16:⁪‎⁯‭⁭‏‭‪‍‫⁭‪⁪‭‎‫‍⁫⁯‏‭‌‌‫‬​‏‎⁯​⁪‮⁯⁭‬⁬⁪‮‭‍‮
+0091: ldloc.0
+0092: ldfld Field:45:‌⁬​⁫‌⁬‭⁪‬‭‏‮‏‭‎⁫‪​⁮‮‪‎‍‍‮‌‏‪‮‎‮‫⁯​​‏​‬‌‪‮
+0097: ldelema tok:02000002
+
+== Method row 19 RVA 0x4388 raw=0x4388 name=‍⁫‌‌⁭‎‏⁭​‌⁫⁭‬‎⁭‍⁪‭‬‫⁫⁫‬‬‍‫‌‌‭‭⁪‌⁪⁮‫​⁬‪⁯⁬‮ size=168 ==
+0000: conv.ovf.u8.un
+0001: dup
+0002: pop
+0003: ldloc.s 15
+0005: ldc.i4 1228227845
+000a: mul
+000b: xor
+000c: br -1724
+0011: ldloc.3
+0012: stloc.s 12
+0014: ldloc.s 15
+0016: ldc.i4 -336749853
+001b: mul
+001c: ldc.i4 1756663135
+0021: xor
+0022: br -1746
+0027: ldloc.s 5
+0029: ldc.i4.1
+002a: conv.i8
+002b: add
+002c: stloc.s 5
+002e: ldloc.s 15
+0030: ldc.i4 135738071
+0035: mul
+0036: ldc.i4 -505194409
+003b: xor
+003c: br -1772
+0041: ldloc.s 15
+0043: ldc.i4 -2003572993
+0048: mul
+0049: ldc.i4 91352379
+004e: xor
+004f: br -1791
+0054: ldloc.3
+0055: stloc.s 4
+0057: ldc.i4 500683229
+005c: br -1804
+0061: ldarg.0
+0062: ldfld Field:15:⁮⁮⁬‪‬‍‎‬‭‪⁬‭⁬⁬​‎‎‭‪‌‍‫‮‬⁫‫⁫⁭‮​‍⁪‭⁫‮⁮‏⁬⁫‪‮
+0067: ldloc.0
+0068: ldfld Field:45:‌⁬​⁫‌⁬‭⁪‬‭‏‮‏‭‎⁫‪​⁮‮‪‎‍‍‮‌‏‪‮‎‮‫⁯​​‏​‬‌‪‮
+006d: ldelema tok:02000002
+0072: ldarg.0
+0073: ldfld Field:22:‌‪⁫‫‮‌⁭‏‍⁫⁫⁬‍‫‍‪‬⁮⁮‪‌‮‭‫‏‬‎⁫‏⁬⁯‌‪‬⁭‪‍‏‌⁪‮
+0078: call MethodDef:14:⁬⁫⁮‏‪⁪‬‌‮‮‍‏⁬‮‮⁪‬⁪‮⁪⁯​‏‭‍​‏⁫‪⁭‮⁯‬‮⁫​​⁮​⁫‮
+007d: brfalse.s +8
+007f: ldc.i4 783380291
+0084: dup
+0085: br.s +6
+0087: ldc.i4 557665388
+008c: dup
+008d: pop
+008e: br -1854
+0093: ldloc.1
+0094: conv.u8
+0095: ldloc.s 5
+0097: op_37
+0098: ldloc.2
+0099: ldc.i4 1132090135
+009e: dup
+009f: br.s +6
+00a1: ldc.i4 434502311
+00a6: dup
+00a7: pop
+
+== Method row 20 RVA 0x4430 raw=0x4430 name=⁫‎⁯‫⁯⁯⁯⁭‪‪‪⁫⁫⁮‪‎‎‍‬‎‎‮⁫‬⁬‭‎‎​‬‫‎‮‏⁪⁬‏‬⁪⁯‮ size=196 ==
+0000: br -1880
+0005: ldloc.s 15
+0007: ldc.i4 -1529985549
+000c: mul
+000d: ldc.i4 1862133988
+0012: xor
+0013: br -1899
+0018: ldloc.s 4
+001a: stloc.s 12
+001c: ldloc.3
+001d: stloc.s 4
+001f: ldc.i4 1262283442
+0024: br -1916
+0029: ldc.i4.0
+002a: conv.i8
+002b: stloc.s 5
+002d: ldarg.s 4
+002f: stloc.s 6
+0031: ldloc.s 15
+0033: ldc.i4 1103963580
+0038: mul
+0039: ldc.i4 -457954003
+003e: xor
+003f: br -1943
+0044: ldloca.s 0
+0046: call MethodDef:55:‫‏‫‎⁭⁭‪⁯‮⁫⁯‮‎‌‬‮​‏‬‪‪⁬⁮‫‌⁯‬⁮⁯‬⁯‬‌‮‮⁮‮⁮‭‮‮
+004b: ldloc.s 15
+004d: ldc.i4 706103548
+0052: mul
+0053: ldc.i4 -1394939484
+0058: xor
+0059: br -1969
+005e: ldloca.s 0
+0060: call MethodDef:60:‮‏⁯‫‍‎⁬⁬⁪‎⁫⁪‪‬⁬⁪‏‫‎‪‫‌‬‮‭‌​‮‌⁭⁫⁬⁪‭⁭‮⁮‬‮‌‮
+0065: brtrue.s +8
+0067: ldc.i4 -2110178839
+006c: dup
+006d: br.s +6
+006f: ldc.i4 -72583873
+0074: dup
+0075: pop
+0076: ldloc.s 15
+0078: ldc.i4 1061544914
+007d: mul
+007e: xor
+007f: br -2007
+0084: ldarg.0
+0085: ldfld Field:22:‌‪⁫‫‮‌⁭‏‍⁫⁫⁬‍‫‍‪‬⁮⁮‪‌‮‭‫‏‬‎⁫‏⁬⁯‌‪‬⁭‪‍‏‌⁪‮
+008a: callvirt MethodDef:21:⁭⁬⁮‌‎‬⁬‮​‪‫​⁬‬‫‮⁪‍⁬‪⁫⁬‬⁭‪⁬‬‍‪‬⁮‪⁪‍‏⁫‍‮⁪‍‮
+008f: ret
+0090: stloc.s 48
+0092: ldloc.0
+0093: nop
+0094: op_e7
+0095: nop
+0096: nop
+0097: nop
+0098: stloc.3
+0099: nop
+009a: nop
+009b: ldloc.s 3
+009d: ldc.i4.0
+009e: ldelem.u1
+009f: op_1f 9
+00a1: op_5d
+00a2: stloc.0
+00a3: ldarg.1
+00a4: ldc.i4.0
+00a5: ldelem.u1
+00a6: op_1f 9
+00a8: div
+00a9: dup
+00aa: ldc.i4.5
+00ab: op_5d
+00ac: stloc.1
+00ad: ldc.i4.5
+00ae: div
+00af: stloc.2
+00b0: ldc.i4.0
+00b1: stloc.3
+00b2: ldc.i4.0
+00b3: stloc.s 4
+00b5: ldc.i4 -616599910
+00ba: ldc.i4 -2104978768
+00bf: xor
+00c0: dup
+00c1: stloc.s 5
+00c3: ldc.i4.8
+
+== Method row 21 RVA 0x44f4 raw=0x44f4 name=⁭⁬⁮‌‎‬⁬‮​‪‫​⁬‬‫‮⁪‍⁬‪⁫⁬‬⁭‪⁬‬‍‪‬⁮‪⁪‍‏⁫‍‮⁪‍‮ size=20 ==
+0000: op_5e
+0001: switch <truncated switch 8>
+
+== Method row 25 RVA 0x476c raw=0x476c name=.ctor size=336 ==
+0000: ldelem.i8
+0001: ldind.u1
+0002: op_ea
+0003: ldloc.1
+0004: mul
+0005: ldc.i4 840510188
+000a: xor
+000b: br -176
+0010: ldarg.0
+0011: ldflda Field:32:⁯‪‫‍⁬⁫⁫‎‫⁬⁪⁯‬‭⁮​‏⁭⁫⁮⁫⁪⁯‪⁫⁪‮⁭‪⁭‍‎‏⁯⁪⁪‫⁫⁫‏‮
+0016: call MethodDef:13:‬⁪‮‬⁪​⁮⁭‭‮‮⁯​‫⁬​‮⁫⁬⁪‏‏‫‍‏‎‏⁪‮‪⁭‮⁫‪‪‫⁮​⁭‬‮
+001b: ldloc.1
+001c: ldc.i4 1669507185
+0021: mul
+0022: ldc.i4 244772197
+0027: xor
+0028: br -205
+002d: ldarg.0
+002e: ldflda Field:33:‌‎‪‌⁪‬⁯⁮‏‫​‪⁭⁫‎‎‪‫⁬‪‌⁫‭‎⁫‌‍⁭⁭‌‌‮‫‭‮‏⁪​‌‮
+0033: call MethodDef:16:⁬‮⁪‍‌⁫‬⁫‭⁮‬‫⁬‫‬‬⁭‎‭‫‮⁮⁪⁪‬‫⁯‮‍‌⁪‪‍‏‭‮‍⁬‮⁯‮
+0038: ret
+0039: nop
+003a: nop
+003b: nop
+003c: stloc.s 48
+003e: ldarg.3
+003f: nop
+0040: leave.s
+0041: nop
+0042: nop
+0043: nop
+0044: ldloc.0
+0045: nop
+0046: nop
+0047: ldloc.s 2
+0049: ldflda Field:31:‫‍​‏‏⁫‏‬‏⁭‫⁬⁬⁬‎⁭‏​⁫‪⁭​⁫‬⁫⁪⁫⁮‎‫‏⁮‬‎‭‬‍‬⁮‫‮
+004e: ldarg.1
+004f: call MethodDef:14:⁬⁫⁮‏‪⁪‬‌‮‮‍‏⁬‮‮⁪‬⁪‮⁪⁯​‏‭‍​‏⁫‪⁭‮⁯‬‮⁫​​⁮​⁫‮
+0054: brtrue.s +68
+0056: ldc.i4 -1957704392
+005b: ldc.i4 -809302802
+0060: xor
+0061: dup
+0062: stloc.1
+0063: ldc.i4.7
+0064: op_5e
+0065: switch +90,+53,+5,+20,+129,-48,+158
+0086: br +153
+008b: ldloc.1
+008c: ldc.i4 -2142075972
+0091: mul
+0092: ldc.i4 -690417744
+0097: xor
+0098: br.s -63
+009a: ldc.i4.8
+009b: stloc.0
+009c: ldarg.0
+009d: ldflda Field:32:⁯‪‫‍⁬⁫⁫‎‫⁬⁪⁯‬‭⁮​‏⁭⁫⁮⁫⁪⁯‪⁫⁪‮⁭‪⁭‍‎‏⁯⁪⁪‫⁫⁫‏‮
+00a2: ldarg.1
+00a3: call MethodDef:14:⁬⁫⁮‏‪⁪‬‌‮‮‍‏⁬‮‮⁪‬⁪‮⁪⁯​‏‭‍​‏⁫‪⁭‮⁯‬‮⁫​​⁮​⁫‮
+00a8: brfalse.s +8
+00aa: ldc.i4 -2075656543
+00af: dup
+00b0: br.s +6
+00b2: ldc.i4 -1607802747
+00b7: dup
+00b8: pop
+00b9: br.s -96
+00bb: ldarg.0
+00bc: ldfld Field:29:⁪‍‫‌‭‍⁫‌‭‬‪‭⁯‪‫​‮⁯‍‌‍⁫‎​‍‬‏‌‭⁭‬‬⁫‬‏⁪‭‍‍‏‮
+00c1: ldarg.2
+00c2: ldelema tok:02000003
+00c7: ldarg.1
+00c8: call MethodDef:17:⁯‎‫‏⁭‏⁯⁮​‪⁯‏⁭‍‍‎‭⁫​‍⁬‬⁮‍‌⁭‫‏‬‪‏⁯‌‍‬‎‫⁭‬‮
+00cd: ret
+00ce: ldloc.1
+00cf: ldc.i4 732240760
+00d4: mul
+00d5: ldc.i4 -1801177553
+00da: xor
+00db: br -133
+00e0: ldloc.0
+00e1: ldarg.0
+00e2: ldfld Field:30:‌⁫‫‬‏⁬‎‮⁪‮‎‎⁬‬⁬⁪⁪‍‎⁫​‫‎⁫​‏‏‍‍⁮​‏⁮‎​⁬‬​⁯⁭‮
+00e7: ldarg.2
+00e8: ldelema tok:02000003
+00ed: ldarg.1
+00ee: call MethodDef:17:⁯‎‫‏⁭‏⁯⁮​‪⁯‏⁭‍‍‎‭⁫​‍⁬‬⁮‍‌⁭‫‏‬‪‏⁯‌‍‬‎‫⁭‬‮
+00f3: add
+00f4: stloc.0
+00f5: ldloc.1
+00f6: ldc.i4 -273605501
+00fb: mul
+00fc: ldc.i4 97713661
+0101: xor
+0102: br -172
+0107: ldloc.0
+0108: ldc.i4.8
+0109: add
+010a: stloc.0
+010b: ldloc.0
+010c: ldarg.0
+010d: ldflda Field:33:‌‎‪‌⁪‬⁯⁮‏‫​‪⁭⁫‎‎‪‫⁬‪‌⁫‭‎⁫‌‍⁭⁭‌‌‮‫‭‮‏⁪​‌‮
+0112: ldarg.1
+0113: call MethodDef:17:⁯‎‫‏⁭‏⁯⁮​‪⁯‏⁭‍‍‎‭⁫​‍⁬‬⁮‍‌⁭‫‏‬‪‏⁯‌‍‬‎‫⁭‬‮
+0118: add
+0119: stloc.0
+011a: ldc.i4 -924083320
+011f: br -201
+0124: ldloc.0
+0125: ret
+0126: nop
+0127: nop
+0128: stloc.s 48
+012a: ldarg.2
+012b: nop
+012c: brtrue.s +0
+012e: nop
+012f: nop
+0130: op_01
+0131: nop
+0132: nop
+0133: ldloc.s 2
+0135: op_1f 16
+0137: newarr tok:02000003
+013c: stfld Field:29:⁪‍‫‌‭‍⁫‌‭‬‪‭⁯‪‫​‮⁯‍‌‍⁫‎​‍‬‏‌‭⁭‬‬⁫‬‏⁪‭‍‍‏‮
+0141: ldarg.0
+0142: op_1f 16
+0144: newarr tok:02000003
+0149: stfld Field:30:‌⁫‫‬‏⁬‎‮⁪‮‎‎⁬‬⁬⁪⁪‍‎⁫​‫‎⁫​‏‏‍‍⁮​‏⁮‎​⁬‬​⁯⁭‮
+014e: ldarg.0
+014f: ldc.i4.8
+
+== Method row 27 RVA 0x4978 raw=0x4978 name=⁯‬⁫‎​⁮⁯‍‪‬‪⁫⁮⁭⁭⁮‍‫‭‎​‫‍⁫‮‬‭‮‍⁫‬‏⁪‏‪⁪⁫⁬‍‏‮ size=28 ==
+0000: ldc.r8
+0001: nop
+0002: nop
+0003: ldarg.2
+0004: ldloc.1
+0005: ldelema tok:02000008
+000a: call MethodDef:43:‬⁬‫‮‎‌⁭‌⁫‌‭⁬​‏‫‏‍​‬⁪⁫⁫⁯‌⁬‬‌‪⁮​‮⁬‫​‍‭‫⁭⁮‎‮
+000f: ldc.i4 1207594144
+0014: br -165
+0019: ldloc.1
+001a: ldc.i4.1
+001b: add
+
+== Method row 30 RVA 0x4cc4 raw=0x4cc4 name=‫​‍‍⁪‍⁭⁫‎‪​‌‭⁯‏‮⁬‎⁪⁭‭‭‭⁪‎⁭⁯⁫⁪‍‏‪‏‎‮⁬‎⁯​‎‮ size=2044 ==
+0000: op_41
+0001: mul.ovf.un
+0002: op_fa
+0003: ldc.i4.1
+0004: xor
+0005: dup
+0006: stloc.3
+0007: op_1f 12
+0009: op_5e
+000a: switch -69,+73,+5,+176,+49,+235,+143,+263,+119,+91,+192,+34
+003f: br +258
+0044: ldloc.1
+0045: ldloc.2
+0046: beq.s +8
+0048: ldc.i4 294604466
+004d: dup
+004e: br.s +6
+0050: ldc.i4 1690621330
+0055: dup
+0056: pop
+0057: ldloc.3
+0058: ldc.i4 -1772450223
+005d: mul
+005e: xor
+005f: br.s -98
+0061: ldloc.3
+0062: ldc.i4 -695707863
+0067: mul
+0068: ldc.i4 2056381125
+006d: xor
+006e: br.s -113
+0070: ldarg.2
+0071: ldc.i4.1
+0072: shl
+0073: conv.u1
+0074: starg.s 2
+0076: ldloc.3
+0077: ldc.i4 117634226
+007c: mul
+007d: ldc.i4 -245454005
+0082: xor
+0083: br -137
+0088: ldloc.3
+0089: ldc.i4 764955908
+008e: mul
+008f: ldc.i4 -1118584220
+0094: xor
+0095: br -155
+009a: ldloc.0
+009b: ldc.i4 256
+00a0: op_37
+00a1: ldloc.2
+00a2: ldc.i4 710625314
+00a7: dup
+00a8: br.s +6
+00aa: ldc.i4 1321463274
+00af: dup
+00b0: pop
+00b1: br -183
+00b6: ldloc.0
+00b7: ldc.i4.1
+00b8: shl
+00b9: ldloc.2
+00ba: or
+00bb: stloc.0
+00bc: ldloc.3
+00bd: ldc.i4 -1787299616
+00c2: mul
+00c3: ldc.i4 215270871
+00c8: xor
+00c9: br -207
+00ce: ldloc.0
+00cf: ldc.i4.1
+00d0: shl
+00d1: ldarg.0
+00d2: ldfld Field:39:⁫⁯⁬‬⁫‮⁭⁭‎‬⁯‬⁯⁫‮⁮⁮⁫‫⁫⁮⁭‌‭‏⁪‎⁮⁯​‎‮‮‌⁮‍‌‏‭‎‮
+00d7: ldloc.0
+00d8: ldelema tok:02000002
+00dd: ldarg.1
+00de: call MethodDef:14:⁬⁫⁮‏‪⁪‬‌‮‮‍‏⁬‮‮⁪‬⁪‮⁪⁯​‏‭‍​‏⁫‪⁭‮⁯‬‮⁫​​⁮​⁫‮
+00e3: or
+00e4: stloc.0
+00e5: ldc.i4 1968398704
+00ea: br -240
+00ef: ldarg.2
+00f0: ldc.i4.7
+00f1: shr
+00f2: ldc.i4.1
+00f3: and
+00f4: stloc.1
+00f5: ldc.i4 332688453
+00fa: br -256
+00ff: ldarg.0
+0100: ldfld Field:39:⁫⁯⁬‬⁫‮⁭⁭‎‬⁯‬⁯⁫‮⁮⁮⁫‫⁫⁮⁭‌‭‏⁪‎⁮⁯​‎‮‮‌⁮‍‌‏‭‎‮
+0105: ldc.i4.1
+0106: ldloc.1
+0107: add
+0108: ldc.i4.8
+0109: shl
+010a: ldloc.0
+010b: add
+010c: ldelema tok:02000002
+0111: ldarg.1
+0112: call MethodDef:14:⁬⁫⁮‏‪⁪‬‌‮‮‍‏⁬‮‮⁪‬⁪‮⁪⁯​‏‭‍​‏⁫‪⁭‮⁯‬‮⁫​​⁮​⁫‮
+0117: stloc.2
+0118: ldloc.3
+0119: ldc.i4 1469187911
+011e: mul
+011f: ldc.i4 -1592149873
+0124: xor
+0125: br -299
+012a: ldloc.0
+012b: ldc.i4 256
+0130: op_37
+0131: ldloc.2
+0132: ldc.i4 2033343182
+0137: dup
+0138: br.s +6
+013a: ldc.i4 261987375
+013f: dup
+0140: pop
+0141: br -327
+0146: ldloc.0
+0147: conv.u1
+0148: ret
+0149: nop
+014a: nop
+014b: nop
+014c: stloc.s 48
+014e: ldarg.2
+014f: nop
+0150: conv.i1
+0151: nop
+0152: nop
+0153: nop
+0154: op_01
+0155: nop
+0156: nop
+0157: ldloc.s 2
+0159: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+015e: ldarg.1
+015f: beq.s +65
+0161: ldc.i4 -1459857493
+0166: ldc.i4 -416915570
+016b: xor
+016c: dup
+016d: stloc.0
+016e: ldc.i4.4
+016f: op_5e
+0170: switch +43,+2,-36,+29
+0185: br.s +41
+0187: ldarg.0
+0188: ldarg.1
+0189: newarr tok:01000019
+018e: stfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+0193: ldloc.0
+0194: ldc.i4 1338200132
+0199: mul
+019a: ldc.i4 257957197
+019f: xor
+01a0: br.s -60
+01a2: ldarg.0
+01a3: ldarg.1
+01a4: stfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+01a9: ldc.i4 -1386615622
+01ae: br.s -74
+01b0: ldarg.0
+01b1: ldc.i4.0
+01b2: stfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+01b7: ldarg.0
+01b8: ldc.i4.0
+01b9: stfld Field:43:‫‪‌‮⁫‍‮⁯⁪‎⁪‮⁫⁯‬‌‎‬‪‌‏‌⁯⁭‮‏⁭‭‪⁪​‎⁫‏⁮‬⁪‍‎‪‮
+01be: ret
+01bf: nop
+01c0: stloc.s 48
+01c2: ldarg.2
+01c3: nop
+01c4: stsfld tok:01000000
+01c9: nop
+01ca: nop
+01cb: ldloc.s 2
+01cd: call MethodDef:49:‬‭‌⁯‏‪⁫⁭⁯‬⁭‎⁭‎⁪‌‏⁯​⁮‎‎‫⁬‪‮​‏​⁭‍‏‌‬‎⁯‭⁮‮‮‮
+01d2: ldc.i4 -214919357
+01d7: ldc.i4 -256980261
+01dc: xor
+01dd: dup
+01de: stloc.0
+01df: ldc.i4.5
+01e0: op_5e
+01e1: switch +81,+2,+59,+37,-40
+01fa: br.s +79
+01fc: ldarg.0
+01fd: ldarg.1
+01fe: stfld Field:42:‪‪‏⁪⁫‮⁭⁫⁮‮‍‪‏‬⁬‎‪​⁭⁮⁬‭‏‍‌⁭⁭‫‍‬‎‬‮⁮⁮⁯⁫‌⁪⁬‮
+0203: ldarg.2
+0204: brfalse.s +8
+0206: ldc.i4 2119736111
+020b: dup
+020c: br.s +6
+020e: ldc.i4 735504140
+0213: dup
+0214: pop
+0215: ldloc.0
+0216: ldc.i4 -1883986609
+021b: mul
+021c: xor
+021d: br.s -72
+021f: ldarg.0
+0220: ldc.i4.0
+0221: stfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+0226: ldloc.0
+0227: ldc.i4 -898767653
+022c: mul
+022d: ldc.i4 -1144311803
+0232: xor
+0233: br.s -94
+0235: ldarg.0
+0236: ldc.i4.0
+0237: stfld Field:43:‫‪‌‮⁫‍‮⁯⁪‎⁪‮⁫⁯‬‌‎‬‪‌‏‌⁯⁭‮‏⁭‭‪⁪​‎⁫‏⁮‬⁪‍‎‪‮
+023c: ldloc.0
+023d: ldc.i4 -289919642
+0242: mul
+0243: ldc.i4 1630653479
+0248: xor
+0249: br.s -116
+024b: ret
+024c: stloc.s 48
+024e: ldloc.1
+024f: nop
+0250: castclass tok:01000000
+0255: nop
+0256: nop
+0257: ldloc.s 2
+0259: call MethodDef:50:‭⁫⁮‫‍‬‏⁫⁭‮‍⁭‏‏⁫‏‪‭​‬​‌‬⁪‪‌‫⁯‌⁫‭‪⁫‌‮⁭‪‫‫⁮‮
+025e: ldc.i4 453746175
+0263: ldc.i4 919270749
+0268: xor
+0269: dup
+026a: stloc.0
+026b: ldc.i4.4
+026c: op_5e
+026d: switch +73,+24,+2,-36
+0282: br.s +71
+0284: ldarg.0
+0285: ldnull
+0286: stfld Field:42:‪‪‏⁪⁫‮⁭⁫⁮‮‍‪‏‬⁬‎‪​⁭⁮⁬‭‏‍‌⁭⁭‫‍‬‎‬‮⁮⁮⁯⁫‌⁪⁬‮
+028b: ldloc.0
+028c: ldc.i4 330203751
+0291: mul
+0292: ldc.i4 -628831958
+0297: xor
+0298: br.s -55
+029a: ldarg.0
+029b: ldfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+02a0: ldlen
+02a1: conv.i4
+02a2: newarr tok:01000019
+02a7: ldc.i4.0
+02a8: ldarg.0
+02a9: ldfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+02ae: ldc.i4.0
+02af: ldarg.0
+02b0: ldfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+02b5: ldlen
+02b6: conv.i4
+02b7: call MemberRef:16:BlockCopy
+02bc: ldloc.0
+02bd: ldc.i4 -1451772839
+02c2: mul
+02c3: ldc.i4 -1737746536
+02c8: xor
+02c9: br.s -104
+02cb: ret
+02cc: stloc.s 48
+02ce: ldloc.0
+02cf: nop
+02d0: mul.ovf.un
+02d1: nop
+02d2: nop
+02d3: nop
+02d4: ldloc.0
+02d5: nop
+02d6: nop
+02d7: ldloc.s 2
+02d9: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+02de: ldarg.0
+02df: ldfld Field:43:‫‪‌‮⁫‍‮⁯⁪‎⁪‮⁫⁯‬‌‎‬‪‌‏‌⁯⁭‮‏⁭‭‪⁪​‎⁫‏⁮‬⁪‍‎‪‮
+02e4: sub
+02e5: stloc.0
+02e6: ldc.i4 -1302919271
+02eb: ldc.i4 -226104746
+02f0: xor
+02f1: dup
+02f2: stloc.1
+02f3: ldc.i4.7
+02f4: op_5e
+02f5: switch +154,+5,+135,+52,-48,+33,+110
+0316: br +149
+031b: ldloc.0
+031c: brtrue.s +8
+031e: ldc.i4 -898974350
+0323: dup
+0324: br.s +6
+0326: ldc.i4 -920193823
+032b: dup
+032c: pop
+032d: ldloc.1
+032e: ldc.i4 1769327808
+0333: mul
+0334: xor
+0335: br.s -76
+0337: ldarg.0
+0338: ldarg.0
+0339: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+033e: stfld Field:43:‫‪‌‮⁫‍‮⁯⁪‎⁪‮⁫⁯‬‌‎‬‪‌‏‌⁯⁭‮‏⁭‭‪⁪​‎⁫‏⁮‬⁪‍‎‪‮
+0343: ldc.i4 -419122194
+0348: br.s -95
+034a: ldarg.0
+034b: ldfld Field:42:‪‪‏⁪⁫‮⁭⁫⁮‮‍‪‏‬⁬‎‪​⁭⁮⁬‭‏‍‌⁭⁭‫‍‬‎‬‮⁮⁮⁯⁫‌⁪⁬‮
+0350: ldarg.0
+0351: ldfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+0356: ldarg.0
+0357: ldfld Field:43:‫‪‌‮⁫‍‮⁯⁪‎⁪‮⁫⁯‬‌‎‬‪‌‏‌⁯⁭‮‏⁭‭‪⁪​‎⁫‏⁮‬⁪‍‎‪‮
+035c: ldloc.0
+035d: callvirt MemberRef:40:Write
+0362: ldarg.0
+0363: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+0368: ldarg.0
+0369: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+036e: op_34
+036f: ldloc.2
+0370: ldc.i4 -1336340616
+0375: dup
+0376: br.s +6
+0378: ldc.i4 -1371068148
+037d: dup
+037e: pop
+037f: br -153
+0384: ldarg.0
+0385: ldc.i4.0
+0386: stfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+038b: ldloc.1
+038c: ldc.i4 -712911867
+0391: mul
+0392: ldc.i4 -608741446
+0397: xor
+0398: br -178
+039d: ret
+039e: ldloc.1
+039f: ldc.i4 -361942067
+03a4: mul
+03a5: ldc.i4 773377973
+03aa: xor
+03ab: br -197
+03b0: ret
+03b1: nop
+03b2: nop
+03b3: nop
+03b4: stloc.s 48
+03b6: ldloc.2
+03b7: nop
+03b8: op_41
+03b9: op_01
+03ba: nop
+03bb: nop
+03bc: ldarg.s 0
+03be: nop
+03bf: ldloc.s 2
+03c1: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+03c6: ldarg.1
+03c7: sub
+03c8: ldc.i4.1
+03c9: sub
+03ca: stloc.0
+03cb: ldc.i4 1603312018
+03d0: ldc.i4 598894609
+03d5: xor
+03d6: dup
+03d7: stloc.2
+03d8: op_1f 10
+03da: op_5e
+03db: switch +99,+248,+5,+143,+200,+163,-61,+128,+72,+224
+0408: br +243
+040d: ldarg.0
+040e: ldfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+0413: ldarg.0
+0414: ldarg.0
+0415: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+041a: stloc.1
+041b: ldloc.1
+041c: ldc.i4.1
+041d: add
+041e: stfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+0423: ldloc.1
+0424: ldarg.0
+0425: ldfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+042a: ldloc.0
+042b: dup
+042c: ldc.i4.1
+042d: add
+042e: stloc.0
+042f: ldelem.u1
+0430: ldelem.ref
+0431: ldarg.0
+0432: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+0437: ldarg.0
+0438: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+043d: op_37
+043e: ldloc.2
+043f: ldc.i4 1937573745
+0444: dup
+0445: br.s +6
+0447: ldc.i4 1052093868
+044c: dup
+044d: pop
+044e: br.s -128
+0450: ldloc.0
+0451: ldarg.0
+0452: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+0457: add
+0458: stloc.0
+0459: ldloc.2
+045a: ldc.i4 215513490
+045f: mul
+0460: ldc.i4 -1742310604
+0465: xor
+0466: br -155
+046b: ldloc.0
+046c: ldarg.0
+046d: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+0472: op_34
+0473: ldloc.2
+0474: ldc.i4 991233067
+0479: dup
+047a: br.s +6
+047c: ldc.i4 361647512
+0481: dup
+0482: pop
+0483: br -184
+0488: ldarg.2
+0489: ldc.i4.1
+048a: sub
+048b: starg.s 2
+048d: ldc.i4 543428336
+0492: br -199
+0497: ldc.i4.0
+0498: stloc.0
+0499: ldloc.2
+049a: ldc.i4 -677377472
+049f: mul
+04a0: ldc.i4 1446361195
+04a5: xor
+04a6: br -219
+04ab: ldloc.0
+04ac: ldarg.0
+04ad: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+04b2: op_37
+04b3: ldloc.2
+04b4: ldc.i4 2055313391
+04b9: dup
+04ba: br.s +6
+04bc: ldc.i4 1177592796
+04c1: dup
+04c2: pop
+04c3: ldloc.2
+04c4: ldc.i4 -491359644
+04c9: mul
+04ca: xor
+04cb: br -256
+04d0: ldarg.0
+04d1: call MethodDef:50:‭⁫⁮‫‍‬‏⁫⁭‮‍⁭‏‏⁫‏‪‭​‬​‌‬⁪‪‌‫⁯‌⁫‭‪⁫‌‮⁭‪‫‫⁮‮
+04d6: ldloc.2
+04d7: ldc.i4 1407896132
+04dc: mul
+04dd: ldc.i4 739178540
+04e2: xor
+04e3: br -280
+04e8: ldarg.2
+04e9: ldc.i4.0
+04ea: op_35
+04eb: ldloc.2
+04ec: ldc.i4 677956566
+04f1: dup
+04f2: br.s +6
+04f4: ldc.i4 1552386859
+04f9: dup
+04fa: pop
+04fb: br -304
+0500: ret
+0501: nop
+0502: nop
+0503: nop
+0504: stloc.s 48
+0506: ldloc.0
+0507: nop
+0508: ldflda MethodDef:0:?
+050d: nop
+050e: nop
+050f: ldloc.s 2
+0511: ldfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+0516: ldarg.0
+0517: ldarg.0
+0518: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+051d: stloc.0
+051e: ldloc.0
+051f: ldc.i4.1
+0520: add
+0521: stfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+0526: ldloc.0
+0527: ldarg.1
+0528: ldelem.ref
+0529: ldc.i4 -1139676859
+052e: ldc.i4 -493951073
+0533: xor
+0534: dup
+0535: stloc.1
+0536: ldc.i4.4
+0537: op_5e
+0538: switch -36,+41,+2,+62
+054d: br.s +60
+054f: ldarg.0
+0550: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+0555: ldarg.0
+0556: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+055b: op_37
+055c: ldloc.2
+055d: ldc.i4 275459942
+0562: dup
+0563: br.s +6
+0565: ldc.i4 375318292
+056a: dup
+056b: pop
+056c: ldloc.1
+056d: ldc.i4 766263880
+0572: mul
+0573: xor
+0574: br.s -72
+0576: ldarg.0
+0577: call MethodDef:50:‭⁫⁮‫‍‬‏⁫⁭‮‍⁭‏‏⁫‏‪‭​‬​‌‬⁪‪‌‫⁯‌⁫‭‪⁫‌‮⁭‪‫‫⁮‮
+057c: ldloc.1
+057d: ldc.i4 1395756013
+0582: mul
+0583: ldc.i4 -1389669839
+0588: xor
+0589: br.s -93
+058b: ret
+058c: stloc.s 48
+058e: ldarg.2
+058f: nop
+0590: stind.r8
+0591: nop
+0592: nop
+0593: nop
+0594: ldloc.0
+0595: nop
+0596: nop
+0597: ldloc.s 2
+0599: ldfld Field:41:⁯⁪⁬‌⁮‫‎⁪⁬⁭‏‬‮⁫‮⁪‌​‮‮‌‫‏‏‌⁫‪⁮‮‪‎⁯⁫‮⁭‭‎‌‏‬‮
+059e: ldarg.1
+059f: sub
+05a0: ldc.i4.1
+05a1: sub
+05a2: stloc.0
+05a3: ldloc.0
+05a4: ldarg.0
+05a5: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+05aa: op_37
+05ab: brtrue +1628110624
+05b0: op_ee
+05b1: ldc.i4 -1052782003
+05b6: xor
+05b7: dup
+05b8: stloc.1
+05b9: ldc.i4.3
+05ba: op_5e
+05bb: switch -32,+2,+26
+05cc: br.s +24
+05ce: ldloc.0
+05cf: ldarg.0
+05d0: ldfld Field:44:‏‬‫‏‏​​⁬‮⁯​‮‬⁬​⁭⁭⁯⁫‏⁭⁫‮‮⁫‫⁪‮⁬‭⁮⁭⁪‪​‮‍‍​⁫‮
+05d5: add
+05d6: stloc.0
+05d7: ldloc.1
+05d8: ldc.i4 887760312
+05dd: mul
+05de: ldc.i4 1183731202
+05e3: xor
+05e4: br.s -53
+05e6: ldarg.0
+05e7: ldfld Field:40:‌⁫‎‬‫⁮⁪⁫‍‪⁯‌⁫⁬⁮⁮​‬‫‬‌⁮⁪‌‪⁮‭⁫⁫⁮‬‫‌‪‮‎‌⁮‌‍‮
+05ec: ldloc.0
+05ed: ldelem.u1
+05ee: ret
+05ef: nop
+05f0: stloc.s 48
+05f2: ldarg.2
+05f3: nop
+05f4: ldloc.2
+05f5: nop
+05f6: nop
+05f7: nop
+05f8: op_01
+05f9: nop
+05fa: nop
+05fb: ldloc.s 2
+05fd: ldc.i4.0
+05fe: stfld Field:45:‌⁬​⁫‌⁬‭⁪‬‭‏‮‏‭‎⁫‪​⁮‮‪‎‍‍‮‌‏‪‮‎‮‫⁯​​‏​‬‌‪‮
+0603: ret
+0604: stloc.s 48
+0606: ldarg.3
+0607: nop
+0608: op_be
+0609: nop
+060a: nop
+060b: nop
+060c: op_01
+060d: nop
+060e: nop
+060f: ldloc.s 2
+0611: ldfld Field:45:‌⁬​⁫‌⁬‭⁪‬‭‏‮‏‭‎⁫‪​⁮‮‪‎‍‍‮‌‏‪‮‎‮‫⁯​​‏​‬‌‪‮
+0616: ldc.i4.4
+0617: op_34
+0618: isinst tok:cdc73c20
+061d: ldc.i4.m1
+061e: ldc.i4 550886161
+0623: xor
+0624: dup
+0625: stloc.0
+0626: ldc.i4.7
+0627: op_5e
+0628: switch -48,+69,+118,+99,+24,+40,+2
+0649: br.s +116
+064b: ldarg.0
+064c: ldc.i4.0
+064d: stfld Field:45:‌⁬​⁫‌⁬‭⁪‬‭‏‮‏‭‎⁫‪​⁮‮‪‎‍‍‮‌‏‪‮‎‮‫⁯​​‏​‬‌‪‮
+0652: ldloc.0
+0
+
+== Method row 31 RVA 0x54c0 raw=0x54c0 name=‌⁫‭⁪‬​⁪⁯‭‍⁮⁯⁯⁮⁬‬‭‭​‪‭‎⁯‭‪‮⁮⁯⁯‭‌⁫‌‭⁪‏‍‏‎‫‮ size=244 ==
+0000: ldloc.0
+0001: call MethodDef:69:‌⁯‎‭‫‍‭⁪‪​‬‏⁪⁯‏‬⁯⁮⁫⁮⁮‏⁬‍⁮⁯⁯‎⁭​‎​‫⁪‏‫⁬‪⁭⁯‮
+0006: stsfld Field:46:‭‫⁭‭⁬⁭⁪‬⁫⁯⁮‮⁫⁭‏​‍⁬⁯⁯⁭‪‬‍‬‫‪‌⁮⁭​⁮‍⁫‏‭⁫‬‌‬‮
+000b: ldc.i4 30000
+0010: call MethodDef:70:‭‍⁭​⁮‪‭⁬‍⁬⁫‏‬⁬‬‏​‏‫‮⁭⁮‬‮‮‎⁮⁯⁪‭​⁭⁭⁫‫‪⁫⁯⁮‌‮
+0015: ldloc.s 6
+0017: ldc.i4 -849190525
+001c: mul
+001d: ldc.i4 -1337851638
+0022: xor
+0023: br.s -82
+0025: ldloc.2
+0026: call MethodDef:104:‍⁫⁭⁮‎⁭⁪⁫‫⁯‌‬‪​⁫⁬⁯‏‌‍‭⁪‮‭⁭‫‭‎‭‎⁫‏‌​⁭‏‫⁬​⁫‮
+002b: stloc.3
+002c: call MethodDef:63:​‌‮⁮⁭⁪‭‌⁫‪​⁫‮⁯‌⁪​‏‮⁬‎‪‍⁮⁯⁭⁫​⁪⁬⁮⁯‏‬⁪‏‍‪‭⁪‮
+0031: stloc.s 4
+0033: ldloc.s 6
+0035: ldc.i4 761039531
+003a: mul
+003b: ldc.i4 -769594171
+0040: xor
+0041: br.s -112
+0043: call MethodDef:71:‭⁫‪⁯⁮‭⁫‌‮‬​‏‮‬‏⁭‭⁮‌⁯⁭⁪‌‍⁫‭⁭​‭‌⁫‪‬‍⁯‏⁭⁪‬‪‮
+0048: ldloc.s 4
+004a: call MethodDef:72:​‮‏⁭‫‬‪⁯⁪​‌‬‫‌‍⁫⁯‬‍⁮⁭‮‍‏‏⁯⁪‎‬⁯⁯⁪‪⁭⁪‮⁮‌⁭⁭‮
+004f: ldloca.s 3
+0051: ldfld Field:52:‪‌⁭‎⁫‎‮⁫⁬‪⁬⁯⁭‏⁬‍‬⁫‍⁯‏‌⁫‫⁫⁪⁫‏⁬⁯‮‏‪‌⁭‌‫‭‬‍‮
+0056: ldc.i4.1
+0057: call MethodDef:95:⁪‏‬​‫⁯‬⁬‎⁮⁯⁬‏‪‬​‍‌‫​⁯⁯‫‪‍⁪⁫‮‮‮‎​‌‮⁫⁫⁭⁪⁭‫‮
+005c: stloc.s 5
+005e: ldloca.s 3
+0060: ldfld Field:54:⁬​‎‌‬‪‫‭‫‪‏⁫⁭⁪⁯⁭⁫‭⁭‮⁬‍‍‮‎‏⁭‫‫⁯⁪⁮⁮‬‮‭⁭‎‭‪‮
+0065: ldloca.s 3
+0067: ldfld Field:53:‮‍‍⁬‬‎⁪‌‬​‎‬⁭⁪⁬‫⁯⁮‪​‬‫‬‫‌⁮‭⁫‌‭⁫​⁪‮‭‏⁫⁮⁯⁪‮
+006c: ldloc.s 5
+006e: call MethodDef:64:‪⁬‪​⁮‬⁬⁫‍‏⁮⁪‭​⁬‪⁫‮⁪‬‎‭‮​⁫⁭⁯⁯​‫‏⁯‏⁮⁮‍​‍‎⁬‮
+0073: ldloc.s 6
+0075: ldc.i4 633682143
+007a: mul
+007b: ldc.i4 1105094448
+0080: xor
+0081: br -179
+0086: call MethodDef:103:‏‌‌‫‌​​⁯‮‍⁮⁯⁪‭⁭‏‭‪⁪​‍‍⁪‌‭‍⁫⁬‮⁯​‮⁮‏‬‎‏​⁯‌‮
+008b: stloc.1
+008c: ldsfld Field:46:‭‫⁭‭⁬⁭⁪‬⁫⁯⁮‮⁫⁭‏​‍⁬⁯⁯⁭‪‬‍‬‫‪‌⁮⁭​⁮‍⁫‏‭⁫‬‌‬‮
+0091: ldloc.1
+0092: ldc.i4.1
+0093: call MethodDef:96:⁭⁭⁯⁫⁪⁪‍‭‮​‏‍‫⁯‏‮‭⁯⁮⁯‮⁯​⁫⁯⁯⁬⁫‬⁪⁭⁬‬⁮‭‌​⁮‌⁬‮
+0098: stloc.2
+0099: ldloc.s 6
+009b: ldc.i4 -936708203
+00a0: mul
+00a1: ldc.i4 1154539341
+00a6: xor
+00a7: br -217
+00ac: ldc.i4 1671311776
+00b1: br.s +0
+00b3: call tok:2b000001
+00b8: call MethodDef:65:‌‎‬‪‭⁮⁯‫‭⁫‍‬⁬⁬‭⁫​‭‫‭⁬‏​‪‫⁪‭‮‌‪‏​⁬‬‫‮‬⁮⁬⁪‮
+00bd: ret
+00be: nop
+00bf: nop
+00c0: ldc.i4.5
+00c1: bgt.s +5
+00c3: nop
+00c4: op_c5
+00c5: nop
+00c6: nop
+00c7: nop
+00c8: starg.s 0
+00ca: nop
+00cb: ldloc.s 31
+00cd: starg.s 141
+00cf: ldc.i4.3
+00d0: nop
+00d1: nop
+00d2: op_01
+00d3: stloc.0
+00d4: call MethodDef:73:​‫‏‭‎‫‭‎‍‭‭‭‏‪‬⁫‪⁪‌‫⁪‮⁬⁭⁬‎‬‪‌‏‭‌⁫‌⁭​‭⁮⁮‪‮
+00d9: stloc.1
+00da: ldloc.1
+00db: ldloc.0
+00dc: call MethodDef:74:⁪⁪‪​​‌‍‍⁬⁯‫‌⁮‭‭⁪‌⁬‭⁮⁯‭⁮⁯‬‪‎‫‎‎‌‎‫‎⁬‌‍⁫⁭⁬‮
+00e1: leave.s
+00e2: bgt +540617735
+00e7: conv.ovf.u8.un
+00e8: dup
+00e9: ble.s -103
+00eb: ldc.i4 -2045853018
+00f0: xor
+00f1: dup
+00f2: stloc.s 4
+
+== Method row 33 RVA 0x5600 raw=0x5600 name=⁪⁮⁯‮⁮‍‫⁫⁪‫⁬⁭⁬‏⁪‪‮⁭‮​‍‭⁬‪⁯‬‌‏‫‫⁪⁪⁫‎⁫‫‌⁬‎⁬‮ size=176 ==
+0000: ldarg.2
+0001: ldc.i4.3
+0002: op_5e
+0003: switch +24,+2,-33
+0014: br.s +22
+0016: ldloc.3
+0017: call MethodDef:75:‫⁬‮‫⁫⁪​‌‌⁪​‍‮⁯⁬‏⁪⁮⁭‪‭‮⁮⁬‮⁫‌‌‏‭⁫‮⁫‌⁯​‏⁫‭‎‮
+001c: ldloc.s 4
+001e: ldc.i4 940492692
+0023: mul
+0024: ldc.i4 -583050572
+0029: xor
+002a: br.s -52
+002c: endfinally
+002d: ldc.i4 -1713929858
+0032: br.s +0
+0034: call tok:2b000003
+0039: ldloc.2
+003a: call MethodDef:106:⁪⁯‌⁬‎⁮⁪‮‭‎​⁭‍‎‌⁮‫‮‮‮‏‮‪⁪‍⁬‏‏‫⁪​‪⁬⁮‫⁫‬‍⁭⁯‮
+003f: ldc.i4 -697486384
+0044: br.s +0
+0046: call tok:2b000002
+004b: call MethodDef:78:⁫‮⁮⁯⁫⁮‌⁯‏‭⁫⁫‌‫⁪‪⁫‫⁮‮⁫⁬‌‍‏‮‭⁭‍‍‎⁪‏‏⁭⁭​‪⁬‮
+0050: ret
+0051: nop
+0052: nop
+0053: nop
+0054: op_01
+0055: ldc.i4.6
+0056: nop
+0057: nop
+0058: ldarg.0
+0059: nop
+005a: ldarg.s 0
+005c: ldloc.3
+005d: ldc.i4.1
+005e: nop
+005f: bgt +0
+0064: ldarg.0
+0065: nop
+0066: mul
+0067: nop
+0068: stloc.0
+0069: op_64
+006a: nop
+006b: bgt +0
+0070: ldc.i4.5
+0071: bgt.s +6
+0073: nop
+0074: conv.u1
+0075: nop
+0076: nop
+0077: nop
+0078: ldloc.s 0
+007a: nop
+007b: ldloc.s 40
+007d: ldind.r8
+007e: nop
+007f: nop
+0080: ldloc.0
+0081: stloc.0
+0082: ldloc.0
+0083: ldarg.0
+0084: ldarg.1
+0085: call MethodDef:80:⁯‪⁭‍⁬​⁬⁭‍⁬‬‫‪⁫‏‎⁮‫⁪‍‮‎⁪‍‮‏‍⁯‫⁫⁯‭​⁮‎‪‬⁭‬‬‮
+008a: ldloc.0
+008b: call MethodDef:81:‭‪‎​⁪⁪⁭‏‎⁮⁪⁫‍‬‮‎​‌‍‭​⁯‮⁮‮⁬‌‌⁮⁬‪‎‭‍‏‏⁮‏⁭‫‮
+0090: stloc.1
+0091: ldloc.1
+0092: ldarg.2
+0093: ldc.i4.0
+0094: ldarg.2
+0095: ldlen
+0096: conv.i4
+0097: call MethodDef:82:‫‪‫⁭⁮‬‍‏⁯‫‫‏‎‏‍⁭​‬⁮​⁯⁪‪​⁯‍⁭‎‭‌‍‎‪‭​⁫‭⁮‌‏‮
+009c: ldc.i4 1999024541
+00a1: ldc.i4 845798583
+00a6: xor
+00a7: dup
+00a8: stloc.2
+00a9: ldc.i4.3
+00aa: op_5e
+00ab: switch <truncated switch 3>
+
+== Method row 34 RVA 0x56b0 raw=0x56b0 name=⁪⁫‍‮⁫‬‪⁬⁪‏‍‏⁫‭‮‪⁭‬⁭‌⁫‏⁯‫⁪⁭‎‌⁭‫‫‫‪‍‮⁪​⁭‏‏‮ size=248 ==
+0000: op_e0
+0001: op_ff
+0002: op_ff
+0003: op_ff
+0004: ldc.i4.1
+0005: nop
+0006: nop
+0007: nop
+0008: ldarg.0
+0009: nop
+000a: nop
+000b: nop
+000c: br.s +21
+000e: ldloc.1
+000f: call MethodDef:83:⁬‍⁮⁯‬​‌‏‮⁯⁬⁪​‎⁯‫‪‍‌⁯‬⁬⁭⁮‌⁪‌⁪⁭⁯​‫⁬​‪‎‍‏‎‭‮
+0014: ldloc.2
+0015: ldc.i4 -55172208
+001a: mul
+001b: ldc.i4 -184331692
+0020: xor
+0021: br.s -50
+0023: leave.s
+0024: beq +540486663
+0029: ldtoken tok:20629f7c
+002e: conv.ovf.u4.un
+002f: endfinally
+0030: conv.i4
+0031: blt.s +97
+0033: dup
+0034: stloc.2
+0035: ldc.i4.3
+0036: op_5e
+0037: switch +23,+2,-32
+0048: br.s +21
+004a: ldloc.1
+004b: call MethodDef:75:‫⁬‮‫⁫⁪​‌‌⁪​‍‮⁯⁬‏⁪⁮⁭‪‭‮⁮⁬‮⁫‌‌‏‭⁫‮⁫‌⁯​‏⁫‭‎‮
+0050: ldloc.2
+0051: ldc.i4 1236017924
+0056: mul
+0057: ldc.i4 1283644801
+005c: xor
+005d: br.s -50
+005f: endfinally
+0060: leave.s
+0061: beq +540486662
+0066: switch <truncated switch 543731961>
+
+== Method row 35 RVA 0x57a8 raw=0x57a8 name=⁭​⁫⁪‏‪‍⁪‫​‌‫⁬​‫⁬‪⁪‎⁪‏⁮​⁪⁪‪‬‏‎‌‎‏‭‌⁭‎‫⁫‪‭‮ size=8 ==
+0000: ldarg.0
+0001: ldarg.1
+0002: call MemberRef:43:Combine
+0007: ret
+
+== Method row 36 RVA 0x5894 raw=0x5894 name=.ctor size=60 ==
+0000: newobj MemberRef:54:.ctor
+0005: ret
+0006: nop
+0007: nop
+0008: stloc.s 48
+000a: ldarg.3
+000b: nop
+000c: ldloc.3
+000d: nop
+000e: nop
+000f: nop
+0010: op_01
+0011: nop
+0012: nop
+0013: ldloc.s 2
+0015: ldarg.1
+0016: ldarg.2
+0017: callvirt MemberRef:55:Connect
+001c: ret
+001d: nop
+001e: nop
+001f: nop
+0020: stloc.s 48
+0022: ldarg.1
+0023: nop
+0024: ldloc.1
+0025: nop
+0026: nop
+0027: nop
+0028: op_01
+0029: nop
+002a: nop
+002b: ldloc.s 2
+002d: callvirt MemberRef:56:GetStream
+0032: ret
+0033: nop
+0034: stloc.s 48
+0036: ldloc.0
+0037: nop
+0038: stloc.0
+0039: nop
+003a: nop
+003b: nop
+
+== Method row 37 RVA 0x58d0 raw=0x58d0 name=‍‬‏⁭‭‫‏⁬⁬‫‬​‎​‎​⁭‌⁬⁭⁮‬‫⁮⁪​‭⁬‫⁬‭‭‪⁬⁭⁯⁭‏‪‌‮ size=408 ==
+0000: op_01
+0001: nop
+0002: nop
+0003: ldloc.s 2
+0005: ldarg.1
+0006: ldarg.2
+0007: ldarg.3
+0008: callvirt MemberRef:40:Write
+000d: ret
+000e: nop
+000f: nop
+0010: stloc.s 48
+0012: ldarg.1
+0013: nop
+0014: ldloc.1
+0015: nop
+0016: nop
+0017: nop
+0018: op_01
+0019: nop
+001a: nop
+001b: ldloc.s 2
+001d: callvirt MemberRef:57:Flush
+0022: ret
+0023: nop
+0024: stloc.s 48
+0026: ldloc.0
+0027: nop
+0028: conv.i8
+0029: nop
+002a: nop
+002b: nop
+002c: op_01
+002d: nop
+002e: nop
+002f: ldloc.s 3
+0031: op_1f 63
+0033: and
+0034: starg.s 1
+0036: ldc.i4 1084588568
+003b: ldc.i4 1128581602
+0040: xor
+0041: dup
+0042: stloc.0
+0043: ldc.i4.4
+0044: op_5e
+0045: switch -36,+30,+2,+47
+005a: br.s +45
+005c: ldarg.1
+005d: brfalse.s +8
+005f: ldc.i4 1660446349
+0064: dup
+0065: br.s +6
+0067: ldc.i4 679165751
+006c: dup
+006d: pop
+006e: ldloc.0
+006f: ldc.i4 173029126
+0074: mul
+0075: xor
+0076: br.s -61
+0078: ldarg.0
+0079: ret
+007a: ldloc.0
+007b: ldc.i4 984890225
+0080: mul
+0081: ldc.i4 1796434600
+0086: xor
+0087: br.s -78
+0089: ldarg.0
+008a: ldarg.1
+008b: op_1f 63
+008d: and
+008e: shl
+008f: ldarg.0
+0090: op_1f 64
+0092: ldarg.1
+0093: sub
+0094: op_1f 63
+0096: and
+0097: op_64
+0098: or
+0099: ret
+009a: nop
+009b: nop
+009c: stloc.s 48
+009e: ldloc.0
+009f: nop
+00a0: ldstr tok:12000000
+00a5: nop
+00a6: nop
+00a7: ldloc.s 22
+00a9: conv.i8
+00aa: stloc.0
+00ab: ldc.i4.0
+00ac: stloc.1
+00ad: br.s +84
+00af: ldc.i4 58663476
+00b4: ldc.i4 317300161
+00b9: xor
+00ba: dup
+00bb: stloc.3
+00bc: ldc.i4.4
+00bd: op_5e
+00be: switch -36,+2,+69,+48
+00d3: br.s +67
+00d5: ldarg.0
+00d6: ldc.i4.8
+00d7: ldloc.1
+00d8: mul
+00d9: op_1f 63
+00db: and
+00dc: op_64
+00dd: ldc.i4 255
+00e2: conv.i8
+00e3: and
+00e4: conv.i4
+00e5: stloc.2
+00e6: ldloc.0
+00e7: ldsfld Field:50:‌‪‭‎‌⁭​‭‏⁪‎⁭‭⁪⁫​‮⁫‍‪‬‭‏‫​‮‎‮‪‫⁮‎‫⁬‮‌‬‌⁪‏‮
+00ec: ldloc.2
+00ed: ldelem.u1
+00ee: conv.u8
+00ef: ldc.i4.8
+00f0: ldloc.1
+00f1: mul
+00f2: op_1f 63
+00f4: and
+00f5: shl
+00f6: or
+00f7: stloc.0
+00f8: ldloc.1
+00f9: ldc.i4.1
+00fa: add
+00fb: stloc.1
+00fc: ldc.i4 268610638
+0101: br.s -79
+0103: ldloc.1
+0104: ldc.i4.8
+0105: bge.s +8
+0107: ldc.i4 58663476
+010c: dup
+010d: br.s +6
+010f: ldc.i4 293762607
+0114: dup
+0115: pop
+0116: br.s -100
+0118: ldloc.0
+0119: ret
+011a: nop
+011b: nop
+011c: stloc.s 48
+011e: ldarg.3
+011f: nop
+0120: stelem.i8
+0121: nop
+0122: nop
+0123: nop
+0124: op_01
+0125: nop
+0126: nop
+0127: ldloc.s 2
+0129: ldarg.0
+012a: op_1f 30
+012c: op_64
+012d: xor
+012e: starg.s 0
+0130: ldc.i4 254484609
+0135: ldc.i4 1694509459
+013a: xor
+013b: dup
+013c: stloc.0
+013d: ldc.i4.6
+013e: op_5e
+013f: switch -44,+81,+2,+58,+30,+107
+015c: br.s +105
+015e: ldarg.0
+015f: ldc.i8 -4658895280553007687
+0168: mul
+0169: starg.s 0
+016b: ldloc.0
+016c: ldc.i4 -609757610
+0171: mul
+0172: ldc.i4 -1821222910
+0177: xor
+0178: br.s -69
+017a: ldarg.0
+017b: ldc.i8 -7723592293110705685
+0184: mul
+0185: starg.s 0
+0187: ldloc.0
+0188: ldc.i4 -728319870
+018d: mul
+018e: ldc.i4 430878604
+0193: xor
+0194: br.s -97
+0196: ldarg.0
+0197: ldarg.0
+
+== Method row 38 RVA 0x5a68 raw=0x5a68 name=‌‍⁯‪⁫‬‪⁬⁫‍⁮‭‍⁪⁯‏‎‪⁯⁬‪‎‮‮‏‬‪⁬⁭‬‬⁫‏⁬‬⁬‬⁭‏‍‮ size=160 ==
+0000: op_1f 27
+0002: op_64
+0003: xor
+0004: starg.s 0
+0006: ldloc.0
+0007: ldc.i4 1799902458
+000c: mul
+000d: ldc.i4 917764463
+0012: xor
+0013: br.s -120
+0015: ldarg.0
+0016: ldarg.0
+0017: op_1f 31
+0019: op_64
+001a: xor
+001b: starg.s 0
+001d: ldloc.0
+001e: ldc.i4 1708469442
+0023: mul
+0024: ldc.i4 2016814276
+0029: xor
+002a: br -146
+002f: ldarg.0
+0030: ret
+0031: nop
+0032: nop
+0033: nop
+0034: stloc.s 48
+0036: ldloc.0
+0037: nop
+0038: ldind.i8
+0039: op_01
+003a: nop
+003b: nop
+003c: stloc.s 0
+003e: nop
+003f: ldloc.s 2
+0041: brfalse.s +102
+0043: ldc.i4 1831960697
+0048: ldc.i4 1753989286
+004d: xor
+004e: dup
+004f: stloc.s 5
+0051: op_1f 11
+0053: op_5e
+0054: switch +5,+88,+155,+36,+61,+242,+261,+191,+114,+217,-66
+0085: br +256
+008a: ldloc.0
+008b: ldc.i8 -7046029254386353131
+0094: xor
+0095: stloc.3
+0096: ldc.i4.0
+0097: stloc.s 4
+0099: ldloc.s 5
+009b: ldc.i4 706412621
+
+== Method row 40 RVA 0x5b38 raw=0x5b38 name=‮‏⁪‍‍⁭⁬‬‪⁮​‫‭⁫⁭‏‮‬⁫‪‭⁮⁯‬‏‌⁪‮‏⁯⁯‪⁭‏‍‬​‎‎‬‮ size=40 ==
+0000: ldelem.u1
+0001: mul
+0002: ldc.i4 1423445008
+0007: xor
+0008: br -149
+000d: ldloc.s 4
+000f: op_1f 20
+0011: bge.s +8
+0013: ldc.i4 1076987384
+0018: dup
+0019: br.s +6
+001b: ldc.i4 706057241
+0020: dup
+0021: pop
+0022: br -175
+0027: ldloc.3
+
+== Method row 41 RVA 0x5b60 raw=0x5b60 name=⁭⁬‫​‌‮​⁬‌‭‫‮‎‎‍⁬‬‏‎​‭‬⁯‮‬​⁭⁬‍⁮⁫‎⁯‏​‍⁬‎⁪⁬‮ size=40 ==
+0000: ldc.i8 -7046029254386353131
+0009: ldloc.1
+000a: ldloc.s 4
+000c: call MethodDef:84:‫‌⁭‬⁫‮⁪⁮‭‎⁭‌‫⁪⁬⁯⁬‍⁭‏‍⁪⁪​⁯⁯‍⁮‬⁬⁪‌‬⁬⁪⁯‬‪‎⁮‮
+0011: xor
+0012: add
+0013: stloc.3
+0014: ldloc.2
+0015: ldloc.s 4
+0017: ldloc.3
+0018: call MethodDef:86:‮‎⁪‪‪‫⁫‪‍⁮‫⁮⁪⁬⁪‍‬⁬⁫‬​‮‎‎‍⁯⁫⁪‪‪⁮⁪‭‮‮⁫‍‌‭⁪‮
+001d: stelem.i2
+001e: ldc.i4 442588691
+0023: br -216
+
+== Method row 45 RVA 0x5c38 raw=0x5c38 name=‌‍‪⁭⁭⁯‪‌‬‪‌‏‎‏‮⁭⁫⁬⁪‮‪‏⁪‪⁪⁫⁪⁪‭‪‮⁭‮‍‬⁪⁭‬‮⁭‮ size=120 ==
+0000: nop
+0001: ldloc.0
+0002: xor
+0003: ldloc.0
+0004: op_1f 43
+0006: call MethodDef:84:‫‌⁭‬⁫‮⁪⁮‭‎⁭‌‫⁪⁬⁯⁬‍⁭‏‍⁪⁪​⁯⁯‍⁮‬⁬⁪‌‬⁬⁪⁯‬‪‎⁮‮
+000b: xor
+000c: stloc.0
+000d: ldloc.0
+000e: ldc.i8 -3335678366873096957
+0017: mul
+0018: stloc.0
+0019: ldloc.1
+001a: ldc.i4 1769332165
+001f: mul
+0020: ldc.i4 -481660235
+0025: xor
+0026: br.s -80
+0028: ldloc.0
+0029: ldloc.0
+002a: op_1f 29
+002c: op_64
+002d: xor
+002e: stloc.0
+002f: ldloc.1
+0030: ldc.i4 1188530521
+0035: mul
+0036: ldc.i4 -1351235572
+003b: xor
+003c: br.s -102
+003e: ldloc.0
+003f: ret
+0040: stloc.s 48
+0042: ldloc.0
+0043: nop
+0044: ldelem.i4
+0045: nop
+0046: nop
+0047: nop
+0048: ldc.i4.m1
+0049: nop
+004a: nop
+004b: ldloc.s 22
+004d: conv.i8
+004e: stloc.0
+004f: ldc.i4 -878394792
+0054: ldc.i4 -1610040308
+0059: xor
+005a: dup
+005b: stloc.2
+005c: ldc.i4.7
+005d: op_5e
+005e: switch <truncated switch 7>
+
+== Method row 46 RVA 0x5cb0 raw=0x5cb0 name=‭⁬‭‮‮‏‮⁮‪​‌‬‍‍⁪‮⁬⁮‭⁫⁮‎​‭‭‪⁯‬‬⁮​​‍​⁬‮‎⁯⁯⁭‮ size=352 ==
+0000: nop
+0001: nop
+0002: nop
+0003: bge +721420288
+0008: op_5d
+0009: ldloc.0
+000a: ldc.i4.8
+000b: shl
+000c: ldarg.0
+000d: ldarg.1
+000e: ldloc.1
+000f: add
+0010: ldelem.u1
+0011: conv.u8
+0012: or
+0013: stloc.0
+0014: ldc.i4 -1102630724
+0019: br.s -63
+001b: ldloc.1
+001c: ldc.i4.1
+001d: add
+001e: stloc.1
+001f: ldloc.2
+0020: ldc.i4 1075958479
+0025: mul
+0026: ldc.i4 168845796
+002b: xor
+002c: br.s -82
+002e: ldloc.1
+002f: ldc.i4.8
+0030: blt.s +8
+0032: ldc.i4 -717621685
+0037: dup
+0038: br.s +6
+003a: ldc.i4 -1292827467
+003f: dup
+0040: pop
+0041: br.s -103
+0043: ldloc.2
+0044: ldc.i4 -1075762493
+0049: mul
+004a: ldc.i4 -456786341
+004f: xor
+0050: br.s -118
+0052: ldc.i4.0
+0053: stloc.1
+0054: ldloc.2
+0055: ldc.i4 2014529006
+005a: mul
+005b: ldc.i4 -1570693263
+0060: xor
+0061: br -138
+0066: ldloc.0
+0067: ret
+0068: stloc.s 48
+006a: ldloc.0
+006b: nop
+006c: ldelem.i8
+006d: nop
+006e: nop
+006f: nop
+0070: ldloc.3
+0071: nop
+0072: nop
+0073: ldloc.s 29
+0075: stloc.0
+0076: ldc.i4 -684211997
+007b: ldc.i4 -115612214
+0080: xor
+0081: dup
+0082: stloc.1
+0083: ldc.i4.7
+0084: op_5e
+0085: switch -48,+62,+77,+101,+41,+21,+2
+00a6: br.s +99
+00a8: ldloc.0
+00a9: ldc.i4.1
+00aa: sub
+00ab: stloc.0
+00ac: ldloc.1
+00ad: ldc.i4 -1533835891
+00b2: mul
+00b3: ldc.i4 765388226
+00b8: xor
+00b9: br.s -64
+00bb: ldarg.0
+00bc: ldc.i4.8
+00bd: op_64
+00be: starg.s 0
+00c0: ldloc.1
+00c1: ldc.i4 154460732
+00c6: mul
+00c7: ldc.i4 -548283468
+00cc: xor
+00cd: br.s -84
+00cf: ldarg.1
+00d0: ldarg.2
+00d1: ldloc.0
+00d2: add
+00d3: ldarg.0
+00d4: ldc.i4 255
+00d9: conv.i8
+00da: and
+00db: conv.u1
+00dc: ldelem.ref
+00dd: ldc.i4 -2065606021
+00e2: br.s -105
+00e4: ldloc.1
+00e5: ldc.i4 1061001624
+00ea: mul
+00eb: ldc.i4 709106816
+00f0: xor
+00f1: br.s -120
+00f3: ldloc.0
+00f4: ldc.i4.0
+00f5: bge.s +8
+00f7: ldc.i4 -345128632
+00fc: dup
+00fd: br.s +6
+00ff: ldc.i4 -1077824587
+0104: dup
+0105: pop
+0106: br -144
+010b: ret
+010c: stloc.s 48
+010e: ldloc.0
+010f: nop
+0110: op_f7
+0111: nop
+0112: nop
+0113: nop
+0114: ldc.i4.0
+0115: nop
+0116: nop
+0117: ldloc.s 2
+0119: ldarg.1
+011a: call MethodDef:89:‎‭‮‎‬⁫‬⁯⁭‌‫⁮‎⁬‭‭⁪‪‌‌⁪‌‭‌‎‫⁯‫‫⁫⁪‭‏‪​‌⁪​‫‮
+011f: stloc.0
+0120: ldarg.0
+0121: ldarg.1
+0122: ldc.i4.8
+0123: add
+0124: call MethodDef:89:‎‭‮‎‬⁫‬⁯⁭‌‫⁮‎⁬‭‭⁪‪‌‌⁪‌‭‌‎‫⁯‫‫⁫⁪‭‏‪​‌⁪​‫‮
+0129: stloc.1
+012a: ldc.i4 811117207
+012f: ldc.i4 1058812076
+0134: xor
+0135: dup
+0136: stloc.s 5
+0138: op_1f 9
+013a: op_5e
+013b: switch <truncated switch 9>
+
+== Method row 47 RVA 0x5e10 raw=0x5e10 name=⁮​‎⁫⁯‌‫‍⁪⁮⁭‎‏⁪‎‫‭‫‫‬‭‮⁬‬‪‌‫⁭⁮‍⁯‎⁮⁮‫‎‪‫⁮⁯‮ size=116 ==
+0000: mkrefany tok:38ffffff
+0005: ldelem tok:08000000
+000a: op_1f 20
+000c: bge.s +8
+000e: ldc.i4 1964025222
+0013: dup
+0014: br.s +6
+0016: ldc.i4 381171558
+001b: dup
+001c: pop
+001d: br.s -80
+001f: ldloc.3
+0020: stloc.0
+0021: ldloc.s 5
+0023: ldc.i4 1205401976
+0028: mul
+0029: ldc.i4 1066934027
+002e: xor
+002f: br.s -98
+0031: ldloc.s 4
+0033: stloc.1
+0034: ldloc.s 5
+0036: ldc.i4 -499477394
+003b: mul
+003c: ldc.i4 1849788295
+0041: xor
+0042: br.s -117
+0044: ldloc.2
+0045: ldc.i4.1
+0046: add
+0047: stloc.2
+0048: ldloc.s 5
+004a: ldc.i4 -1647719930
+004f: mul
+0050: ldc.i4 2048529086
+0055: xor
+0056: br -140
+005b: ldloc.0
+005c: ldarg.0
+005d: ldarg.1
+005e: call MethodDef:90:‪⁭⁭⁭‎‭‎⁮‮⁯‫‍⁫⁭‫‬⁪‍‮⁬​‭‌‭‫‭‍‏‌‮‌⁪‮‮⁬‮‏⁮‎⁪‮
+0063: ldloc.1
+0064: ldarg.0
+0065: ldarg.1
+0066: ldc.i4.8
+0067: add
+0068: call MethodDef:90:‪⁭⁭⁭‎‭‎⁮‮⁯‫‍⁫⁭‫‬⁪‍‮⁬​‭‌‭‫‭‍‏‌‮‌⁪‮‮⁬‮‏⁮‎⁪‮
+006d: ldloc.s 5
+006f: ldc.i4 1322940144
+
+== Method row 48 RVA 0x5e84 raw=0x5e84 name=⁬‌​‏‪‌‪⁪‮⁪‮⁬‫‮‌‮‫‪⁬‌‪⁭⁮‮‭⁬‪⁮⁮‭⁮‎⁯⁫⁬‭⁭⁬⁮⁮‮ size=140 ==
+0000: mul
+0001: ldc.i4 -1686283008
+0006: xor
+0007: br -177
+000c: ldc.i4.0
+000d: stloc.2
+000e: ldloc.s 5
+0010: ldc.i4 602670588
+0015: mul
+0016: ldc.i4 -1089979428
+001b: xor
+001c: br -198
+0021: ldloc.1
+0022: stloc.3
+0023: ldloc.0
+0024: ldloc.1
+0025: ldarg.2
+0026: ldloc.2
+0027: stelem.i2
+0028: call MethodDef:88:‍⁭‌‭‍​⁬⁫‭‎⁫‭‎⁬⁯‭‌‍‎⁬‪‏‏‍⁫‮‮‬‎‎⁬‭⁪⁭‫‪‏‏⁯‌‮
+002d: xor
+002e: stloc.s 4
+0030: ldc.i4 1392290644
+0035: br -223
+003a: ret
+003b: nop
+003c: stloc.s 48
+003e: ldloc.0
+003f: nop
+0040: blt +369098753
+0045: nop
+0046: nop
+0047: ldloc.s 2
+0049: ldarg.1
+004a: call MethodDef:89:‎‭‮‎‬⁫‬⁯⁭‌‫⁮‎⁬‭‭⁪‪‌‌⁪‌‭‌‎‫⁯‫‫⁫⁪‭‏‪​‌⁪​‫‮
+004f: stloc.0
+0050: ldc.i4 -1463340928
+0055: ldc.i4 -1311769650
+005a: xor
+005b: dup
+005c: stloc.s 5
+005e: op_1f 12
+0060: op_5e
+0061: switch <truncated switch 12>
+
+== Method row 50 RVA 0x5f90 raw=0x5f90 name=‭⁫⁮‫‍‬‏⁫⁭‮‍⁭‏‏⁫‏‪‭​‬​‌‬⁪‪‌‫⁯‌⁫‭‪⁫‌‮⁭‪‫‫⁮‮ size=232 ==
+0000: op_ff
+0001: op_ff
+0002: op_ff
+0003: ldloc.s 4
+0005: stloc.1
+0006: ldloc.s 5
+0008: ldc.i4 2133924679
+000d: mul
+000e: ldc.i4 1109974267
+0013: xor
+0014: br -208
+0019: op_1f 19
+001b: stloc.2
+001c: ldloc.s 5
+001e: ldc.i4 -1833453576
+0023: mul
+0024: ldc.i4 1453205636
+0029: xor
+002a: br -230
+002f: ldloc.0
+0030: ldarg.0
+0031: ldarg.1
+0032: call MethodDef:90:‪⁭⁭⁭‎‭‎⁮‮⁯‫‍⁫⁭‫‬⁪‍‮⁬​‭‌‭‫‭‍‏‌‮‌⁪‮‮⁬‮‏⁮‎⁪‮
+0037: ldloc.s 5
+0039: ldc.i4 -981275820
+003e: mul
+003f: ldc.i4 -1802279233
+0044: xor
+0045: br -257
+004a: ldloc.s 5
+004c: ldc.i4 400106123
+0051: mul
+0052: ldc.i4 -15072339
+0057: xor
+0058: br -276
+005d: ldarg.0
+005e: ldarg.1
+005f: ldc.i4.8
+0060: add
+0061: call MethodDef:89:‎‭‮‎‬⁫‬⁯⁭‌‫⁮‎⁬‭‭⁪‪‌‌⁪‌‭‌‎‫⁯‫‫⁫⁪‭‏‪​‌⁪​‫‮
+0066: stloc.1
+0067: ldloc.s 5
+0069: ldc.i4 -2840031
+006e: mul
+006f: ldc.i4 -2004675161
+0074: xor
+0075: br -305
+007a: ret
+007b: nop
+007c: stloc.s 48
+007e: ldarg.3
+007f: nop
+0080: op_b1
+0081: nop
+0082: nop
+0083: nop
+0084: ldc.i4.1
+0085: nop
+0086: nop
+0087: ldloc.s 31
+0089: starg.s 2
+008b: ldlen
+008c: conv.i4
+008d: op_1f 16
+008f: op_5d
+0090: sub
+0091: stloc.0
+0092: ldc.i4 1201100207
+0097: ldc.i4 281956342
+009c: xor
+009d: dup
+009e: stloc.3
+009f: ldc.i4.7
+00a0: op_5e
+00a1: switch -48,+102,+47,+2,+117,+76,+28
+00c2: br.s +115
+00c4: ldarg.0
+00c5: ldlen
+00c6: conv.i4
+00c7: ldloc.0
+00c8: add
+00c9: newarr tok:01000019
+00ce: stloc.1
+00cf: ldloc.3
+00d0: ldc.i4 -1741599388
+00d5: mul
+00d6: ldc.i4 -1313726558
+00db: xor
+00dc: br.s -71
+00de: ldloc.2
+00df: ldc.i4.1
+00e0: add
+00e1: stloc.2
+00e2: ldloc.3
+00e3: ldc.i4 1768146438
+
+== Method row 52 RVA 0x61c8 raw=0x61c8 name=‪⁫‮⁭​‪‌⁮‪‪⁯⁪⁫⁫⁭​⁯‎​⁭⁯⁪‮⁫‎⁬‏‫‍⁯‮‮⁯‫‭‬‪‮‌⁯‮ size=136 ==
+0000: ldloc.2
+0001: ldc.i4 8991511
+0006: dup
+0007: br.s +6
+0009: ldc.i4 1792421543
+000e: dup
+000f: pop
+0010: ldloc.3
+0011: ldc.i4 996308371
+0016: mul
+0017: xor
+0018: br -256
+001d: ldloc.0
+001e: op_1f 16
+0020: bgt.s +8
+0022: ldc.i4 -674900866
+0027: dup
+0028: br.s +6
+002a: ldc.i4 -526568955
+002f: dup
+0030: pop
+0031: ldloc.3
+0032: ldc.i4 -1484075741
+0037: mul
+0038: xor
+0039: br -289
+003e: ldloc.1
+003f: ldc.i4.1
+0040: add
+0041: stloc.1
+0042: ldc.i4 -1198308453
+0047: br -303
+004c: ldc.i4 1761321564
+0051: br.s +0
+0053: call tok:2b000003
+0058: call MethodDef:100:​⁪⁯⁭‏‏⁮‫‌⁭⁭‬‪‫‎‪⁬‎⁭‭⁭​⁬‭‎‫‬‫‏⁬‭‭⁬​⁪⁫⁮‏⁭‏‮
+005d: throw
+005e: ldc.i4 -369510717
+0063: br -331
+0068: ldc.i4 1276267811
+006d: br.s +0
+006f: call tok:2b000001
+0074: call MethodDef:100:​⁪⁯⁭‏‏⁮‫‌⁭⁭‬‪‫‎‪⁬‎⁭‭⁭​⁬‭‎‫‬‫‏⁬‭‭⁬​⁪⁫⁮‏⁭‏‮
+0079: throw
+007a: ldc.i4 -66441275
+007f: br -359
+0084: ldloc.1
+0085: ldarg.0
+0086: ldlen
+0087: conv.i4
+
+== Method row 53 RVA 0x6250 raw=0x6250 name=⁭⁪‌‏‭‏​⁪‏⁪‪⁮⁬‌‬‮‎⁯‏⁪‌⁮‭​‎⁯⁯​‫⁮‌⁭⁮⁮‭⁭‭​‭‭‮ size=100 ==
+0000: bge.s +8
+0002: ldc.i4 -171009860
+0007: dup
+0008: br.s +6
+000a: ldc.i4 -695198262
+000f: dup
+0010: pop
+0011: br -385
+0016: ldloc.0
+0017: ldc.i4.1
+0018: blt.s +8
+001a: ldc.i4 1600117647
+001f: dup
+0020: br.s +6
+0022: ldc.i4 658313185
+0027: dup
+0028: pop
+0029: ldloc.3
+002a: ldc.i4 1328777388
+002f: mul
+0030: xor
+0031: br -417
+0036: ldloc.2
+0037: ret
+0038: stloc.s 48
+003a: ldarg.3
+003b: nop
+003c: ldloc.1
+003d: op_01
+003e: nop
+003f: nop
+0040: ldc.i4.3
+0041: nop
+0042: nop
+0043: ldloc.s 3
+0045: call MethodDef:87:​‍‌‫‍​‎‍‌⁯‌‌​⁬‌‌‬‍‏⁬‍‬⁬‎‏‬⁪‎‎⁬⁪‪​⁮‭⁮⁮⁬⁫‍‮
+004a: stloc.0
+004b: ldarg.2
+004c: brtrue.s +127
+004e: ldc.i4 -1213000021
+0053: ldc.i4 -1378094199
+0058: xor
+0059: dup
+005a: stloc.3
+005b: op_1f 10
+005d: op_5e
+005e: switch <truncated switch 10>
+
+== Method row 55 RVA 0x62b4 raw=0x62b4 name=‫‏‫‎⁭⁭‪⁯‮⁫⁯‮‎‌‬‮​‏‬‪‪⁬⁮‫‌⁯‬⁮⁯‬⁯‬‌‮‮⁮‮⁮‭‮‮ size=20 ==
+0000: nop
+0001: nop
+0002: nop
+0003: op_be
+0004: nop
+0005: nop
+0006: nop
+0007: ldobj tok:9a000000
+000c: nop
+000d: nop
+000e: nop
+000f: ldarg.3
+0010: nop
+0011: nop
+0012: nop
+0013: op_88
+
+== Method row 56 RVA 0x62c8 raw=0x62c8 name=‍⁪‎‍⁪‌‮⁯⁪⁭⁬‌‪⁪‍‍‭⁭‬​⁫‌⁫‎‬⁮‬‭‌⁬‌⁭‭​‏⁮‪‍⁫‭‮ size=204 ==
+0000: nop
+0001: nop
+0002: nop
+0003: ckfinite
+0004: op_ff
+0005: op_ff
+0006: op_ff
+0007: stind.i2
+0008: nop
+0009: nop
+000a: nop
+000b: op_35
+000c: nop
+000d: nop
+000e: nop
+000f: ldc.i4.8
+0010: nop
+0011: nop
+0012: nop
+0013: br +185
+0018: ldc.i4 177718861
+001d: br.s +0
+001f: call tok:2b000004
+0024: call MethodDef:100:​⁪⁯⁭‏‏⁮‫‌⁭⁭‬‪‫‎‪⁬‎⁭‭⁭​⁬‭‎‫‬‫‏⁬‭‭⁬​⁪⁫⁮‏⁭‏‮
+0029: throw
+002a: ldc.i4 -1490316003
+002f: br.s -86
+0031: ldloc.2
+0032: ldloc.1
+0033: ldlen
+0034: conv.i4
+0035: blt.s +8
+0037: ldc.i4 -802081186
+003c: dup
+003d: br.s +6
+003f: ldc.i4 -352042250
+0044: dup
+0045: pop
+0046: br.s -109
+0048: ldarg.0
+0049: call MethodDef:101:‪‏‫‬⁬⁭⁮‎⁪⁯‬‌⁪⁪⁮‫⁮‮‪‏⁪​⁮‭‮‏​⁫⁫⁬⁪​⁫⁮‌⁬‍‬‍‫‮
+004e: castclass tok:1b000002
+0053: br.s +6
+0055: ldarg.0
+0056: call MethodDef:93:‬​​⁮⁭‪⁭‏‫‏⁬⁪‮⁮⁪⁬⁮‭‬⁮‏⁪⁭⁬‎‌‪‬‬‏⁮‍‌‫‎⁫⁬‪⁮⁫‮
+005b: stloc.1
+005c: ldc.i4 -354210060
+0061: br -139
+0066: ldloc.1
+0067: ldloc.2
+0068: ldloc.0
+0069: call MethodDef:91:‪‬‮⁬‌‍‬‌⁪⁫⁮⁬‌⁬‭⁮⁫‎‬‏‎⁯​⁪‪‏‪‍⁪‫‏⁯‮‬‏⁭⁬⁯‪‌‮
+006e: ldc.i4 -538819775
+0073: br -157
+0078: ldc.i4.0
+0079: stloc.2
+007a: ldc.i4 -350755188
+007f: br -169
+0084: ldloc.2
+0085: op_1f 16
+0087: add
+0088: stloc.2
+0089: ldloc.3
+008a: ldc.i4 -1949142774
+008f: mul
+0090: ldc.i4 611324782
+0095: xor
+0096: br -192
+009b: ldloc.3
+009c: ldc.i4 -891669431
+00a1: mul
+00a2: ldc.i4 -779075885
+00a7: xor
+00a8: br -210
+00ad: ldloc.1
+00ae: ldlen
+00af: conv.i4
+00b0: op_1f 16
+00b2: op_5d
+00b3: brfalse.s +8
+00b5: ldc.i4 983248658
+00ba: dup
+00bb: br.s +6
+00bd: ldc.i4 407504556
+00c2: dup
+00c3: pop
+00c4: ldloc.3
+00c5: ldc.i4 376386885
+00ca: mul
+00cb: xor
+
+== Method row 57 RVA 0x6394 raw=0x6394 name=‭‭‬⁪⁮‍⁭‪‪⁭‌‏‏​‮⁪‮​‫⁫⁮⁫⁯‌⁮‭⁬‫‌⁬‬‬⁬‏‏‏⁬⁬⁬‬‮ size=36 ==
+0000: br -246
+0005: ldloc.1
+0006: ret
+0007: nop
+0008: stloc.s 48
+000a: ldarg.3
+000b: nop
+000c: op_24
+000d: op_01
+000e: nop
+000f: nop
+0010: ldc.i4.3
+0011: nop
+0012: nop
+0013: ldloc.s 2
+0015: ldlen
+0016: conv.i4
+0017: op_1f 16
+0019: op_5d
+001a: brfalse +257
+001f: ldc.i4 -442650963
+
+== Method row 58 RVA 0x63b8 raw=0x63b8 name=‮‬‪⁪⁭⁫⁭‪‬‭‫⁫⁮‮⁪‪⁬‍‏⁪‎⁮⁭‎⁭‫‪‪‮‌‬⁭⁯⁭‍⁬​⁬‮‭‮ size=36 ==
+0000: ldc.i4 -465028822
+0005: xor
+0006: dup
+0007: stloc.3
+0008: op_1f 11
+000a: op_5e
+000b: switch <truncated switch 11>
+
+== Method row 59 RVA 0x63dc raw=0x63dc name=⁬‌‌⁯‬‭⁭‍⁮‫‏‌⁬‪‎⁬⁭⁪‫‎⁭⁬⁮‍‪‫⁯⁫‬⁮⁬‍‪⁪‏‏‪⁭⁫‪‮ size=36 ==
+0000: op_bf
+0001: op_ff
+0002: op_ff
+0003: op_ff
+0004: ble -2030043136
+0009: nop
+000a: nop
+000b: nop
+000c: ldc.i4.8
+000d: nop
+000e: nop
+000f: nop
+0010: newobj tok:2f000000
+0015: nop
+0016: nop
+0017: nop
+0018: br +204
+001d: ldc.i4 237399819
+0022: br.s +0
+
+== Method row 61 RVA 0x6418 raw=0x6418 name=‭​‌‏⁭‫‌‌‫‌⁭‏⁮⁮‪‌⁪​⁫​‎‌​⁬⁮⁫‬⁮‮⁫‬​⁯‫‮⁮⁪⁮⁮‫‮ size=44 ==
+0000: or
+0001: op_8b
+0002: mul
+0003: ldc.i4 -1131713619
+0008: xor
+0009: br.s -107
+000b: ldloc.3
+000c: ldc.i4 -1396643032
+0011: mul
+0012: ldc.i4 189440568
+0017: xor
+0018: br.s -122
+001a: ldarg.0
+001b: call MethodDef:101:‪‏‫‬⁬⁭⁮‎⁪⁯‬‌⁪⁪⁮‫⁮‮‪‏⁪​⁮‭‮‏​⁫⁫⁬⁪​⁫⁮‌⁬‍‬‍‫‮
+0020: castclass tok:1b000002
+0025: stloc.1
+0026: ldloc.3
+0027: ldc.i4 322904932
+
+== Method row 65 RVA 0x676c raw=0x676c name=‌‎‬‪‭⁮⁯‫‭⁫‍‬⁬⁬‭⁫​‭‫‭⁬‏​‪‫⁪‭‮‌‪‏​⁬‬‫‮‬⁮⁬⁪‮ size=20 ==
+0000: conv.i1
+0001: ldind.i2
+0002: shl
+0003: ldc.i4 1177173535
+0008: xor
+0009: dup
+000a: stloc.2
+000b: ldc.i4.4
+000c: op_5e
+000d: switch <truncated switch 4>
+
+== Method row 66 RVA 0x6780 raw=0x6780 name=‌‪‍⁭‏⁬‮⁪‭⁯‎⁯‬​‫‏‍⁮‫‌⁪⁪⁫‌‬⁭⁮‭‪⁫‌‪​‫‎⁪⁭​‪‮ size=20 ==
+0000: nop
+0001: nop
+0002: ldarg.0
+0003: nop
+0004: nop
+0005: nop
+0006: endfinally
+0007: op_ff
+0008: op_ff
+0009: op_ff
+000a: ldc.i8 146092342632251392
+0013: ldloc.1
+
+== Method row 67 RVA 0x6794 raw=0x6794 name=⁯‪‍‬‬⁬‬⁫‌⁫‏⁫‍‭⁪‍‮‪​‎⁭‌‭⁬‮‮‫‮‍‭⁮⁪​‪‫⁫‮⁯‬‍‮ size=20 ==
+0000: ldc.i4.2
+0001: mul
+0002: ldc.i4.2
+0003: call MethodDef:117:‫‫‍⁮​⁮‌‫‪‫‪‍​⁯⁬⁭‏⁬‭‭⁯‪‏⁬⁫‭⁬‮‭‌⁭‎⁬​⁫‍⁪‏‍⁪‮
+0008: op_1f 16
+000a: call MethodDef:118:‭​‭​⁫⁪‫⁪‭‪‍​‫⁫‎⁯⁬‎⁮⁫‏‏‏⁯⁫⁯‪​⁯‌⁯‌‭‏‎⁯⁫⁪‌‍‮
+000f: ldelem.ref
+0010: ldloc.1
+0011: ldc.i4.1
+0012: add
+0013: stloc.1
+
+== Method row 69 RVA 0x67bc raw=0x67bc name=‌⁯‎‭‫‍‭⁪‪​‬‏⁪⁯‏‬⁯⁮⁫⁮⁮‏⁬‍⁮⁯⁯‎⁭​‎​‫⁪‏‫⁬‪⁭⁯‮ size=20 ==
+0000: ldloc.0
+0001: ldc.i4 1597116067
+0006: dup
+0007: pop
+0008: br.s -87
+000a: ldloc.0
+000b: ret
+000c: stloc.s 48
+000e: ldarg.3
+000f: nop
+0010: op_e8
+0011: nop
+0012: nop
+0013: nop
+
+== Method row 70 RVA 0x67d0 raw=0x67d0 name=‭‍⁭​⁮‪‭⁬‍⁬⁫‏‬⁬‬‏​‏‫‮⁭⁮‬‮‮‎⁮⁯⁪‭​⁭⁭⁫‫‪⁫⁯⁮‌‮ size=20 ==
+0000: ldc.i4.7
+0001: nop
+0002: nop
+0003: ldloc.s 2
+0005: ldlen
+0006: conv.i4
+0007: ldc.i4.2
+0008: mul
+0009: call MethodDef:119:‫⁫‪⁪‎‎‍‬‫‍‮‮⁮‫⁭⁭‭‎​⁫⁪‏‪‏⁭‫​⁮⁮‪⁫⁯‍‏⁮⁮‫‬‌‎‮
+000e: stloc.0
+000f: ldc.i4 -986083964
+
+== Method row 71 RVA 0x67e4 raw=0x67e4 name=‭⁫‪⁯⁮‭⁫‌‮‬​‏‮‬‏⁭‭⁮‌⁯⁭⁪‌‍⁫‭⁭​‭‌⁫‪‬‍⁯‏⁭⁪‬‪‮ size=20 ==
+0000: ldc.i4 -807095263
+0005: xor
+0006: dup
+0007: stloc.s 4
+0009: op_1f 9
+000b: op_5e
+000c: switch <truncated switch 9>
+
+== Method row 73 RVA 0x680c raw=0x680c name=​‫‏‭‎‫‭‎‍‭‭‭‏‪‬⁫‪⁪‌‫⁪‮⁬⁭⁬‎‬‪‌‏‭‌⁫‌⁭​‭⁮⁮‪‮ size=20 ==
+0000: op_ff
+0001: ldarg.3
+0002: nop
+0003: nop
+0004: nop
+0005: cpobj tok:32000000
+000a: nop
+000b: nop
+000c: nop
+000d: br +151
+0012: ldarg.0
+0013: stloc.2
+
+== Method row 77 RVA 0x685c raw=0x685c name=‫‍‮⁭⁪‮‪‪​⁫​‫‭‫‏‮‎⁬‮‍‮⁭⁬‏‎​‍‏‫‬‬‌⁬‍‬‌‌‪‭⁫‮ size=20 ==
+0000: nop
+0001: nop
+0002: stloc.0
+0003: call MethodDef:120:‍⁫⁫‎‫⁯⁫⁯‭⁬⁬​‪⁮‍⁬⁪‮⁭⁪⁬‎‫⁮‮‭⁭‭‬‍⁬‌⁯‭⁪‮⁮‫‮
+0008: pop
+0009: ldc.i4 -466587291
+000e: br -139
+0013: ldloc.3
+
+== Method row 83 RVA 0x68e0 raw=0x68e0 name=⁬‍⁮⁯‬​‌‏‮⁯⁬⁪​‎⁯‫‪‍‌⁯‬⁬⁭⁮‌⁪‌⁪⁭⁯​‫⁬​‪‎‍‏‎‭‮ size=20 ==
+0000: nop
+0001: nop
+0002: ldarg.2
+0003: ret
+0004: stloc.s 48
+0006: ldloc.1
+0007: nop
+0008: stloc.2
+0009: nop
+000a: nop
+000b: nop
+000c: op_01
+000d: nop
+000e: nop
+000f: ldloc.s 2
+0011: ldarg.1
+0012: ldarg.2
+0013: ldarg.3
+
+== Method row 84 RVA 0x68f4 raw=0x68f4 name=‫‌⁭‬⁫‮⁪⁮‭‎⁭‌‫⁪⁬⁯⁬‍⁭‏‍⁪⁪​⁯⁯‍⁮‬⁬⁪‌‬⁬⁪⁯‬‪‎⁮‮ size=120 ==
+0000: ldarg.s 4
+0002: call MemberRef:63:Copy
+0007: ret
+0008: stloc.s 48
+000a: ldloc.0
+000b: nop
+000c: stloc.0
+000d: nop
+000e: nop
+000f: nop
+0010: op_01
+0011: nop
+0012: nop
+0013: ldloc.s 2
+0015: ldarg.1
+0016: ldarg.2
+0017: ldarg.3
+0018: callvirt MemberRef:21:GetString
+001d: ret
+001e: nop
+001f: nop
+0020: stloc.s 48
+0022: ldarg.1
+0023: nop
+0024: ldloc.1
+0025: nop
+0026: nop
+0027: nop
+0028: op_01
+0029: nop
+002a: nop
+002b: ldloc.s 2
+002d: callvirt MemberRef:32:get_Length
+0032: ret
+0033: nop
+0034: stloc.s 48
+0036: ldarg.3
+0037: nop
+0038: ldloc.3
+0039: nop
+003a: nop
+003b: nop
+003c: op_01
+003d: nop
+003e: nop
+003f: ldloc.s 2
+0041: ldarg.1
+0042: ldarg.2
+0043: callvirt MemberRef:64:Substring
+0048: ret
+0049: nop
+004a: nop
+004b: nop
+004c: stloc.s 48
+004e: ldarg.2
+004f: nop
+0050: ldloc.2
+0051: nop
+0052: nop
+0053: nop
+0054: op_01
+0055: nop
+0056: nop
+0057: ldloc.s 2
+0059: ldarg.1
+005a: call MemberRef:65:ToByte
+005f: ret
+0060: stloc.s 48
+0062: ldarg.1
+0063: nop
+0064: ldloc.1
+0065: nop
+0066: nop
+0067: nop
+0068: op_01
+0069: nop
+006a: nop
+006b: ldloc.s 2
+006d: newobj MemberRef:66:.ctor
+0072: ret
+0073: nop
+0074: stloc.s 48
+0076: ldarg.2
+0077: nop
+
+== Method row 85 RVA 0x696c raw=0x696c name=‫‎⁯‫‭‫‎‎‭‍‏‬⁮⁪​‮‭‪⁬‏⁪‏‫⁮​‏‫‮⁬‌⁪⁪‫‮‭‌‮⁮⁯⁪‮ size=128 ==
+0000: ldloc.2
+0001: nop
+0002: nop
+0003: nop
+0004: op_01
+0005: nop
+0006: nop
+0007: ldloc.s 2
+0009: ldarg.1
+000a: callvirt MemberRef:67:Append
+000f: ret
+0010: stloc.s 48
+0012: ldarg.1
+0013: nop
+0014: ldloc.1
+0015: nop
+0016: nop
+0017: nop
+0018: op_01
+0019: nop
+001a: nop
+001b: ldloc.s 2
+001d: callvirt MemberRef:68:ToString
+0022: ret
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: sub
+0029: mul.ovf
+002a: ldelem.i4
+002b: ldc.r4
+002c: op_bf
+002d: unbox tok:3e9a9337
+0032: op_f3
+0033: ldelem.ref
+0034: callvirt tok:82988046
+0039: op_f9
+003a: ldelem.i2
+003b: leave.s
+003c: ldarg.0
+003d: ldelem.u2
+003e: op_e0
+003f: bge.s +62
+0041: op_1f 144
+0043: op_fc
+0044: throw
+0045: op_fa
+0046: mul.ovf
+0047: ldind.u1
+0048: conv.r4
+0049: beq -188057695
+004e: conv.ovf.u
+004f: add.ovf.un
+0050: br -1179701913
+0055: op_e9
+0056: op_24
+0057: op_5c
+0058: ldelem.i2
+0059: op_e2
+005a: op_f6
+005b: ldloc.2
+005c: stelem.i1
+005d: conv.ovf.u4.un
+005e: mul.ovf.un
+005f: op_c1
+0060: ldind.i2
+0061: op_86
+0062: stfld tok:55d0cffb
+0067: shl
+0068: ldstr tok:d8605000
+006d: stelem.i8
+006e: op_f2
+006f: ldtoken tok:daae66b3
+0074: op_88
+0075: conv.u8
+0076: beq +1310825430
+007b: ldc.i4.6
+007c: ldc.i4.5
+007d: op_bb
+007e: ldelem.r8
+007f: conv.u4
+
+== Method row 86 RVA 0x69ec raw=0x69ec name=‮‎⁪‪‪‫⁫‪‍⁮‫⁮⁪⁬⁪‍‬⁬⁫‬​‮‎‎‍⁯⁫⁪‪‪⁮⁪‭‮‮⁫‍‌‭⁪‮ size=176 ==
+0000: stind.r8
+0001: ldind.u1
+0002: ldind.u4
+0003: brtrue -2053889389
+0008: op_84
+0009: shr
+000a: op_5c
+000b: op_b5
+000c: op_e3
+000d: ldc.i4.6
+000e: ldelem.u1
+000f: ldc.i4.m1
+0010: stind.ref
+0011: ldelema tok:0000ece8
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: nop
+001b: nop
+001c: nop
+001d: nop
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: nop
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: nop
+0029: nop
+002a: nop
+002b: nop
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: nop
+0031: nop
+0032: nop
+0033: nop
+0034: nop
+0035: nop
+0036: nop
+0037: nop
+0038: nop
+0039: nop
+003a: nop
+003b: nop
+003c: nop
+003d: nop
+003e: nop
+003f: nop
+0040: nop
+0041: nop
+0042: nop
+0043: nop
+0044: nop
+0045: nop
+0046: nop
+0047: nop
+0048: nop
+0049: nop
+004a: nop
+004b: nop
+004c: nop
+004d: nop
+004e: nop
+004f: nop
+0050: nop
+0051: nop
+0052: nop
+0053: nop
+0054: nop
+0055: nop
+0056: nop
+0057: nop
+0058: nop
+0059: nop
+005a: nop
+005b: nop
+005c: nop
+005d: nop
+005e: nop
+005f: nop
+0060: nop
+0061: nop
+0062: nop
+0063: nop
+0064: nop
+0065: nop
+0066: nop
+0067: nop
+0068: nop
+0069: nop
+006a: nop
+006b: nop
+006c: nop
+006d: nop
+006e: nop
+006f: nop
+0070: nop
+0071: nop
+0072: nop
+0073: nop
+0074: nop
+0075: nop
+0076: nop
+0077: nop
+0078: nop
+0079: nop
+007a: nop
+007b: nop
+007c: nop
+007d: nop
+007e: nop
+007f: nop
+0080: nop
+0081: nop
+0082: nop
+0083: nop
+0084: nop
+0085: nop
+0086: nop
+0087: nop
+0088: nop
+0089: nop
+008a: nop
+008b: nop
+008c: nop
+008d: nop
+008e: nop
+008f: nop
+0090: nop
+0091: nop
+0092: nop
+0093: nop
+0094: nop
+0095: nop
+0096: nop
+0097: nop
+0098: nop
+0099: nop
+009a: nop
+009b: nop
+009c: nop
+009d: nop
+009e: nop
+009f: nop
+00a0: nop
+00a1: nop
+00a2: nop
+00a3: nop
+00a4: nop
+00a5: nop
+00a6: nop
+00a7: nop
+00a8: nop
+00a9: nop
+00aa: nop
+00ab: nop
+00ac: nop
+00ad: nop
+00ae: nop
+00af: nop
+
+== Method row 87 RVA 0x6a9c raw=0x6a9c name=​‍‌‫‍​‎‍‌⁯‌‌​⁬‌‌‬‍‏⁬‍‬⁬‎‏‬⁪‎‎⁬⁪‪​⁮‭⁮⁮⁬⁫‍‮ size=344 ==
+0000: nop
+0001: nop
+0002: nop
+0003: nop
+0004: nop
+0005: nop
+0006: nop
+0007: nop
+0008: nop
+0009: nop
+000a: nop
+000b: nop
+000c: nop
+000d: nop
+000e: nop
+000f: nop
+0010: nop
+0011: nop
+0012: nop
+0013: nop
+0014: nop
+0015: nop
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: nop
+001b: nop
+001c: nop
+001d: nop
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: nop
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: nop
+0029: nop
+002a: nop
+002b: nop
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: nop
+0031: nop
+0032: nop
+0033: nop
+0034: nop
+0035: nop
+0036: nop
+0037: nop
+0038: nop
+0039: nop
+003a: nop
+003b: nop
+003c: nop
+003d: nop
+003e: nop
+003f: nop
+0040: nop
+0041: nop
+0042: nop
+0043: nop
+0044: nop
+0045: nop
+0046: nop
+0047: nop
+0048: nop
+0049: nop
+004a: nop
+004b: nop
+004c: nop
+004d: nop
+004e: nop
+004f: nop
+0050: nop
+0051: nop
+0052: nop
+0053: nop
+0054: nop
+0055: nop
+0056: nop
+0057: nop
+0058: nop
+0059: nop
+005a: nop
+005b: nop
+005c: nop
+005d: nop
+005e: nop
+005f: nop
+0060: nop
+0061: nop
+0062: nop
+0063: nop
+0064: nop
+0065: nop
+0066: nop
+0067: nop
+0068: nop
+0069: nop
+006a: nop
+006b: nop
+006c: nop
+006d: nop
+006e: nop
+006f: nop
+0070: nop
+0071: nop
+0072: nop
+0073: nop
+0074: nop
+0075: nop
+0076: nop
+0077: nop
+0078: nop
+0079: nop
+007a: nop
+007b: nop
+007c: nop
+007d: nop
+007e: nop
+007f: nop
+0080: nop
+0081: nop
+0082: nop
+0083: nop
+0084: nop
+0085: nop
+0086: nop
+0087: nop
+0088: nop
+0089: nop
+008a: nop
+008b: nop
+008c: nop
+008d: nop
+008e: nop
+008f: nop
+0090: nop
+0091: nop
+0092: nop
+0093: nop
+0094: nop
+0095: nop
+0096: nop
+0097: nop
+0098: nop
+0099: nop
+009a: nop
+009b: nop
+009c: nop
+009d: nop
+009e: nop
+009f: nop
+00a0: nop
+00a1: nop
+00a2: nop
+00a3: nop
+00a4: nop
+00a5: nop
+00a6: nop
+00a7: nop
+00a8: nop
+00a9: nop
+00aa: nop
+00ab: nop
+00ac: nop
+00ad: nop
+00ae: nop
+00af: nop
+00b0: nop
+00b1: nop
+00b2: nop
+00b3: nop
+00b4: nop
+00b5: nop
+00b6: nop
+00b7: nop
+00b8: nop
+00b9: nop
+00ba: nop
+00bb: nop
+00bc: nop
+00bd: nop
+00be: nop
+00bf: nop
+00c0: nop
+00c1: nop
+00c2: nop
+00c3: nop
+00c4: nop
+00c5: nop
+00c6: nop
+00c7: nop
+00c8: nop
+00c9: nop
+00ca: nop
+00cb: nop
+00cc: nop
+00cd: nop
+00ce: nop
+00cf: nop
+00d0: nop
+00d1: nop
+00d2: nop
+00d3: nop
+00d4: nop
+00d5: nop
+00d6: nop
+00d7: nop
+00d8: nop
+00d9: nop
+00da: nop
+00db: nop
+00dc: nop
+00dd: nop
+00de: nop
+00df: nop
+00e0: nop
+00e1: nop
+00e2: nop
+00e3: nop
+00e4: nop
+00e5: nop
+00e6: nop
+00e7: nop
+00e8: nop
+00e9: nop
+00ea: nop
+00eb: nop
+00ec: nop
+00ed: nop
+00ee: nop
+00ef: nop
+00f0: nop
+00f1: nop
+00f2: nop
+00f3: nop
+00f4: nop
+00f5: nop
+00f6: nop
+00f7: nop
+00f8: nop
+00f9: nop
+00fa: nop
+00fb: nop
+00fc: nop
+00fd: nop
+00fe: nop
+00ff: nop
+0100: nop
+0101: nop
+0102: nop
+0103: nop
+0104: nop
+0105: nop
+0106: nop
+0107: nop
+0108: nop
+0109: nop
+010a: nop
+010b: nop
+010c: nop
+010d: nop
+010e: nop
+010f: nop
+0110: nop
+0111: nop
+0112: nop
+0113: nop
+0114: nop
+0115: nop
+0116: nop
+0117: nop
+0118: nop
+0119: nop
+011a: nop
+011b: nop
+011c: nop
+011d: nop
+011e: nop
+011f: nop
+0120: nop
+0121: nop
+0122: nop
+0123: nop
+0124: nop
+0125: nop
+0126: nop
+0127: nop
+0128: nop
+0129: nop
+012a: nop
+012b: nop
+012c: nop
+012d: nop
+012e: nop
+012f: nop
+0130: nop
+0131: nop
+0132: nop
+0133: nop
+0134: nop
+0135: nop
+0136: nop
+0137: nop
+0138: nop
+0139: nop
+013a: nop
+013b: nop
+013c: nop
+013d: nop
+013e: nop
+013f: nop
+0140: nop
+0141: nop
+0142: nop
+0143: nop
+0144: nop
+0145: nop
+0146: nop
+0147: nop
+0148: nop
+0149: nop
+014a: nop
+014b: nop
+014c: nop
+014d: nop
+014e: nop
+014f: nop
+0150: nop
+0151: nop
+0152: nop
+0153: nop
+0154: nop
+0155: nop
+0156: nop
+0157: nop
+
+== Method row 88 RVA 0x6bf4 raw=0x6bf4 name=‍⁭‌‭‍​⁬⁫‭‎⁫‭‎⁬⁯‭‌‍‎⁬‪‏‏‍⁫‮‮‬‎‎⁬‭⁪⁭‫‪‏‏⁯‌‮ size=132 ==
+0000: nop
+0001: nop
+0002: nop
+0003: nop
+0004: nop
+0005: nop
+0006: nop
+0007: nop
+0008: nop
+0009: nop
+000a: nop
+000b: nop
+000c: nop
+000d: nop
+000e: nop
+000f: nop
+0010: nop
+0011: nop
+0012: nop
+0013: nop
+0014: nop
+0015: nop
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: nop
+001b: nop
+001c: nop
+001d: nop
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: nop
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: nop
+0029: nop
+002a: nop
+002b: nop
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: nop
+0031: nop
+0032: nop
+0033: nop
+0034: nop
+0035: nop
+0036: nop
+0037: nop
+0038: nop
+0039: nop
+003a: nop
+003b: nop
+003c: nop
+003d: nop
+003e: nop
+003f: nop
+0040: nop
+0041: nop
+0042: nop
+0043: nop
+0044: nop
+0045: nop
+0046: nop
+0047: nop
+0048: nop
+0049: nop
+004a: nop
+004b: nop
+004c: nop
+004d: nop
+004e: nop
+004f: nop
+0050: nop
+0051: nop
+0052: nop
+0053: nop
+0054: nop
+0055: nop
+0056: nop
+0057: nop
+0058: nop
+0059: nop
+005a: nop
+005b: nop
+005c: nop
+005d: nop
+005e: nop
+005f: nop
+0060: nop
+0061: nop
+0062: nop
+0063: nop
+0064: nop
+0065: nop
+0066: nop
+0067: nop
+0068: nop
+0069: nop
+006a: nop
+006b: nop
+006c: nop
+006d: nop
+006e: nop
+006f: nop
+0070: nop
+0071: nop
+0072: nop
+0073: nop
+0074: nop
+0075: nop
+0076: nop
+0077: nop
+0078: nop
+0079: nop
+007a: nop
+007b: nop
+007c: nop
+007d: nop
+007e: nop
+007f: nop
+0080: nop
+0081: nop
+0082: nop
+0083: nop
+
+== Method row 89 RVA 0x6c78 raw=0x6c78 name=‎‭‮‎‬⁫‬⁯⁭‌‫⁮‎⁬‭‭⁪‪‌‌⁪‌‭‌‎‫⁯‫‫⁫⁪‭‏‪​‌⁪​‫‮ size=160 ==
+0000: nop
+0001: nop
+0002: nop
+0003: nop
+0004: nop
+0005: nop
+0006: nop
+0007: nop
+0008: nop
+0009: nop
+000a: nop
+000b: nop
+000c: nop
+000d: nop
+000e: nop
+000f: nop
+0010: nop
+0011: nop
+0012: nop
+0013: nop
+0014: nop
+0015: nop
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: nop
+001b: nop
+001c: nop
+001d: nop
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: nop
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: nop
+0029: nop
+002a: nop
+002b: nop
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: nop
+0031: nop
+0032: nop
+0033: nop
+0034: nop
+0035: nop
+0036: nop
+0037: nop
+0038: nop
+0039: nop
+003a: nop
+003b: nop
+003c: nop
+003d: nop
+003e: nop
+003f: nop
+0040: nop
+0041: nop
+0042: nop
+0043: nop
+0044: nop
+0045: nop
+0046: nop
+0047: nop
+0048: nop
+0049: nop
+004a: nop
+004b: nop
+004c: nop
+004d: nop
+004e: nop
+004f: nop
+0050: nop
+0051: nop
+0052: nop
+0053: nop
+0054: nop
+0055: nop
+0056: nop
+0057: nop
+0058: nop
+0059: nop
+005a: nop
+005b: nop
+005c: nop
+005d: nop
+005e: nop
+005f: nop
+0060: nop
+0061: nop
+0062: nop
+0063: nop
+0064: nop
+0065: nop
+0066: nop
+0067: nop
+0068: nop
+0069: nop
+006a: nop
+006b: nop
+006c: nop
+006d: nop
+006e: nop
+006f: nop
+0070: nop
+0071: nop
+0072: nop
+0073: nop
+0074: nop
+0075: nop
+0076: nop
+0077: nop
+0078: nop
+0079: nop
+007a: nop
+007b: nop
+007c: nop
+007d: nop
+007e: nop
+007f: nop
+0080: nop
+0081: nop
+0082: nop
+0083: nop
+0084: nop
+0085: nop
+0086: nop
+0087: nop
+0088: nop
+0089: nop
+008a: nop
+008b: nop
+008c: nop
+008d: nop
+008e: nop
+008f: nop
+0090: nop
+0091: nop
+0092: nop
+0093: nop
+0094: nop
+0095: nop
+0096: nop
+0097: nop
+0098: nop
+0099: nop
+009a: nop
+009b: nop
+009c: nop
+009d: nop
+009e: nop
+009f: nop
+
+== Method row 90 RVA 0x6d18 raw=0x6d18 name=‪⁭⁭⁭‎‭‎⁮‮⁯‫‍⁫⁭‫‬⁪‍‮⁬​‭‌‭‫‭‍‏‌‮‌⁪‮‮⁬‮‏⁮‎⁪‮ size=164 ==
+0000: nop
+0001: nop
+0002: nop
+0003: nop
+0004: nop
+0005: nop
+0006: nop
+0007: nop
+0008: nop
+0009: nop
+000a: nop
+000b: nop
+000c: nop
+000d: nop
+000e: nop
+000f: nop
+0010: nop
+0011: nop
+0012: nop
+0013: nop
+0014: nop
+0015: nop
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: nop
+001b: nop
+001c: nop
+001d: nop
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: nop
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: nop
+0029: nop
+002a: nop
+002b: nop
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: nop
+0031: nop
+0032: nop
+0033: nop
+0034: nop
+0035: nop
+0036: nop
+0037: nop
+0038: nop
+0039: nop
+003a: nop
+003b: nop
+003c: nop
+003d: nop
+003e: nop
+003f: nop
+0040: nop
+0041: nop
+0042: nop
+0043: nop
+0044: nop
+0045: nop
+0046: nop
+0047: nop
+0048: nop
+0049: nop
+004a: nop
+004b: nop
+004c: nop
+004d: nop
+004e: nop
+004f: nop
+0050: nop
+0051: nop
+0052: nop
+0053: nop
+0054: nop
+0055: nop
+0056: nop
+0057: nop
+0058: nop
+0059: nop
+005a: nop
+005b: nop
+005c: nop
+005d: nop
+005e: nop
+005f: nop
+0060: nop
+0061: nop
+0062: nop
+0063: nop
+0064: nop
+0065: nop
+0066: nop
+0067: nop
+0068: nop
+0069: nop
+006a: nop
+006b: nop
+006c: nop
+006d: nop
+006e: nop
+006f: nop
+0070: nop
+0071: nop
+0072: nop
+0073: nop
+0074: nop
+0075: nop
+0076: nop
+0077: nop
+0078: nop
+0079: nop
+007a: nop
+007b: nop
+007c: nop
+007d: nop
+007e: nop
+007f: nop
+0080: nop
+0081: nop
+0082: nop
+0083: nop
+0084: nop
+0085: nop
+0086: nop
+0087: nop
+0088: nop
+0089: nop
+008a: nop
+008b: nop
+008c: nop
+008d: nop
+008e: nop
+008f: nop
+0090: nop
+0091: nop
+0092: nop
+0093: nop
+0094: nop
+0095: nop
+0096: nop
+0097: nop
+0098: nop
+0099: nop
+009a: nop
+009b: nop
+009c: nop
+009d: nop
+009e: nop
+009f: nop
+00a0: nop
+00a1: nop
+00a2: nop
+00a3: nop
+
+== Method row 91 RVA 0x6dbc raw=0x6dbc name=‪‬‮⁬‌‍‬‌⁪⁫⁮⁬‌⁬‭⁮⁫‎‬‏‎⁯​⁪‪‏‪‍⁪‫‏⁯‮‬‏⁭⁬⁯‪‌‮ size=260 ==
+0000: nop
+0001: nop
+0002: nop
+0003: nop
+0004: nop
+0005: nop
+0006: nop
+0007: nop
+0008: nop
+0009: nop
+000a: nop
+000b: nop
+000c: nop
+000d: nop
+000e: nop
+000f: nop
+0010: nop
+0011: nop
+0012: nop
+0013: nop
+0014: nop
+0015: nop
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: nop
+001b: nop
+001c: nop
+001d: nop
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: nop
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: nop
+0029: nop
+002a: nop
+002b: nop
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: nop
+0031: nop
+0032: nop
+0033: nop
+0034: nop
+0035: nop
+0036: nop
+0037: nop
+0038: nop
+0039: nop
+003a: nop
+003b: nop
+003c: nop
+003d: nop
+003e: nop
+003f: nop
+0040: nop
+0041: nop
+0042: nop
+0043: nop
+0044: nop
+0045: nop
+0046: nop
+0047: nop
+0048: nop
+0049: nop
+004a: nop
+004b: nop
+004c: nop
+004d: nop
+004e: nop
+004f: nop
+0050: nop
+0051: nop
+0052: nop
+0053: nop
+0054: nop
+0055: nop
+0056: nop
+0057: nop
+0058: nop
+0059: nop
+005a: nop
+005b: nop
+005c: nop
+005d: nop
+005e: nop
+005f: nop
+0060: nop
+0061: nop
+0062: nop
+0063: nop
+0064: nop
+0065: nop
+0066: nop
+0067: nop
+0068: nop
+0069: nop
+006a: nop
+006b: nop
+006c: nop
+006d: nop
+006e: nop
+006f: nop
+0070: nop
+0071: nop
+0072: nop
+0073: nop
+0074: nop
+0075: nop
+0076: nop
+0077: nop
+0078: nop
+0079: nop
+007a: nop
+007b: nop
+007c: nop
+007d: nop
+007e: nop
+007f: nop
+0080: nop
+0081: nop
+0082: nop
+0083: nop
+0084: nop
+0085: nop
+0086: nop
+0087: nop
+0088: nop
+0089: nop
+008a: nop
+008b: nop
+008c: nop
+008d: nop
+008e: nop
+008f: nop
+0090: nop
+0091: nop
+0092: nop
+0093: nop
+0094: nop
+0095: nop
+0096: nop
+0097: nop
+0098: nop
+0099: nop
+009a: nop
+009b: nop
+009c: nop
+009d: nop
+009e: nop
+009f: nop
+00a0: nop
+00a1: nop
+00a2: nop
+00a3: nop
+00a4: nop
+00a5: nop
+00a6: nop
+00a7: nop
+00a8: nop
+00a9: nop
+00aa: nop
+00ab: nop
+00ac: nop
+00ad: nop
+00ae: nop
+00af: nop
+00b0: nop
+00b1: nop
+00b2: nop
+00b3: nop
+00b4: nop
+00b5: nop
+00b6: nop
+00b7: nop
+00b8: nop
+00b9: nop
+00ba: nop
+00bb: nop
+00bc: nop
+00bd: nop
+00be: nop
+00bf: nop
+00c0: nop
+00c1: nop
+00c2: nop
+00c3: nop
+00c4: nop
+00c5: nop
+00c6: nop
+00c7: nop
+00c8: nop
+00c9: nop
+00ca: nop
+00cb: nop
+00cc: nop
+00cd: nop
+00ce: nop
+00cf: nop
+00d0: nop
+00d1: nop
+00d2: nop
+00d3: nop
+00d4: nop
+00d5: nop
+00d6: nop
+00d7: nop
+00d8: nop
+00d9: nop
+00da: nop
+00db: nop
+00dc: nop
+00dd: nop
+00de: nop
+00df: nop
+00e0: nop
+00e1: nop
+00e2: nop
+00e3: nop
+00e4: nop
+00e5: nop
+00e6: nop
+00e7: nop
+00e8: nop
+00e9: nop
+00ea: nop
+00eb: nop
+00ec: nop
+00ed: nop
+00ee: nop
+00ef: nop
+00f0: nop
+00f1: nop
+00f2: nop
+00f3: nop
+00f4: nop
+00f5: nop
+00f6: nop
+00f7: nop
+00f8: nop
+00f9: nop
+00fa: nop
+00fb: nop
+00fc: nop
+00fd: nop
+00fe: nop
+00ff: nop
+0100: nop
+0101: nop
+0102: nop
+0103: nop
+
+== Method row 92 RVA 0x6ec0 raw=0x6ec0 name=‏‫‌⁫‏‌​⁬‪⁫‭⁬⁮‭‭‎‫⁯‪‎‎‬‏‌‬⁮⁪‍‎⁮‍‍‍‬⁮⁯‪⁮​⁮‮ size=332 ==
+0000: nop
+0001: nop
+0002: nop
+0003: nop
+0004: nop
+0005: nop
+0006: nop
+0007: nop
+0008: nop
+0009: nop
+000a: nop
+000b: nop
+000c: nop
+000d: nop
+000e: nop
+000f: nop
+0010: nop
+0011: nop
+0012: nop
+0013: nop
+0014: nop
+0015: nop
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: nop
+001b: nop
+001c: nop
+001d: nop
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: nop
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: nop
+0029: nop
+002a: nop
+002b: nop
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: nop
+0031: nop
+0032: nop
+0033: nop
+0034: nop
+0035: nop
+0036: nop
+0037: nop
+0038: nop
+0039: nop
+003a: nop
+003b: nop
+003c: nop
+003d: nop
+003e: nop
+003f: nop
+0040: nop
+0041: nop
+0042: nop
+0043: nop
+0044: nop
+0045: nop
+0046: nop
+0047: nop
+0048: nop
+0049: nop
+004a: nop
+004b: nop
+004c: nop
+004d: nop
+004e: nop
+004f: nop
+0050: nop
+0051: nop
+0052: nop
+0053: nop
+0054: nop
+0055: nop
+0056: nop
+0057: nop
+0058: nop
+0059: nop
+005a: nop
+005b: nop
+005c: nop
+005d: nop
+005e: nop
+005f: nop
+0060: nop
+0061: nop
+0062: nop
+0063: nop
+0064: nop
+0065: nop
+0066: nop
+0067: nop
+0068: nop
+0069: nop
+006a: nop
+006b: nop
+006c: nop
+006d: nop
+006e: nop
+006f: nop
+0070: nop
+0071: nop
+0072: nop
+0073: nop
+0074: nop
+0075: nop
+0076: nop
+0077: nop
+0078: nop
+0079: nop
+007a: nop
+007b: nop
+007c: nop
+007d: nop
+007e: nop
+007f: nop
+0080: nop
+0081: nop
+0082: nop
+0083: nop
+0084: nop
+0085: nop
+0086: nop
+0087: nop
+0088: nop
+0089: nop
+008a: nop
+008b: nop
+008c: nop
+008d: nop
+008e: nop
+008f: nop
+0090: nop
+0091: nop
+0092: nop
+0093: nop
+0094: nop
+0095: nop
+0096: nop
+0097: nop
+0098: nop
+0099: nop
+009a: nop
+009b: nop
+009c: nop
+009d: nop
+009e: nop
+009f: nop
+00a0: nop
+00a1: nop
+00a2: nop
+00a3: nop
+00a4: nop
+00a5: nop
+00a6: nop
+00a7: nop
+00a8: nop
+00a9: nop
+00aa: nop
+00ab: nop
+00ac: nop
+00ad: nop
+00ae: nop
+00af: nop
+00b0: nop
+00b1: nop
+00b2: nop
+00b3: nop
+00b4: nop
+00b5: nop
+00b6: nop
+00b7: nop
+00b8: nop
+00b9: nop
+00ba: nop
+00bb: nop
+00bc: nop
+00bd: nop
+00be: nop
+00bf: nop
+00c0: nop
+00c1: nop
+00c2: nop
+00c3: nop
+00c4: nop
+00c5: nop
+00c6: nop
+00c7: nop
+00c8: nop
+00c9: nop
+00ca: nop
+00cb: nop
+00cc: nop
+00cd: nop
+00ce: nop
+00cf: nop
+00d0: nop
+00d1: nop
+00d2: nop
+00d3: nop
+00d4: nop
+00d5: nop
+00d6: nop
+00d7: nop
+00d8: nop
+00d9: nop
+00da: nop
+00db: nop
+00dc: nop
+00dd: nop
+00de: nop
+00df: nop
+00e0: nop
+00e1: nop
+00e2: nop
+00e3: nop
+00e4: nop
+00e5: nop
+00e6: nop
+00e7: nop
+00e8: nop
+00e9: nop
+00ea: nop
+00eb: nop
+00ec: nop
+00ed: nop
+00ee: nop
+00ef: nop
+00f0: nop
+00f1: nop
+00f2: nop
+00f3: nop
+00f4: nop
+00f5: nop
+00f6: nop
+00f7: nop
+00f8: nop
+00f9: nop
+00fa: nop
+00fb: nop
+00fc: nop
+00fd: nop
+00fe: nop
+00ff: nop
+0100: nop
+0101: nop
+0102: nop
+0103: nop
+0104: nop
+0105: nop
+0106: nop
+0107: nop
+0108: nop
+0109: nop
+010a: nop
+010b: nop
+010c: nop
+010d: nop
+010e: nop
+010f: nop
+0110: nop
+0111: nop
+0112: nop
+0113: nop
+0114: nop
+0115: nop
+0116: nop
+0117: nop
+0118: nop
+0119: nop
+011a: nop
+011b: nop
+011c: nop
+011d: nop
+011e: nop
+011f: nop
+0120: nop
+0121: nop
+0122: nop
+0123: nop
+0124: nop
+0125: nop
+0126: nop
+0127: nop
+0128: nop
+0129: nop
+012a: nop
+012b: nop
+012c: nop
+012d: nop
+012e: nop
+012f: nop
+0130: nop
+0131: nop
+0132: nop
+0133: nop
+0134: nop
+0135: nop
+0136: nop
+0137: nop
+0138: nop
+0139: nop
+013a: nop
+013b: nop
+013c: nop
+013d: nop
+013e: nop
+013f: nop
+0140: ldind.i2
+0141: nop
+0142: nop
+0143: nop
+0144: ldarg.0
+0145: nop
+0146: ldarg.3
+0147: nop
+0148: op_c4
+0149: op_87
+014a: nop
+014b: nop
+
+== Method row 93 RVA 0x700c raw=0x700c name=‬​​⁮⁭‪⁭‏‫‏⁬⁪‮⁮⁪⁬⁮‭‬⁮‏⁪⁭⁬‎‌‪‬‬‏⁮‍‌‫‎⁫⁬‪⁮⁫‮ size=192 ==
+0000: op_5c
+0001: newobj tok:00010000
+0006: nop
+0007: nop
+0008: bgt +393216
+000d: nop
+000e: nop
+000f: nop
+0010: nop
+0011: nop
+0012: nop
+0013: nop
+0014: nop
+0015: nop
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: nop
+001b: nop
+001c: nop
+001d: nop
+001e: nop
+001f: nop
+0020: nop
+0021: nop
+0022: nop
+0023: nop
+0024: nop
+0025: nop
+0026: nop
+0027: nop
+0028: nop
+0029: nop
+002a: nop
+002b: nop
+002c: nop
+002d: nop
+002e: nop
+002f: nop
+0030: nop
+0031: nop
+0032: nop
+0033: nop
+0034: nop
+0035: nop
+0036: nop
+0037: nop
+0038: nop
+0039: nop
+003a: nop
+003b: nop
+003c: ldc.i4.8
+003d: ldarg.0
+003e: call MemberRef:69:.ctor
+0043: ret
+0044: stloc.s 48
+0046: ldarg.0
+0047: nop
+0048: op_41
+0049: nop
+004a: nop
+004b: nop
+004c: op_01
+004d: nop
+004e: nop
+004f: ldloc.s 40
+0051: stloc.2
+0052: nop
+0053: nop
+0054: ldloc.0
+0055: ldc.i4 -1528998093
+005a: ldc.i4 -890530839
+005f: xor
+0060: dup
+0061: stloc.0
+0062: ldc.i4.3
+0063: op_5e
+0064: switch -32,+27,+2
+0075: br.s +25
+0077: call MethodDef:9:‎‮⁪‮‫‍⁯‪​‪‬‭‪⁮⁫‭⁬‎‏‭‍‍⁯‍‮‭‌​⁫‫‪‮⁫⁪‏⁪⁪‌⁬⁭‮
+007c: call MethodDef:3:‎⁯⁬‍⁬‪⁪‬​‬⁪‏‍⁪⁮‬⁬⁯⁪​⁬⁬‏‪⁭‏‎‏‌⁪​‎‏‪‏⁯⁪‎‬‌‮
+0081: ldloc.0
+0082: ldc.i4 -375357199
+0087: mul
+0088: ldc.i4 1262341565
+008d: xor
+008e: br.s -54
+0090: ret
+0091: nop
+0092: nop
+0093: nop
+0094: stloc.s 48
+0096: ldloc.2
+0097: nop
+0098: ldc.i4.1
+0099: ldloc.1
+009a: nop
+009b: nop
+009c: ldarg.3
+009d: nop
+009e: nop
+009f: ldloc.s 208
+00a1: op_01
+00a2: nop
+00a3: nop
+00a4: ldarg.0
+00a5: call MemberRef:17:GetTypeFromHandle
+00aa: callvirt MemberRef:30:get_Module
+00af: dup
+00b0: callvirt MemberRef:31:get_FullyQualifiedName
+00b5: stloc.0
+00b6: ldloc.0
+00b7: callvirt MemberRef:32:get_Length
+00bc: ldc.i4.0
+00bd: ble.s +13
+00bf: ldloc.0
+
+== Method row 96 RVA 0x739c raw=0x739c name=⁭⁭⁯⁫⁪⁪‍‭‮​‏‍‫⁯‏‮‭⁯⁮⁯‮⁯​⁫⁯⁯⁬⁫‬⁪⁭⁬‬⁮‭‌​⁮‌⁬‮ size=304 ==
+0000: ldloc.3
+0001: stloc.s 11
+0003: ldc.i4 -221121824
+0008: br -703
+000d: ldloc.s 20
+000f: ldloc.s 19
+0011: op_34
+0012: ldloc.2
+0013: ldc.i4 -1967860683
+0018: dup
+0019: br.s +6
+001b: ldc.i4 -1783771466
+0020: dup
+0021: pop
+0022: br -729
+0027: ldloc.2
+0028: ldloc.1
+0029: brtrue.s +7
+002b: ldloc.s 7
+002d: ldc.i4.4
+002e: add
+002f: ldind.u4
+0030: br.s +8
+0032: ldloc.s 7
+0034: ldc.i4.3
+0035: conv.i
+0036: ldc.i4.4
+0037: mul
+0038: add
+0039: ldind.u4
+003a: op_e0
+003b: add
+003c: stloc.s 18
+003e: ldc.i4 -1295428526
+0043: br -762
+0048: ldloc.s 12
+004a: ldc.i4.1
+004b: ldloc.s 12
+004d: ldc.i4.1
+004e: stelem.i1
+004f: ldloc.s 13
+0051: ldc.i4.1
+0052: stelem.i1
+0053: mul
+0054: stelem.i1
+0055: ldloc.s 23
+0057: ldc.i4 1089887866
+005c: mul
+005d: ldc.i4 1892550138
+0062: xor
+0063: br -794
+0068: ldloc.s 7
+006a: ldind.u4
+006b: br.s +8
+006d: ldloc.s 7
+006f: ldc.i4.2
+0070: conv.i
+0071: ldc.i4.4
+0072: mul
+0073: add
+0074: ldind.u4
+0075: ldc.i4.2
+0076: op_64
+0077: stloc.s 6
+0079: ldc.i4 -1783771466
+007e: br -821
+0083: ldloc.s 7
+0085: dup
+0086: ldc.i4.4
+0087: add
+0088: stloc.s 7
+008a: ldind.u4
+008b: ldloc.s 7
+008d: dup
+008e: ldc.i4.4
+008f: add
+0090: stloc.s 7
+0092: ldind.u4
+0093: mul
+0094: stloc.s 17
+0096: ldc.i4 -1260498822
+009b: br -850
+00a0: ldloc.s 17
+00a2: brfalse.s +8
+00a4: ldc.i4 -287952990
+00a9: dup
+00aa: br.s +6
+00ac: ldc.i4 -1783771466
+00b1: dup
+00b2: pop
+00b3: br -874
+00b8: ldloc.s 12
+00ba: op_1f 14
+00bc: ldloc.s 12
+00be: op_1f 14
+00c0: stelem.i1
+00c1: ldloc.s 13
+00c3: op_1f 14
+00c5: stelem.i1
+00c6: add
+00c7: stelem.i1
+00c8: ldloc.s 12
+00ca: op_1f 15
+00cc: ldloc.s 12
+00ce: op_1f 15
+00d0: stelem.i1
+00d1: ldloc.s 13
+00d3: op_1f 15
+00d5: stelem.i1
+00d6: xor
+00d7: stelem.i1
+00d8: ldloc.s 23
+00da: ldc.i4 -1574362688
+00df: mul
+00e0: ldc.i4 518006952
+00e5: xor
+00e6: br -925
+00eb: ldc.i4.0
+00ec: stloc.s 20
+00ee: ldloc.s 23
+00f0: ldc.i4 -744858709
+00f5: mul
+00f6: ldc.i4 1231313706
+00fb: xor
+00fc: br -947
+0101: ldloc.s 10
+0103: ldc.i4.3
+0104: op_64
+0105: ldloc.s 10
+0107: op_1f 29
+0109: shl
+010a: or
+010b: stloc.s 9
+010d: ldloc.s 23
+010f: ldc.i4 -2017547303
+0114: mul
+0115: ldc.i4 980069710
+011a: xor
+011b: br -978
+0120: ldloc.s 13
+0122: ldloc.s 21
+0124: ldloc.s 9
+0126: stelem.i1
+0127: ldloc.s 9
+0129: ldc.i4.5
+012a: op_64
+012b: ldloc.s 9
+012d: op_1f 27
+012f: shl
+
+== Method row 98 RVA 0x74f4 raw=0x74f4 name=⁯‏‭‭‪‮‌‏‌‎‏⁭‏‬‪​‌‍‌​⁬‍‪‌⁪‬​⁫⁪​​⁭‏‪⁬‍⁪⁫‏‮ size=20 ==
+0000: op_f2
+0001: op_fb
+0002: op_ff
+0003: op_ff
+0004: ldloc.s 12
+0006: op_1f 10
+0008: ldloc.s 12
+000a: op_1f 10
+000c: stelem.i1
+000d: ldloc.s 13
+000f: op_1f 10
+0011: stelem.i1
+0012: mul
+0013: stelem.i1
+
+== Method row 99 RVA 0x7508 raw=0x7508 name=‬⁯‎​‭⁫⁯‏‪⁪‪⁬‭‫‌‍‭‬⁯⁫‭⁪‮​‎‏‮⁫⁮⁮​‏‏‍⁬‫​⁮⁮⁪‮ size=24 ==
+0000: ldloc.s 23
+0002: ldc.i4 -1076954094
+0007: mul
+0008: ldc.i4 1925417944
+000d: xor
+000e: br -1073
+0013: ldloc.s 7
+0015: ldc.i4.8
+0016: conv.i
+0017: ldc.i4.4
+
+== Method row 100 RVA 0x7520 raw=0x7520 name=​⁪⁯⁭‏‏⁮‫‌⁭⁭‬‪‫‎‪⁬‎⁭‭⁭​⁬‭‎‫‬‫‏⁬‭‭⁬​⁪⁫⁮‏⁭‏‮ size=20 ==
+0000: mul
+0001: add
+0002: stloc.s 7
+0004: ldloc.s 16
+0006: ldc.i4.1
+0007: add
+0008: stloc.s 16
+000a: ldc.i4 -798299743
+000f: br -1098
+
+== Method row 105 RVA 0x774c raw=0x774c name=⁭‏‭‭​‏⁬‏⁫​‬⁮‮⁫‫⁯‌‭‮‬⁫⁪​‪⁫‎⁭‫⁭‏‭‭‭‏⁭⁮⁫⁯⁮‍‮ size=124 ==
+0000: stloc.1
+0001: op_64
+0002: ldloc.s 8
+0004: op_1f 21
+0006: shl
+0007: or
+0008: stloc.s 11
+000a: ldloc.s 23
+000c: ldc.i4 -415421390
+0011: mul
+0012: ldc.i4 900921901
+0017: xor
+0018: br -1663
+001d: ldloc.s 11
+001f: ldc.i4.7
+0020: op_64
+0021: ldloc.s 11
+0023: op_1f 25
+0025: shl
+0026: or
+0027: stloc.s 10
+0029: ldloc.s 23
+002b: ldc.i4 1109757143
+0030: mul
+0031: ldc.i4 -801329321
+0036: xor
+0037: br -1694
+003c: op_1f 64
+003e: stloc.s 14
+0040: ldloc.s 23
+0042: ldc.i4 -1538485508
+0047: mul
+0048: ldc.i4 -1176681899
+004d: xor
+004e: br -1717
+0053: ldloc.s 12
+0055: op_1f 13
+0057: ldloc.s 12
+0059: op_1f 13
+005b: stelem.i1
+005c: ldloc.s 13
+005e: op_1f 13
+0060: stelem.i1
+0061: mul
+0062: stelem.i1
+0063: ldloc.s 23
+0065: ldc.i4 1127797966
+006a: mul
+006b: ldc.i4 84418896
+0070: xor
+0071: br -1752
+0076: ret
+0077: nop
+0078: op_42
+0079: stind.i2
+007a: ldind.i4
+007b: op_42
+
+== Method row 106 RVA 0x77c8 raw=0x77c8 name=⁪⁯‌⁬‎⁮⁪‮‭‎​⁭‍‎‌⁮‫‮‮‮‏‮‪⁪‍⁬‏‏‫⁪​‪⁬⁮‫⁫‬‍⁭⁯‮ size=244 ==
+0000: op_01
+0001: nop
+0002: op_01
+0003: nop
+0004: nop
+0005: nop
+0006: nop
+0007: nop
+0008: stloc.2
+0009: nop
+000a: nop
+000b: nop
+000c: conv.r.un
+000d: op_34
+000e: beq.s +48
+0010: beq.s +51
+0012: bgt.s +51
+0014: ble.s +57
+0016: nop
+0017: nop
+0018: nop
+0019: nop
+001a: ldarg.2
+001b: nop
+001c: or
+001d: nop
+001e: nop
+001f: nop
+0020: ldelem.i1
+0021: ldarga.s 0
+0023: nop
+0024: ldc.r8
+0025: ldsfld tok:0ff00000
+002a: nop
+002b: nop
+002c: op_b0
+002d: op_5e
+002e: nop
+002f: nop
+0030: ldc.r8
+0031: stind.i2
+0032: castclass tok:676e6972
+0037: newobj tok:00000000
+003c: stelem.i4
+003d: conv.u8
+003e: nop
+003f: nop
+0040: starg.s 0
+0042: nop
+0043: nop
+0044: ldc.r8
+0045: ldind.u1
+0046: stind.i8
+0047: ldind.u2
+0048: op_44
+0049: nop
+004a: nop
+004b: nop
+004c: op_b0
+004d: conv.u8
+004e: nop
+004f: nop
+0050: op_ac
+0051: ldarg.2
+0052: nop
+0053: nop
+0054: ldc.r8
+0055: op_42
+0056: conv.r8
+0057: callvirt tok:00000062
+005c: nop
+005d: nop
+005e: nop
+005f: nop
+0060: ldarg.0
+0061: nop
+0062: nop
+0063: op_01
+0064: stind.r8
+0065: stelem.i
+0066: ldarg.0
+0067: bge +3593
+006c: nop
+006d: op_fa
+006e: dup
+006f: bne.un.s +0
+0071: ldc.i4.0
+0072: nop
+0073: nop
+0074: op_01
+0075: nop
+0076: nop
+0077: nop
+0078: br.s +0
+007a: nop
+007b: nop
+007c: stloc.s 0
+007e: nop
+007f: nop
+0080: op_37
+0081: nop
+0082: nop
+0083: nop
+0084: throw
+0085: nop
+0086: nop
+0087: nop
+0088: div
+0089: nop
+008a: nop
+008b: nop
+008c: switch <truncated switch 83886080>
+
+== Method row 108 RVA 0x67e4 raw=0x67e4 name=⁯‬⁯‪⁫⁮‪‫⁭⁪‎⁮‍⁪‏‮‫⁮⁬‏‏⁮⁯‬⁭‬⁭⁬⁪‪‌‭⁮‭‮‍⁪‏‎‫‮ size=20 ==
+0000: ldc.i4 -807095263
+0005: xor
+0006: dup
+0007: stloc.s 4
+0009: op_1f 9
+000b: op_5e
+000c: switch <truncated switch 9>
+
+== Method row 111 RVA 0x685c raw=0x685c name=‫⁫​⁪⁪​‪⁮⁬⁯⁯‪‎‬⁮‬⁪‌⁬‮‪⁯‫‬‎‭‪⁯‮‏​⁯‍⁮⁬‏‏‌‮⁫‮ size=20 ==
+0000: nop
+0001: nop
+0002: stloc.0
+0003: call MethodDef:120:‍⁫⁫‎‫⁯⁫⁯‭⁬⁬​‪⁮‍⁬⁪‮⁭⁪⁬‎‫⁮‮‭⁭‭‬‍⁬‌⁯‭⁪‮⁮‫‮
+0008: pop
+0009: ldc.i4 -466587291
+000e: br -139
+0013: ldloc.3
+
+== Method row 113 RVA 0x7520 raw=0x7520 name=⁭‫‮‬⁭‎‪‪⁬‪‪‫⁮⁯‮‫‬‍‪‍⁪‌⁬⁪⁯⁭‬⁯‪‮‍‍‪‌‭‍‏​⁭‮‮ size=20 ==
+0000: mul
+0001: add
+0002: stloc.s 7
+0004: ldloc.s 16
+0006: ldc.i4.1
+0007: add
+0008: stloc.s 16
+000a: ldc.i4 -798299743
+000f: br -1098
+
+== Method row 115 RVA 0x78fc raw=0x78fc name=⁪⁭‏​​‪‫‏⁯⁪⁪‌‏​⁫‍‎⁪‍‫‌⁭⁫⁭‪⁫⁪⁮​⁪⁮‪‎‪‏‍​⁬‫⁬‮ size=24 ==
+0000: ldloc.0
+0001: nop
+0002: conv.ovf.u.un
+0003: nop
+0004: bgt -1258289661
+0009: ldarg.1
+000a: ldelem.u1
+000b: ldarg.3
+000c: ldloc.0
+000d: nop
+000e: ldarga.s 2
+0010: bgt -956299773
+0015: op_01
+0016: ldind.i2
+0017: ldarg.2
+
+== Method row 116 RVA 0x7914 raw=0x7914 name=​‮​​⁭‪⁬​⁫‫⁯⁪​​‍‏‬‫​‭‍‮​⁬‬‬‎‮‪⁫⁪⁪‎⁬‪‬⁯‫‎⁮‮ size=20 ==
+0000: ldloc.0
+0001: nop
+0002: op_fb
+0003: op_01
+0004: ldind.i2
+0005: ldarg.2
+0006: ldloc.0
+0007: nop
+0008: ldelem.i4
+0009: op_01
+000a: ldind.i2
+000b: ldarg.2
+000c: ldloc.0
+000d: nop
+000e: op_29
+000f: ldarg.1
+0010: mul
+0011: nop
+0012: ldloc.0
+0013: nop
+
+== Method row 117 RVA 0x7928 raw=0x7928 name=‫‫‍⁮​⁮‌‫‪‫‪‍​⁯⁬⁭‏⁬‭‭⁯‪‏⁬⁫‭⁬‮‭‌⁭‎⁬​⁫‍⁪‏‍⁪‮ size=24 ==
+0000: op_37
+0001: ldarg.0
+0002: bgt -234879485
+0007: ldarg.1
+0008: bgt +385877507
+000d: nop
+000e: bgt -503314941
+0013: ldarg.2
+0014: ldind.i2
+0015: ldarg.2
+0016: ldloc.0
+0017: nop
+
+== Method row 118 RVA 0x7940 raw=0x7940 name=‭​‭​⁫⁪‫⁪‭‪‍​‫⁫‎⁯⁬‎⁮⁫‏‏‏⁯⁫⁯‪​⁯‌⁯‌‭‏‎⁯⁫⁪‌‍‮ size=20 ==
+0000: add.ovf.un
+0001: ldarg.1
+0002: bgt +1761609219
+0007: op_01
+0008: bgt -855636477
+000d: nop
+000e: bgt -1325398525
+0013: ldarg.0
+
+== Method row 119 RVA 0x7954 raw=0x7954 name=‫⁫‪⁪‎‎‍‬‫‍‮‮⁮‫⁭⁭‭‎​⁫⁪‏‪‏⁭‫​⁮⁮‪⁫⁯‍‏⁮⁮‫‬‌‎‮ size=20 ==
+0000: bgt -570423805
+0005: ldarg.1
+0006: bgt +33555971
+000b: op_01
+000c: op_81
+000d: ldarg.1
+000e: ldloc.0
+000f: nop
+0010: op_e9
+0011: ldarg.0
+0012: op_29
+0013: ldarg.2
+
+== Method row 121 RVA 0x797c raw=0x797c name=​⁭⁮‭‎‮⁫⁬‍​⁪‫‬⁪​‌​⁮⁯‮‮​⁬⁯‬‭‭‌‭‏⁪​⁫​⁪⁯‎​‏‪‮ size=1740 ==
+0000: mul.ovf.un
+0001: ldarg.0
+0002: mul
+0003: nop
+0004: ldloc.0
+0005: nop
+0006: op_f1
+0007: nop
+0008: mul
+0009: nop
+000a: ldloc.0
+000b: nop
+000c: stfld MethodDef:166656:?
+0011: nop
+0012: pop
+0013: nop
+0014: bgt -1996487165
+0019: ldarg.3
+001a: bgt +3
+001f: nop
+0020: brtrue +0
+0025: nop
+0026: op_01
+0027: nop
+0028: op_01
+0029: nop
+002a: stloc.3
+002b: op_01
+002c: starg.s 0
+002e: stelem.r8
+002f: ldind.ref
+0030: nop
+0031: nop
+0032: ldloc.s 0
+0034: ldarg.3
+0035: nop
+0036: stloc.3
+0037: nop
+0038: stloc.3
+0039: op_01
+003a: starg.s 0
+003c: op_f5
+003d: op_37
+003e: nop
+003f: nop
+0040: ldloc.s 0
+0042: ldloc.0
+0043: nop
+0044: ldarga.s 0
+0046: ldarg.3
+0047: nop
+0048: starg.s 0
+004a: bge +352321554
+004f: nop
+0050: ldloc.2
+0051: nop
+0052: ldnull
+0053: nop
+0054: ldarg.3
+0055: nop
+0056: starg.s 0
+0058: and
+0059: ldind.u2
+005a: nop
+005b: nop
+005c: ldc.i4.m1
+005d: nop
+005e: stloc.1
+005f: nop
+0060: ldc.i4.3
+0061: nop
+0062: ldarg.3
+0063: nop
+0064: starg.s 0
+0066: brfalse.s +20
+0068: nop
+0069: nop
+006a: ldc.i4.m1
+006b: nop
+006c: ldc.i4.7
+006d: nop
+006e: ldc.i8 5405199430583552
+0077: nop
+0078: ldc.i4.m1
+0079: nop
+007a: ldc.r8
+007b: nop
+007c: dup
+007d: nop
+007e: stloc.3
+007f: op_01
+0080: starg.s 0
+0082: ldc.i4.0
+0083: ldloc.2
+0084: nop
+0085: nop
+0086: ldloc.s 0
+0088: op_27
+0089: nop
+008a: br.s +0
+008c: ldarg.3
+008d: nop
+008e: starg.s 0
+0090: stelem tok:15000023
+0095: nop
+0096: call tok:0d002f00
+009b: op_01
+009c: starg.s 0
+009e: conv.ovf.u8.un
+009f: ldloca.s 0
+00a1: nop
+00a2: ldloc.s 0
+00a4: brtrue.s +0
+00a6: op_37
+00a7: nop
+00a8: ldc.i4.m1
+00a9: op_01
+00aa: nop
+00ab: nop
+00ac: conv.i8
+00ad: stloc.3
+00ae: nop
+00af: nop
+00b0: ldloc.s 0
+00b2: beq.s +0
+00b4: bgt +70912
+00b9: nop
+00ba: stelem.i4
+00bb: ldc.i4.m1
+00bc: nop
+00bd: nop
+00be: ldloc.s 0
+00c0: beq.s +0
+00c2: bgt +268533760
+00c7: nop
+00c8: add.ovf.un
+00c9: brfalse.s +0
+00cb: nop
+00cc: ldc.i4.m1
+00cd: nop
+00ce: beq.s +0
+00d0: bgt +268533760
+00d5: nop
+00d6: op_e2
+00d7: br.s +0
+00d9: nop
+00da: ldc.i4.m1
+00db: nop
+00dc: bge.s +0
+00de: stind.i4
+00df: nop
+00e0: stsfld tok:89001001
+00e5: op_35
+00e6: nop
+00e7: nop
+00e8: ldc.i4.m1
+00e9: nop
+00ea: bne.un.s +0
+00ec: conv.i1
+00ed: nop
+00ee: stloc.0
+00ef: op_01
+00f0: starg.s 0
+00f2: stloc.1
+00f3: op_44
+00f4: nop
+00f5: nop
+00f6: ldloc.s 0
+00f8: op_34
+00f9: nop
+00fa: throw
+00fb: nop
+00fc: nop
+00fd: nop
+00fe: nop
+00ff: nop
+0100: conv.u8
+0101: ret
+0102: nop
+0103: nop
+0104: ldc.i4.m1
+0105: nop
+0106: op_37
+0107: nop
+0108: throw
+0109: nop
+010a: stloc.s 1
+010c: nop
+010d: nop
+010e: op_42
+010f: ldc.i4 1114112
+0114: br +31232
+0119: nop
+011a: nop
+011b: nop
+011c: op_e7
+011d: op_01
+011e: nop
+011f: nop
+0120: stind.ref
+0121: nop
+0122: br +318798336
+0127: nop
+0128: op_5c
+0129: ldarg.s 55
+012b: nop
+012c: stloc.s 1
+012e: op_ab
+012f: ldind.r8
+0130: beq -285207808
+0135: stind.r4
+0136: blt +100733696
+013b: stloc.0
+013c: op_43
+013d: nop
+013e: ldarg.1
+013f: nop
+0140: op_bb
+0141: ldind.i
+0142: conv.i8
+0143: nop
+0144: ldc.r8
+0145: nop
+0146: op_c5
+0147: bgt +2293875
+014c: op_b3
+014d: ldind.r4
+014e: op_78
+014f: nop
+0150: ldarg.1
+0151: nop
+0152: ldc.i4.1
+0153: stind.i1
+0154: conv.i8
+0155: nop
+0156: ldarg.1
+0157: nop
+0158: stsfld tok:03006a19
+015d: nop
+015e: ldloca.s 38
+0160: op_8b
+0161: nop
+0162: ldc.r8
+0163: nop
+0164: ldelem.i8
+0165: ldc.i4.0
+0166: newobj tok:99002300
+016b: bne.un.s +115
+016d: nop
+016e: ldc.r8
+016f: nop
+0170: ldc.i4.6
+0171: ldc.i4.0
+0172: newobj tok:fe002300
+0177: stloc.0
+0178: newobj tok:b6002300
+017d: ldc.i8 32389138655412339
+0186: ldc.r8
+0187: nop
+0188: conv.u2
+0189: ldc.i4.8
+018a: ldelem.r4
+018b: nop
+018c: ldc.r8
+018d: nop
+018e: op_81
+018f: op_36
+0190: stelem.i1
+0191: nop
+0192: ldc.r8
+0193: nop
+0194: op_37
+0195: ldind.r4
+0196: stelem.r4
+0197: nop
+0198: ldc.r8
+0199: nop
+019a: op_8a
+019b: ldloc.3
+019c: newobj tok:4b002300
+01a1: div
+01a2: stelem tok:1a002300
+01a7: dup
+01a8: op_ab
+01a9: nop
+01aa: ldc.r8
+01ab: nop
+01ac: op_c7
+01ad: beq.s -102
+01af: nop
+01b0: ldarg.1
+01b1: nop
+01b2: shr
+01b3: add
+01b4: op_af
+01b5: nop
+01b6: ldarg.1
+01b7: nop
+01b8: op_f3
+01b9: ldind.i1
+01ba: conv.i8
+01bb: nop
+01bc: ldarg.1
+01bd: nop
+01be: stind.i2
+01bf: mul
+01c0: conv.i8
+01c1: nop
+01c2: ldarg.1
+01c3: nop
+01c4: op_86
+01c5: op_27
+01c6: op_b2
+01c7: nop
+01c8: ldarg.1
+01c9: nop
+01ca: ldlen
+01cb: pop
+01cc: conv.i8
+01cd: nop
+01ce: ldc.r8
+01cf: nop
+01d0: op_78
+01d1: ldc.i4.4
+01d2: stelem tok:c3002300
+01d7: ldind.i8
+01d8: stelem tok:af000300
+01dd: ble.s -34
+01df: nop
+01e0: ldarg.1
+01e1: nop
+01e2: op_5d
+01e3: ldc.i4.7
+01e4: leave.s
+01e5: nop
+01e6: ldarg.1
+01e7: nop
+01e8: ldelem tok:0300b206
+01ed: nop
+01ee: sub
+01ef: beq +196714
+01f4: stloc.3
+01f5: op_35
+01f6: op_e9
+01f7: nop
+01f8: ldarg.1
+01f9: nop
+01fa: op_e3
+01fb: ldind.i2
+01fc: op_78
+01fd: nop
+01fe: ldarg.1
+01ff: nop
+0200: op_27
+0201: ldind.ref
+0202: op_78
+0203: nop
+0204: ldarg.1
+0205: nop
+0206: bne.un.s +49
+0208: conv.i8
+0209: nop
+020a: ldarg.1
+020b: nop
+020c: ldelem.i1
+020d: ldc.i4.1
+020e: newobj tok:d8000300
+0213: ldarg.s 55
+0215: nop
+0216: ldarg.1
+0217: nop
+0218: leave
+0219: brtrue +196714
+021e: stelem.i2
+021f: op_41
+0220: op_8b
+0221: nop
+0222: ldarg.1
+0223: nop
+0224: op_be
+0225: ldc.i4 196714
+022a: ldc.i4.m1
+022b: op_34
+022c: conv.i8
+022d: nop
+022e: ldarg.1
+022f: nop
+0230: mkrefany tok:11006a1f
+0235: nop
+0236: op_e5
+0237: brfalse -2142175177
+023c: stind.i8
+023d: ldc.i4.8
+023e: op_78
+023f: nop
+0240: stind.ref
+0241: stsfld tok:01be55f7
+0246: stind.ref
+0247: stsfld tok:01be49db
+024c: ble.s +0
+024e: op_ec
+024f: ldc.i4.5
+0250: op_37
+0251: nop
+0252: op_36
+0253: nop
+0254: add.ovf.un
+0255: sub
+0256: op_37
+0257: nop
+0258: ldloc.0
+0259: nop
+025a: op_c8
+025b: starg.s 55
+025d: nop
+025e: ldloc.0
+025f: nop
+0260: op_ea
+0261: ret
+0262: op_78
+0263: nop
+0264: ldloc.0
+0265: nop
+0266: ret
+0267: ldc.r8
+0268: ldsfld tok:03011302
+026d: nop
+026e: op_81
+026f: ldarg.0
+0270: ldind.ref
+0271: stsfld tok:00000000
+0276: ldelem.u1
+0277: ldc.i4.2
+0278: ldc.i4.5
+0279: ldarg.2
+027a: ldind.u1
+027b: nop
+027c: op_01
+027d: nop
+027e: op_c0
+027f: ldc.r8
+0280: nop
+0281: nop
+0282: nop
+0283: nop
+0284: ldelem.u2
+0285: nop
+0286: stelem.i8
+0287: blt.s +75
+0289: nop
+028a: op_01
+028b: nop
+028c: ldind.i2
+028d: dup
+028e: nop
+028f: nop
+0290: nop
+0291: nop
+0292: ldelem.u2
+0293: nop
+0294: op_82
+0295: stloc.0
+0296: ldind.u1
+0297: nop
+0298: ldarg.0
+0299: nop
+029a: op_64
+029b: ret
+029c: nop
+029d: nop
+029e: nop
+029f: nop
+02a0: ldelem.u2
+02a1: nop
+02a2: conv.i2
+02a3: ldc.i4.6
+02a4: stind.i1
+02a5: nop
+02a6: ldarg.0
+02a7: nop
+02a8: bgt.s +45
+02aa: nop
+02ab: nop
+02ac: nop
+02ad: nop
+02ae: ldelem.u2
+02af: nop
+02b0: ldc.i4.8
+02b1: ldloc.1
+02b2: stind.i1
+02b3: nop
+02b4: ldarg.1
+02b5: nop
+02b6: op_34
+02b7: bgt.s +0
+02b9: nop
+02ba: nop
+02bb: nop
+02bc: ldelem.u2
+02bd: nop
+02be: ldelem.r4
+02bf: ldloc.1
+02c0: stind.i1
+02c1: nop
+02c2: ldarg.2
+02c3: nop
+02c4: ldc.i4.6
+02c5: bne.un.s +0
+02c7: nop
+02c8: nop
+02c9: nop
+02ca: ldelem.u2
+02cb: nop
+02cc: conv.r.un
+02cd: op_29
+02ce: stind.i1
+02cf: nop
+02d0: ldarg.3
+02d1: nop
+02d2: bge +54
+02d7: nop
+02d8: ldelem.u2
+02d9: nop
+02da: conv.ovf.u
+02db: beq +393298
+02e0: ldind.ref
+02e1: brfalse +0
+02e6: ldelem.u2
+02e7: nop
+02e8: stind.r8
+02e9: ldind.i4
+02ea: ldind.u1
+02eb: nop
+02ec: ldloc.1
+02ed: nop
+02ee: stelem.ref
+02ef: ble +0
+02f4: ldelem.u2
+02f5: nop
+02f6: op_fb
+02f7: switch <truncated switch 458841>
+
+== Method row 122 RVA 0x8048 raw=0x8048 name=.ctor size=8 ==
+0000: ldelem.r4
+0001: op_01
+0002: blt +6861824
+0007: nop

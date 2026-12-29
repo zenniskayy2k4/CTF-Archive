@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bot Visitor</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .container {
+        background: white;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        width: 100%;
+        max-width: 500px;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #333;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        color: #555;
+        font-weight: 500;
+      }
+
+      input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 14px;
+      }
+
+      input:focus {
+        outline: none;
+        border-color: #667eea;
+      }
+
+      button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: transform 0.2s;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+      }
+
+      button:hover {
+        transform: translateY(-2px);
+      }
+
+      .success-message {
+        background-color: #efe;
+        color: #3c3;
+        padding: 10px;
+        border-radius: 5px;
+        margin-top: 15px;
+        font-size: 14px;
+        display: none;
+      }
+
+      .error-message {
+        background-color: #fee;
+        color: #c33;
+        padding: 10px;
+        border-radius: 5px;
+        margin-top: 15px;
+        font-size: 14px;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Bot Visitor</h2>
+      <form id="botForm">
+        <div class="form-group">
+          <label for="userid">User ID</label>
+          <input
+            type="text"
+            id="userid"
+            name="userid"
+            placeholder="Enter userid"
+            required
+          />
+        </div>
+        <button type="submit">Send Bot</button>
+      </form>
+      <div class="success-message" id="successMsg"></div>
+      <div class="error-message" id="errorMsg"></div>
+    </div>
+
+    <script>
+      document
+        .getElementById("botForm")
+        .addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const userid = document.getElementById("userid").value;
+          const successMsg = document.getElementById("successMsg");
+          const errorMsg = document.getElementById("errorMsg");
+
+          successMsg.style.display = "none";
+          errorMsg.style.display = "none";
+
+          try {
+            const response = await fetch("/visit", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/x-www-form-urlencoded",
+              },
+              body: `userid=${encodeURIComponent(userid)}`,
+            });
+
+            const result = await response.text();
+
+            if (result.includes("successfully")) {
+              successMsg.textContent = result;
+              successMsg.style.display = "block";
+            } else {
+              errorMsg.textContent = result;
+              errorMsg.style.display = "block";
+            }
+          } catch (err) {
+            errorMsg.textContent = "Request failed: " + err.message;
+            errorMsg.style.display = "block";
+          }
+        });
+    </script>
+  </body>
+</html>

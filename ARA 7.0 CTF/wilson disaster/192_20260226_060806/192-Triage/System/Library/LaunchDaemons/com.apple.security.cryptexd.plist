@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnablePressuredExit</key>
+	<true/>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>KeepAlive</key>
+	<dict>
+		<key>PathState</key>
+		<dict>
+			<key>/private/var/run/com.apple.security.cryptexd/init</key>
+			<false/>
+		</dict>
+	</dict>
+	<key>Label</key>
+	<string>com.apple.security.cryptexd</string>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.security.cryptex.xpc</key>
+		<true/>
+		<key>com.apple.security.cryptexd</key>
+		<true/>
+		<key>com.apple.security.cryptexd.sessions</key>
+		<true/>
+	</dict>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>Program</key>
+	<string>/usr/libexec/cryptexd</string>
+	<key>_LimitLoadToVariant</key>
+	<array>
+		<string>AllowsSecurityResearch</string>
+		<string>IsDarwinOS</string>
+		<string>AllowsInternalSecurityPolicies</string>
+	</array>
+</dict>
+</plist>

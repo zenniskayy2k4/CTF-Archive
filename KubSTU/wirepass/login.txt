@@ -1,0 +1,1 @@
+<html><head><title>Penguin HQ</title></head><body><h1>Arctic Operations Center</h1><p>All systems operational.</p><p>Active agents: 42 | Fish reserves: 98%</p></body></html>

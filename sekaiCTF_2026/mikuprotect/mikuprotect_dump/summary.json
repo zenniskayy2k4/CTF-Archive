@@ -1,0 +1,19 @@
+[
+  {
+    "session": 0,
+    "host": "mikuprotect.chals.sekai.team",
+    "port": 1337,
+    "ssl": false,
+    "rx_all": "mikuprotect_dump\\session_000\\rx_all.raw",
+    "sample": "mikuprotect_dump\\session_000\\mikuprotect.vmp.exe",
+    "round_prompt": "mikuprotect_dump\\session_000\\round_prompt.txt",
+    "metadata": "mikuprotect_dump\\session_000\\metadata.json",
+    "error": null,
+    "round": 1,
+    "target": "b'Miku, Miku, you can call me Miku\\n'",
+    "sample_size": 2523648,
+    "expected_upload_size": 2523648,
+    "sample_sha256": "3bea905b2134224e564eff7f57f9ee6eb6f832f1cf7c26af639eb8a9d88ff39f",
+    "size_matches_prompt": true
+  }
+]

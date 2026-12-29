@@ -1,0 +1,1 @@
+print(*open('/flagiPNzKm5EByGhdjvU3WhQCMngRMcdyEJZGcgvBFJmE'+chr(46)+'txt'))

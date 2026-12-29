@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share Note</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Share Note</h1>
+        <p>Send your note URL to the admin for review.</p>
+        <form method="POST" action="/report" class="actions">
+            <input type="url" name="url" placeholder="http://web:5000/view?rule=..." required>
+            <button type="submit" class="btn">Send to Admin</button>
+        </form>
+        {% if msg %}
+        <div class="msg">{{ msg }}</div>
+        {% endif %}
+        <div class="nav-links">
+            <a href="/">← Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>

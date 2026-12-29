@@ -1,0 +1,1 @@
+Welcome to the First Signal table. When the signal is noisy, start with FIRSTSIGNAL and verify the result.

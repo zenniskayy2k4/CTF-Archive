@@ -1,0 +1,14 @@
+Message:
+Client submit time:			Sep 08, 2025 08:06:06.000000000 UTC
+Delivery time:				Sep 08, 2025 08:06:09.000000000 UTC
+Creation time:				Oct 01, 2025 07:08:42.995497500 UTC
+Size:					21508
+Flags:					0x00030000 (Unread, Unknown: 0x00030000)
+Conversation topic:			Cảnh báo bảo mật
+Subject:				Cảnh báo bảo mật
+Sender name:				Google
+Sender email address:			no-reply@accounts.google.com
+Sent representing name:			Google
+Sent representing email address:	no-reply@accounts.google.com
+Importance:				Normal
+

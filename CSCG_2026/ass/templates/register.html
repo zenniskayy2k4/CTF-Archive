@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block title %}ASS Enterprise - Provision_New_User{% endblock %}
+
+{% block content %}
+<div class="max-w-md mx-auto">
+    <div class="text-[10px] text-gray-500 mb-2 uppercase tracking-widest">
+        System_Root / User_Management / <span class="text-blue-800 font-bold">Provision_New_User</span>
+    </div>
+
+    <div class="panel shadow-lg">
+        <div class="panel-header flex justify-between">
+            <span>Identity Provisioning Portal</span>
+            <span class="text-[9px] font-normal">SEC_LEVEL: 4</span>
+        </div>
+        
+        <div class="p-6">
+            <div class="mb-6 border-b border-dashed border-gray-300 pb-4">
+                <h2 class="text-xl font-bold text-gray-800 uppercase tracking-tighter">Register New ASS Account</h2>
+                <p class="text-[11px] text-gray-500 italic">Please enter credentials to be provisioned into the Authentication Service System.</p>
+            </div>
+
+            <form onsubmit="event.preventDefault(); doRegister()">
+                <div class="grid grid-cols-3 gap-4 mb-4 items-center">
+                    <label class="text-right font-bold text-gray-700 text-xs">Principal Name:</label>
+                    <input type="text" id="principal" class="enterprise-input col-span-2" 
+                           placeholder="e.g. j.doe" required>
+                </div>
+                
+                <div class="grid grid-cols-3 gap-4 mb-4 items-center">
+                    <label class="text-right font-bold text-gray-700 text-xs">Region Code:</label>
+                    <input type="text" id="region" class="enterprise-input col-span-2" 
+                           placeholder="ISO (e.g. US)" maxlength="2" required>
+                </div>
+
+                <div class="grid grid-cols-3 gap-4 mb-6 items-center">
+                    <label class="text-right font-bold text-gray-700 text-xs">Credential Set:</label>
+                    <input type="password" id="token" class="enterprise-input col-span-2" 
+                           placeholder="********" required>
+                </div>
+
+                <div class="flex justify-end space-x-2 border-t pt-4">
+                    <button type="button" onclick="window.location.href='/login'" class="btn-enterprise">Return_To_Auth</button>
+                    <button type="submit" class="btn-enterprise bg-blue-50 text-blue-900 border-blue-800">Commit_Changes</button>
+                </div>
+            </form>
+            
+            <div id="msg" class="mt-4 p-2 text-center font-mono text-[11px] min-h-[30px] rounded border border-transparent"></div>
+        </div>
+    </div>
+
+    <div class="mt-6 p-4 bg-yellow-50 border border-yellow-200 text-[10px] text-yellow-800">
+        <p><strong>NOTICE:</strong> All provisioning actions are logged under the Federal ASS Security Act of 2026. 
+        Your IP has been indexed. Ensure your Principal Name adheres to Corporate Policy 4-B.</p>
+    </div>
+</div>
+
+<script>
+    async function doRegister() {
+        const principal = document.getElementById('principal').value;
+        const token = document.getElementById('token').value;
+        const region = document.getElementById('region').value.toUpperCase();
+        const msgDiv = document.getElementById('msg');
+        
+        // Visual feedback during "processing"
+        msgDiv.innerText = "PROVISIONING... PLEASE WAIT...";
+        msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-gray-100 text-gray-600 border-gray-300";
+
+        if (!principal || !token || !region) {
+            msgDiv.innerText = "ERROR: NULL_POINTER_EXCEPTION - FIELDS MISSING";
+            msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-red-100 text-red-700 border-red-200";
+            return;
+        }
+
+        // Pack the string for the backend's User.to_user logic
+        const userStr = `${principal},${token},${region}`;
+
+        try {
+            const resp = await fetch('/api/register', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify([userStr]) // Wrapped in array as backend expects list
+            });
+            
+            const res = await resp.json();
+            
+            msgDiv.innerText = `SERVER_RESPONSE: ${res.msg.toUpperCase()}`;
+            
+            if (res.err) {
+                msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-red-100 text-red-700 border-red-200";
+            } else {
+                msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-green-100 text-green-700 border-green-200";
+                // Optionally redirect to login after success
+                // setTimeout(() => window.location.href = '/login', 2000);
+            }
+        } catch (error) {
+            msgDiv.innerText = "CRITICAL_SYSTEM_ERROR: CONNECTION_REFUSED";
+            msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-red-800 text-white";
+        }
+    }
+
+    // Small detail: Ensure "Session Timer" in base.html continues to tick if needed
+</script>
+{% endblock %}

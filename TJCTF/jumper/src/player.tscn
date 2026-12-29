@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://faomd261ocrn"]
+
+[ext_resource type="Script" uid="uid://bcc7ifulbbcmu" path="res://player.gd" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_sh265"]
+colors = PackedColorArray(0, 0.58777034, 0.20019227, 1, 0, 0.5882353, 0.2, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4flbx"]
+gradient = SubResource("Gradient_sh265")
+width = 16
+height = 32
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sh265"]
+size = Vector2(16, 32)
+
+[node name="Player" type="CharacterBody2D" unique_id=1093569759]
+script = ExtResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1656346696]
+texture = SubResource("GradientTexture2D_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1279000870]
+shape = SubResource("RectangleShape2D_sh265")
+
+[node name="CoyoteTime" type="Timer" parent="." unique_id=190412329]
+wait_time = 0.14
+one_shot = true
+
+[node name="JumpBuffer" type="Timer" parent="." unique_id=330924761]
+wait_time = 0.1
+one_shot = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=329928915]
+zoom = Vector2(3, 3)
+
+[connection signal="timeout" from="CoyoteTime" to="." method="_on_coyote_time_timeout"]
+[connection signal="timeout" from="JumpBuffer" to="." method="_on_jump_buffer_timeout"]

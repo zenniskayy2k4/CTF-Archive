@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login page</title>
+    <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h2>Sign in</h2>
+        <form method="post" action="/login" autocomplete="off">
+          <label>Username<br><input name="username" value="victim"></label>
+          <label style="display:block;margin-top:8px">Password<br><input name="password" type="password"></label>
+          <div style="margin-top:12px">
+            <button class="btn" type="submit">Sign in</button>
+          </div>
+        </form>
+        <p class="muted">This is a demonstration login; any credentials will succeed.</p>
+      </section>
+    </main>
+  </body>
+</html>

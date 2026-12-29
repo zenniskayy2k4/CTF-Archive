@@ -1,0 +1,35 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: E1v69XqFuWVjzsADsQN6Pwj86R08asSoMOlVcx8mRY8=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: jFGhOL/Ekf+drQ/H7x96ZE5oxqKs63pT8GYekix9/jA=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: anJGWFtdFCiOhYmtuIjOtWWxzmxzvFPO3tzfizLvD6o=
+
+Name: assets/hidden-main-activity.tmp
+SHA-256-Digest: ODIZnpT/OBm77XfPDSbjGiBvNKYK6tz3EoMEiTxhKDE=
+
+Name: assets/hidden-main-application.tmp
+SHA-256-Digest: gM8IQB91U8veDutnCUixDoqqegwbI9GDxzxj2tT2MQw=
+
+Name: classes.dex
+SHA-256-Digest: RnqgzBXQBEYZZ56kEpgZObsp8Cl/Z2mHEN/Nr173/G8=
+
+Name: classes2.dex
+SHA-256-Digest: R+CSafIrBWORRGEtdLOQWHt6G9tIz12lhTmR8HFkIiY=
+
+Name: lib/arm64-v8a/libchecker.so
+SHA-256-Digest: aXZTWv+EF8qJjOiHLet+fGeOcp3SXv4FRHX1H2iWntM=
+
+Name: lib/arm64-v8a/libloader.so
+SHA-256-Digest: zrV0pqjKAFkRY/zdEA7pivHuZNyQvXmuAMG+GnfVg5c=
+
+Name: res/layout/activity_main.xml
+SHA-256-Digest: TcaK6BRAKTZTYxk1g6pHHj4RCmfL1noW+6UBDFnMbOg=
+
+Name: resources.arsc
+SHA-256-Digest: 7C3tbft0Gvj41oKSxmMrqB7Jvu8SeP0xta9i+Cai5hM=
+

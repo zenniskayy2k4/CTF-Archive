@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Date: Thu, 29 Oct 2026 23:04:29 GMT
+Server: Apache/2.4.68 (Debian)
+X-Powered-By: PHP/8.2.34
+Set-Cookie: PHPSESSID=9e8bfec70b629971f33590c744dede44; path=/
+Vary: Accept-Encoding
+Content-Length: 150
+Connection: close
+Content-Type: text/html; charset=UTF-8
+
+<br />
+<b>Fatal error</b>:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in <b>Unknown</b> on line <b>0</b><br />

@@ -1,0 +1,14 @@
+Message:
+Client submit time:			Sep 08, 2025 05:35:35.000000000 UTC
+Delivery time:				Sep 08, 2025 05:35:49.000000000 UTC
+Creation time:				Oct 01, 2025 07:08:36.526738200 UTC
+Size:					98124
+Flags:					0x00030011 (Read, Has attachments, Unknown: 0x00030000)
+Conversation topic:			Monthly Salary Report – September, 2025
+Subject:				Monthly Salary Report – September, 2025
+Sender name:				Schey Brening
+Sender email address:			scheybrening@gmail.com
+Sent representing name:			Schey Brening
+Sent representing email address:	scheybrening@gmail.com
+Importance:				Normal
+

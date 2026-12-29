@@ -1,0 +1,3050 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data
+.pdata
+@.fptable
+.rsrc
+@.reloc
+L$ SWH
+D$PE3
+|$ H
+D$8#
+|$ UATAUAVAWH
+\$ H
+L$XA
+A_A^A]A\]
+|$ AVH
+8v(A
+sgH#
+l$8H
+|$HH
+@SUVWAVH
+T$$I
+T$ f
+A^_^][
+}	cu
+MGH3
+J	Hc
+UVWATAUAVAWH
+D$`H
+L$`H
+D$`H
+L$hH
+D$hH
+D$`A
+D$hA
+\$XA
+A_A^A]A\_^]
+0E8;u
+}!Ic
+T$0H
+T$pH
+L$0L
+|$0TH
+D$8#
+l$ VH
+L$@3
+D$(i
+D$(#
+D$(3
+uPeH
+D$$#
+T$@3
+D$@H
+L$@3
+D$0thcif
+D$4ty
+D$@H
+L$@3
+D$0L+
+l$ UAVAWH
+D$PA
+D$H3
+D$L3
+D$`I
+|$PL
+uFeH
+D$@#
+D$Di
+D$D#
+D$Pmatr
+D$Tix.tf
+D$Xxt
+T$PE
+L$`H
+T$pI
+~.Hc
+L$pH
+D$Hneon
+uYeH
+D$D3
+D$D#
+A_A^]
+UVWH
+D$`H
+l$XH
+T$XI
+\$XH
+L$`H
+l$`L
+D$`H
+D$`H
+l$`H
+\$XH
+L$`H
+\$XH
+L$XH
+D$`H
+L$XH
+\$PH
+0_^]
+L$XL
+t$XL
+D$XI
+D$XH
+L$XH
+\$@H
+t$PH
+t$ H
+L$PL
+t$PH
+T$PI
+D$PH
+L$PH
+\$@H
+t$XH
+UATAUAVAWH
+t$`A
+\$hA
+t$pL
+t$PL
+D$PH
+d$PM
+L$@L
+t$0H
+L$@H
+|$@M
+t$HI
+L$HL
+L$HH
+l$HI
+L$`L
+L$8H
+D$XD
+T$8I
+|$ H
+T$ H
+L$hH
+L$(H
+\$ H
+T$ H
+L$pH
+L$(H
+D$ H
+D$xH
+T$(H
+D$ H
+A_A^A]A\]
+|$ UATAWH
+uReH
+D$ #
+D$$ZZZZ
+D$$#
+D$ E
+T$ A
+D$$#
+D$$A
+D$ A
+D$$#
+D$$#
+D$$#
+oM'A
+D$$#
+D$(H+E
+D$(#
+D$ #
+D$ #
+L$ B
+D$ 3
+D$ #
+uFeH
+D$ #
+M7H3
+A_A\]
+T$(H
+\$0H
+D$8H
+D$8H
+D$@H
+D$(H
+D$(H
+T$0H
+\$ WH
+T$PH
+T$PH
+L$XH
+L$0L
+L$`H
+L$(3
+\$hH
+@SVWH
+T$`H
+T$`H
+L$hH
+L$0L
+L$pH
+L$(3
+@_^[
+\$@H
+t$HH
+x AVH
+\$0H
+l$8H
+t$@H
+|$HH
+t!eH
+uxHc
+uTL+
+ H3E
+\$PH
+L$0L
+L$(H
+L$ 3
+L$PH
+D$PH
+D$@H
+u0HcH<
+;csm
+\$03
+\$0H
+\$0H
+t$ WH
+ntel
+ineI
+Genu
+t(=`
+t!=p
+ w$H
+D$ $
+D$ "
+D$ "
+D$ H
+\$(3
+l$0H
+t$8H
+D$@H
+D$@H
+\$0H
+l$8H
+t$@H
+8T$(ua
+tJIc
+L$HI
+\$0H
+t$8H
+L$0t
+L$0A
+t$ WATAUAVAWH
+kIcG
+D;t;
+~ND;t;
+T$PE3
+LcD;
+D$PD
+\$XH
+t$hH
+l$`H
+ A_A^A]A\_
+WATAUAVAWH
+D;1|
+|$ L
+\$@L
+|$0I
+[0E;
+D$(A
+D$ D
+A_A^A]A\_
+x ATAVAWH
+T$ H
+T$03
+|$(H
+(t$ H
+(t$ A
+C$E;
+t$@H
+t$8H
+D$0L
+\$`H
+(t$P
+A_A^A\
+HcE_H
+D$(I
+D$0H
+D$ H
+HcE_L
+HcEgH
+D$(I
+D$0H
+D$ H
+H;XXs
+H;xXu5
+\$0H
+p WH
+T$PH
+D$8H
+D$(H
+L$ H
+\$XH
+l$`H
+t$hH
+p WH
+T$@L
+D$@H
+D$ H
+\$`I
+WATAUAVAWH
+_8M+
+t$0H
+>csm
+D$(I
+o I+
+ t?3
+\$@I
+A_A^A]A\_
+9csm
+A = 
+t7HcP
+?RCC
+?MOC
+?csm
+\$03
+t$ WH
+D$ H
+T$ H
+|$(L
+L$(H
+\$8H
+D$@D
+\$pH
+t$xH
+\$0H
+l$8H
+t$@H
+(McH
+L$@I
+L$@;|
+\$0H
+tRLcY
+x AV
+t$ H
+|$(A^
+AUAVAWH
+u4I9}(
+9I9}(tgH
+tbIc^
+\$PH
+t$XH
+|$`H
+0A_A^A]
+AUAVAWH
+u	9{
+u4I9}(
+9I9}(tgH
+tbIc^
+\$PH
+t$XH
+|$`H
+0A_A^A]
+\$0H
+t$8H
+|$@H
+\$0H
+t$8H
+|$@H
+UVWATAUAVAWH
+L$PI
+d$HH
+t$0H
+L$(I
+`A_A^A]A\_^]
+UVWATAUAVAWH
+L$PI
+d$HH
+t$0H
+L$(I
+`A_A^A]A\_^]
+@USVWATAUAVAWH
+D$hH
+T$xL
+?csm
+G = 
+?csm
+G = 
+\$dI
+?csm
+G = 
+D$(H
+t$ D
+G0HcX
+L$pHcX
+D$pHc
+D$pA
+D$pE
+d$xH
+D$hI
+D$PH
+D$@H
+D$8H
+\$0H
+D$(H
+\$dL
+d$xA
+Hc^ 
+Hc^ 
+D$hH
+t$HH
+L$0I
+t$(H
+l$8M
+D$0I
+\$(H
+A_A^A]A\_^[]
+L$hH
+@USVWATAUAVAWH
+\$pI
+t,IcO
+?csm
+G = 
+?csm
+G = 
+\$pM
+?csm
+G = 
+D$(H
+|$ D
+d$dH
+G0HcX
+'Ic]
+D$h;D$x
+D$pH
+D$PH
+D$@H
+D$8H
+\$0H
+D$(L
+d$dH
+d$dA
+K$D;e
+@tQI
+l$8L
+D$0I
+t$(H
+MpH3
+A_A^A]A\_^[]
+L$pH
+\$ L
+UVWATAUAVAWH
+>MOC
+>RCC
+t$8M
+D$0I
+l$(H
+D$hH
+l$(H
+T$`L
+|$ E
+L$p;
+\$xfI
+D$pH
+@uWH
+D$HH
+l$@H
+D$8H
+|$(H
+A_A^A]A\_^]
+@USVWATAUAVAWH
+D$hL
+D$pH
+>MOC
+>RCC
+D$hL
+D$pI
+t$8H
+D$0D
+d$(L
+d$(H
+|$ E
+L$x;E
+D$`fI
+D$xA;
+T$xL
+@uNH
+D$hL
+D$pH
+D$HH
+D$xD
+d$@H
+D$8H
+D$(L
+L$`;M
+M(H3
+A_A^A]A\_^[]
+WAVAWH
+ HcY
+t7Hc^
+\$@H
+l$HH
+t$PH
+ A_A^_
+x ATAVAWH
+ HcY
+t;Hc^
+\$@H
+l$HH
+t$PH
+|$XH
+ A_A^A\
+WAVAWH
+?csm
+ t^D9
+Hck 
+?csm
+G0Hch
+L$8M
+L$0I
+L$(H
+D$8M
+D$0H
+D$(H
+\$PI
+A_A^_
+x ATAVAWH
+9h@u(D93t#D9
+t,HcW
+L$PH
+9l$Pu	
+D93ui
+C0Lcp
+L$8M
+L$0I
+L$(H
+D$8M
+D$0H
+D$(H
+A_A^A\
+D$8H
+D$(H
+D$pH
+IH9B
+tEHcR
+\$0H
+@SVWATAUAVAWH
+|$ D
+|$(L
+t$XH
+D$0H
+D$HL
+t$PH
+D$8L9
+D$(H
+|$ H
+\$(L
+l$@H
+t$PL
+d$8H
+t$XI
+>csm
+F = 
+D$0HcH
+pA_A^A]A\_^[
+@SVWATAUAVAWH
+|$ D
+|$(L
+D$0H
+t$XH
+D$PL
+D$`H
+D$@L9
+L$8A
+D$(H
+\$(I
+|$0D
+L$8L
+|$ H
+\$(L
+l$HH
+|$0D
+d$@H
+t$XI
+>csm
+F = 
+A_A^A]A\_^[
+Ic	I
+< u\A
+A9	upA
+A A;
+B(I9A(u
+A9	u;A
+I A;
+\$0H
+L$ L
+SVWATAUAVAWH
+D$(L
+|$ Hc^
+|$pL
+0A_A^A]A\_^[
+SVWATAUAVAWH
+L$xH
+L$`D
+D$hH
+t$pA
+t>HcS
+D$0H
+T$8H
+D$PH
+T$XH
+D$PH
+D$ L
+L$0E
+|$8L;
+L;|$X
+T$8H
+|$8H
+(D$0f
+T$8H
+|$8H
+D$0H
+D$ D
+L$@E
+D$`H
+|$DL
+t$pL
+d$xD
+l$HH
+A_A^A]A\_^[
+L$HL
+L$HH
+\$0H
+t$@H
+UVWATAUAVAWH
+F0Hcx
+|$hHcX
+~ZHc
+D$`H
+|$hA
+|$hE
+\$pA
+ A_A^A]A\_^]
+9)~P3
+\$0H
+l$8H
+t$@H
+UVWATAUAVAWH
+99~CE
+T$`H
+d$xI
+ A_A^A]A\_^]
+wwH9Q
+D$ I;R
+L$ H
+D$ I9P
+L$ H
+\$@H
+t$HH
+t#eH
+WATAUAVAWH
+Wu-D
+\$PH
+l$XH
+t$`H
+ A_A^A]A\_
+\$0H
+\$0H
+t$8H
+L$0H
+T$8D
+D$@H
+T$8H
+L$0H
+T$8D
+D$@H
+L$0H
+T$8H
+T$8H
+L$0H
+T$8L
+D$@D
+L$HE
+T$8A
+\$0H
+l$8H
+t$@H
+x AVH
+N0E3
+\$0H
+l$8H
+t$@H
+|$HH
+L$ WH
+\$0H
+L$ VWAVH
+\$8I;
+L$ H
+D$ L
+D$@H
+D$HH
+L$PH
+T$XH
+D$ H
+D$(H
+D$0L
+L$(L
+D$@H
+T$0H
+`A^_^
+L$ WH
+\$0H
+EE(H
+D$0u
+L$0H
+\$8H
+\$0H
+l$8H
+t$@H
+|$xH
+L$HH
+D$HH
+D$XL
+L$PH
+D$HL
+D$XH
+T$ H
+D$PH
+L$@H
+L$ WH
+\$0H
+v	H;
+\$0H
+l$8H
+t$@H
+WATAUAVAWH
+l$(3
++u	@
+<	w	@
+	w	@
+@80t
+\$`H
+l$hH
+t$pH
+0A_A^A]A\_
+x AVH
+D$(H
+S(HcS0
+\$@H
+l$HH
+t$PH
+|$XH
+x AVH
+D$(H
+S(HcS0
+\$@H
+l$HH
+t$PH
+|$XH
+x AVH
+D$(H
+S(HcS0
+\$@H
+l$HH
+t$PH
+|$XH
++Q@I
+E+A@I
++Q@I
++Q@I
+E+A@I
++Q@I
+x UAVAWH
+L$(H
+T$ L
+\$0H
+A_A^]
+s WH
+8H0t
+x,"t
+D$@H;F
+\$HH
+l$PH
+x AVH
+\$@H
+l$HH
+t$PH
+|$XH
+ t@A
+#t1A
++t"A
+sL@8w(u
+AtVH
+D$(H
+D$(E3
+t$ E3
+A9<Fu
+<NuA
+D$(H
+<htl<jt\<lt4<tt$<wt
+9<6u
+4u.I
+,X< w
+UATAUAVAWH
+D8k8
+{,D+{HD+
+T$ L
+D8kL
+D9kH
+D8o(u
+T$ L
+;sHu
+D$ A
+T$ L
+;{Hu
+T$ I
+D9k |j
+\$`I
+A_A^A]A\]
+A9,A$
+y9gt
+y9Gu
+D$`H
+D$`H
+|$8D
+D$0M
+t$(H
+L$ H
+C9,G
+K(@H
+,I<%w
+C9sH
+\$hH
+\$@H
+D$(H
+HcC H
+\$@H
+K@Ic
+K@Ic
+\$0H
+t$8H
+WAVAWH
+t$`I
+^,H;
+~,*u?I
+l$HH
+\$@H
+t$PH
+ A_A^_
+@USWH
+D$(E3
+\$`I
+|$ E3
+VWATAVAWH
+\$hH
+0A_A^A\_^
+d$(A
+t$ E;
+t$(<
+d$0I
+\$PH
+t$`H
+|$(H
+|$xH
+wu	H
+uwI+
+t#ff
+wu	I
+t%fff
+98t H
+\$0H
+l$8H
+t$@H
+x ATAVAWH
+|$`M
+< t;<	t7
+\$@H
+l$HH
+t$PH
+|$XH
+ A_A^A\
+UVWAVAWH
+@8>u
+D$ E3
+H9:t
+H98u
+0A_A^_^]
+\$0H
+x AVH
+<=t5
+\$@H
+l$HH
+t$PH
+|$XH
+\$0H
+\$PH
+t$XH
+|$`H
+t$(H
+u&H9
+u&H9
+\$0H
+\$0H
+L$ WH
+\$0H
+u3HcH<H
+\$`H
+D$HH
+L$HH
+L$ WH
+\$ H
+H93t
+\$@H
+t$HH
+D$8I
+D$@I
+L$ WH
+\$0H
+L$ WH
+\$0H
+WAVAWH
+\$@H
+l$HH
+t$PH
+ A_A^_
+WAVAWH
+\$@H
+l$HH
+t$PH
+ A_A^_
+D$XM
+D$0@8{
+L$0H
+\$8H
+t$@H
+\$0H
+t$8H
+UWAVH
+L$pA
+D$pH
+D$XH
+T$@I
+L$HH
+T$@L
+L$0M
+L$PH
+L$(H
+L$ 3
+t$pH
+A^_]
+D$(H
+L$hI
+L$`H
+L$ H
+\$@H
+l$HH
+t$PH
+T$hH
+D$`H
+t6SH
+t$ WATAUAVAWH
+l$XH
+\$PH
+t$hH
+ A_A^A]A\_
+T$@L
+T$8L
+D$0L
+L$(H
+L$ H
+\$`H
+l$hH
+t$pH
+L$8H
+L$0H
+D$(H
+D$ I
+\$`H
+l$hH
+t$pH
+\$0H
+\$$;
+tnHc
+D$ H
+D$ H
+\$HH
+x AVH
+fD9t$b
+D$hH
+x AVH
+\$0H
+l$8H
+t$@H
+|$HH
+L$ WH
+\$0H
+T$XL
+L$PH
+T$XH
+D$ L
+D$ H
+UVWATAUAVAWH
+A8z(u
+@89t
+T$ L
+T$ L
+fB9<I}1L
+|$8H
+D$ E
+|$ L
+|$ L
+~+I+
+A_A^A]A\_^]
+VWAV
+\$@H;
+D$@H
+L$0+
+T$@D
+A^_^
+VWAV
+\$@H;
+D$@H
+L$0H+
+T$@H
+A^_^
+VWATAVAW
+L$PI;
+D$PH
+D$PL+
+D$(U
+t$@;
+A_A^A\_^
+VATAUAVAWH
+\$pH
+0A_A^A]A\^
+\$(H
+@USVWATAUAVAWH
+\$(H
+8K(u
+\$ L
+H!D$ E
+hA_A^A]A\_^[]
+L$ WH
+\$0H
+L$ WH
+\$0H
+L$ WH
+\$0H
+L$ WH
+\$0H
+\$0H
+t$8H
+\$0H
+\$@3
+\$@H
+\$@H
+\$@H
+t$ WATAUAVAWH
+L$(E3
+\$ 3
+D$HI
+D$8H
+|$(H
+D8[(u
+d|3H
+gfffffffH
+\$PI
+A_A^A]A\_
+{ AVH
+|$@-D
+D$(3
+D$@L
+t$8D
+D$(H
+\$`H
+l$hH
+t$pH
+|$xH
+{ AUAVAWH
+\$PH
+l$XH
+t$`H
+|$hH
+0A_A^A]
+t$xt*3
+80tWD
+gfffA
+D$DE3
+|$@-D
+l$0D
+D$(H
+T$ I
+l$(L
+L$@D
+\$`H
+l$hH
+t$pH
+WAVAWH
+|$hA
+\$@3
+l$HH
+t$PH
+ A_A^_
+s AWH
+|$DE3
+|$@-D
+D$(A
+L$ H
+L$@H
+}5D;
+L$@L
+t$(H
+D$@D
+t$8H
+\$`H
+l$hH
+|$pL
+t$xH
+x ATAVAWH
+L9?|
+L9?}
+\$@H
+l$HH
+t$PH
+|$XH
+ A_A^A\
+T$8I
+D$(L
+D$ M
+D$8H
+D$(L
+D$ M
+T$8I
+D$(L
+D$ M
+T$8I
+D$(L
+D$ M
+\$`H
+t$hH
+L$ VWAVH
+8_(u
+L$xH
+D$hL
+\$hI
+8_0t
+\$`H
+l$pH
+@A^_^
+\$hH
+D$8L
+D$xH
+\$0A
+l$(3
+9\$hu
+w,E3
+|$(E3
+x AVH
+D82u
+E8q(u
+\$ L
+fD94H}aD
+~+A;
+D$(H
+D$(A
+\$@H
+l$HH
+t$PH
+|$XH
+@SUVWATAVAWH
+D$0H
+fD9c
+L$0H3
+@A_A^A\_^][
+uGf;
+D$pH
+L$0H
+t$ WATAUAVAWH
+D8/u
+l$`H
+|$ H
+D8/u
+t$ H
+\$hH
+l$pH
+t$xH
+0A_A^A]A\_
+\$0H
+t8SH
+p AWH
+\$@H
+t$HH
+|$PL
+t$XH
+\$ E3
+\$0H
+t$8H
+L$ WH
+\$0H
+WATAUAVAWH
+\$hH
+l$pH
+t$xH
+0A_A^A]A\_
+@8:t
+@88t
+L$`M
+|$ E3
+x UAVAWH
+D$HA
+D$@E3
+|$8H
+L$(H
+t(LcuoH;
+u$H;
+A_A^]
+t$ WATAUAVAWH
+8t	I
+D$PH
+\$XH
+l$`H
+t$hH
+ A_A^A]A\_
+@USVWATAUAVAWH
+D8:t
+D88t
+PATH3
+xA_A^A]A\_^[]
+|$ E3
+|$ E3
+D$ 3
+L$HH3
+x AVH
+u$D8r(t
+D81u`L9r
+uPD8r(t
+t$(L
+vWD8s(t
+T$(L
+D$ A
+\$@H
+l$HH
+t$PH
+|$XH
+\$0H
+t$8H
+\$pI
+B8 t
+T$0A
+\$8H
+l$@H
+t$HH
+D$8A
+T$0H
+D$0H9D$8
+\$0H
+t$8H
+x AVH
+u$D8r(t
+fD91u_L9r
+uPD8r(t
+t$8A
+t$0L
+t$(3
+vVD8s(t
+t$8L
+T$(3
+\$PH
+l$XH
+t$`H
+|$hH
+UVWATAUAVAWH
+EH*?H
+UPL+
+tLH+
+PA_A^A]A\_^]
+WATAUAVAWH
+@8<)u
+\$`H
+l$hH
+t$pH
+0A_A^A]A\_
+H9>u+A
+]L+6H
+|$ E3
+@USVWATAUAVH
+,/<-w
+t$@H
+L$pL
+t$HL
+t$PL
+t$XL
+t$`D
+D$0H
+L$PL
+t$(L
+t$ I
+D8t$ht
+I+4$H
+D$0H
+0<.u
+ut8E
+l$8H
+D8t$ht
+A^A]A\_^[]
+@8j(t
+f9)u4H9j
+u%@8j(t
+l$8A
+l$0L
+l$(3
+@8k(t
+l$8L
+l$03
+\$PH
+l$XH
+t$`H
+L$(H
+\$H3
+D$PH
+D$`H
+D$0A
+8D$@t
+D$ H
+T$HH
+D$hH
+L$ WH
+D$XH
+L$ H
+D$(H
+L$0H
+\$PH
+\$0H
+D$VH
+D$p 
+D$8H
+\$0H
+D$8H
+\$0H
+EpL+
+UWAVH
+D$0L
+L$$H
+D$8L
+T$(H
+A^_]
+\$0H;
+L$0H;
+\$8H
+t$@H
+l$ VWATAVAWH
+D$0H
+L$&8\$&t,8Y
+t>8Z
+L$8H3
+\$@I
+A_A^A\_^
+D$(H
+\$PH
+t$XH
+wOtD
+*t2-
+wAtx
+*tf-
+tG-c
+D$HE
+L$@L
+D$HL
+L$@E
+x AVH
+f90t
+f9tE
+t$8H+
+t$0H
+t$(3
+t$ 3
+t$8D
+t$0L
+t$(3
+\$PH
+l$XH
+t$`H
+|$hH
+UVWATAUAVAWH
+L;5po
+l$pu
+tUH95)o
+=t=A84
+x`I96t[I
+9t$x
+C847u
+\$pH
+4(H#
+0A_A^A]A\_^]
+t$ E3
+\$@H
+t$HH
+|$PH
+\$0H
+t$@H
+l$8H
+\$0H
+t$8H
+\$@H
+t$HH
+|$PH
+\$ ;
+\$0H
+t$8H
+|$@H
+s*Hc
+K H;
+K(H;
+K0H;
+K8H;
+K@H;
+KHH;
+KhH;
+KpH;
+KxH;
+tfSH
+KXH;
+K`H;
+\$0H
+\$0H
+l$8H
+@UATAUAVAWH
+l$0H
+\$0H
+t$(M
+M(H3
+e0A_A^A]A\]
+\$0H
+l$8H
+t$@H
+t1SH
+\$0H
+\$0H
+\$0H
+l$8H
+t$@H
+t0H;
+\$0H
+t$8H
+\$0H
+\$0H
+L$ WH
+\$0H
+D$8I
+D$@I
+t$ WATAUAVAWH
+D!|$xA
+\$@I
+A_A^A]A\_
+l$0I
+D$(H;
+WAVAWH
+\$@H
+l$HH
+t$PH
+ A_A^_
+\$HH
+\$@H
+t$HH
+|$xH
+s&Hc
+VATAUAVAWH
+\$pH
+0A_A^A]A\^
+\$(H
+D$ D
+D$ H
+\$@H
+l$HH
+t$PH
+\$pH
+|$xH
+\$pH
+|$xH
+\$ UVWATAUAVAWH
+s/fD9	u	H
+|$pE
+T$pH
+|$ I
+D$pf;
+D$xI
+D9:H
+_f9l$pu
+f9l$pt<f
+0A_A^A]A\_^]
+UVWATAUAVAWH
+L$xE
+D$pH
+D$xI
+8HtjH
+D$(D
+d$ 3
+0A_A^A]A\_^]
+AUAVAWH
+\$HH
+t$PL
+d$XH
+ A_A^A]
+;5|S
+UVWATAUAVAWH
+D;-nR
+T$HM
+D$@L
+L$8A
+D$@L
+|$PA
+8HtyB
+D$@H
+8}tH
+L$8H
+L$8L
+t$HH
+L$8L
+T$@L
+@8t$HtzL
+T$PI
+fA90u
+T$PA
+`A_A^A]A\_^]
+\$0H
+l$8H
+t$@H
+D$pE3
+D$(E3
+D$hD
+L$`D
+\$@H
+l$HH
+t$PH
+SUVWATAVAWH
+D$DH
+l$@L
+l$0L
+D$8A
+L$8E
+D$ I
+D$ H
+L$(3
+\$0A
+A_A^A\_^][
+USVWATAVAWH
+L$hL
+D$hA
+tDA+
+t6A+
+t(A;
+L$XH
+t$\3
+D$\H
+L$<A
+t$<L
+|$0A
+|$0A
++t$03
+L$4L
+u^E3
+\$8H
+T$@E
+u!E;
+st]A
+\$8A
+L$`H
+T$@E
+D$0L
++D$H
+L$4L
+tpA;
+\$0H
+T$`E
+u!E;
+st]A
+\$0A
+L$xH
+T$`E
+D$8L
++D$H
+tXA;
+tUE3
+tDE3
+T$4A
+tmE3
+D$<E
+L$LD
+A_A^A\_^[]
+\$0H
+t$8H
+t$ UH
+D$8M
+|$0A
+\$pL
+\$`I
+UVWATAUAVAWH
+Syst3
+emRoH
+F8$8u
+L9!u
+pA_A^A]A\_^]
+d$ E3
+t$ WATAUAVAWH
+T$`I
+D$`3
+t$xH
+l$pH
+0A_A^A]A\_
+T$ E3
+UATAUAVAWH
+L$XL
+l$xL
+D8l$pt
+D8l$pt
+D8l$pt
+D$PH
+D$`9X
+D8l$pt
+D8l$pt
+D8l$pt
+D$PI
+D$`9X
+D8l$ptGH
+D8l$pt
+D8l$pt
+D$PH
+T$xH
+D$HH
+D$@H
+L$8H
+A_A^A]A\]
+<"u4
+|$@H
+t$8H
+\$0H
+ATAUAVAWH
+L$0A
+L$ 3
+L$ H
+L$ |+L;
+L$ I;
+L$ L;
+A_A^A]A\
+\$0H
+\$0H
+\$0H
+u+fff
+\$0H
+L$ H3
+L$ H3
+t$ _
+t$ _
+t$ _
+t$ _
+L$0H
+\$PH
+@UATAUAVAWH
+l$PH
+Hc}`I
+\$PH
+|$(D
+T$@E
+T$8L
+T$0I
+T$(H
+T$ A
+T$@E
+T$8L
+T$0I
+D$(A
+|$PH
+T$@E
+T$8L
+T$0I
+t$(A
+T$8L
+T$0A
+T$(H
+D$(H
+A_A^A]A\]
+D$@L
+D$8H
+D$0H
+\$pI
+x UAVAWH
+D8}?t	H
+A_A^]
+\$0H
+L$ WH
+\$0H
+x`D;
+D$`H
+T$@D
+D$xH
+T$0D
+D$0L
+L$xL
+D$8H
+D$8H
+\$0H
+t$8H
+\$0D
+\$(H
+\$PH
+t$`H
+L$0H
+L$09
+L$49K
+\$8H
+L$8H
+D$8H
+ot$ H
+ffffff
+ot$ H
+ot$ H
+ot$ H
+ot$ H
+ot$ H
+fffffff
+ot$ H
+t'H;
+ot$ H
+t#A;
+\$ %?
+\$PH
+t$XH
+\$PH
+t$XH
+D$8M
+D$ H
+T$(H
+D$(H
+L$ H
+D$8H
+D$(L
+\$PH
+t$XH
+@USVWATAUAVAWH
+l$PH
+E0Hc
+r	:H
+D8(u
+t D8h
+r	:H
+D8(u
+l$(D
+\$PH
+l$(D
+|$PH
+d$(D
+|$ A
+A9>u
+L$@L
+L$8H
+L$0H
+d$(H
+A96u
+M0H3
+eHA_A^A]A\_^[]
+D$8L
+D$0H
+\$pH
+t$xH
+?tMA
+\$0=
+\$0A
+\$8H
+\$8H
+\$8H
+|$ AVH
+\$8H
+l$@H
+|$HH
+@USVAVH
+T$8A
+D$0H
+D$(H
+T$8H
+L$pH
+L$03
+\$@L
+D$0H
+A^^[]
+T$ H
+D$ $
+)t$P
+T$8E
+D$(!
+D$8A
+D$("
+t$xL
+(t$PH
+\$0D
+D$0D
+T$0D
+T$0A
+D$(H
+D$pH
+|$ H
+tAH=
+t)H=
+\$8H
+t$@H
+|$HH
+LcA<E3
+\$0H
+HcQ<H
+x AVH
+\$0H
+l$8H
+t$@H
+|$HH
+;csm
+\$0H
+T$8H
+x AVH
+\$0H
+l$8H
+t$@H
+|$HH
+fffffff
+veL;
+ffffff
+fffff
+vKfffff
+ffff
+fffff
+fffffff
+ob0f
+obpf
+fffffff
+@SUWH
+D$ L
+@_][
+@SUWH
+D$ L
+@_][
+@SUH
+8csm
+@SUH
+;csm
+@SUH
+;csm
+Unknown exception
+bad exception
+__based(
+__cdecl
+__stdcall
+__thiscall
+__fastcall
+__vectorcall
+__preserve_none
+__clrcall
+__eabi
+__swift_1
+__swift_2
+__swift_3
+__ptr64
+__restrict
+__unaligned
+restrict(
+ new
+ delete
+operator
+`vftable'
+`vbtable'
+`vcall'
+`typeof'
+`local static guard'
+`string'
+`vbase destructor'
+`vector deleting destructor'
+`default constructor closure'
+`scalar deleting destructor'
+`vector constructor iterator'
+`vector destructor iterator'
+`vector vbase constructor iterator'
+`virtual displacement map'
+`eh vector constructor iterator'
+`eh vector destructor iterator'
+`eh vector vbase constructor iterator'
+`copy constructor closure'
+`udt returning'
+`RTTI
+`local vftable'
+`local vftable constructor closure'
+ new[]
+ delete[]
+`omni callsig'
+`placement delete closure'
+`placement delete[] closure'
+`managed vector constructor iterator'
+`managed vector destructor iterator'
+`eh vector copy constructor iterator'
+`eh vector vbase copy constructor iterator'
+`dynamic initializer for '
+`dynamic atexit destructor for '
+`vector copy constructor iterator'
+`vector vbase copy constructor iterator'
+`managed vector copy constructor iterator'
+`local static thread guard'
+operator "" 
+operator co_await
+operator<=>
+ Type Descriptor'
+ Base Class Descriptor at (
+ Base Class Array'
+ Class Hierarchy Descriptor'
+ Complete Object Locator'
+`anonymous namespace'
+FlsAlloc
+FlsFree
+FlsGetValue
+FlsSetValue
+InitializeCriticalSectionEx
+(null)
+COMSPEC
+cmd.exe
+CorExitProcess
+AreFileApisANSI
+CompareStringEx
+FlsGetValue2
+LCMapStringEx
+LocaleNameToLCID
+AppPolicyGetProcessTerminationMethod
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+January
+February
+March
+April
+June
+July
+August
+September
+October
+November
+December
+MM/dd/yy
+dddd, MMMM dd, yyyy
+HH:mm:ss
+NAN(SNAN)
+nan(snan)
+NAN(IND)
+nan(ind)
+e+000
+.com
+.exe
+.bat
+.cmd
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+d8L2
+[aOni*{
+@2&@
+"RP(
+eLK(w
+FEMh
+h0'D
+owM&
+~ $s%r
+@b;zO]
+$qE}
+;*xh
+["93
+iu+-,
+\lo}
+obwQ4
+&Sgw
+R	E]
+?nz(
+=87M
+v2!L.2
+	cQr
+X/4B
+k=yI
+^<V7w
+W&|.
+1#INF
+1#QNAN
+1#SNAN
+1#IND
+UUUUUU
+UUUUUU
+TUUUU
+#Ib?
+=imb;D
+=W>6
+:		r
+>[^j
+>Kb|
++>De
+1<.	/>:
+11Y@
+/>58d%
+MJ$>
+>cQ6
+!>6'Y
+>jtm}S
+>77:
+)>6{1n
+r	Vr.>T
++f)>0'
+Lj[;>
+3>fvw
+;H9>&X
+*StO9>T
+.>Tu
+.(!>
+n03>Pu
+/>	V
+S9>H
+x.&>
+K~Je#>!
+-/!>
+(>aI
+=cQ6
++M<7>
+*>f[
+o ->
+l(>>
+c(>\,
+ET5>
+;>9l
+mG4>
+bp(=>?g
+36,>
+37>k
+~X3>
+6>J`
+?>!T
+BC?>6t9^	c:>
+8'>0
+'._M
+=4<,
+BF>^G
+K&>.yC
+ 'L>[
+.xJ>Hf
+y\PD>!
+|b=})>
+c [1>H'
+dL?>
+uzKs@>
+3>N;kU
+	kE>fvw
+eF>t
+L>ev
+A>pP&
+V6E>`"(5
+,=>B
+">}t
+0iN>/
++h->|
+@>%>b
+?qBJ
+l@6 
+?-hk
+OZQ%
+-)4d
+?:kP<
+?UUUUUU
+?f`Y4
+?QY^&
+?U)#
+?ysB
+?$G4
+?30]
+?7zQ6$
+log10
+  Morpheus:
+  "This is your last chance.
+   After this, there is no turning back."
+  "You take the 
+blue pill
+ - the story ends,
+   you wake up in your bed and believe
+   whatever you want to believe."
+red pill
+ - you stay in Wonderland,
+   and I show you how deep
+   the rabbit hole goes."
+  +-----------------------------------+
+  |                                   |
+  |   [1] 
+Blue Pill
+                  |
+  |   [2] 
+Red Pill
+                   |
+  +-----------------------------------+
+  Choose: 
+  Initializing license validator
+FAKE
+  ...
+  The pill dissolves.
+  Nothing happens.
+  "This is not what you want.
+   This is what you are forced to want."
+  "Choice is an illusion created between
+   those with power and those without."
+  "You think you came here by choice?
+   You came here because you were told to."
+  [ The screen fades to black... ]
+?|<2
+u"/_
+~UbA
+	$ %
+MtWt
+?VFb7
+=9~Z;
+PeUD$
+GBIYh
+9qqV
+9~	]
+.w_<l
+Ht\m
+>p3F 
+ ,+-r
+)RIx)B
+bVri,
+5P=G
+vw:(
+l5sv
+AMHZ
+UOfF3T34K
+_^<X
+>H[/
+k|kA
+~rvd
+7RQ3|
+m[rS:
+g<vz
+Qcl%
+6M.R
+{/_j1
+^*0R
+Fowf-p
+NyLGa+
+t{Pte
+^FP!
+KVs 
+RK/i
+|6;?j
+HAe!
+gX[ v<
+r+>f(-cnCj
+]4.)E
+x!v6
+S"D{:
+k,#]
+t=:,
+s2xR
+8	St
+7HA.
+R_\8
+N\8n
+4_,?^
+xUX 
+*WxG:
+Qx^h
+y#,b
+yY;]|T$6
+k|/z
+Cr`8
+VUN/
+"Yr$+d
+_2NY4ZR
+?yRx*
+qW8B
+Dy4r
+(Cb.U
+&htU
+'#"{z)
+-a`E
+,ntk
+%&Jv
+Ij(.G
+Jf=f	
+\Cvdk
+J?lg_
+RZ>l
+_'He
+^hn.L
+s$=FG
+5`sa
+wT(N
+Mlz0x6p
+*#gG
+S]ru
+SAJL
+CG"m
+QY6}^b
+<ffp
+.&k C@S
+\.2i
+x0vE
+J!mq
+D6e-
+z'-R
+oh,-
+AIq@
+Cwc8
+vv7yJ
+R1=	
+3C!@e
+/XZb
+SJ/+y
+L2.+@
++vYI
+cNsPTJ
+t2.R
+\_Nd
+yXjCJ
+_d0B.
+Y)gJ
+*qPE
+W6rw
+.7rH
+k$wXV#*J
+,!"_
+6+0ju
+>OI_
+TRS-)
+PY^N
+aK[%
+Ezsxd-
+R-.{FjP
+Q8k6
+-JO/
+Y!VksXVQ.
+@8-gD
+SH%a
+<%CjY
+KAu2
+p$d{
+2m<bE
+&,LI
+S6h.T
+Mf>M
+-m{+
+6Qu-]
+*-;t
+jlYq?
+UQS2
+aW(K
+wYtB6
+"Q%J
+uk ^
+KtUn3
+Z/+ 
+%*PB
+Y)%2
+tmvdI>
+sSzF
+DzPY
+`Vgi{
+BekW
+pL(x
+`?s'qQ
+:=vF'
+T`Oj
+@vzwe
+wLw(%k
+PR6i
+QmV:
+c*{W
+7<{}
+_*Lh3
+:y")
+0+47
+	;&&B
++4;o
+9$xqHr
+(8Gr
+OR=.
+%!46
+3Z$_F9
+oNa:
+>W>?s
+6FxGp
+}45MF
+BA\8
+a7"yw
+oH#_v
+#-WY
+yKe/^
+'fhG
+;WM"g\
+Xl$%
+;28y
+/y(0
+9~i	hH
+vK$%j
+s\}"
+vK$%j
+s\}"
+2WPR0 :
+u`sP
+9~O(
+I?6|
+9L9w
+8qVK
+OyY~
+Y`+z00
+	GZt
+)yk5
+.t=2
+p,>+
+,qVS
+v2qV
+=k!-
+rp)d
+rp)d
+T$>d
+3^W	
+qPzL
+=B!%.
+Y=i$Tf
+=B!%"
+Y=m$
+=B!%&w
+wQm|
+q&UA
+q&Un
+b?iJ3
+qVw;
+3L=*
+0=~\,
+6Dty
+dY^j
+ewaO
+B&!8
+xQQ5i\
+3L<6
+s_fm
+LwMxM
+)rDZ
+1|QE
+PL>*
+3L<6
+s_fm
+Ss^f
+t1qV
+8mng
+jy%P
+PL>*
+K;vNM
+3L<6
+s_fm
+PL>*
+ra3x
+8J^D
+Ss^f
+t1qV
+QHAn
+Ie+l
+o/(Dn
+>/z>
+0:~F,
+7B{P
+'tzZ3x
+(rVud
+dY^	
+D*~xr
+(rVld
+Zk<+\
+ps'9
+9~_%
+WMzN
+Z^ ,
+{'qV
+?i_l
+9~d.
+=GX,
+v2qV
+wJz^
+s9Rd
+n2lB8}
+(tVWd
+WMzN
+Sx8~
+v2qV
+&hR-
+=gMzN
+9t}	
+ps'h
+Y=nG
+&?^|,
+PL;=
+rp)d
+(kQE
+WKzN
+sQfc
+&b_R
+(uVfd
+xPGZ>1
+(rV~d
+0=~1,
+jynE
+Ss^f
+t1qV
+;wN%
+jy%P
+UybS
+(uV_d
+LwNxM
+1|QE
+Ka2v
+jy%P
+j@zG
+qVw;
+Ss^f
+t1qV
+Ss,Z
+xP>Y
+Ss^f
+PLe*
+f^*qL
+,eiS
+(rVqd
+o8;c
+^,#7
+(uVTd
+R?sH
+Lw@xM
+1|QE
+;wN%
+8y]I
+PL>*
+Ss^f
+t1qV
+zwLb{
+{G\S
+sQfc
+0?~S,
+(uVTd
+ufm]
+w,m`
+X<Z3x
+&fj.
+rqYQ
++R$\(
+(rVnd
+bZ3x
+{:qV
+q\wO
+q\w^
+v2qV
+q\+u
+0<~V,
+{~.d
+.@	g
+jy%P
+T?gP
+(uV7d
+@a*{
+Q&hh
+0=~i,
+LwOxM
+1|QE
+PL>*
+kva3x
+vy'2
+9~_s
+9~_s
+@?hN?
+0|QE
+#L5+
+(uV_d
+v,W6n
+'Pg8
+f^}m
+dY^L
+K;vNM
+0:~H,
+qVw;
+3L=*
+6A.z
+(uVOd
+5~_7
+#)vS
+;wN%
+Ss^f
+t1qV
+m}g8
+jy%P
+T?hP
+(rVmd
+dY^<
+J\pQ
+O>l:g8
+(rVud
+0:~\,
+dY^f{"
+{JqV
+{OqV
+S{FqV
+9~_M
+v2qV
++0qV
+vQ'L
+	h9gd
+v(ed
+v(nd
+{9qd
+3^ ,
+	x9sd
+v(td
+v(Rd
+{9qd
+v(ed
+v(xd
+v(td
+	x9sd
+3^ ,
+{9qd
+	x9sd
+	x9sd
+v(md
+q9gd
+{9qd
+s(td
+D2}l
+qR)d
+WMzN
+PbTp
+;wN%
+0|QE
+"L5+
+(rVnd
+;oy{P
+N@.`
+(uVOd
+.'G 
+cX-6
+P#NM
+jy%P
+(uVfd
+]l rf
+uE>rS
+(uV;d
+=:f>
+(uVSd
+jmF7
+,yK<
+qVw;
+3L=*
+X>Ky{^
+U%|J
+{G\S
+(uVTd
+0|QE
+@4_;
+ES%%
+vv b
+-'ct
+~{B{P
+z7Z3x
+tmJ}
+0:~^,
+v2qV
+ps''
+S68~
+4`P	bE
+z(Fd
+`\	bG
+(wVed
+WLzN
+WLzN
+v2qV
+0?~[,
++/pV
+v2qV
+P#NM'
+	(sN
+1yQE
+`RxN
+=yQE
++!pV
+?}QE
+Xg	xA
+v2qV
+t2qV
+>|QE
+(uVzd
+WKzN
+v2qV
+	t7%
+(pN=
+wvld
+r~\d
+3L<6
+s_fm
+3L<6
+s_fm
+8s9&
+{G\S
+PL>*
+0=~`,
+3a*z
+dY_e
++VSww
+:*|(
+9cY 
+X^5,
+0hQa
+8A~ZhS
+jy%P
+T?iP
+(uV@d
+~!a3x
+qVw;
+0:~V,
+(a3x
++:K~6
+3L=*
+2cr4
+v7\!
+(wV|d
+1^D,
+{G\S
+bZXt
+yvXd
+Xg	tA
+0:~U,
+{GXt
+dY^hU1?
+XdlQ
+(wVed
+jd,b
+Q:`t{
+dY^W
+0:~[,
+sB{P
+F8 ,ct
+sV6Z3x
+dY^A
+TgY=2
+QKg"8
+!pnx
+d;yx7
+<9~7N
+9~{-
+qVOe
+?~x<
+;2*[^'
+"C{V
+?~Ap
+?~/q
+X (u
+RVp;
+<6i;
+aVj}
+i?qV
+V~eM
+=2E(9~
+DVRe]
+~z-e
+9~J{
+=2LW9~
+DVRe]
+`V.d
+`V]c
+(~,+
+`VVl
+e	JV
+(~Z6
+(~J3
+BW_M~
+BWOI
+BW?Ub
+BW/Qv
+\m;f
+LiLf
+ITDV
+9HsU
+qVfd`
+9~N,,
+-~OI
+qVfdl
+9~N,
+qVfdl
+9~N,
+smqV
+qVfdT
+9~N,(
+1V%=
+qVwd\
+yVfd
+W\Pd
+9~L,
+Jtq,
+qVwd\
+v[n{
+9~_,d
+VfDQ
+9~N,
+qVfd!
+9~N,
+qVfd$
+9~N,
+V|da$
+O~P,
+qVfd/
+9~N,
+O~@,Y;
+qVfd
+9~N,
+mW@d
+rVq|
+9~Y4
+;/=2
+qVfd
+9~N,
+O~=,EN
+qVfd
+9~N,
+O~-,YG
+qVfd
+9~N,
+qVfd'
+9~I,
+qVwd\
+Ki=2
+qVfd~
+9~N,
+lWGf
+qVfdn
+9~N,
+qVfd]
+9~N,:
+qVfdd
+9~N,
+=Wc{
+s9pV
+j3S$8~
+qVfd
+qVwd\
+M3+,8~
+2R#O~
+qVfd,
+9~N,
+++pV
+Vve-
+2[$O~Z-=
+qVfd&
+9~N,
+S#pV
+Vfee
+2_%O~J-
+qVfd'
+9~N,
+/]pV
+2_&O~z-
+qVfd%
+9~N,
+7VpV
+[VFe
+3~m-
+qVtd
+k~uf~
+9~N,h
+Vq,L
+sVvf
+pV f
+pV f
+pV f
+=~ %
+pV f
+pV f
+pV f
+pV f
+:~%%
+;~_<
+pV?t
+pV f
+pV f
+pV f
+pV f
+pV f
+pV f
+pVTE
+M:qV
+sV,o
+pV f
+pV f
+pV f
+pV f
+@?qV
+pVDL
+2}f,
+ ~rp
+]9x~-U
+3(^lx
+M	}b,
+n!z*
+3<_'y
+-~tLY
+6Oc,
+^vf@
+^vff
+f4`lL
+%z:\
+tV3e
+iTke
+)TKe
+tVsf
+<~K./
+xV7g_
+_sm@
+LQ,l
+C8qV
+2[ 9~ ,
+aWoE
+k:qV
+33"9~
+AW7F
+kLqV
+c3CU9~
+3NqV
+C3cW9~
+k@qV|eU
+3KX9~P-
+AqVle
+Y9~@-e
+Vhdj
+[W	}
+[W	}
+[W	}
+[W	}
+s=&s
+[W	}
+[W	}
+[W	}
+~W	}
+~W	}
+s=&s
+[W	}
+[W	}
+s=&s
+[W	}
+s=&s
+s=&s
+~W	}
+s= s
+[W	}
+[W	}
+s=%s
+s= s
+s=%s
+[W	}
+s=&s
+s= s
+s= s
+s= s
+[W	}
+I<.s
+(l^9
+dGvi
+8qDvY
+8o^i
+qVWD
+qV]g
+>2$g
+qVMIIEpAIBAAKCAQEA0Z3VS5JJcds3xfn/ygWyFO7k2B
++)!qvt
+0123456789ABCDEF0123456789ABCDEF
+Key accepted. Decrypting flag: %s
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+)+c6
+vRQ>
+8STs
+LwH'
+CCCCCCCCCCCCCCCC
+GCTL
+.text$mn
+.text$mn$00
+.text$mn$21
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIAC
+.CRT$XIC
+.CRT$XIZ
+.CRT$XLA
+.CRT$XLZ
+.CRT$XPA
+.CRT$XPX
+.CRT$XPXA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$00
+.rdata$T
+.rdata$r
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.tls
+.tls$ZZZ
+.xdata
+.xdata$x
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.data$r
+.data$rs
+.bss
+.pdata
+.fptable
+.rsrc$01
+.rsrc$02
+CLRCreateInstance
+mscoree.dll
+CoUninitialize
+CoInitializeEx
+ole32.dll
+OLEAUT32.dll
+ShowWindow
+USER32.dll
+ReadFile
+GetModuleFileNameA
+GetConsoleScreenBufferInfo
+SetConsoleTextAttribute
+VirtualFree
+GetStdHandle
+VirtualAlloc
+Sleep
+CreateFileA
+QueryPerformanceFrequency
+CloseHandle
+ExitProcess
+GetConsoleWindow
+SetConsoleOutputCP
+QueryPerformanceCounter
+GetTickCount
+KERNEL32.dll
+LocalFree
+GetLastError
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+InitializeSListHead
+IsDebuggerPresent
+GetStartupInfoW
+GetModuleHandleW
+RtlUnwindEx
+RtlPcToFileHeader
+RaiseException
+SetLastError
+EncodePointer
+EnterCriticalSection
+LeaveCriticalSection
+DeleteCriticalSection
+InitializeCriticalSectionAndSpinCount
+TlsAlloc
+TlsGetValue
+TlsSetValue
+TlsFree
+FreeLibrary
+GetProcAddress
+LoadLibraryExW
+WriteFile
+GetModuleFileNameW
+GetModuleHandleExW
+GetCommandLineA
+GetCommandLineW
+HeapAlloc
+HeapFree
+FlsAlloc
+FlsGetValue
+FlsSetValue
+FlsFree
+InitializeCriticalSectionEx
+VirtualProtect
+CompareStringW
+LCMapStringW
+GetFileType
+FlushFileBuffers
+GetConsoleOutputCP
+GetConsoleMode
+WaitForSingleObject
+GetExitCodeProcess
+CreateProcessW
+GetFileAttributesExW
+GetFileSizeEx
+SetFilePointerEx
+FindClose
+FindFirstFileExW
+FindNextFileW
+IsValidCodePage
+GetACP
+GetOEMCP
+GetCPInfo
+MultiByteToWideChar
+WideCharToMultiByte
+GetEnvironmentStringsW
+FreeEnvironmentStringsW
+SetEnvironmentVariableW
+SetStdHandle
+GetStringTypeW
+GetProcessHeap
+ReadConsoleW
+HeapSize
+HeapReAlloc
+CreateFileW
+WriteConsoleW
+RtlUnwind
+                          
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+                          
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+.?AV_com_error@@
+.?AVbad_exception@std@@
+.?AVexception@std@@
+.?AVtype_info@@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>

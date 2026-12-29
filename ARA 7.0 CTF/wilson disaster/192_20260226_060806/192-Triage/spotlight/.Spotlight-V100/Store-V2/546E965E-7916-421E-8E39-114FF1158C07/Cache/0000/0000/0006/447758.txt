@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>DOSCodePage</key>
+	<string>437</string>
+	<key>LocalKerberosRealm</key>
+	<string>LKDC:SHA1.5A0DCC795C075ADED3AAA11C03D1A5C39FADC559</string>
+	<key>NetBIOSName</key>
+	<string>192</string>
+	<key>ServerDescription</key>
+	<string>wilson’s Virtual Machine</string>
+</dict>
+</plist>

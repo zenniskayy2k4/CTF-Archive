@@ -1,0 +1,134 @@
+/*
+Theme Name: Brunnerne Docs
+Theme URI: https://brunnerne.invalid/
+Author: Brunnerne Platform Team
+Description: A deliberately overconfident developer documentation theme.
+Version: 1.1.0
+*/
+
+:root {
+    --ink: #263b50;
+    --deep-ink: #172536;
+    --muted: #6b7b89;
+    --blue: #28658e;
+    --line: #b9c5cf;
+    --orange: #e77d43;
+    --panel: #fdfefe;
+}
+
+* { box-sizing: border-box; }
+
+html { min-height: 100%; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    background: linear-gradient(#eef2f5 0, #d8e0e7 190px, #cbd4dc 100%);
+    font: 14px/1.65 "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+a { color: var(--blue); text-shadow: 0 1px 0 #fff; }
+a:hover { color: #173f61; }
+
+.site-header {
+    border-bottom: 1px solid #111c29;
+    background: linear-gradient(#50667c 0, #344a61 48%, #202f41 52%, #1c2a3a 100%);
+    color: white;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 2px 5px rgba(20, 36, 52, .35);
+}
+
+.header-inner, .content-wrap {
+    width: min(980px, calc(100% - 36px));
+    margin: 0 auto;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 0 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.brand-mark {
+    display: grid;
+    width: 43px;
+    height: 43px;
+    place-items: center;
+    border: 1px solid #111f2d;
+    border-radius: 8px;
+    background: linear-gradient(#f5a16c, #c8572a);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, .6), 0 1px 2px #111c29;
+    color: #fff8ef;
+    font: 700 21px/1 monospace;
+    text-shadow: 0 -1px 0 #98401e, 0 1px 0 rgba(255, 255, 255, .3);
+}
+
+.brand-title { display: block; font: 700 21px/1.1 "Helvetica Neue", Helvetica, Arial, sans-serif; text-shadow: 0 -1px 0 #172536, 0 1px 0 rgba(255, 255, 255, .2); }
+.tagline { margin: 0 0 7px; color: #d5e0e9; text-align: right; font-size: 12px; text-shadow: 0 -1px 0 #172536; }
+
+.header-aside { display: flex; flex-direction: column; align-items: flex-end; }
+.site-nav { display: flex; gap: 5px; }
+.site-nav a {
+    padding: 4px 10px;
+    border: 1px solid #142333;
+    border-radius: 4px;
+    background: linear-gradient(#60768a, #31465b);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 1px 1px #162333;
+    color: #eef5fa;
+    font-size: 12px;
+    text-decoration: none;
+    text-shadow: 0 -1px 0 #182636;
+}
+.site-nav a:hover { background: linear-gradient(#71879a, #40566b); color: #fff; }
+
+.content-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 235px;
+    gap: 24px;
+    padding: 34px 0 48px;
+}
+
+.content-wrap > section, .sidebar {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: linear-gradient(#fff, #f6f8f9);
+    box-shadow: inset 0 1px 0 #fff, 0 2px 4px rgba(38, 59, 80, .18);
+}
+
+.content-wrap > section { padding: 28px 32px 34px; }
+.eyebrow { color: var(--orange); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+h1, h2 { color: var(--deep-ink); line-height: 1.2; }
+h1 { margin: 8px 0 24px; font-size: clamp(32px, 5vw, 44px); letter-spacing: -1px; text-shadow: 0 1px 0 #fff; }
+h2 { margin: 0 0 8px; font-size: 23px; }
+.post { padding: 22px 0 18px; border-top: 1px solid var(--line); }
+.post:first-child { padding-top: 0; border-top: 0; }
+.post-meta { margin-bottom: 5px; color: var(--muted); font-size: 11px; }
+.post p { color: #3e4f5e; font: 15px/1.75 Georgia, serif; }
+.post code { padding: 2px 5px; border: 1px solid #cbd4db; border-radius: 3px; background: #e8edf1; font: 12px monospace; }
+
+.sidebar { align-self: start; padding: 20px; }
+.sidebar h3 { margin: -20px -20px 14px; padding: 10px 14px; border-bottom: 1px solid #b8c4ce; border-radius: 6px 6px 0 0; background: linear-gradient(#f9fbfc, #dce4ea); box-shadow: inset 0 1px 0 #fff; color: var(--deep-ink); font-size: 15px; text-shadow: 0 1px 0 #fff; }
+.sidebar ul { margin: 0; padding-left: 19px; }
+.sidebar li { margin: 8px 0; color: #536777; }
+
+.site-footer { padding: 18px 0 28px; border-top: 1px solid rgba(255, 255, 255, .8); color: #667887; font-size: 11px; text-align: center; text-shadow: 0 1px 0 #eef2f5; }
+
+@media (max-width: 720px) {
+    .header-inner, .content-wrap { width: min(100% - 28px, 980px); }
+    .header-inner, .content-wrap { display: block; }
+    .header-aside { display: block; margin-top: 15px; }
+    .tagline { text-align: left; }
+    .site-nav { flex-wrap: wrap; }
+    .content-wrap > section { padding: 24px 20px; }
+    .sidebar { margin-top: 24px; }
+}

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Sandbox | Noncense{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Sandbox Page</h1>
+
+<p>The following script will be ran: </p>
+<pre class="bg-light p-3 rounded">
+{{ script }}
+</pre>
+
+<script nonce="{{ nonce }}">
+  {{ script }}
+</script>
+
+{% endblock %}

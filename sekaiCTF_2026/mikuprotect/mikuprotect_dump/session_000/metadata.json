@@ -1,0 +1,24 @@
+{
+  "round_idx": 1,
+  "round_total": 10,
+  "target_literal": "b'Miku, Miku, you can call me Miku\\n'",
+  "target_hex": "4d696b752c204d696b752c20796f752063616e2063616c6c206d65204d696b750a",
+  "target_text_repr": "b'Miku, Miku, you can call me Miku\\n'",
+  "rotors": {
+    "a": 595053600,
+    "b": 355071430,
+    "c": 3482292659,
+    "d": 1173657112
+  },
+  "upload_filename": "mikuprotect.vmp.exe",
+  "expected_upload_size": 2523648,
+  "pow_token": "s.AAAAZA==.oTYmbM5erKdRRm8mIkdjWA==",
+  "pow_solution": "s.BS1wBQHBjaNuvC7ZLTxVf3l+zVr1iEoKer3WjUsjewK35l27sbE98MzJ+p42oSWCHw1YInpyS9rolJt8NZrTmd7ezbqUBMvGfCfY53ywaLHMLluxAtjshxys36V1/Jx5i9SsrgCjNQFrLsbB+hu3wTWGjkLxjVU0joD+RdBhrBcfSwvt/iV/pNmmZFMzdTD75bmkOrM3tZFTk+rymJlhSQ==",
+  "round_blob_size": 2523931,
+  "sample_size": 2523648,
+  "sample_sha256": "3bea905b2134224e564eff7f57f9ee6eb6f832f1cf7c26af639eb8a9d88ff39f",
+  "sample_magic": "4d5a7800010000000400000000000000",
+  "meta_offset": 2523759,
+  "meta_end": 2523931,
+  "size_matches_prompt": true
+}

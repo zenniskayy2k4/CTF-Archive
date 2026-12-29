@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dfxml xmloutputversion='1.0'>
+  <metadata 
+  xmlns='http://www.forensicswiki.org/wiki/Category:Digital_Forensics_XML' 
+  xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' 
+  xmlns:dc='http://purl.org/dc/elements/1.1/'>
+    <dc:type>Carve Report</dc:type>
+  </metadata>
+  <creator>
+    <package>PhotoRec</package>
+    <version>7.1</version>
+    <build_environment>
+      <compiler>GCC 6.4, Cygwin 2009.0</compiler>
+      <library name='libext2fs' version='1.43.1'/>
+      <library name='libewf' version='20140608'/>
+      <library name='libjpeg' version='libjpeg-turbo-1.5.0'/>
+      <library name='libntfs' version='10:0:0'/>
+      <library name='zlib' version='1.2.11'/>
+    </build_environment>
+    <execution_environment>
+      <os_sysname>Windows</os_sysname>
+      <os_release>Windows 8 (9200)</os_release>
+      <os_version>Windows 8 (9200)</os_version>
+      <host>ZennisKayy</host>
+      <arch>x86_64</arch>
+      <uid>197609</uid>
+      <start_time>2026-03-28T10:50:06+0700</start_time>
+    </execution_environment>
+  </creator>
+  <source>
+    <image_filename>C:\Users\Admin\AppData\Local\Temp\Autopsy\ctf_20260328_101542\Temp\PhotoRec Carver\1_03-28-2026-10-48-23-0061\Unalloc_2014_14860288_621711360</image_filename>
+    <sectorsize>512</sectorsize>
+    <image_size>536096768</image_size>
+    <volume>
+      <byte_runs>
+        <byte_run offset='0' img_offset='0' len='536096768'/>
+      </byte_runs>
+    </volume>
+  </source>
+  <configuration>
+  </configuration>
+  <fileobject>
+    <filename>f0002157.txt</filename>
+    <filesize>900</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='1104384' len='1024'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0002163.txt</filename>
+    <filesize>2001</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='1107456' len='2048'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0002530.txt</filename>
+    <filesize>56320</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='1295360' len='56320'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0002904.txt</filename>
+    <filesize>1220</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='1486848' len='1536'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0019826.txt</filename>
+    <filesize>6523</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='10150912' len='6656'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0027901.h</filename>
+    <filesize>653</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='14285312' len='1024'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0028090.txt</filename>
+    <filesize>4658</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='14382080' len='5120'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0028641.txt</filename>
+    <filesize>3340</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='14664192' len='3584'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0392565.png</filename>
+    <filesize>129</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='200993280' len='512'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0411144.txt</filename>
+    <filesize>487</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='210505728' len='512'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0411841.png</filename>
+    <filesize>2445</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='210862592' len='2560'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0429020.txt</filename>
+    <filesize>7351</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='219658240' len='7680'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0430468.png</filename>
+    <filesize>254</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='220399616' len='512'/>
+    </byte_runs>
+  </fileobject>
+</dfxml>

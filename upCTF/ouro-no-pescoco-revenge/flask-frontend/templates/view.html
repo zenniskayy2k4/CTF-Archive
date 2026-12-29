@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-10">
+        <a href="/" class="gold-text mb-3 d-inline-block">&larr; Back to leaderboard</a>
+        <div class="gold-card p-3 mb-3">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="gold-text mb-0">{{ evaluation['url'] }}</h5>
+                <span class="score-badge">{{ evaluation['score'] }}</span>
+            </div>
+            <small class="text-muted">Submitted by <em>{{ evaluation['username'] }}</em> on {{ evaluation['created_at'] }}</small>
+        </div>
+        <div class="gold-card p-3 mt-3">
+            <h6 class="gold-text">Comment</h6>
+            <div class="mb-0 comment-html" data-raw="{{ evaluation['comment'] }}"></div>
+        </div>
+    </div>
+</div>
+<a id="log-link" href="{{ evaluation['url'] }}" style="display:none"></a>
+<span id="user-id" style="display:none">{{ session['username'] }}</span>
+<script nonce="{{ g.nonce }}">
+document.querySelectorAll('.comment-html').forEach(el => {
+    el.innerHTML = DOMPurify.sanitize(el.dataset.raw);
+});
+
+(function() {
+    var aTag = document.getElementById('log-link');
+    var userId = document.getElementById('user-id').textContent;
+    fetch(`/api/logger/${aTag.href}`)
+        .then(r => r.text())
+        .then(body => fetch(`/api/logger/state/${userId}?data=` + encodeURIComponent(btoa(body))));
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,7 @@
+Initial pass:
+- no repeated r value
+- no obvious small nonce
+- old script claimed this was a duplicate-signature case
+- rejected placeholder: 0xV01D{reused_r_was_too_easy}
+
+The archive was re-exported after this note was written.

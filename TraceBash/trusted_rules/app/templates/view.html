@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Note</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; require-trusted-types-for 'script';">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Your Note</h1>
+        <div id="note-content"></div>
+        <div class="nav-links">
+            <a href="/">← Create New Note</a> | <a href="/report">Share with Admin</a>
+        </div>
+    </div>
+
+    <script>
+        let policy;
+        if (window.trustedTypes && trustedTypes.createPolicy) {
+            policy = trustedTypes.createPolicy('notePolicy', {
+                createHTML: (string) => {
+                    let safe = string;
+                    safe = safe.replace(/<\/?script>/ig, '');
+                    safe = safe.replace(/javascript:/ig, '');
+                    safe = safe.replace(/on[a-z]+\s*=/ig, '');
+                    return safe;
+                }
+            });
+        }
+
+        const params = new URLSearchParams(window.location.search);
+        const userNote = params.get('rule') || 'No note specified.';
+        
+        if (policy) {
+            document.getElementById('note-content').innerHTML = policy.createHTML(userNote);
+        } else {
+            document.getElementById('note-content').innerHTML = userNote;
+        }
+    </script>
+</body>
+</html>

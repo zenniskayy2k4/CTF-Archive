@@ -1,0 +1,24 @@
+[package]
+name = "solve"
+version = "0.1.0"
+edition = "2021"
+resolver = "2"
+
+[features]
+no-entrypoint = []
+
+[dependencies]
+solana-program = "=1.18.26"
+blake3 = "=1.8.2"
+borsh = { version = "=1.2.1", features = ["derive", "unstable__schema"] }
+borsh-derive = "=1.2.1"
+zeroize_derive = "=1.4.2"
+# Cargo bundled with Solana platform-tools 1.48 is 1.84 and cannot parse
+# the edition-2024 hashbrown selected by newer indexmap releases.
+indexmap = "=2.7.1"
+# cc's newest jobserver release needs Rust 1.85, while cargo-build-sbf
+# currently ships Rust 1.84.1-dev.
+jobserver = "=0.1.34"
+
+[lib]
+crate-type = ["cdylib", "lib"]

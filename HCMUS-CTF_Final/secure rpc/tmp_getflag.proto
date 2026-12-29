@@ -1,0 +1,14 @@
+syntax = "proto3";
+package mainpb;
+
+service RPCService {
+  rpc GetFlag (GetFlagRequest) returns (GetFlagResponse);
+}
+
+message GetFlagRequest {}
+
+message GetFlagResponse {
+  string flag = 1;
+  string message = 2;
+  string data = 3;
+}

@@ -1,0 +1,1 @@
+NOOB{ghost_process_beacon}|process=svchost32.exe|c2=beacon.first-signal.local

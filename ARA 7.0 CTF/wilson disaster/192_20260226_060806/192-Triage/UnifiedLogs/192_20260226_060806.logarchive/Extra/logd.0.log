@@ -1,0 +1,76 @@
+2026-02-23 19:09:34-0800 logd[22]: libtrace_kic=0
+2026-02-23 19:09:34-0800 logd[22]: _read_kernel_uuid calling _logd_uuiddb_harvest_kernel for DA906DA4-136E-3987-814C-93D902F07187
+2026-02-23 19:09:34-0800 logd[22]: assertion failed: 22A380: logd + 80292 [0EBCB73A-E46E-39F7-BBBA-7553D754EC74]: 0x2
+2026-02-23 19:09:34-0800 logd[22]: assertion failed: 22A380: logd + 80292 [0EBCB73A-E46E-39F7-BBBA-7553D754EC74]: 0x2
+2026-02-23 19:09:34-0800 logd_helper[88]: Harvesting: 5667EB2D-1398-3B38-AFFF-A929572D4B88
+2026-02-23 19:09:34-0800 logd[22]: _logd_read_kernel_info calling _logd_uuiddb_harvest_kernel for DA906DA4-136E-3987-814C-93D902F07187
+2026-02-23 19:10:06-0800 logd_helper[88]: Harvest Complete for 5667EB2D-1398-3B38-AFFF-A929572D4B88: 0
+2026-02-23 19:10:06-0800 logd_helper[88]: Harvesting: 5667EB2D-1398-3B38-AFFF-A929572D4B88
+2026-02-23 19:10:07-0800 logd_helper[88]: Harvest Complete for 5667EB2D-1398-3B38-AFFF-A929572D4B88: 0
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:12-0800 logd[22]: Unable to get path for 81
+2026-02-23 19:16:12-0800 logd[22]: Unable to get path for 952
+2026-02-23 19:16:12-0800 logd[22]: Unable to get path for 134
+2026-02-23 19:16:12-0800 logd[22]: Unable to get path for 949
+2026-02-23 19:16:12-0800 logd[22]: Unable to get path for 89
+2026-02-23 19:16:15-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:15-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:15-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:15-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:15-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:15-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:15-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:15-0800 logd[22]: Error connecting to logd_helper: Connection invalid
+2026-02-23 19:16:15-0800 logd[22]: No userlevel firehose clients left
+2026-02-25 05:07:04-0800 logd[68]: libtrace_kic=0
+2026-02-25 05:07:04-0800 logd[68]: _read_kernel_uuid calling _logd_uuiddb_harvest_kernel for DA906DA4-136E-3987-814C-93D902F07187
+2026-02-25 05:07:04-0800 logd[68]: assertion failed: 22A380: logd + 80292 [0EBCB73A-E46E-39F7-BBBA-7553D754EC74]: 0x2
+2026-02-25 05:07:04-0800 logd[68]: assertion failed: 22A380: logd + 80292 [0EBCB73A-E46E-39F7-BBBA-7553D754EC74]: 0x2
+2026-02-25 05:07:05-0800 logd[68]: _logd_read_kernel_info calling _logd_uuiddb_harvest_kernel for DA906DA4-136E-3987-814C-93D902F07187
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Unable to get path for 135
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Unable to get path for 167
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:05-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:06-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:06-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:06-0800 logd[68]: Error connecting to logd_helper: Connection invalid
+2026-02-25 05:31:06-0800 logd[68]: No userlevel firehose clients left
+2026-02-25 19:57:32-0800 logd[72]: libtrace_kic=0
+2026-02-25 19:57:32-0800 logd[72]: _read_kernel_uuid calling _logd_uuiddb_harvest_kernel for DA906DA4-136E-3987-814C-93D902F07187
+2026-02-25 19:57:32-0800 logd[72]: assertion failed: 22A380: logd + 80292 [0EBCB73A-E46E-39F7-BBBA-7553D754EC74]: 0x2
+2026-02-25 19:57:32-0800 logd[72]: assertion failed: 22A380: logd + 80292 [0EBCB73A-E46E-39F7-BBBA-7553D754EC74]: 0x2
+2026-02-25 19:57:33-0800 logd[72]: _logd_read_kernel_info calling _logd_uuiddb_harvest_kernel for DA906DA4-136E-3987-814C-93D902F07187
+2026-02-25 20:10:37-0800 logd_helper[324]: Harvesting: EE01862F-FB72-33BF-954C-A23866E17DA6
+2026-02-25 20:11:06-0800 logd_helper[324]: Harvest Complete for EE01862F-FB72-33BF-954C-A23866E17DA6: 0
+2026-02-25 20:11:06-0800 logd_helper[324]: Harvesting: EE01862F-FB72-33BF-954C-A23866E17DA6
+2026-02-25 20:11:23-0800 logd_helper[324]: Harvest Complete for EE01862F-FB72-33BF-954C-A23866E17DA6: 0
+2026-02-25 21:31:28-0800 logd[72]: Error connecting to logd_helper: Connection invalid
+2026-02-25 21:31:28-0800 logd[72]: Unable to get path for 377
+2026-02-25 21:31:28-0800 logd[72]: Unable to get path for 131
+2026-02-26 06:05:50-0800 logd[74]: libtrace_kic=0
+2026-02-26 06:05:50-0800 logd[74]: _read_kernel_uuid calling _logd_uuiddb_harvest_kernel for DA906DA4-136E-3987-814C-93D902F07187
+2026-02-26 06:05:50-0800 logd[74]: assertion failed: 22A380: logd + 80292 [0EBCB73A-E46E-39F7-BBBA-7553D754EC74]: 0x2
+2026-02-26 06:05:50-0800 logd[74]: assertion failed: 22A380: logd + 80292 [0EBCB73A-E46E-39F7-BBBA-7553D754EC74]: 0x2
+2026-02-26 06:05:51-0800 logd[74]: _logd_read_kernel_info calling _logd_uuiddb_harvest_kernel for DA906DA4-136E-3987-814C-93D902F07187

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/System/Library/PrivateFrameworks/ExchangeSync.framework/Versions/Current/exchangesyncd</string>
+	</array>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>Label</key>
+	<string>com.apple.exchange.exchangesyncd</string>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.exchange.exchangesyncd</key>
+		<true/>
+	</dict>
+	<key>ProcessType</key>
+	<string>Adaptive</string>
+	<key>KeepAlive</key>
+	<dict>
+		<key>PathState</key>
+		<dict>
+			<key>~/Library/Application Support/com.apple.exchangesync/exchangesync.active</key>
+			<true/>
+		</dict>
+	</dict>
+	<key>RunAtLoad</key>
+	<false/>
+	<key>LaunchEvents</key>
+	<dict>
+		<key>com.apple.xpc.activity</key>
+		<dict>
+			<key>com.apple.exchange.exchangesyncd.firstrun</key>
+			<dict>
+				<key>Repeating</key>
+				<false/>
+				<key>Delay</key>
+				<integer>300</integer>
+				<key>GracePeriod</key>
+				<integer>180</integer>
+				<key>Priority</key>
+				<string>Maintenance</string>
+				<key>AllowBattery</key>
+				<true/>
+			</dict>
+			<key>com.apple.exchange.exchangesyncd.accountauthupgrader</key>
+			<dict>
+				<key>Repeating</key>
+				<true/>
+				<key>Delay</key>
+				<integer>864000</integer>
+				<key>GracePeriod</key>
+				<integer>86400</integer>
+				<key>Priority</key>
+				<string>Maintenance</string>
+				<key>AllowBattery</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="metrics">
+  <article><span>Open cases</span><strong>{{ summary.openCases if summary else "n/a" }}</strong><small>Staff portal rollup</small></article>
+  <article><span>Escalations</span><strong>{{ summary.escalations if summary else "n/a" }}</strong><small>Current review queue</small></article>
+  <article><span>Your tickets</span><strong>{{ tickets|length }}</strong><small>Recent submissions</small></article>
+</section>
+
+<section class="grid">
+  <article class="panel">
+    <div class="panel-heading"><h2>Recent Tickets</h2><a href="{{ url_for('tickets') }}">View all</a></div>
+    {% if tickets %}
+      <table>
+        <thead><tr><th>ID</th><th>Customer</th><th>Severity</th><th>Sync</th></tr></thead>
+        <tbody>
+        {% for ticket in tickets %}
+          <tr><td>{{ ticket.id }}</td><td>{{ ticket.customer }}</td><td><span class="tag {{ ticket.severity }}">{{ ticket.severity }}</span></td><td>{{ ticket.sync }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <p class="muted">No tickets have been submitted from this account.</p>
+    {% endif %}
+  </article>
+  <article class="panel">
+    <div class="panel-heading"><h2>Staff Connectors</h2></div>
+    <ul class="status-list">
+    {% for item in integrations %}
+      <li><strong>{{ item.name }}</strong><span>{{ item.environment }} / {{ item.health }}</span></li>
+    {% endfor %}
+    </ul>
+    {% if summary_error or integrations_error %}<p class="muted">Staff metrics are temporarily delayed.</p>{% endif %}
+  </article>
+</section>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="grid two">
+  <article class="panel">
+    <div class="panel-heading"><h2>Submit Ticket</h2></div>
+    <form method="post" class="form-stack">
+      <label>Customer<input name="customer" required></label>
+      <label>Topic<input name="topic" required></label>
+      <label>Severity<select name="severity"><option>medium</option><option>high</option><option>critical</option><option>low</option></select></label>
+      <label>Message<textarea name="message" rows="7" required></textarea></label>
+      <button type="submit">Create ticket</button>
+    </form>
+  </article>
+  <article class="panel">
+    <div class="panel-heading"><h2>Queue</h2></div>
+    {% if tickets %}
+      <table>
+        <thead><tr><th>ID</th><th>Customer</th><th>Status</th><th>Sync</th></tr></thead>
+        <tbody>
+        {% for ticket in tickets %}
+          <tr><td>{{ ticket.id }}</td><td>{{ ticket.customer }}</td><td>{{ ticket.status }}</td><td>{{ ticket.sync }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <p class="muted">Submitted tickets will appear here.</p>
+    {% endif %}
+  </article>
+</section>
+{% endblock %}

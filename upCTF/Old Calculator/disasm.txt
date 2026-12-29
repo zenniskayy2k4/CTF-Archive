@@ -1,0 +1,350 @@
+; z80dasm 1.1.6
+; command line: z80dasm -a -t -g 0x9D95 code.bin
+
+	org	09d95h
+
+	jp 09e57h		;9d95	c3 57 9e 	. W . 
+	ld h,l			;9d98	65 	e 
+	jp pe,0ce10h		;9d99	ea 10 ce 	. . . 
+	dec a			;9d9c	3d 	= 
+	defb 0ddh,0bbh,08fh	;illegal sequence		;9d9d	dd bb 8f 	. . . 
+	inc hl			;9da0	23 	# 
+	ld b,l			;9da1	45 	E 
+	call pe,092a7h		;9da2	ec a7 92 	. . . 
+	and l			;9da5	a5 	. 
+	xor d			;9da6	aa 	. 
+	ld a,(de)			;9da7	1a 	. 
+	ld l,d			;9da8	6a 	j 
+	ld h,(hl)			;9da9	66 	f 
+	ld (hl),d			;9daa	72 	r 
+	or (hl)			;9dab	b6 	. 
+	ld e,c			;9dac	59 	Y 
+	ld hl,06cdeh		;9dad	21 de 6c 	! . l 
+	sbc a,b			;9db0	98 	. 
+	sub a			;9db1	97 	. 
+	and l			;9db2	a5 	. 
+	ld c,c			;9db3	49 	I 
+	rra			;9db4	1f 	. 
+	ret pe			;9db5	e8 	. 
+	exx			;9db6	d9 	. 
+	ld c,0b5h		;9db7	0e b5 	. . 
+	add a,h			;9db9	84 	. 
+	or h			;9dba	b4 	. 
+	or a			;9dbb	b7 	. 
+	ld d,(hl)			;9dbc	56 	V 
+	add a,(hl)			;9dbd	86 	. 
+	ld e,c			;9dbe	59 	Y 
+	ld hl,0a176h		;9dbf	21 76 a1 	! v . 
+	or l			;9dc2	b5 	. 
+	cp l			;9dc3	bd 	. 
+	add hl,de			;9dc4	19 	. 
+	add a,a			;9dc5	87 	. 
+	or a			;9dc6	b7 	. 
+	add a,h			;9dc7	84 	. 
+	or h			;9dc8	b4 	. 
+	or a			;9dc9	b7 	. 
+	ld e,a			;9dca	5f 	_ 
+	add a,(hl)			;9dcb	86 	. 
+	ld e,c			;9dcc	59 	Y 
+	ld hl,0b5a1h		;9dcd	21 a1 b5 	! . . 
+	ex af,af'			;9dd0	08 	. 
+	ret nc			;9dd1	d0 	. 
+	add a,h			;9dd2	84 	. 
+	or a			;9dd3	b7 	. 
+	ld e,e			;9dd4	5b 	[ 
+	nop			;9dd5	00 	. 
+	ld l,(hl)			;9dd6	6e 	n 
+	add a,(hl)			;9dd7	86 	. 
+	ld e,c			;9dd8	59 	Y 
+	ld hl,0b5a1h		;9dd9	21 a1 b5 	! . . 
+	ex af,af'			;9ddc	08 	. 
+	ret nc			;9ddd	d0 	. 
+	add a,h			;9dde	84 	. 
+	or a			;9ddf	b7 	. 
+	ld e,e			;9de0	5b 	[ 
+	sub b			;9de1	90 	. 
+	ld l,(hl)			;9de2	6e 	n 
+	nop			;9de3	00 	. 
+	nop			;9de4	00 	. 
+	dec a			;9de5	3d 	= 
+	jr nz,$+69		;9de6	20 43 	  C 
+	ld c,a			;9de8	4f 	O 
+	ld b,h			;9de9	44 	D 
+	ld b,l			;9dea	45 	E 
+	jr nz,$+69		;9deb	20 43 	  C 
+	ld c,b			;9ded	48 	H 
+	ld b,l			;9dee	45 	E 
+	ld b,e			;9def	43 	C 
+	ld c,e			;9df0	4b 	K 
+	ld b,l			;9df1	45 	E 
+	ld d,d			;9df2	52 	R 
+	jr nz,$+63		;9df3	20 3d 	  = 
+	nop			;9df5	00 	. 
+	ld b,l			;9df6	45 	E 
+	ld l,(hl)			;9df7	6e 	n 
+	ld (hl),h			;9df8	74 	t 
+	ld h,l			;9df9	65 	e 
+	ld (hl),d			;9dfa	72 	r 
+	jr nz,$+101		;9dfb	20 63 	  c 
+	ld l,a			;9dfd	6f 	o 
+	ld h,h			;9dfe	64 	d 
+	ld h,l			;9dff	65 	e 
+	jr nz,$+42		;9e00	20 28 	  ( 
+	ld b,e			;9e02	43 	C 
+	ld c,h			;9e03	4c 	L 
+	ld b,l			;9e04	45 	E 
+	ld b,c			;9e05	41 	A 
+	ld d,d			;9e06	52 	R 
+	dec a			;9e07	3d 	= 
+	ld (hl),d			;9e08	72 	r 
+	ld h,l			;9e09	65 	e 
+	ld (hl),e			;9e0a	73 	s 
+	ld h,l			;9e0b	65 	e 
+	ld (hl),h			;9e0c	74 	t 
+	add hl,hl			;9e0d	29 	) 
+	ld a,(03e00h)		;9e0e	3a 00 3e 	: . > 
+	jr nz,$+2		;9e11	20 00 	  . 
+	ld b,e			;9e13	43 	C 
+	ld c,a			;9e14	4f 	O 
+	ld d,d			;9e15	52 	R 
+	ld d,d			;9e16	52 	R 
+	ld b,l			;9e17	45 	E 
+	ld b,e			;9e18	43 	C 
+	ld d,h			;9e19	54 	T 
+	ld hl,03a20h		;9e1a	21 20 3a 	!   : 
+	add hl,hl			;9e1d	29 	) 
+	nop			;9e1e	00 	. 
+	ld d,a			;9e1f	57 	W 
+	ld d,d			;9e20	52 	R 
+	ld c,a			;9e21	4f 	O 
+	ld c,(hl)			;9e22	4e 	N 
+	ld b,a			;9e23	47 	G 
+	ld l,020h		;9e24	2e 20 	.   
+	ld d,h			;9e26	54 	T 
+	ld (hl),d			;9e27	72 	r 
+	ld a,c			;9e28	79 	y 
+	jr nz,$+99		;9e29	20 61 	  a 
+	ld h,a			;9e2b	67 	g 
+	ld h,c			;9e2c	61 	a 
+	ld l,c			;9e2d	69 	i 
+	ld l,(hl)			;9e2e	6e 	n 
+	ld l,000h		;9e2f	2e 00 	. . 
+	exx			;9e31	d9 	. 
+	ex af,af'			;9e32	08 	. 
+	ld a,(09872h)		;9e33	3a 72 98 	: r . 
+	or a			;9e36	b7 	. 
+	jr z,$+27		;9e37	28 19 	( . 
+	xor a			;9e39	af 	. 
+	ld (09872h),a		;9e3a	32 72 98 	2 r . 
+	ld a,(09de3h)		;9e3d	3a e3 9d 	: . . 
+	or a			;9e40	b7 	. 
+	jr z,$+17		;9e41	28 0f 	( . 
+	ld b,a			;9e43	47 	G 
+	ld a,(08749h)		;9e44	3a 49 87 	: I . 
+	srl a		;9e47	cb 3f 	. ? 
+	jr nc,$+4		;9e49	30 02 	0 . 
+	xor 0b8h		;9e4b	ee b8 	. . 
+	djnz $-6		;9e4d	10 f8 	. . 
+	ld (08749h),a		;9e4f	32 49 87 	2 I . 
+	ex af,af'			;9e52	08 	. 
+	exx			;9e53	d9 	. 
+	jp 00038h		;9e54	c3 38 00 	. 8 . 
+	rst 28h			;9e57	ef 	. 
+	ld b,b			;9e58	40 	@ 
+	ld b,l			;9e59	45 	E 
+	ld a,008h		;9e5a	3e 08 	> . 
+	ld (086d8h),a		;9e5c	32 d8 86 	2 . . 
+	ld a,00ah		;9e5f	3e 0a 	> . 
+	ld (086d7h),a		;9e61	32 d7 86 	2 . . 
+	ld hl,09de5h		;9e64	21 e5 9d 	! . . 
+	rst 28h			;9e67	ef 	. 
+	ld h,c			;9e68	61 	a 
+	ld b,l			;9e69	45 	E 
+	ld a,014h		;9e6a	3e 14 	> . 
+	ld (086d8h),a		;9e6c	32 d8 86 	2 . . 
+	xor a			;9e6f	af 	. 
+	ld (086d7h),a		;9e70	32 d7 86 	2 . . 
+	ld hl,09df6h		;9e73	21 f6 9d 	! . . 
+	rst 28h			;9e76	ef 	. 
+	ld h,c			;9e77	61 	a 
+	ld b,l			;9e78	45 	E 
+	ld a,020h		;9e79	3e 20 	>   
+	ld (086d8h),a		;9e7b	32 d8 86 	2 . . 
+	xor a			;9e7e	af 	. 
+	ld (086d7h),a		;9e7f	32 d7 86 	2 . . 
+	ld hl,09e10h		;9e82	21 10 9e 	! . . 
+	rst 28h			;9e85	ef 	. 
+	ld h,c			;9e86	61 	a 
+	ld b,l			;9e87	45 	E 
+	ld a,(086d7h)		;9e88	3a d7 86 	: . . 
+	ld (09de4h),a		;9e8b	32 e4 9d 	2 . . 
+	xor a			;9e8e	af 	. 
+	ld (09de3h),a		;9e8f	32 e3 9d 	2 . . 
+	ld a,0a5h		;9e92	3e a5 	> . 
+	ld (08749h),a		;9e94	32 49 87 	2 I . 
+	xor a			;9e97	af 	. 
+	ld (09872h),a		;9e98	32 72 98 	2 r . 
+	di			;9e9b	f3 	. 
+	ld hl,09900h		;9e9c	21 00 99 	! . . 
+	ld de,09901h		;9e9f	11 01 99 	. . . 
+	ld bc,00100h		;9ea2	01 00 01 	. . . 
+	ld (hl),09ah		;9ea5	36 9a 	6 . 
+	ldir		;9ea7	ed b0 	. . 
+	ld hl,09e31h		;9ea9	21 31 9e 	! 1 . 
+	ld de,09a9ah		;9eac	11 9a 9a 	. . . 
+	ld bc,00026h		;9eaf	01 26 00 	. & . 
+	ldir		;9eb2	ed b0 	. . 
+	ld a,099h		;9eb4	3e 99 	> . 
+	ld i,a		;9eb6	ed 47 	. G 
+	im 2		;9eb8	ed 5e 	. ^ 
+	ei			;9eba	fb 	. 
+	ld a,001h		;9ebb	3e 01 	> . 
+	ld (09872h),a		;9ebd	32 72 98 	2 r . 
+	rst 28h			;9ec0	ef 	. 
+	ld (hl),d			;9ec1	72 	r 
+	ld c,c			;9ec2	49 	I 
+	cp 040h		;9ec3	fe 40 	. @ 
+	jp z,09f83h		;9ec5	ca 83 9f 	. . . 
+	cp 005h		;9ec8	fe 05 	. . 
+	jr z,$+78		;9eca	28 4c 	( L 
+	cp 009h		;9ecc	fe 09 	. . 
+	jr z,$+36		;9ece	28 22 	( " 
+	ld c,a			;9ed0	4f 	O 
+	call 09f8bh		;9ed1	cd 8b 9f 	. . . 
+	jr c,$-25		;9ed4	38 e5 	8 . 
+	ld a,(09de3h)		;9ed6	3a e3 9d 	: . . 
+	cp 012h		;9ed9	fe 12 	. . 
+	jr nc,$-32		;9edb	30 de 	0 . 
+	ld hl,086ech		;9edd	21 ec 86 	! . . 
+	ld d,000h		;9ee0	16 00 	. . 
+	ld e,a			;9ee2	5f 	_ 
+	add hl,de			;9ee3	19 	. 
+	ld (hl),c			;9ee4	71 	q 
+	inc a			;9ee5	3c 	< 
+	ld (09de3h),a		;9ee6	32 e3 9d 	2 . . 
+	ld a,c			;9ee9	79 	y 
+	call 09fa1h		;9eea	cd a1 9f 	. . . 
+	rst 28h			;9eed	ef 	. 
+	ld e,(hl)			;9eee	5e 	^ 
+	ld b,l			;9eef	45 	E 
+	jr $-53		;9ef0	18 c9 	. . 
+	di			;9ef2	f3 	. 
+	ld a,0a5h		;9ef3	3e a5 	> . 
+	ld (08749h),a		;9ef5	32 49 87 	2 I . 
+	xor a			;9ef8	af 	. 
+	ld (09de3h),a		;9ef9	32 e3 9d 	2 . . 
+	xor a			;9efc	af 	. 
+	ld (09872h),a		;9efd	32 72 98 	2 r . 
+	ei			;9f00	fb 	. 
+	ld a,(09de4h)		;9f01	3a e4 9d 	: . . 
+	ld (086d7h),a		;9f04	32 d7 86 	2 . . 
+	ld b,013h		;9f07	06 13 	. . 
+	ld a,020h		;9f09	3e 20 	>   
+	rst 28h			;9f0b	ef 	. 
+	ld e,(hl)			;9f0c	5e 	^ 
+	ld b,l			;9f0d	45 	E 
+	djnz $-5		;9f0e	10 f9 	. . 
+	ld a,(09de4h)		;9f10	3a e4 9d 	: . . 
+	ld (086d7h),a		;9f13	32 d7 86 	2 . . 
+	jr $-91		;9f16	18 a3 	. . 
+	ld a,(09de3h)		;9f18	3a e3 9d 	: . . 
+	cp 012h		;9f1b	fe 12 	. . 
+	jr nz,$+54		;9f1d	20 34 	  4 
+	di			;9f1f	f3 	. 
+	im 1		;9f20	ed 56 	. V 
+	ei			;9f22	fb 	. 
+	ld a,(08749h)		;9f23	3a 49 87 	: I . 
+	xor 017h		;9f26	ee 17 	. . 
+	ld c,a			;9f28	4f 	O 
+	ld hl,09daah		;9f29	21 aa 9d 	! . . 
+	ld de,08710h		;9f2c	11 10 87 	. . . 
+	ld b,039h		;9f2f	06 39 	. 9 
+	ld a,(hl)			;9f31	7e 	~ 
+	xor c			;9f32	a9 	. 
+	ld (de),a			;9f33	12 	. 
+	inc hl			;9f34	23 	# 
+	inc de			;9f35	13 	. 
+	djnz $-5		;9f36	10 f9 	. . 
+	ld hl,09d98h		;9f38	21 98 9d 	! . . 
+	ld de,086ech		;9f3b	11 ec 86 	. . . 
+	ld b,012h		;9f3e	06 12 	. . 
+	ld c,0a5h		;9f40	0e a5 	. . 
+	call 08710h		;9f42	cd 10 87 	. . . 
+	push af			;9f45	f5 	. 
+	ld hl,08710h		;9f46	21 10 87 	! . . 
+	ld b,039h		;9f49	06 39 	. 9 
+	xor a			;9f4b	af 	. 
+	ld (hl),a			;9f4c	77 	w 
+	inc hl			;9f4d	23 	# 
+	djnz $-2		;9f4e	10 fc 	. . 
+	pop af			;9f50	f1 	. 
+	jr nc,$+27		;9f51	30 19 	0 . 
+	di			;9f53	f3 	. 
+	im 1		;9f54	ed 56 	. V 
+	ei			;9f56	fb 	. 
+	ld a,02ch		;9f57	3e 2c 	> , 
+	ld (086d8h),a		;9f59	32 d8 86 	2 . . 
+	xor a			;9f5c	af 	. 
+	ld (086d7h),a		;9f5d	32 d7 86 	2 . . 
+	ld hl,09e1fh		;9f60	21 1f 9e 	! . . 
+	rst 28h			;9f63	ef 	. 
+	ld h,c			;9f64	61 	a 
+	ld b,l			;9f65	45 	E 
+	rst 28h			;9f66	ef 	. 
+	ld (hl),d			;9f67	72 	r 
+	ld c,c			;9f68	49 	I 
+	jp 09e57h		;9f69	c3 57 9e 	. W . 
+	di			;9f6c	f3 	. 
+	im 1		;9f6d	ed 56 	. V 
+	ei			;9f6f	fb 	. 
+	ld a,02ch		;9f70	3e 2c 	> , 
+	ld (086d8h),a		;9f72	32 d8 86 	2 . . 
+	xor a			;9f75	af 	. 
+	ld (086d7h),a		;9f76	32 d7 86 	2 . . 
+	ld hl,09e13h		;9f79	21 13 9e 	! . . 
+	rst 28h			;9f7c	ef 	. 
+	ld h,c			;9f7d	61 	a 
+	ld b,l			;9f7e	45 	E 
+	rst 28h			;9f7f	ef 	. 
+	ld (hl),d			;9f80	72 	r 
+	ld c,c			;9f81	49 	I 
+	ret			;9f82	c9 	. 
+	di			;9f83	f3 	. 
+	im 1		;9f84	ed 56 	. V 
+	ei			;9f86	fb 	. 
+	rst 28h			;9f87	ef 	. 
+	daa			;9f88	27 	' 
+	ld b,b			;9f89	40 	@ 
+	ret			;9f8a	c9 	. 
+	cp 08eh		;9f8b	fe 8e 	. . 
+	jr c,$+8		;9f8d	38 06 	8 . 
+	cp 098h		;9f8f	fe 98 	. . 
+	jr nc,$+4		;9f91	30 02 	0 . 
+	and a			;9f93	a7 	. 
+	ret			;9f94	c9 	. 
+	cp 09ah		;9f95	fe 9a 	. . 
+	jr c,$+8		;9f97	38 06 	8 . 
+	cp 0b4h		;9f99	fe b4 	. . 
+	jr nc,$+4		;9f9b	30 02 	0 . 
+	and a			;9f9d	a7 	. 
+	ret			;9f9e	c9 	. 
+	scf			;9f9f	37 	7 
+	ret			;9fa0	c9 	. 
+	cp 08eh		;9fa1	fe 8e 	. . 
+	jr c,$+11		;9fa3	38 09 	8 . 
+	cp 098h		;9fa5	fe 98 	. . 
+	jr nc,$+7		;9fa7	30 05 	0 . 
+	sub 08eh		;9fa9	d6 8e 	. . 
+	add a,030h		;9fab	c6 30 	. 0 
+	ret			;9fad	c9 	. 
+	cp 09ah		;9fae	fe 9a 	. . 
+	jr c,$+11		;9fb0	38 09 	8 . 
+	cp 0b4h		;9fb2	fe b4 	. . 
+	jr nc,$+7		;9fb4	30 05 	0 . 
+	sub 09ah		;9fb6	d6 9a 	. . 
+	add a,041h		;9fb8	c6 41 	. A 
+	ret			;9fba	c9 	. 
+	ld a,03fh		;9fbb	3e 3f 	> ? 
+	ret			;9fbd	c9 	. 
+	sbc a,b			;9fbe	98 	. 
+	ret m			;9fbf	f8 	. 

@@ -1,0 +1,24 @@
+{
+  "index": {
+    "3 converted to hexadecimal is 3, what is zero in hex?": 6,
+    "1024::terabyte": 5,
+    "conv::seconds_to_minute": 10,
+    "generally, the primary entry point script name in python?": 29,
+    "1024::megabyte": 8,
+    "3 divided by 30 is what decimal value?": 1,
+    "conv::avogadro": 4,
+    "global initialization function in python is dunder what?": 30,
+    "conv::grams_to_ounce": 5,
+    "1024::byte": 3,
+    "conv::eight_bits": 4,
+    "1024::gigabyte": 6,
+    "conv::feet_to_mile": 4,
+    "3 dollars minus 3 dollars gives a currency value of?": 1,
+    "1024::kilobyte": 3,
+    "1024::petabyte": 1
+  },
+  "locked": {
+    "3 divided by 30 is what decimal value?": "0.10",
+    "3 dollars minus 3 dollars gives a currency value of?": "0.00"
+  }
+}

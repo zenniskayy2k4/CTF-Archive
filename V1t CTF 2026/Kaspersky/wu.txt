@@ -1,0 +1,23 @@
+[1]. What is the modified date of the Advanced Membership file in the Kaspersky Academy Alliance Program? - Format: (DD/MM/YYYY)
+
+10/04/2025
+
+[2]. Do you know who led the 'Malware Reverse Engineering' training course on academy.kaspersky.com? - Format: (BillGates_LinusTorvalds)
+
+VictorChebyshev_BorisLarin
+
+[3]. On August 3, 2017, Kaspersky Academy re-posted a photo album from an event — could you send the registration link for that event? - Format: (example.com/abcxyz)
+
+Check vk and find the exact post. After that, use web archive to find the registration link.
+
+surveymonkey.com/r/Z8M9C2D
+
+[4]. Kaspersky has a fitness room for employees, and there’s a man who has visited it more than 50 times. What is his name?? - Format: (ChrisMartin)
+
+DimmChern
+
+https://app.foursquare.com/v/kaspersky-lab-gym/51f7c6f6498ea22aecbef517?tipsSort=recent
+
+[5]. I’ve just completed a course from Kaspersky Academy, where I had the privilege of learning from five exceptional instructors — three male and two female experts. Can you guess which course it was? Let me know the name of the course. - Format: (Kaspersky_Next_EDR_Optimum)
+
+Кибергигиена

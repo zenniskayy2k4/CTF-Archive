@@ -1,0 +1,765 @@
+--- !logd statistics record
+type  : File Rotate
+file  : Special/0000000000000001.tracev3
+time  : 2026-02-23 19:14:56-0800
+total : 8251771
+procs :
+    - [    1787097,  21.7, /usr/libexec/mobileassetd ]
+    - [    1451031,  17.6, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [     912800,  11.1, /usr/libexec/containermanagerd ]
+    - [     851868,  10.3, /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager ]
+    - [     820040,   9.9, /usr/libexec/lsd ]
+    - [     358630,   4.3, /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd ]
+    - [     290376,   3.5, /usr/libexec/dasd ]
+    - [     258923,   3.1, /System/Library/CoreServices/Setup Assistant.app/Contents/MacOS/Setup Assistant ]
+    - [     216573,   2.6, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [     100464,   1.2, /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd ]
+    - [      98747,   1.2, /usr/libexec/locationd ]
+    - [      64864,   0.8, /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd ]
+    - [      64800,   0.8, /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated ]
+    - [      60280,   0.7, /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow ]
+    - [      56190,   0.7, /System/Library/PrivateFrameworks/People.framework/peopled ]
+    - [      52216,   0.6, /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd ]
+    - [      51600,   0.6, /usr/libexec/pkd ]
+    - [      48552,   0.6, /usr/libexec/UserEventAgent ]
+    - [      43990,   0.5, /usr/libexec/routined ]
+    - [      40976,   0.5, /usr/libexec/linkd ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Persist/0000000000000001.tracev3
+time  : 2026-02-23 19:15:30-0800
+total : 35233086
+procs :
+    - [    5648019,  16.0, /sbin/launchd ]
+    - [    4071440,  11.6, /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod ]
+    - [    3269520,   9.3, /usr/libexec/nsurlsessiond ]
+    - [    1961141,   5.6, /usr/libexec/runningboardd ]
+    - [    1734954,   4.9, /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService ]
+    - [    1362175,   3.9, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [    1265224,   3.6, /usr/sbin/mDNSResponder ]
+    - [    1244422,   3.5, /usr/libexec/airportd ]
+    - [     961200,   2.7, /usr/libexec/containermanagerd ]
+    - [     854084,   2.4, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [     760280,   2.2, /kernel ]
+    - [     609498,   1.7, /usr/sbin/distnoted ]
+    - [     497072,   1.4, /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd ]
+    - [     451944,   1.3, /usr/libexec/trustd ]
+    - [     451027,   1.3, /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd ]
+    - [     443608,   1.3, /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd ]
+    - [     418184,   1.2, /System/Library/PrivateFrameworks/ApplePushService.framework/apsd ]
+    - [     414776,   1.2, /usr/libexec/searchpartyuseragent ]
+    - [     395502,   1.1, /usr/libexec/UserEventAgent ]
+    - [     363161,   1.0, /usr/libexec/mobileassetd ]
+
+--- !logd uuid purge records
+time  : 2026-02-25 05:11:19-0800
+uuids :
+    - 95AC1ADD-1FC6-3BC5-8FE2-44BC5BB18F43
+    - 6A1E8D6F-B1F8-3034-AC45-5C6B0BB25A52
+    - 0E126894-840B-312D-97A5-876012FC733A
+    - 9D8EF735-2B91-3A36-AFAD-CA4F67C496F2
+    - D976E655-8EAC-32BC-839D-8EFFAF016D57
+    - D098BB45-996E-3873-9704-35E02A9FBC5A
+    - A23F2A6D-8336-3886-9A00-BA32743EF2A2
+    - A2738FA9-C57E-3FB5-8D67-D756FAA23139
+    - D87B3670-A005-3855-B359-7EFB618A7660
+    - E522FA36-33BA-3A8F-BE17-FE672BAC4BAA
+    - C0FC73C9-8300-36D9-BC14-EFC98B08DD29
+    - ED962051-229B-359A-AC28-A8AB32812612
+    - C6693AF8-69BE-3D15-AAFA-789C5D52EE07
+    - EC3F7F33-4ED1-380B-A01B-29806D30B194
+    - EC9294AD-668A-3F4A-9AFA-7394DB55A6AE
+    - 4E74A712-3C5A-336F-9282-9F1F4CC8E1D4
+    - 117A409E-6511-391A-9C63-F4FBA2CEF90A
+    - 1FB72D55-25E7-32B9-8D0F-F532C31F2178
+    - 1ACCD1C3-3B3D-3ACF-90F9-060B89D6C585
+    - 7B9DDD86-A774-3BB2-8AAD-46A506FB8342
+    - 4D5EB0F3-A090-3577-A411-C758FE70ECFD
+    - 070BAD3F-5F15-3F2A-BE75-07FFBB38C2B1
+    - 5D503FB2-B3D3-3118-AABF-45570C1CC4A2
+    - 5D987980-8536-3416-8BB7-B2D4F2195AC2
+    - 311A194F-431C-3374-86D9-6AD70E137938
+    - 54847026-C896-3C94-ABB7-BFE9FCA3DA87
+    - 5B764228-31BE-33B7-8052-EC274633C4F7
+    - 0875F08A-E487-3406-8DC0-97A64CA2C5BA
+    - 90C8B684-CD0C-3EE5-B109-A7B817D973DD
+    - D4A357FF-51C0-30B8-BA3E-873DEE552889
+    - DC4D83C9-A6BF-3FF1-8691-DE7623E25224
+    - D552A7C0-F014-3B75-8263-D620220F0636
+    - B7976E29-EC8E-35B8-BD76-556AE39410C8
+    - DE867CBB-BCED-3020-8B24-D9A96003FA54
+    - EF51B7CF-8981-3DCA-97BD-DDB8D44881AB
+    - EA9A5A43-FA8D-3480-94DB-8C3C3BD809CD
+    - EAFDD5EB-A905-328A-83AD-66921A0361C2
+    - E101E917-5970-30F8-B3C3-5E3E7403B4AD
+    - F089A74C-D94B-3480-B125-FF7A54034BB7
+    - F7756721-EE06-3826-9F35-9D0163DF8A41
+    - FA4C4F98-B4E2-3E1B-95E2-6F3F21EF06B0
+    - FF6D8915-E0B5-35CD-B019-1F7E5C1FF7A4
+    - CBC6D0AA-2A2D-3AE4-AD22-6B13017637D5
+    - F8C5A15D-9FA7-3537-9DB2-5D7545AB7F4C
+    - 796922A0-BC78-3CFD-8D07-6315298CDC94
+    - 243261BA-4F58-387B-B22D-72036BF5806D
+    - 23FBFE3E-BE2E-3BF1-9309-978426C434C2
+    - 123D70FF-C584-369D-B6E7-42FA52E18DE8
+    - 1201267A-DC6D-32F0-A297-43F9C28D1FEA
+    - 1DE6A9B3-2D58-3538-968F-EE72AAD05D18
+files_in_use: 733
+files_locked: 0
+files_recent: 0
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/0000000000000002.tracev3
+time  : 2026-02-25 05:13:23-0800
+total : 14748968
+procs :
+    - [   14621008,  99.1, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      40632,   0.3, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [      28400,   0.2, /usr/libexec/secinitd ]
+    - [      27528,   0.2, /usr/libexec/kernelmanagerd ]
+    - [       8152,   0.1, /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd ]
+    - [       4096,   0.0, /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock ]
+    - [       4080,   0.0, /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd ]
+    - [       4000,   0.0, /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/knowledgeconstructiond ]
+    - [       3776,   0.0, /System/Library/Frameworks/AddressBook.framework/Versions/A/Helpers/AddressBookManager.app/Contents/MacOS/AddressBookManager ]
+    - [       2088,   0.0, /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf ]
+    - [       1680,   0.0, /System/Library/Frameworks/Security.framework/Versions/A/MachServices/SecurityAgent.bundle/Contents/MacOS/SecurityAgent ]
+    - [        872,   0.0, /System/Library/CoreServices/Installer Progress.app/Contents/MacOS/Installer Progress ]
+    - [        680,   0.0, /usr/libexec/ReportMemoryException ]
+    - [        592,   0.0, /System/Library/Frameworks/AddressBook.framework/Versions/A/Helpers/AddressBookSourceSync.app/Contents/MacOS/AddressBookSourceSync ]
+    - [        528,   0.0, /System/Library/PrivateFrameworks/AOSKit.framework/Versions/A/Helpers/AOSHeartbeat.app/Contents/MacOS/AOSHeartbeat ]
+    - [        472,   0.0, /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd ]
+    - [        224,   0.0, /usr/libexec/PerfPowerServices ]
+    - [        160,   0.0, /System/Library/PrivateFrameworks/People.framework/peopled ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Special/0000000000000003.tracev3
+time  : 2026-02-25 05:15:02-0800
+total : 9315308
+procs :
+    - [    2442330,  26.2, /usr/libexec/mobileassetd ]
+    - [    1101184,  11.8, /usr/libexec/dasd ]
+    - [    1034144,  11.1, /usr/libexec/containermanagerd ]
+    - [    1015909,  10.9, /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager ]
+    - [     944219,  10.1, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [     391984,   4.2, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [     351024,   3.8, /usr/libexec/triald ]
+    - [     193840,   2.1, /usr/libexec/lsd ]
+    - [     143128,   1.5, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [     139716,   1.5, /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd ]
+    - [     138096,   1.5, /System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd ]
+    - [     138080,   1.5, /System/Library/Frameworks/CoreSpotlight.framework/CoreSpotlightService ]
+    - [     109288,   1.2, /usr/libexec/UserEventAgent ]
+    - [      96504,   1.0, /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd ]
+    - [      91947,   1.0, /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget ]
+    - [      86684,   0.9, /usr/libexec/locationd ]
+    - [      82858,   0.9, /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed ]
+    - [      76584,   0.8, /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow ]
+    - [      62712,   0.7, /usr/libexec/pkd ]
+    - [      56888,   0.6, /usr/libexec/secinitd ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/0000000000000003.tracev3
+time  : 2026-02-25 05:19:33-0800
+total : 13934320
+procs :
+    - [   13929928, 100.0, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [       4080,   0.0, /usr/libexec/syspolicyd ]
+    - [        312,   0.0, /usr/libexec/ReportMemoryException ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Persist/0000000000000003.tracev3
+time  : 2026-02-25 05:23:56-0800
+total : 36517854
+procs :
+    - [    5720273,  15.7, /sbin/launchd ]
+    - [    4264162,  11.7, /usr/libexec/nsurlsessiond ]
+    - [    2499728,   6.8, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking ]
+    - [    2150265,   5.9, /usr/libexec/runningboardd ]
+    - [    1620224,   4.4, /usr/libexec/mobileassetd ]
+    - [    1587640,   4.3, /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService ]
+    - [    1538536,   4.2, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [    1199296,   3.3, /usr/sbin/mDNSResponder ]
+    - [     795712,   2.2, /kernel ]
+    - [     676304,   1.9, /usr/libexec/triald ]
+    - [     661552,   1.8, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [     553641,   1.5, /usr/libexec/UserEventAgent ]
+    - [     535816,   1.5, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [     512775,   1.4, /usr/sbin/distnoted ]
+    - [     503453,   1.4, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [     461768,   1.3, /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores ]
+    - [     461396,   1.3, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [     421416,   1.2, /System/Library/PrivateFrameworks/ApplePushService.framework/apsd ]
+    - [     376944,   1.0, /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd ]
+    - [     368992,   1.0, /usr/libexec/trustd ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/0000000000000004.tracev3
+time  : 2026-02-25 05:26:26-0800
+total : 12948312
+procs :
+    - [   12772560,  98.6, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      57016,   0.4, /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd ]
+    - [      48744,   0.4, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [      42136,   0.3, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [      12144,   0.1, /usr/libexec/secinitd ]
+    - [       8088,   0.1, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [       4096,   0.0, /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock ]
+    - [       2936,   0.0, /System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/MacOS/Install Command Line Developer Tools ]
+    - [        296,   0.0, /System/Library/Frameworks/QuickLookUI.framework/Versions/A/Resources/QuickLookUIHelper.app/Contents/MacOS/QuickLookUIHelper ]
+    - [        296,   0.0, /System/Library/CoreServices/DiskImageMounter.app/Contents/MacOS/DiskImageMounter ]
+
+--- !logd statistics record
+type  : Memory Rollover
+time  : 2026-02-25 05:26:54-0800
+total : 37819676
+procs :
+    - [   11709280,  31.0, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [    3042008,   8.0, /usr/libexec/opendirectoryd ]
+    - [    2822864,   7.5, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking ]
+    - [    2024696,   5.4, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [    1770648,   4.7, /usr/libexec/runningboardd ]
+    - [    1236232,   3.3, /System/Library/PrivateFrameworks/DesktopServicesPriv.framework/Versions/A/Resources/DesktopServicesHelper ]
+    - [     993224,   2.6, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [     988648,   2.6, /usr/libexec/diskarbitrationd ]
+    - [     870704,   2.3, /usr/libexec/nsurlsessiond ]
+    - [     859256,   2.3, /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd ]
+    - [     832857,   2.2, /usr/libexec/UserEventAgent ]
+    - [     704408,   1.9, /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd ]
+    - [     528568,   1.4, /System/Library/CoreServices/iconservicesagent ]
+    - [     427264,   1.1, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [     394688,   1.0, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [     356848,   0.9, /System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/MacOS/Install Command Line Developer Tools ]
+    - [     323064,   0.9, /System/Library/CoreServices/launchservicesd ]
+    - [     304840,   0.8, /System/Library/Frameworks/Contacts.framework/Support/contactsd ]
+    - [     293856,   0.8, /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod ]
+    - [     284944,   0.8, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/0000000000000005.tracev3
+time  : 2026-02-25 05:30:38-0800
+total : 13289424
+procs :
+    - [   13168392,  99.1, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      28400,   0.2, /usr/libexec/secinitd ]
+    - [      13680,   0.1, /System/Applications/System Settings.app/Contents/MacOS/System Settings ]
+    - [      12232,   0.1, /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd ]
+    - [      12208,   0.1, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [      12200,   0.1, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [      12192,   0.1, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [       6496,   0.0, /System/Applications/System Settings.app/Contents/PlugIns/GeneralSettings.appex/Contents/MacOS/GeneralSettings ]
+    - [       4096,   0.0, /usr/libexec/kernelmanagerd ]
+    - [       4032,   0.0, /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock ]
+    - [       3200,   0.0, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [       2616,   0.0, /Applications/Pearcleaner.app/Contents/MacOS/Pearcleaner ]
+    - [       1640,   0.0, /System/Library/ExtensionKit/Extensions/LoginItems.appex/Contents/MacOS/LoginItems ]
+    - [       1584,   0.0, /System/Library/Frameworks/Security.framework/Versions/A/MachServices/SecurityAgent.bundle/Contents/MacOS/SecurityAgent ]
+    - [        864,   0.0, /System/Library/ExtensionKit/Extensions/PowerPreferences.appex/Contents/MacOS/PowerPreferences ]
+    - [        560,   0.0, /System/Library/ExtensionKit/Extensions/Appearance.appex/Contents/MacOS/Appearance ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/Touch ID & Password.appex/Contents/MacOS/Touch ID & Password ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/TrackpadExtension.appex/Contents/MacOS/TrackpadExtension ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/VPN.appex/Contents/MacOS/VPN ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/WalletSettingsExtension.appex/Contents/MacOS/WalletSettingsExtension ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Special/0000000000000005.tracev3
+time  : 2026-02-25 20:00:14-0800
+total : 7640389
+procs :
+    - [    2375625,  31.1, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [    1477339,  19.3, /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager ]
+    - [    1467009,  19.2, /usr/libexec/mobileassetd ]
+    - [     807032,  10.6, /usr/libexec/dasd ]
+    - [     138728,   1.8, /System/Volumes/Preboot/Cryptexes/App/usr/libexec/com.apple.Safari.History ]
+    - [     137304,   1.8, /usr/libexec/containermanagerd ]
+    - [     104280,   1.4, /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd ]
+    - [      97248,   1.3, /usr/libexec/UserEventAgent ]
+    - [      80544,   1.1, /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated ]
+    - [      72624,   1.0, /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow ]
+    - [      69529,   0.9, /usr/libexec/locationd ]
+    - [      66632,   0.9, /usr/libexec/pkd ]
+    - [      57250,   0.7, /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed ]
+    - [      55710,   0.7, /private/var/db/com.apple.xpc.roleaccountd.staging/com.apple.NRD.UpdateBrainService.16777233.262429.xpc/Contents/MacOS/com.apple.NRD.UpdateBrainService ]
+    - [      52032,   0.7, /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd ]
+    - [      50320,   0.7, /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd ]
+    - [      30896,   0.4, /usr/libexec/triald ]
+    - [      28448,   0.4, /usr/libexec/secinitd ]
+    - [      28104,   0.4, /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Versions/A/XPCServices/com.apple.MobileSoftwareUpdate.CleanupPreparePathService.xpc/Contents/MacOS/com.apple.MobileSoftwareUpdate.CleanupPreparePathService ]
+    - [      25977,   0.3, /usr/libexec/NRDUpdated ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Persist/0000000000000005.tracev3
+time  : 2026-02-25 20:04:40-0800
+total : 44398011
+procs :
+    - [   13027779,  29.3, /usr/libexec/nsurlsessiond ]
+    - [    5586976,  12.6, /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService ]
+    - [    5371946,  12.1, /sbin/launchd ]
+    - [    2801265,   6.3, /usr/libexec/runningboardd ]
+    - [    1570356,   3.5, /usr/libexec/airportd ]
+    - [    1222768,   2.8, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [    1101832,   2.5, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking ]
+    - [     817215,   1.8, /usr/sbin/distnoted ]
+    - [     738784,   1.7, /usr/sbin/mDNSResponder ]
+    - [     714872,   1.6, /kernel ]
+    - [     523113,   1.2, /usr/libexec/UserEventAgent ]
+    - [     492136,   1.1, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [     428040,   1.0, /usr/libexec/trustd ]
+    - [     421008,   0.9, /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod ]
+    - [     398491,   0.9, /System/Library/PrivateFrameworks/ApplePushService.framework/apsd ]
+    - [     354544,   0.8, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [     340432,   0.8, /System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [     337353,   0.8, /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd ]
+    - [     304636,   0.7, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [     266728,   0.6, /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Special/0000000000000006.tracev3
+time  : 2026-02-25 20:14:58-0800
+total : 10442744
+procs :
+    - [    4542722,  43.5, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [     968696,   9.3, /usr/libexec/runningboardd ]
+    - [     910736,   8.7, /usr/libexec/containermanagerd ]
+    - [     771696,   7.4, /usr/libexec/mobileassetd ]
+    - [     728112,   7.0, /usr/libexec/dasd ]
+    - [     700129,   6.7, /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager ]
+    - [     412118,   3.9, /private/var/db/com.apple.xpc.roleaccountd.staging/com.apple.MobileSoftwareUpdate.UpdateBrainService.16777233.262977.xpc/Contents/MacOS/com.apple.MobileSoftwareUpdate.UpdateBrainService ]
+    - [     408144,   3.9, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [     223008,   2.1, /usr/libexec/triald ]
+    - [     138096,   1.3, /System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd ]
+    - [     138080,   1.3, /System/Library/Frameworks/CoreSpotlight.framework/CoreSpotlightService ]
+    - [      56888,   0.5, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [      51776,   0.5, /usr/libexec/lsd ]
+    - [      48288,   0.5, /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd ]
+    - [      48160,   0.5, /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow ]
+    - [      44456,   0.4, /usr/libexec/secinitd ]
+    - [      35800,   0.3, /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd ]
+    - [      20304,   0.2, /usr/libexec/UserEventAgent ]
+    - [      18328,   0.2, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [      16714,   0.2, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+
+--- !logd snapshot record
+client : /usr/libexec/signpost_reporter
+time   : 2026-02-25 20:17:45-0800
+flags  : 0x3
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/0000000000000007.tracev3
+time  : 2026-02-25 20:20:16-0800
+total : 13001904
+procs :
+    - [   12676968,  97.5, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      53016,   0.4, /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd ]
+    - [      33616,   0.3, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [      30272,   0.2, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [      28440,   0.2, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [      28320,   0.2, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [      27752,   0.2, /usr/libexec/kernelmanagerd ]
+    - [      20352,   0.2, /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock ]
+    - [      18776,   0.1, /System/Library/ExtensionKit/Extensions/SecurityPrivacyExtension.appex/Contents/MacOS/SecurityPrivacyExtension ]
+    - [      16288,   0.1, /usr/libexec/secinitd ]
+    - [      11224,   0.1, /System/Applications/System Settings.app/Contents/MacOS/System Settings ]
+    - [       8136,   0.1, /usr/libexec/syspolicyd ]
+    - [       5944,   0.0, /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal ]
+    - [       5208,   0.0, /System/Library/Frameworks/Security.framework/Versions/A/MachServices/SecurityAgent.bundle/Contents/MacOS/SecurityAgent ]
+    - [       4088,   0.0, /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd ]
+    - [       4000,   0.0, /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/knowledgeconstructiond ]
+    - [       2416,   0.0, /System/Library/Frameworks/AddressBook.framework/Versions/A/Helpers/AddressBookManager.app/Contents/MacOS/AddressBookManager ]
+    - [       2400,   0.0, /System/Library/ExtensionKit/Extensions/Network.appex/Contents/MacOS/Network ]
+    - [       2288,   0.0, /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf ]
+    - [       1736,   0.0, /System/Library/ExtensionKit/Extensions/NotificationsSettings.appex/Contents/MacOS/NotificationsSettings ]
+
+--- !logd statistics record
+type  : Memory Rollover
+time  : 2026-02-25 20:22:37-0800
+total : 35918027
+procs :
+    - [    4246152,  11.8, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [    4156448,  11.6, /usr/libexec/opendirectoryd ]
+    - [    3867072,  10.8, /usr/libexec/runningboardd ]
+    - [    3337984,   9.3, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [    1316992,   3.7, /usr/libexec/airportd ]
+    - [    1251272,   3.5, /usr/libexec/diskarbitrationd ]
+    - [     868840,   2.4, /System/Library/CoreServices/iconservicesagent ]
+    - [     818168,   2.3, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking ]
+    - [     815537,   2.3, /usr/libexec/UserEventAgent ]
+    - [     720648,   2.0, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [     696816,   1.9, /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd ]
+    - [     666360,   1.9, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [     612440,   1.7, /System/Library/CoreServices/launchservicesd ]
+    - [     582952,   1.6, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [     510176,   1.4, /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/Support/coreservicesd ]
+    - [     409928,   1.1, /usr/libexec/nsurlsessiond ]
+    - [     399216,   1.1, /System/Applications/System Settings.app/Contents/MacOS/System Settings ]
+    - [     377848,   1.1, /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod ]
+    - [     364888,   1.0, /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds ]
+    - [     324920,   0.9, /System/Library/PrivateFrameworks/CoreDuetContext.framework/Versions/A/Resources/ContextStoreAgent ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Persist/0000000000000006.tracev3
+time  : 2026-02-25 20:22:49-0800
+total : 67386831
+procs :
+    - [   31412787,  46.6, /usr/libexec/nsurlsessiond ]
+    - [   17871620,  26.5, /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService ]
+    - [    3749992,   5.6, /usr/libexec/airportd ]
+    - [    2352265,   3.5, /sbin/launchd ]
+    - [    2212875,   3.3, /usr/libexec/runningboardd ]
+    - [    1991312,   3.0, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking ]
+    - [    1513728,   2.2, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [     775096,   1.2, /kernel ]
+    - [     437248,   0.6, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [     367456,   0.5, /usr/sbin/mDNSResponder ]
+    - [     315166,   0.5, /usr/sbin/distnoted ]
+    - [     255328,   0.4, /usr/libexec/syspolicyd ]
+    - [     226576,   0.3, /usr/sbin/bluetoothd ]
+    - [     206424,   0.3, /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd ]
+    - [     189991,   0.3, /usr/libexec/mobileassetd ]
+    - [     186384,   0.3, /usr/libexec/dasd ]
+    - [     169976,   0.3, /usr/libexec/pkd ]
+    - [     155400,   0.2, /usr/libexec/lsd ]
+    - [     143504,   0.2, /System/Library/PrivateFrameworks/HearingCore.framework/heard ]
+    - [     128792,   0.2, /usr/libexec/nearbyd ]
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 20:25:05-0800
+flags  : 0x3
+
+--- !logd statistics record
+type  : File Rotate
+file  : Special/0000000000000007.tracev3
+time  : 2026-02-25 20:25:05-0800
+total : 8558175
+procs :
+    - [    4655309,  54.4, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [    1027216,  12.0, /usr/libexec/lsd ]
+    - [     987970,  11.5, /usr/libexec/mobileassetd ]
+    - [     311611,   3.6, /usr/sbin/softwareupdate ]
+    - [     294224,   3.4, /usr/libexec/dasd ]
+    - [     254836,   3.0, /private/var/db/com.apple.xpc.roleaccountd.staging/com.apple.NRD.UpdateBrainService.16777233.262429.xpc/Contents/MacOS/com.apple.NRD.UpdateBrainService ]
+    - [     234587,   2.7, /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager ]
+    - [     159552,   1.9, /usr/libexec/runningboardd ]
+    - [      56440,   0.7, /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated ]
+    - [      42784,   0.5, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [      39168,   0.5, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [      38168,   0.4, /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent ]
+    - [      28272,   0.3, /usr/libexec/containermanagerd ]
+    - [      27840,   0.3, /usr/libexec/pkd ]
+    - [      27784,   0.3, /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd ]
+    - [      24040,   0.3, /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd ]
+    - [      21328,   0.2, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [      20542,   0.2, /System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [      20288,   0.2, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [      20088,   0.2, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 20:25:10-0800
+flags  : 0x3
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 20:25:11-0800
+flags  : 0x3
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 20:25:12-0800
+flags  : 0x3
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 20:25:12-0800
+flags  : 0x3
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 20:25:13-0800
+flags  : 0x3
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 20:25:13-0800
+flags  : 0x3
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 20:27:32-0800
+flags  : 0x3
+
+--- !logd snapshot record
+client : /usr/bin/sysdiagnose
+time   : 2026-02-25 20:32:03-0800
+flags  : 0x3
+
+--- !logd statistics record
+type  : File Rotate
+file  : Persist/0000000000000007.tracev3
+time  : 2026-02-25 20:38:59-0800
+total : 58899481
+procs :
+    - [   20110376,  34.1, /usr/libexec/nsurlsessiond ]
+    - [   15659488,  26.6, /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService ]
+    - [    3696752,   6.3, /usr/libexec/airportd ]
+    - [    2749280,   4.7, /sbin/launchd ]
+    - [    2698704,   4.6, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [    1944048,   3.3, /usr/libexec/runningboardd ]
+    - [    1831856,   3.1, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking ]
+    - [    1130008,   1.9, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [     929360,   1.6, /kernel ]
+    - [     914910,   1.6, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU ]
+    - [     686472,   1.2, /usr/libexec/containermanagerd ]
+    - [     480072,   0.8, /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter ]
+    - [     394512,   0.7, /usr/sbin/distnoted ]
+    - [     394480,   0.7, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [     342184,   0.6, /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted ]
+    - [     330208,   0.6, /usr/sbin/mDNSResponder ]
+    - [     274992,   0.5, /usr/sbin/bluetoothd ]
+    - [     241048,   0.4, /System/Library/PrivateFrameworks/CoreDuetContext.framework/Versions/A/Resources/ContextStoreAgent ]
+    - [     216264,   0.4, /System/Library/PrivateFrameworks/CoreDuetContext.framework/Versions/A/Resources/contextstored ]
+    - [     187376,   0.3, /usr/bin/sysdiagnose ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/0000000000000008.tracev3
+time  : 2026-02-25 20:39:23-0800
+total : 11905488
+procs :
+    - [   11349368,  95.3, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [     240440,   2.0, /usr/bin/kmutil ]
+    - [     177712,   1.5, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [      36680,   0.3, /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd ]
+    - [      28784,   0.2, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [      28392,   0.2, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [      12168,   0.1, /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock ]
+    - [       8144,   0.1, /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal ]
+    - [       4096,   0.0, /usr/libexec/kernelmanagerd ]
+    - [       4048,   0.0, /System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent ]
+    - [       4024,   0.0, /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd ]
+    - [       2824,   0.0, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [       2416,   0.0, /System/Library/Frameworks/AddressBook.framework/Versions/A/Helpers/AddressBookManager.app/Contents/MacOS/AddressBookManager ]
+    - [       1880,   0.0, /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf ]
+    - [       1424,   0.0, /System/Library/Frameworks/Security.framework/Versions/A/MachServices/SecurityAgent.bundle/Contents/MacOS/SecurityAgent ]
+    - [        888,   0.0, /System/Library/Frameworks/QuickLookUI.framework/Versions/A/Resources/QuickLookUIHelper.app/Contents/MacOS/QuickLookUIHelper ]
+    - [        592,   0.0, /System/Library/CoreServices/DiskImageMounter.app/Contents/MacOS/DiskImageMounter ]
+    - [        448,   0.0, /System/Library/Frameworks/AddressBook.framework/Versions/A/Helpers/AddressBookSourceSync.app/Contents/MacOS/AddressBookSourceSync ]
+    - [        296,   0.0, /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent ]
+    - [        296,   0.0, /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Special/0000000000000008.tracev3
+time  : 2026-02-25 20:45:48-0800
+total : 12231007
+procs :
+    - [    6107750,  49.9, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [    2192952,  17.9, /usr/libexec/containermanagerd ]
+    - [     843250,   6.9, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [     645655,   5.3, /usr/libexec/runningboardd ]
+    - [     535736,   4.4, /usr/libexec/mobileassetd ]
+    - [     336184,   2.7, /usr/libexec/dasd ]
+    - [     114243,   0.9, /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod ]
+    - [      88944,   0.7, /usr/libexec/pkd ]
+    - [      76400,   0.6, /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd ]
+    - [      60800,   0.5, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [      55016,   0.4, /usr/libexec/lsd ]
+    - [      50850,   0.4, /usr/libexec/routined ]
+    - [      49638,   0.4, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [      49434,   0.4, /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow ]
+    - [      48800,   0.4, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [      44088,   0.4, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      42368,   0.3, /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd ]
+    - [      40528,   0.3, /usr/libexec/secinitd ]
+    - [      39886,   0.3, /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent ]
+    - [      38205,   0.3, /System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/0000000000000009.tracev3
+time  : 2026-02-25 20:52:53-0800
+total : 12205216
+procs :
+    - [   12128072,  99.4, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      16248,   0.1, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [      16112,   0.1, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [       8096,   0.1, /usr/libexec/secinitd ]
+    - [       7888,   0.1, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [       5448,   0.0, /System/Library/ExtensionKit/Extensions/SecurityPrivacyExtension.appex/Contents/MacOS/SecurityPrivacyExtension ]
+    - [       4648,   0.0, /System/Applications/System Settings.app/Contents/MacOS/System Settings ]
+    - [       4072,   0.0, /Applications/Fuji.app/Contents/MacOS/Fuji.bin ]
+    - [       4040,   0.0, /usr/libexec/kernelmanagerd ]
+    - [       4024,   0.0, /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal ]
+    - [       1424,   0.0, /System/Library/Frameworks/Security.framework/Versions/A/MachServices/SecurityAgent.bundle/Contents/MacOS/SecurityAgent ]
+    - [        632,   0.0, /System/Library/ExtensionKit/Extensions/PowerPreferences.appex/Contents/MacOS/PowerPreferences ]
+    - [        360,   0.0, /System/Library/ExtensionKit/Extensions/Appearance.appex/Contents/MacOS/Appearance ]
+    - [        304,   0.0, /usr/libexec/ReportMemoryException ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/ClassKitSettings.appex/Contents/MacOS/ClassKitSettings ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/Touch ID & Password.appex/Contents/MacOS/Touch ID & Password ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/ClassroomSettings.appex/Contents/MacOS/ClassroomSettings ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/VPN.appex/Contents/MacOS/VPN ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/WalletSettingsExtension.appex/Contents/MacOS/WalletSettingsExtension ]
+    - [        296,   0.0, /System/Library/ExtensionKit/Extensions/CDs & DVDs Settings Extension.appex/Contents/MacOS/CDs & DVDs Settings Extension ]
+
+--- !logd statistics record
+type  : Memory Rollover
+time  : 2026-02-25 20:56:07-0800
+total : 43503978
+procs :
+    - [   15125088,  34.8, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [    4780544,  11.0, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [    4198936,   9.7, /usr/libexec/diskarbitrationd ]
+    - [    3046216,   7.0, /usr/libexec/runningboardd ]
+    - [    1945768,   4.5, /usr/libexec/opendirectoryd ]
+    - [    1707656,   3.9, /usr/libexec/airportd ]
+    - [     925856,   2.1, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking ]
+    - [     909696,   2.1, /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds ]
+    - [     898520,   2.1, /Applications/Fuji.app/Contents/MacOS/Fuji.bin ]
+    - [     855184,   2.0, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [     713392,   1.6, /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/Support/coreservicesd ]
+    - [     666336,   1.5, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent ]
+    - [     557216,   1.3, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [     546696,   1.3, /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari ]
+    - [     422144,   1.0, /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd ]
+    - [     287336,   0.7, /System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter ]
+    - [     276488,   0.6, /System/Library/CoreServices/launchservicesd ]
+    - [     263464,   0.6, /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal ]
+    - [     252160,   0.6, /System/Library/CoreServices/iconservicesagent ]
+    - [     244208,   0.6, /System/Library/PrivateFrameworks/CoreDuetContext.framework/Versions/A/Resources/contextstored ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Persist/0000000000000008.tracev3
+time  : 2026-02-25 21:01:41-0800
+total : 77856025
+procs :
+    - [   37354523,  48.0, /usr/libexec/nsurlsessiond ]
+    - [   28546642,  36.7, /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.xpc/Contents/MacOS/com.apple.StreamingUnzipService ]
+    - [    4694976,   6.0, /usr/libexec/airportd ]
+    - [    1963486,   2.5, /usr/libexec/runningboardd ]
+    - [    1287864,   1.7, /sbin/launchd ]
+    - [     572112,   0.7, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [     320768,   0.4, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [     271344,   0.3, /usr/sbin/bluetoothd ]
+    - [     223008,   0.3, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [     198360,   0.3, /kernel ]
+    - [     175296,   0.2, /System/Library/PrivateFrameworks/HearingCore.framework/heard ]
+    - [     173720,   0.2, /usr/libexec/containermanagerd ]
+    - [     156928,   0.2, /usr/libexec/nearbyd ]
+    - [     137392,   0.2, /usr/sbin/mDNSResponder ]
+    - [      99432,   0.1, /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget ]
+    - [      96952,   0.1, /usr/sbin/distnoted ]
+    - [      89376,   0.1, /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService ]
+    - [      79728,   0.1, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [      74056,   0.1, /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking ]
+    - [      73000,   0.1, /usr/libexec/rapportd ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/000000000000000a.tracev3
+time  : 2026-02-25 21:04:05-0800
+total : 12326760
+procs :
+    - [   12306432,  99.8, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      12208,   0.1, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [       4072,   0.0, /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal ]
+    - [       4048,   0.0, /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock ]
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-25 21:11:23-0800
+flags  : 0x3
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/000000000000000b.tracev3
+time  : 2026-02-25 21:14:24-0800
+total : 12513104
+procs :
+    - [   12476640,  99.7, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      20216,   0.2, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [       8128,   0.1, /Applications/Fuji.app/Contents/MacOS/Fuji.bin ]
+    - [       4088,   0.0, /usr/libexec/syspolicyd ]
+    - [       4032,   0.0, /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Signpost/000000000000000c.tracev3
+time  : 2026-02-25 21:25:15-0800
+total : 12312864
+procs :
+    - [   12280352,  99.7, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      28480,   0.2, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [       4032,   0.0, /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal ]
+
+--- !logd statistics record
+type  : Memory Rollover
+time  : 2026-02-25 21:26:38-0800
+total : 51971658
+procs :
+    - [   42165792,  81.1, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [    1675144,   3.2, /usr/libexec/runningboardd ]
+    - [    1534552,   3.0, /Applications/Fuji.app/Contents/MacOS/Fuji.bin ]
+    - [    1507472,   2.9, /usr/libexec/airportd ]
+    - [    1177704,   2.3, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [     637592,   1.2, /usr/libexec/diskarbitrationd ]
+    - [     512648,   1.0, /usr/libexec/opendirectoryd ]
+    - [     311312,   0.6, /System/Applications/Utilities/Keychain Access.app/Contents/MacOS/Keychain Access ]
+    - [     308440,   0.6, /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal ]
+    - [     248680,   0.5, /System/Library/PrivateFrameworks/CoreDuetContext.framework/Versions/A/Resources/ContextStoreAgent ]
+    - [     232872,   0.4, /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd ]
+    - [     193312,   0.4, /System/Library/PrivateFrameworks/TCC.framework/Support/tccd ]
+    - [      88864,   0.2, /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget ]
+    - [      88000,   0.2, /usr/sbin/mDNSResponder ]
+    - [      76776,   0.1, /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent ]
+    - [      76248,   0.1, /System/Library/PrivateFrameworks/CoreDuetContext.framework/Versions/A/Resources/contextstored ]
+    - [      69232,   0.1, /System/Library/CoreServices/iconservicesagent ]
+    - [      56176,   0.1, /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/Versions/A/com.apple.Safari.SafeBrowsing.Service ]
+    - [      52960,   0.1, /System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager ]
+    - [      52664,   0.1, /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent ]
+
+--- !logd statistics record
+type  : File Rotate
+file  : Special/0000000000000009.tracev3
+time  : 2026-02-25 21:31:28-0800
+total : 9503292
+procs :
+    - [    3562568,  37.5, /usr/libexec/containermanagerd ]
+    - [    1709725,  18.0, /System/Library/PrivateFrameworks/CacheDelete.framework/deleted ]
+    - [    1340251,  14.1, /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated ]
+    - [     973633,  10.2, /usr/libexec/runningboardd ]
+    - [     315659,   3.3, /private/var/db/com.apple.xpc.roleaccountd.staging/com.apple.MobileSoftwareUpdate.UpdateBrainService.16777233.262977.xpc/Contents/MacOS/com.apple.MobileSoftwareUpdate.UpdateBrainService ]
+    - [     304680,   3.2, /usr/libexec/dasd ]
+    - [     226343,   2.4, /usr/libexec/mobileassetd ]
+    - [     193435,   2.0, /private/var/db/com.apple.xpc.roleaccountd.staging/com.apple.NRD.UpdateBrainService.16777233.262429.xpc/Contents/MacOS/com.apple.NRD.UpdateBrainService ]
+    - [     163345,   1.7, /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow ]
+    - [      60512,   0.6, /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod ]
+    - [      59456,   0.6, /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd ]
+    - [      44657,   0.5, /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget ]
+    - [      29312,   0.3, /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder ]
+    - [      25207,   0.3, /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget ]
+    - [      24092,   0.3, /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer ]
+    - [      22533,   0.2, /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd ]
+    - [      21672,   0.2, /usr/libexec/secinitd ]
+    - [      21377,   0.2, /usr/libexec/routined ]
+    - [      20431,   0.2, /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd ]
+    - [      19943,   0.2, /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent ]
+
+--- !logd snapshot record
+client : /usr/bin/log
+time   : 2026-02-26 06:08:10-0800
+flags  : 0x3
+

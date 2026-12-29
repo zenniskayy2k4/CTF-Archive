@@ -1,0 +1,658 @@
+.text
+`.data
+.rdata
+@.eh_fram
+@.bss
+.idata
+@.tls
+.reloc
+!!This program cannot be run in DOS mode.$>> $
+ARA7XTEAKEY12345F
+'c%s%k
+"s"ijI
+{"ijA
+{"ijI
+{"hh
+w%h`
+b~-J
+WVS1
+Y[^_]
+Y[^_]
+Y[^_]
+$0.@
+this
+-a-n
+once
+$D@A
+$D@A
+$D@A
+$S@A
+$`0A
+$h@A
+@h<8v3
+$p,@
+D$$t
+0[^_
+$XQA
+$$QA
+[^_]
+[^_]
+UWVS
+[^_]
+8MZu
+UWVS
+[^_]
+@' t
+P$[^
+MZVS
+[^_]
+[^_]
+UWVS
+[^_]
+|$,1
+<'t,<I
+<6t,<3
+T$(1
+l$P<$
+D$Dd
+D$0a
+9\$<uZ
+L$<9
+D$<.
+E|$<
+D$Dd
+ED$<
+L$@9
+;\$|u'
+L$@1
+L$@1
+D$Te
+L$l.
+D$T8D
+;D$|u/
+D$Dd
+D$@w)
+8D$T
+;D$|u/
+D$@t
+|$\)
+;\$|u
+D$(@t	
+;D$|u7
+|$d-
+9T$Dt
+D$P8
+L$$1
+9T$<
+L$<9
+l$D1
+|$0%
+;t$|u?
+T$T9
+D$( t
+9\$,
+9|$,
+T$H)
+9T$D
+\$,)
+|$@%
+D$P8
+T$P1
+|$d-u
+|$d-
+9|$x
+|$$1
+;\$|u
+;\$|u
+l$H9
+9T$Dt
+|$8f
+T$t1
+D$Te
+DD$d
+L$8f
+D$$1
+T$P1
+t$D1
+T$P1
+D$Te
+D$Te
+T$P1
+D$Tp
+D$Tp
+|$81
+|$(f
+`[^_
+f->@
+C 9C$~
+C 9C$~
+L[^_]
+S 9S$~
+S 9S$~
+[^_]
+[^_]
+C 9C$~
+C 9C$~
+[^_]
+C 9C$~
+S 9S$~
+[^_]
+S 9S$~
+[^_]
+[^_]
+=UUUUw
+[^_]
+[^_]
+gfff
+gffff
+,[^_]
+S 9S$~
+ [^_
+ [^_
+ [^_
+\$`f
+D$(.
+T9t$
+gfff
+gfff.
+f+D$
+|$&9t$
+D$&f
+L[^_]
+D$(f
+UWVS
+@u	9
+L$ 1
+[^_]
+|$ u
+L$hf
+T$Tf
+|$Hf
+@u	9
+T$~f
+UWVS
+T$41
+D$89
+T$$1
+T$ 1
+|$$1
+9D$0s4
++T$p
+t$01
+s%+T$p
+\[^_]
+UWVS
+%`VA
+[^_]
+$]VA
+[^_]
+[^_]
+D$D)D$`
+T$Xt"
+"D$p
+D$4 
+|$D;x
+t$4	0
+[^_]
+|$89
+|$T)
+l$8)
+D$@9
+D$Ht&
+T$P9
+)D$`)
+T$`)
+D$4 
+|$D9x
+D$4 
+T$P9
+D$89
+|$(9
+D$4 
+D$H.
+D$4 
+T$T)
+)l$d
+l$`1
+D$4 
+D$4 
+D$H1
+9D$$
+T$d9
+l$8)D$P
+D$4 
+|$(9
+D$4 
+|$(9
+D$X 
+9D$$
+D$HtQ
+D$X 
+UWVS
+D$H+D$D
+[^_]
+UWVS
+9|$$
+D$ .
+[^_]
+UWVS
+[^_]
+|$$)
+[^_]
+[^_]
+UWVS
+l$(.
+L[^_]
+UWVS
+[^_]
+UWVS
+D$$1
+|$$.
++L$P
+DT$ 
+<[^_]
+290t
+UWVS
+:98t
++D$`
+D$(1
+T$0)
+L[^_]
+L[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+UWVS
+[^_]
+[^_]
+D$( 
+D$h1
+[^_]
+T$<)
+L$,9
+D$ht
+Dt$(
+D$p	0
+D$h1
+D$( 
+UWVS
+[^_]
+l$@8
+|$D5
+\$H1
+t$(	
+[^_]
+T$D)
+T$h9
+|$h)
+\$@9
+\$h9
+\$D9
+D$H.
+D$(	
+\$0u
+D$()
+D$x)
+D$@)
+T$h9
+\$D)
+D$@)
+D$D.
+\$h.
+\$h)
+t$@1
+\$H1
+D$()
+\$h9
+D$D)
+\$H)
+\$P9\$D~
+\$h9
+UWVS
+|$,)
+[^_]
+UWVS
+[^_]
+t$ 1
+l$(1
+l$()
+0u .
+D$T;H
+[^_]
+[^_]
+[^_]
++D$`
+UWVS
+9|$<
+9D$<
+<0uF
+<Xu;
+< v3
+9|$<s
+ [^_]
+8WVS
+l$@9
+[^_]
+D$8+D$<
+UWVS
+[^_]
+T$Xf
+ [^_
+UWVS
+D$X1
+;\$Xsq
+[^_]
+[^_]
+UWVS
+|$H$v
+0;D$H
+0;\$H
+7;\$H
+[^_]
+UWVS
+|$H$v
+0;D$H
+0;\$H
+7;\$H
+,[^_]
+[^_]
+L$@f
+D$@1
+t$Lf
+0[^_
+ED$l
+L$h1
+;\$hs
+[^_]
+[^_]
+[^_]
+\$Hf
+[^_]
+s	;|$
+UWVS
+[^_]
+[^_]
+[^_]
+/***G.G0()#"5G0/"5"G7&534GVG&)#GUG.4III
+NCp9
+4<"E
+#{/PP
+libgcc_s_dw2-1.dll
+__register_frame_info
+__deregister_frame_info
+%2hhx
+Failed to open file
+                                      ---------------
+                                 -++==-----------------==-
+                                ****+-----------------=+***+
+                                **+=---------:..:------=+**@
+                                +==-------*@@@@@@@@@@*==+**@
+                             -@@@@@@@*++*@@@@@@@@@@@@@%****@
+                            @@@@@@@@@@@**@@@@@@*++*%#@@****@
+                           *@@@*-*@@@@@=*@@@@=@@@@@  @@@***@
+                           -@@@@@@- @@@ -*@@*@@@@@@@.+@@@**%
+                            @@@@@@*.*@* -+**%@@@@@@@%@*:-=*@
+                            @@@@@@@@@#=:-++==*@@@@@*-  :--*@.
+                           :+*@@@*++*%-.-+**+===-----==***%@:
+                          .%*=--=**@#*------*@@@@@@@@@@@@@@@-
+                           *@@@@@@@@@@@@@@@@@**@@@@@@@@@@@@@-
+                            +@@@@@@*@@@@@@@@=  .+@@@@@@@@@@@=
+                              #*@@@%@@@@@@@@@@@@@%*%@@@@@@@@+
+                               :*@@@@@@@@@***%@@*+**#@@@@@@@+
+                                -@@@@@@@@@@@@@*++***%@@@@@@@+
+                                 :@@@@@@@@**+++***%@@#%@@@@@*
+                                  @@@@@@@@%%#@@@@@@%***#@@@@*
+                                 .%@@@@@@@@@@@@@#*******#%@@*
+                                 -+@@@@@@@@@@#***********--*+
+                                 #=@@@@@@@#************@@***=
+                                #@*@@@@@%************%%@@@**-
+                                @@@#@@@@*************%%@@@**=
+                                @@@+@@@@#************#%@@@@**
+                                @@@+@@@@@%#***********%@@@@%*+
+                               :@@@+@@@@@@%##*********#@@@%-+=
+                               %@@@@@@@@@%%#**********#@@@*=+
+                               @@@@@@@@@@%%##*********#@@%=+:
+                               *@@@@@@@@@%%###*******#%@@*+*
+                               @@+ @@@@@@@%%%###**###%@@*-*.
+                               =@+ @@@@@@@%%%#######%#****#
+                              .@%@@@@@@@@@@%%%%#####*@@@*%@
+                               @@%@@@@@@@@@@%%###%@@@@@*@@@
+                               .*#@@@@@@@@@@@%%%%@@@@@@@@
+                              :+*@+ @@@@@@@*..=%@@@@@@@=
+                             =+*@:  %@@@@@@     @@@%@@@
+                           .+*#%    +@@@@@@     #****@%
+                          ++*%*     :@#@@@@     *****@*
+                        =+**@+      :@*#@@@     *****@*
+                       +++*@:       =@**@@@     -****@+
+                     =++*%@          @@@@@%      %@@@@*
+                    +++*@*           @@@@@@      *@@@@@
+                  +++*#@=            #@@@@@      :@@@%@-
+                =****@@.              @@@@@       @@%@@*
+              -**+*#@@                #@@@@:      #@@@@*
+            -*****@@#                 :@@@@*      *@@@@=
+          .******@@*                   @@@@*      +@@@@
+         ******%@@+                    @@@@#      .@@@@
+       *******%@@.                     @%@@@       @@@@
+     :******#@@@                      -**%@@%     +%%%@
+    *#****#%@@*                      -+**%@@@@    *+**@*
+  =#*****%@@@=                    :-=****%@@@@@@ -=+***@=
+ #@%**#%@@@@          .**+=-:::--=+****@@@@@@@@*-==+*****
+#@@@@@@@@@%          ***+***+=+*****@@@@@@#***===++++++**+
+   +@@@@@           :@@#******#@@@@@:       -+********+***+
+                        *%@%%*.           :=**#***@**@*#@*@:
+                                          #@@@**@@**#*-+: 
+vRQ>
+8STs
+LwH'
+0123456789abcdef
+expand 32-byte k
+chacha20-c/chacha20.c
+0 != counter[1]
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+The result is too small to be represented (UNDERFLOW)
+Total loss of significance (TLOSS)
+Partial loss of significance (PLOSS)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+%d bit pseudo relocation at %p out of range, targeting %p, yielding the value %p.
+(nil)
+inity
+(null)
+Infinity
+aCoc
+<2ZGU
+?0123456789abcdefNaN
+Infinity
+infinity
+INFINITY
+vH7B
+W4vC
+[%Co
+O8M2
+inity
+msvcrt.dll
+___lc_codepage_func
+__lc_codepage
+GCC: (GNU) 14-win32
+GCC: (GNU) 15-win32
+GCC: (GNU) 15-win32
+GCC: (GNU) 15-win32
+GCC: (GNU) 15-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 15-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 14-win32
+GCC: (GNU) 15-win32
+GCC: (GNU) 15-win32
+GCC: (GNU) 15-win32
+DeleteCriticalSection
+EnterCriticalSection
+FreeLibrary
+GetLastError
+GetModuleHandleA
+GetProcAddress
+InitializeCriticalSection
+IsDBCSLeadByteEx
+LeaveCriticalSection
+LoadLibraryA
+MultiByteToWideChar
+SetUnhandledExceptionFilter
+Sleep
+TlsGetValue
+VirtualProtect
+VirtualQuery
+WideCharToMultiByte
+__p__iob
+__p___initenv
+__p___mb_cur_max
+__p__commode
+__p__fmode
+__set_app_type
+__setusermatherr
+_amsg_exit
+_assert
+_cexit
+_errno
+_initterm
+_lock
+_unlock
+atexit
+abort
+atoi
+calloc
+exit
+fclose
+fgets
+fopen
+fprintf
+fputc
+free
+fwrite
+getc
+isdigit
+islower
+isspace
+isupper
+isxdigit
+localeconv
+malloc
+memcpy
+memset
+perror
+realloc
+setlocale
+signal
+strcat
+strchr
+strcspn
+strerror
+strlen
+strncmp
+strtol
+strtoul
+tolower
+ungetc
+vfprintf
+wcslen
+__getmainargs
+KERNEL32.dll
+msvcrt.dll
+30Z0j0x0
+0"12181@1G1Z1b1l1v1
+2%242;2O2^2f2r2y2
+2%3l3t3{3
+4*404@4F4L4T4_4u4
+6)6N6m6
+6 7{8
+8W9{9
+!0B0
+1S;Z;_;q<
+=!=2=
+=3>K>
+?Q?m?
+0	0(0:0N0k0
+1 1&1Q1
+2)2/2J2P2t2~2
+263;3H3^3r3
+6N6T6Y6b6l6r6
+7	7"7H7V7v7
+9U9_9e9o9
+:$:*:4:C:N:U:
+;f;u;{;
+u8{:
+5O6i6D<J<U<_<s<
+5 6D6
+11L1R1n9
+<6<W<n<u<
+=+===c=
+?1?9?]?y?
+2`4y6
+2.282F2Y2^2t2
+3 4a4v4
+5"5*525:5B5J5R5Z5b5j5r5z5
+6"6*626:6B6J6R6Z6
+0T1X1\1`1d1h1l1p1t1x1
+0H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6l8p8t8x8|8

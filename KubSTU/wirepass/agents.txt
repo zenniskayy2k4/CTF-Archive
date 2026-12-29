@@ -1,0 +1,1 @@
+{"status":"operational","active_agents":42,"fish_reserves":"98%","temperature":"-25C","ice_thickness":"2.5m","next_patrol":"06:00"}

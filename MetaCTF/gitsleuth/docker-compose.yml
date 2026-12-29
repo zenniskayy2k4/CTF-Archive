@@ -1,0 +1,8 @@
+services:
+  chal:
+    build:
+      context: chal
+      dockerfile: Dockerfile
+    ports:
+      - 1337:1337
+    restart: always

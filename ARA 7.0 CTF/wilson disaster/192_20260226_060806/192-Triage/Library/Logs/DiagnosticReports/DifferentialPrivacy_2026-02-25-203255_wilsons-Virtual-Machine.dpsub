@@ -1,0 +1,13 @@
+{
+"version": 21,
+"segments": [
+{
+"algorithm": "HadamardCountMedianSketch",
+"key": "com.apple.safari.DomainCausingEnergyDrain",
+"parameters": {"epsilon":4,"m":32768,"k":1024},
+"records": [
+"427,2510,+1"
+]
+}
+]
+}

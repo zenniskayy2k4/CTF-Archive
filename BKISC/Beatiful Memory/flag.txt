@@ -1,0 +1,3 @@
+BKISC{W3ll_M3mory_is_Str0nk_right_?}
+
+using `strings -el "chall.dmp" | grep -i "BKISC{"`

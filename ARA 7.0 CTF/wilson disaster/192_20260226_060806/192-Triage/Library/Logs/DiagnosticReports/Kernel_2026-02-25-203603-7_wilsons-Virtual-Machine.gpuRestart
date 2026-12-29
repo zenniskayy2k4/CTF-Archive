@@ -1,0 +1,76 @@
+Wed Feb 25 20:36:03 2026
+
+Event:               GPU Reset
+Date/Time:           Wed Feb 25 20:36:03 2026
+Application:         com.apple.WebKit
+Path:                /System/Volumes/Preboot/Cryptexes/Incoming/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+Tailspin:            /Library/Logs/DiagnosticReports/gpuRestart2026-02-25-203603.tailspin
+GPUSubmission Trace ID: 16111214
+Version:             18614.2.9.1.12
+OS Version:          Mac OS X Version 13.0 (Build 22A380)
+Graphics Hardware:   Undefined
+Signature:           3
+
+Report Data:
+
+AppleParavirtGPU HardwareDiagnosisReport (BEGIN)
+====
+*name=Exec written=102624016 read=102611000 cstamp=0xdf20200 sstamp=0xdf20200 GPUstamp=0xdf19c00
+ CMD=0x1e signalStamp=0xdf19d00 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:complete
+ CMD=0x1e signalStamp=0xdf19e00 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ CMD=0x1e signalStamp=0xdf19f00 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:complete
+ CMD=0x1e signalStamp=0xdf1a000 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ CMD=0x1e signalStamp=0xdf1a100 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ CMD=0x1e signalStamp=0xdf1a200 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ CMD=0x1e signalStamp=0xdf1a300 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ CMD=0x1e signalStamp=0xdf1a400 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ CMD=0x1e signalStamp=0xdf1a500 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ CMD=0x1e signalStamp=0xdf1a600 barrierCount=1
+ barrier 0: stampIndex=0x2 stampValue=0xdffd00
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ 102 cmd(s) in all
+====
+ name=Object written=1163812 read=1163812 cstamp=0xe02800 sstamp=0xe02800 GPUstamp=0xe02800
+ 0 cmd(s) in all
+====
+ name=Memory written=2318848 read=2318848 cstamp=0x123d700 sstamp=0x123d700 GPUstamp=0x123d700
+ 0 cmd(s) in all
+====
+ name=Display[0] written=652512 read=652452 cstamp=0x2ad200 sstamp=0x2ad200 GPUstamp=0x2ad100
+ CMD=0x8 signalStamp=0x2ad200 barrierCount=1
+ barrier 0: stampIndex=0x1 stampValue=0xdf1d400
+ submitEvent:INCOMPLETE barrierEvent:INCOMPLETE
+ 1 cmd(s) in all
+====
+AppleParavirtGPU HardwareDiagnosisReport (END)
+
+
+
+System Profile:
+Boot Volume File System Type: apfs
+Memory Module: unknown, Unknown
+USB Device: USB31Bus
+USB Device: Virtual USB Keyboard
+USB Device: USB31Bus
+Thunderbolt Bus: 
+Model: VirtualMac2,1, BootROM 8419.41.10, 4 processors, 4 GB, SMC 
+Network Service: Ethernet, Ethernet, en0
+Bluetooth: Version (null), 0 services, 0 devices, 0 incoming serial ports

@@ -1,0 +1,5 @@
+FROM php:8.4.26-apache
+COPY chal/mpm_prefork.conf /etc/apache2/mods-available/mpm_prefork.conf
+COPY chal/keepalive.conf /etc/apache2/conf-enabled/zz-keepalive.conf
+COPY chal/public/ /var/www/html/
+CMD ["sh", "-c", ". /etc/apache2/envvars; rm -f /var/run/apache2/apache2.pid; exec apache2 -DFOREGROUND -C 'PidFile /tmp/ap.pid' -C 'ServerName localhost'"]

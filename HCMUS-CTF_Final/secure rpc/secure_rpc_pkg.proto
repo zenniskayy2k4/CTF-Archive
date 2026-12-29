@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package secure_rpc;
+
+service EnrollmentService {
+  rpc Enroll (EnrollRequest) returns (EnrollResponse);
+}
+
+service DataService {
+  rpc GetFlag (GetFlagRequest) returns (GetFlagResponse);
+}
+
+message EnrollRequest {
+  string csr = 1;
+}
+
+message EnrollResponse {
+  string cert = 1;
+  string certificate = 2;
+  string client_cert = 3;
+}
+
+message GetFlagRequest {}
+
+message GetFlagResponse {
+  string flag = 1;
+  string message = 2;
+}

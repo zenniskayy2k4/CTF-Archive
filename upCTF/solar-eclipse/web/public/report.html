@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlyteRadar365 - Eclipse Chaser</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', 'Roboto', sans-serif; 
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); 
+            color: #ecf0f1; 
+            display: flex; 
+            justify-content: center; 
+            padding-top: 50px; 
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container { 
+            width: 600px; 
+            height: fit-content;
+        }
+        .glass-panel {
+            background: rgba(0, 0, 0, 0.6); 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 0 20px rgba(253, 184, 19, 0.2); 
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        h1 { 
+            color: #fdb813; 
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 0 0 15px rgba(253, 184, 19, 0.6);
+            margin-bottom: 5px;
+        }
+        .subtitle { 
+            text-align: center; 
+            color: #bdc3c7; 
+            margin-bottom: 30px; 
+            font-size: 0.9em; 
+            letter-spacing: 1px;
+        }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; color: #fdb813; font-size: 0.9em; text-transform: uppercase;}
+        input[type="text"] { 
+            width: 100%;
+            padding: 15px; 
+            background: rgba(44, 62, 80, 0.8); 
+            border: 1px solid #34495e; 
+            color: #fff; 
+            border-radius: 4px; 
+            font-size: 16px;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+        input:focus { outline: none; border-color: #fdb813; }
+        button { 
+            width: 100%;
+            padding: 15px; 
+            background: #fdb813; 
+            color: #000; 
+            font-weight: bold; 
+            border: none; 
+            border-radius: 4px; 
+            cursor: pointer; 
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 1em;
+        }
+        button:hover { background: #e5a50a; box-shadow: 0 0 15px rgba(253, 184, 19, 0.4); }
+        button:disabled { background: #7f8c8d; cursor: not-allowed; box-shadow: none; }
+        
+        #message { margin-top: 20px; text-align: center; min-height: 20px; }
+        .success { color: #2ecc71; }
+        .error { color: #e74c3c; }
+        
+        .footer { margin-top: 20px; text-align: center; font-size: 0.8em; }
+        a { color: #bdc3c7; text-decoration: none; }
+        a:hover { color: #fdb813; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="glass-panel">
+            <h1>Report anomaly</h1>
+            <br>
+            <center><img src="./logo.png" width="400"></center>
+            <p class="subtitle">Submit anomalous behaviour for staff review</p>
+            
+            <div class="form-group">
+                <label for="url">Source URL</label>
+                <input type="text" id="url" placeholder="http://..." value="https://example.com">
+            </div>
+            
+            <button id="submitBtn" onclick="submitReport()">Submit</button>
+            
+            <div id="message"></div>
+
+            <div class="footer">
+                <a href="/index.html">← Return to Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        async function submitReport() {
+            const urlInput = document.getElementById('url');
+            const btn = document.getElementById('submitBtn');
+            const msg = document.getElementById('message');
+            const url = urlInput.value;
+
+            if (!url.startsWith('http')) {
+                msg.innerText = "Error: Protocol required (http:// or https://)";
+                msg.className = "error";
+                return;
+            }
+
+            btn.disabled = true;
+            btn.innerText = "Submitting...";
+            msg.innerText = "";
+
+            try {
+                const res = await fetch('/api/report', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ url: url })
+                });
+
+                if (res.ok) {
+                    msg.innerText = "Submitted!";
+                    msg.className = "success";
+                } else {
+                    const text = await res.text();
+                    msg.innerText = "Failed: " + text;
+                    msg.className = "error";
+                }
+            } catch (e) {
+                msg.innerText = "Uplink error.";
+                msg.className = "error";
+            } finally {
+                btn.disabled = false;
+                btn.innerText = "Submit";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+gRPC listening on [::]:50051
+EnrollmentService.Enroll allows TLS without a client certificate
+DataService.GetFlag requires a verified client certificate
+CA certificate for clients: certs/CA.crt

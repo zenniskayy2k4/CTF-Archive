@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnablePressuredExit</key>
+	<true/>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>EnvironmentVariables</key>
+	<dict/>
+	<key>Label</key>
+	<string>com.apple.dt.previewsd</string>
+	<key>Program</key>
+	<string>/System/Library/PrivateFrameworks/PreviewsOSSupport.framework/Support/previewsd</string>
+	<key>POSIXSpawnType</key>
+	<string>Adaptive</string>
+	<key>LaunchEvents</key>
+	<dict/>
+	<key>ProgramArguments</key>
+	<array/>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.dt.previewsd.installservice</key>
+		<true/>
+		<key>com.apple.dt.previewsd.previewservice</key>
+		<true/>
+		<key>com.apple.dt.previewsd.agentpipeservice</key>
+		<true/>
+		<key>com.apple.dt.previewsd.crashlistener</key>
+		<true/>
+		<key>com.apple.dt.previewsd.processexit</key>
+		<true/>
+	</dict>
+	<key>LimitLoadToSessionType</key>
+	<array>
+		<string>Aqua</string>
+	</array>
+</dict>
+</plist>

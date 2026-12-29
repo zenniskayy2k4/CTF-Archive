@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+
+{% block title %}ASS Enterprise - Authentication_Portal{% endblock %}
+
+{% block content %}
+<div class="max-w-md mx-auto">
+    <div class="text-[10px] text-gray-500 mb-2 uppercase tracking-widest">
+        System_Root / Access_Control / <span class="text-blue-800 font-bold">Authentication_Portal</span>
+    </div>
+
+    <div class="panel shadow-lg">
+        <div class="panel-header flex justify-between">
+            <span>Security Challenge / Login</span>
+            <span class="text-[9px] font-normal" id="session-id-display"></span>
+        </div>
+        
+        <div class="p-6">
+            <form onsubmit="event.preventDefault(); doLogin()">
+                <div class="grid grid-cols-3 gap-4 mb-4 items-center">
+                    <label class="text-right font-bold text-gray-700 text-xs">Principal:</label>
+                    <input type="text" id="principal" class="enterprise-input col-span-2" 
+                           placeholder="Primary Identity" required>
+                </div>
+                
+                <div class="grid grid-cols-3 gap-4 mb-4 items-center">
+                    <label class="text-right font-bold text-gray-700 text-xs">ISO_Region:</label>
+                    <input type="text" id="region" class="enterprise-input col-span-2" 
+                           placeholder="2-Letter Code" maxlength="2" required>
+                </div>
+
+                <div class="grid grid-cols-3 gap-4 mb-6 items-center">
+                    <label class="text-right font-bold text-gray-700 text-xs">Token/Key:</label>
+                    <input type="password" id="token" class="enterprise-input col-span-2" 
+                           placeholder="Shared Secret" required>
+                </div>
+
+                <div class="flex justify-between items-center border-t pt-4">
+                    <a href="/register" class="text-[10px] text-blue-700 hover:underline">Request_Provisioning</a>
+                    <button type="submit" class="btn-enterprise bg-blue-50 text-blue-900 border-blue-800 px-6">Execute_Auth</button>
+                </div>
+            </form>
+            
+            <div id="msg" class="mt-4 p-2 text-center font-mono text-[11px] min-h-[40px] rounded border border-transparent whitespace-pre-wrap"></div>
+        </div>
+    </div>
+
+    <div class="mt-4 text-[9px] text-gray-400 text-center uppercase tracking-tighter">
+        Standard security notice: Unauthorized attempts to probe this service are monitored by the J2EE Watchdog service.
+    </div>
+</div>
+
+<script>
+    // Generate a fake session ID for flavor
+    document.getElementById('session-id-display').innerText = 
+        'SID:' + Math.random().toString(36).substring(2, 10).toUpperCase();
+
+    async function doLogin() {
+        const principal = document.getElementById('principal').value;
+        const token = document.getElementById('token').value;
+        const region = document.getElementById('region').value.toUpperCase();
+        const msgDiv = document.getElementById('msg');
+        
+        msgDiv.innerText = "AUTHENTICATING...";
+        msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-blue-50 text-blue-700 border-blue-200";
+
+        // Pack data into the array/string format the backend expect
+        const data = [`${principal},${token},${region}`];
+
+        try {
+            const resp = await fetch('/api/auth', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            });
+            const res = await resp.json();
+            
+            if (res.err) {
+                msgDiv.innerText = `ACCESS_DENIED: ${res.msg.toUpperCase()}`;
+                msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-red-100 text-red-700 border-red-200";
+            } else {
+                // If it's the flag, make it look like a system success
+                msgDiv.innerText = `SUCCESS: SESSION_ESTABLISHED\nDATA: ${res.msg}`;
+                msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-green-100 text-green-700 border-green-200 border-2";
+            }
+        } catch (error) {
+            msgDiv.innerText = "PROTOCOL_ERROR: DATA_STREAM_INTERRUPTED";
+            msgDiv.className = "mt-4 p-2 text-center font-mono text-[11px] bg-red-800 text-white";
+        }
+    }
+</script>
+{% endblock %}

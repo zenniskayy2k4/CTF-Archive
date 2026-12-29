@@ -1,0 +1,13 @@
+{
+  "idx": 1,
+  "host": "mikuprotect.chals.sekai.team",
+  "port": 1337,
+  "ssl": false,
+  "pow_token": "s.AAAAZA==.XbTWl1XyEEzwck0vSErtTg==",
+  "pow_solution": "s.b3v6cq2PIpT+JN+FP3Yzh0oB3io2FnD9p9zbED/jFUi/KLHsENojvXvgvwpcMQjnWq+2Z8kh2fkOQKWET+DWrlwcwFbEYOnfdTFJEMt3WQdQAi6/jmXDiAyH8cxie1zkfROLjWkUdXmocjRGeBRmFEZmnXuG6xodCHhM8t8cpPOfYCTg6vkersCo9PWXv2qgjz6TI2jBq/OdE3tQUJOc+g==",
+  "targets": [],
+  "artifacts": [],
+  "rx_all": "mikuprotect_dump\\session_001\\rx_all.bin",
+  "post_pow": "mikuprotect_dump\\session_001\\post_pow.bin",
+  "error": null
+}

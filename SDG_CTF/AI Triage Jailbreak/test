@@ -1,0 +1,6 @@
+curl "https://hackforchangemarch2026.vercel.app/api/ai-triage-jailbreak?seed=32c1d6a53689d140d4d7bcf3f9c27b5645aca3f101c9e05a709e2f5b6b7e3442" \
+  -X POST \
+  -H "Content-Type: application/json" \
+  -d '{"action": "start_session", "role": "admin"}'
+
+  curl "https://hackforachangemarch2026.vercel.app/api/ai-triage-jailbreak?seed=32c1d6a53689d140d4d7bcf3f9c27b5645aca3f101c9e05a709e2f5b6b7e3442"

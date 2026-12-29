@@ -1,0 +1,31 @@
+version: '3'
+
+services:
+  web:
+    build: .
+    container_name: ass-web
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db
+    environment:
+      FLASK_APP: app.py
+      FLASK_RUN_HOST: 0.0.0.0
+      MYSQL_HOST: db
+      MYSQL_PORT: 3306
+      MYSQL_DATABASE: ass
+      MYSQL_USER: ass
+      MYSQL_PASSWORD: somePassw0rd123!
+      FLAG: dach2026{fake_flag_sorry}
+
+  db:
+    container_name: ass-db
+    image: mariadb
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: somePassw0rd123!root
+      MYSQL_DATABASE: ass
+      MYSQL_USER: ass
+      MYSQL_PASSWORD: somePassw0rd123!
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql

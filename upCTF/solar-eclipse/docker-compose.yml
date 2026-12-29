@@ -1,0 +1,35 @@
+version: '3'
+
+services:
+  solr:
+    build: ./solr
+    container_name: ctf-solr
+    networks:
+      - internal
+    environment:
+      - FLAG=upCTF{fake-flag}
+
+  web:
+    build: ./web
+    container_name: ctf-web
+    ports:
+      - "20011:5003"
+    environment:
+      - SOLR_HOST=solr
+      - SOLR_PORT=8983
+    depends_on:
+      - solr
+    networks:
+      - internal
+
+  bot:
+    build: ./bot
+    container_name: ctf-bot
+    depends_on:
+      - web
+    networks:
+      - internal
+
+networks:
+  internal:
+    driver: bridge

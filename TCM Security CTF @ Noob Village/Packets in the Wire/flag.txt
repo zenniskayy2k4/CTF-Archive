@@ -1,0 +1,1 @@
+NOOB{cleartext_creds_are_loud}|protocol=http|packet=37

@@ -1,0 +1,34 @@
+services:
+  web:
+    build: ./app
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      - BOT_URL=http://bot:3000/visit
+      - FLAG=TBCTF{dummy}
+      - ADMIN_TOKEN=74ac76b0a8b649b3b3ac0212e39dc78b
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 256m
+    cpus: 1
+    pids_limit: 256   
+
+
+  bot:
+    build: ./bot
+    restart: unless-stopped
+    environment:
+      - WEB_HOST=http://web:5000
+      - ADMIN_TOKEN=74ac76b0a8b649b3b3ac0212e39dc78b
+    depends_on:
+      - web
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 768m
+    cpus: 1
+    pids_limit: 1024   

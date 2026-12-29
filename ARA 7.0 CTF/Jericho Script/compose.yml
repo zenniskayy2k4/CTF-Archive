@@ -1,0 +1,11 @@
+name: jericho
+services:
+  chall:
+    build: .
+    ports:
+      - "9001:9001"
+    privileged: true
+    environment:
+      - FLAG=ARA7{idk}
+    restart: always
+    container_name: jericho

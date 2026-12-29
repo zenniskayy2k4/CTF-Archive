@@ -1,0 +1,1 @@
+ctf ALL=(ALL) NOPASSWD: /chall/basic_linux_env/run_qemu.sh

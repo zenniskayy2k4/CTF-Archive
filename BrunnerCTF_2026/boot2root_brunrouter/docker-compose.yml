@@ -1,0 +1,6 @@
+services:
+  openwrt:
+    build: .
+    container_name: brunroute
+    ports:
+      - 8080:80

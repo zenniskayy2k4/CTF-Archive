@@ -1,0 +1,83 @@
+Delivered-To: nguyencocay986@gmail.com
+Received: by 2002:a05:7301:10c4:b0:1e0:61ed:25d with SMTP id sa4csp1115046dyc;
+        Mon, 8 Sep 2025 01:06:09 -0700 (PDT)
+X-Received: by 2002:a53:c951:0:b0:5fb:a79f:c55d with SMTP id 956f58d0204a3-61028ea09d9mr4991608d50.26.1757318768858;
+        Mon, 08 Sep 2025 01:06:08 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1757318768; cv=none;
+        d=google.com; s=arc-20240605;
+        b=LJx382r1PgzllNGQyl56coj2urWMy6gA9eIh3R5yVoMLlMXBEGAp19/2K6vwW5LdXa
+         XQWGAamrWYxplUa6u9PmEw76xZ098i576ogFqYTFugKVh/nDAoz/guahWQNr3C5TI0ck
+         dG7QqwHZBtvA8pbZwRl/NpF6iEcjJT8QjHLAwXVYOvw0PYY0mOYNjdiVzmPq9J3Qd+W7
+         jgD4RB5tUHeItzPqvltdXR7H+lm1VOt7JgRkMs1S1CnTS8FLGehxbmIjkdIDc/ke4iev
+         96uN0PV3tGyEvxzMPHVBMbRQTq2KwnI5Zsn8le6tmRh5GBp7Nuaky1m9VipbxRyjl/nz
+         EP5g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:from:subject:message-id:feedback-id:date:mime-version
+         :dkim-signature;
+        bh=EkE2qD1WdNjfEl8EaAZMgaXdA40nIrPpJPCz4gAsoTs=;
+        fh=4nvtFdyjGn1sXOqMXk+Z9I00OMEji1yC8sPdmjKC+w8=;
+        b=XxolLwamii9zFKPRV4fVvmwg0SSljb31USybXo9X/1xv96bLQKrAkD262jXn/bQ5ag
+         vaTwCwYTqRtL6dAuvpGutb3TNktzrWwPoIx8DhAPmTpClsKH+kRohcqG0FJkwYeNoXS8
+         POwZ3FWRGZFYm2IIdwmanwLgEsq2YmMY/Y2kbNyAd1+7SvLMTaOBwfzXwPNDCH27ttfc
+         aSD16GGfW/nHzxi6Z4TUW/ByobKx/vghH31OnXg0sbUraAFww7AJdt4vbhl4EKLsaeng
+         pXehpZ+JHIlzenSmINHSSpMig87vr9bHVszOZLFiUyFT3Nf7FecwpesTFXa/jHdzow4Q
+         a10A==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@accounts.google.com header.s=20230601 header.b="OW3/imC5";
+       spf=pass (google.com: domain of 3ci6-aagtdtmcd-g3eanz11djcih.5dd5a3.1dbc5jn3c1d1znyxv5bz7a.1db@gaia.bounces.google.com designates 209.85.220.73 as permitted sender) smtp.mailfrom=3cI6-aAgTDtMCD-G3EANz11DJCIH.5DD5A3.1DBC5JN3C1D1zNYXV5Bz7A.1DB@gaia.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=accounts.google.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <3cI6-aAgTDtMCD-G3EANz11DJCIH.5DD5A3.1DBC5JN3C1D1zNYXV5Bz7A.1DB@gaia.bounces.google.com>
+Received: from mail-sor-f73.google.com (mail-sor-f73.google.com. [209.85.220.73])
+        by mx.google.com with SMTPS id 956f58d0204a3-606bef845c8sor3414428d50.6.2025.09.08.01.06.08
+        for <nguyencocay986@gmail.com>
+        (Google Transport Security);
+        Mon, 08 Sep 2025 01:06:08 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 3ci6-aagtdtmcd-g3eanz11djcih.5dd5a3.1dbc5jn3c1d1znyxv5bz7a.1db@gaia.bounces.google.com designates 209.85.220.73 as permitted sender) client-ip=209.85.220.73;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@accounts.google.com header.s=20230601 header.b="OW3/imC5";
+       spf=pass (google.com: domain of 3ci6-aagtdtmcd-g3eanz11djcih.5dd5a3.1dbc5jn3c1d1znyxv5bz7a.1db@gaia.bounces.google.com designates 209.85.220.73 as permitted sender) smtp.mailfrom=3cI6-aAgTDtMCD-G3EANz11DJCIH.5DD5A3.1DBC5JN3C1D1zNYXV5Bz7A.1DB@gaia.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=accounts.google.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=accounts.google.com; s=20230601; t=1757318768; x=1757923568; dara=google.com;
+        h=to:from:subject:message-id:feedback-id:date:mime-version:from:to:cc
+         :subject:date:message-id:reply-to;
+        bh=EkE2qD1WdNjfEl8EaAZMgaXdA40nIrPpJPCz4gAsoTs=;
+        b=OW3/imC5PtBOdL4+XJyFDKjmHnPTaSjVv6O5U8RKNixWIMV+8Dkf5QyEvXdyIB/eO2
+         QFJwY8IpG3GtlXpvlJbj8IhjVVVCEifvIdHVBi/IPEFU0YLuXJa1l89DNYE/IJkCKp5D
+         sw2OWw9a8n12lr3Wpn2e9CUoi6RuhclQNMMf05W+hlTBMk0YeUf1cL2VVzGO+8kSolUK
+         ROf4LqorSiM+Ww9uONw2QT10sEGgxtu4tSwkKHmQBFtvL74aVZcrKT36G30KJwiyxKdw
+         +wusaRuhgPz2ROqg27FLQ+YBfcHhOHj3DIhPz7sy23U7LEwaXcZhpvJz4bbhpkHzSYjA
+         km9A==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1757318768; x=1757923568;
+        h=to:from:subject:message-id:feedback-id:date:mime-version
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=EkE2qD1WdNjfEl8EaAZMgaXdA40nIrPpJPCz4gAsoTs=;
+        b=Ya58zfPo9axmnyE4Z8cuZ19eyFD3pjyhQNSpEqdwe66tACtfpTk8snDI9xFId9QVYs
+         Kqgwzo/vVq6yUnVWjuiC/kXXr8YaD3stni/1NRXmv4lj5i/2yFTbxkWGQFNibj2zHt9O
+         gLw+drFY3WWeX3XDqlfKgIScjD7ImviXbWx0lC+1WazjeX1Vwh/NW6WDzYf+yZsu9yxW
+         Mgs/lDc/ER1uny6uUEO5CBJ9MzNaA1vayDwCVrnenwn7h6m797rhw1XfIoGa0AIprPR1
+         KhtWeMMQ1fxZKuIW+/lz4W3JIWJgdC/xyUA6mT+OUcYNdnXUYA3soRUbivXSlUs/fL3k
+         PlPg==
+X-Gm-Message-State: AOJu0Yw4vn26gHr80eagFvZ4yjbDHgbYzUDCJEnea/S4SDHwC3/Pqw6s
+	ZfxDDnuahjC3dHsHXFqKc+ebUjNyzzU/Q23Qr+1kVrL7GE8XqKrY6SLLODoUS3TJIPUsfiDhLD8
+	CGP3+4vgxYg50a+Fh0DNaBmctvS3hBU9Ayqc76Sc=
+X-Google-Smtp-Source: AGHT+IFKqNGKs4CC4S+IFxtqF1Tpa4n/yEOVPcG99OnnP2Xc1/z/TumeP1JMDKVBuIFxNuoikSHB/dAdHo1sc+NAs9NQmw==
+MIME-Version: 1.0
+X-Received: by 2002:a53:b115:0:b0:5f3:316d:1ced with SMTP id
+ 956f58d0204a3-610232fec87mr3939812d50.12.1757318768470; Mon, 08 Sep 2025
+ 01:06:08 -0700 (PDT)
+Date: Mon, 08 Sep 2025 08:06:06 GMT
+X-Account-Notification-Type: 325
+Feedback-ID: 325:account-notifier
+X-Notifications: 1515f99ade9a0000
+X-Notifications-Bounce-Info: AWoTSIFTvKZFTGuR5wMAECytnz8Y7zVOHKfl9GbL9wyg4_lzKS2LQgXhX8UaI-W08dEunK-kc7l4w5QM_-HzQhmXT2uYo-yQkK7DiZs4cxL5A035VJDLGT37-sNNlzP_i2JicErwGzM-LmeQTz4DUQiY6BkXGjyAEDgXCccQIqbXsZ_LZ-WNDRe-AujnSeh7fflID4-QVGQ1TQEAE75e2FANjAwNjA0MDQxNTM1NTk2OTMzMg
+Message-ID: <Q-0u7AZXj-PGf4tvjwARZA@notifications.google.com>
+Subject: =?UTF-8?B?Q+G6o25oIGLDoW8gYuG6o28gbeG6rXQ=?=
+From: Google <no-reply@accounts.google.com>
+To: nguyencocay986@gmail.com
+Content-Type: multipart/alternative; boundary="000000000000f3aafc063e45a812"
+

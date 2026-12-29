@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block title %}ASS Enterprise Dashboard{% endblock %}
+
+{% block content %}
+<div class="space-y-6">
+    <div class="grid grid-cols-4 gap-4">
+        <div class="panel shadow-sm">
+            <div class="panel-header">Active Buffers</div>
+            <div class="p-4 text-2xl font-mono text-center text-gray-700" id="stat-buffers">-- MB</div>
+        </div>
+        <div class="panel shadow-sm">
+            <div class="panel-header">Thread Pool</div>
+            <div class="p-4 text-2xl font-mono text-center text-blue-800" id="stat-threads">--/128</div>
+        </div>
+        <div class="panel shadow-sm border-t-red-600">
+            <div class="panel-header">System Load</div>
+            <div class="p-4 text-2xl font-mono text-center text-red-600" id="stat-load">STABLE</div>
+        </div>
+        <div class="panel shadow-sm">
+            <div class="panel-header">Authenticated ASS</div>
+            <div class="p-4 text-2xl font-mono text-center" id="stat-users">4,812</div>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-3 gap-6">
+        <div class="col-span-2 panel shadow-md">
+            <div class="panel-header flex justify-between">
+                <span>Centralized ASS Log Viewer</span>
+                <span class="text-gray-400 font-normal">Real-time Stream: Active</span>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-[11px] border-collapse">
+                    <thead class="bg-gray-100 border-b">
+                        <tr>
+                            <th class="p-2 border-r w-32">TIMESTAMP</th>
+                            <th class="p-2 border-r w-16">LEVEL</th>
+                            <th class="p-2 border-r w-24">SOURCE</th>
+                            <th class="p-2">MESSAGE</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-mono" id="log-body">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="panel shadow-md">
+            <div class="panel-header">Quick Procedures</div>
+            <div class="p-4 space-y-4">
+                <p class="text-[12px] text-gray-600 italic">Current Node Time: <span id="node-time">--:--:--</span></p>
+                <button onclick="window.location.href='/login'" class="w-full btn-enterprise py-3 text-sm uppercase">Authenticate_Session</button>
+                <button onclick="window.location.href='/register'" class="w-full btn-enterprise py-3 text-sm uppercase">Provision_New_User</button>
+                <div class="border-t pt-4">
+                    <p class="text-[10px] uppercase font-bold text-gray-400 mb-2">Internal Tools</p>
+                    <ul class="text-blue-700 underline text-xs space-y-1">
+                        <li><a href="#" class="hover:text-blue-900">View Heap Dump</a></li>
+                        <li><a href="#" class="hover:text-blue-900">Garbage Collector Settings</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function updateMetrics() {
+        // Dynamic Numbers
+        document.getElementById('stat-buffers').innerText = (Math.floor(Math.random() * 500) + 800) + " MB";
+        document.getElementById('stat-threads').innerText = (Math.floor(Math.random() * 40) + 60) + "/128";
+        
+        const loads = ["STABLE", "OPTIMAL", "STALLING", "CRITICAL", "BUSY"];
+        const load = loads[Math.floor(Math.random() * loads.length)];
+        const loadEl = document.getElementById('stat-load');
+        loadEl.innerText = load;
+        loadEl.className = (load === "CRITICAL" || load === "STALLING") ? "p-4 text-2xl font-mono text-center text-red-600" : "p-4 text-2xl font-mono text-center text-green-700";
+
+        // Current Clock
+        document.getElementById('node-time').innerText = new Date().toLocaleTimeString();
+    }
+
+    function generateLogs() {
+        const logBody = document.getElementById('log-body');
+        const sources = ["AuthManager", "SQL_POOL", "J2EE_CORE", "System", "ASS_HANDLER"];
+        const levels = [
+            {lv: "INFO", cl: "text-blue-600"},
+            {lv: "WARN", cl: "text-orange-600"},
+            {lv: "ERROR", cl: "text-red-600"}
+        ];
+        const msgs = [
+            "Checking for unauthorized ASS entry...",
+            "Validating user credentials against LDAP directory.",
+            "NullPointerException in ASS-handler module.",
+            "Initial ASS Provisioning successful.",
+            "Heap space saturation at 84%.",
+            "Garbage collection triggered on block 0xAF42."
+        ];
+
+        let html = "";
+        for (let i = 0; i < 5; i++) {
+            const time = new Date(Date.now() - (i * 120000)).toISOString().replace('T', ' ').split('.')[0];
+            const lvl = levels[Math.floor(Math.random() * levels.length)];
+            const src = sources[Math.floor(Math.random() * sources.length)];
+            const msg = msgs[Math.floor(Math.random() * msgs.length)];
+
+            html += `
+                <tr class="border-b hover:bg-yellow-50">
+                    <td class="p-2 border-r italic text-gray-500">${time}</td>
+                    <td class="p-2 border-r ${lvl.cl} font-bold">${lvl.lv}</td>
+                    <td class="p-2 border-r">${src}</td>
+                    <td class="p-2 text-gray-700">${msg}</td>
+                </tr>
+            `;
+        }
+        logBody.innerHTML = html;
+    }
+
+    // Initialize and Refresh
+    updateMetrics();
+    generateLogs();
+    setInterval(updateMetrics, 3000); // Update stats every 3 seconds
+</script>
+{% endblock %}

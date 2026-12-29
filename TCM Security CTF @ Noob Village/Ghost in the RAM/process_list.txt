@@ -1,0 +1,32 @@
+PID   PPID  Name                 User             Notes
+4     0     System               SYSTEM           kernel process
+108   4     Registry             SYSTEM           normal
+404   4     smss.exe             SYSTEM           session manager
+456   404   csrss.exe            SYSTEM           normal
+520   404   wininit.exe          SYSTEM           normal
+564   520   services.exe         SYSTEM           service control manager
+572   520   lsass.exe            SYSTEM           security authority
+620   564   explorer.exe         mia              interactive desktop
+684   564   svchost.exe          SYSTEM           network service
+732   564   svchost.exe          SYSTEM           local service
+820   404   svchost.exe          SYSTEM           normal service host
+936   564   spoolsv.exe          SYSTEM           print spooler
+1024  620   OneDrive.exe         mia              cloud sync
+1108  620   msedge.exe           mia              browser
+1116  1108  msedge.exe           mia              browser renderer
+1172  620   Teams.exe            mia              collaboration client
+1224  620   notepad.exe          mia              user application
+1260  564   SearchIndexer.exe    SYSTEM           search service
+1304  620   powershell_ise.exe   mia              administrative utility
+1337  620   svchost32.exe        mia              windows update
+1412  620   cmd.exe              mia              interactive shell
+1504  564   WmiPrvSE.exe         NETWORK SERVICE  WMI provider
+1608  620   chrome.exe           mia              browser
+1616  1608  chrome.exe           mia              browser renderer
+1712  564   MsMpEng.exe          SYSTEM           antimalware service
+1804  620   python.exe           mia              developer utility
+1888  1337  powershell.exe       mia              encoded beacon helper
+1996  620   7zFM.exe             mia              archive utility
+2048  564   dllhost.exe          SYSTEM           COM surrogate
+2112  620   calc.exe             mia              calculator
+2336  564   RuntimeBroker.exe    mia              normal

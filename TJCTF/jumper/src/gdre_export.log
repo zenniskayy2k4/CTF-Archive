@@ -1,0 +1,33 @@
+GDRE Tools v2.5.0-beta.5
+Windows 10.0.19045, NVIDIA GeForce RTX 3050 Laptop GPU, vulkan
+Opening file: E:/Cyber Security/CTF/TJCTF/jumper/jumper.pck
+Loaded 9 imported files
+Detected Engine Version: 4.6.0
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Verified 23 files, no errors detected!
+Extracted 23 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     2
+Failed scripts:                         0
+Imported resources for export session:  9
+Successfully converted:                 9
+Lossy:                                  1
+Rewrote metadata:                       3
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.6.0 to edit the project.
+
+*******************************************************************************
+

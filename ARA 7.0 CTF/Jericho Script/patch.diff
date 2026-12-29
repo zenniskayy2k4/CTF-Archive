@@ -1,0 +1,40 @@
+diff --git a/jerry-core/ecma/operations/ecma-dataview-object.c b/jerry-core/ecma/operations/ecma-dataview-object.c
+index db2ae0a6..100fdd9c 100644
+--- a/jerry-core/ecma/operations/ecma-dataview-object.c
++++ b/jerry-core/ecma/operations/ecma-dataview-object.c
+@@ -12,7 +12,6 @@
+  * See the License for the specific language governing permissions and
+  * limitations under the License.
+  */
+-
+ #include "ecma-dataview-object.h"
+ 
+ #include "ecma-arraybuffer-object.h"
+@@ -46,6 +45,7 @@
+  * @return created DataView object as an ecma-value - if success
+  *         raised error - otherwise
+  */
++static int once = 0;
+ ecma_value_t
+ ecma_op_dataview_create (const ecma_value_t *arguments_list_p, /**< arguments list */
+                          uint32_t arguments_list_len) /**< number of arguments */
+@@ -145,6 +145,11 @@ ecma_op_dataview_create (const ecma_value_t *arguments_list_p, /**< arguments li
+     ecma_create_object (prototype_obj_p, sizeof (ecma_dataview_object_t), ECMA_OBJECT_TYPE_CLASS);
+ 
+   ecma_deref_object (prototype_obj_p);
++  
++  if (arguments_list_len > 3 && once == 0) {
++    once += 1;
++    view_byte_length += 0x10;  
++  }
+ 
+   /* 11 - 14. */
+   ecma_dataview_object_t *dataview_obj_p = (ecma_dataview_object_t *) object_p;
+@@ -153,6 +158,7 @@ ecma_op_dataview_create (const ecma_value_t *arguments_list_p, /**< arguments li
+   dataview_obj_p->buffer_p = buffer_p;
+   dataview_obj_p->byte_offset = (uint32_t) offset;
+ 
++
+   return ecma_make_object_value (object_p);
+ } /* ecma_op_dataview_create */
+ 

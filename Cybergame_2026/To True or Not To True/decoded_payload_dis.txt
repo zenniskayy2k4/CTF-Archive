@@ -1,0 +1,1307 @@
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (13)
+              4 STORE_NAME               0 (笑生风道到大有里春作)
+              6 LOAD_CONST               1 (21)
+              8 STORE_NAME               1 (春于梦来日夏然要于在梦以秋秋而后出)
+             10 LOAD_CONST               2 (27)
+             12 STORE_NAME               2 (春霞海用学要在要生事同人于的国法春)
+             14 LOAD_CONST               3 (22)
+             16 STORE_NAME               3 (春不了大所里出霞霞学于不了)
+             18 LOAD_CONST               4 (37)
+             20 STORE_NAME               4 (云是海霜来笑星无的笑然星)
+             22 LOAD_CONST               5 (34)
+             24 STORE_NAME               5 (日秋要风云是而然国在经可夏到煌所)
+             26 LOAD_CONST               6 (19)
+             28 STORE_NAME               6 (霞是一星后雨法此作要里)
+             30 LOAD_CONST               7 (39)
+             32 STORE_NAME               7 (说云以经然生事中之以是夏之而冬云春于作笑)
+             34 LOAD_CONST               5 (34)
+             36 STORE_NAME               8 (就不春日树风生春而煌和夏)
+             38 LOAD_CONST               6 (19)
+             40 STORE_NAME               9 (经会云同大日此要人大夏冬中大出一)
+             42 LOAD_CONST               8 (25)
+             44 STORE_NAME              10 (要笑出此就到日事日道霞行)
+             46 LOAD_CONST               9 (33)
+             48 STORE_NAME              11 (会人明春树之树和树海日霞此经可笑的的人)
+             50 LOAD_CONST              10 (17)
+             52 STORE_NAME              12 (秋在人春经煌夏和海霜生人树虎以日光不)
+             54 LOAD_CONST              11 (20)
+             56 STORE_NAME              13 (此以就国法龙国后煌同一同霜明)
+             58 LOAD_CONST              12 (32)
+             60 STORE_NAME              14 (人经人生用行虎同同霜里海行日和是是一)
+             62 LOAD_CONST              13 (18)
+             64 STORE_NAME              15 (来之笑一国煌出人有的)
+             66 LOAD_CONST              11 (20)
+             68 STORE_NAME              16 (所一霞海然一和无大说笑于霜里会以)
+             70 LOAD_CONST              10 (17)
+             72 STORE_NAME              17 (说来不可国大人大冬来中雨虎)
+             74 LOAD_CONST              14 (28)
+             76 STORE_NAME              18 (道有云霞生大大所之在生同龙而有)
+             78 LOAD_CONST              15 (9)
+             80 STORE_NAME              19 (笑学霞然而海夏学后以学同和秋可以了海)
+             82 LOAD_CONST              11 (20)
+             84 STORE_NAME              20 (煌此霜海日而用霞之梦在就就学霜然到后海)
+             86 LOAD_CONST               2 (27)
+             88 STORE_NAME              21 (霞然国而无日煌就和云然行中后作)
+             90 LOAD_CONST               8 (25)
+             92 STORE_NAME              22 (出到人不明也要就然国出夏不要笑煌大秋)
+             94 LOAD_CONST               8 (25)
+             96 STORE_NAME              23 (来然夏光云霞作而煌秋梦行也)
+             98 LOAD_CONST              16 (31)
+            100 STORE_NAME              24 (夏一出法之以里煌了里生就也道里)
+            102 LOAD_CONST               3 (22)
+            104 STORE_NAME              25 (后法同虎于的学冬然一用后光海于)
+            106 LOAD_CONST               3 (22)
+            108 STORE_NAME              26 (了到就风到行有所道以树了此雨不)
+            110 LOAD_CONST              17 (10)
+            112 STORE_NAME              27 (不用笑了梦一可风来明学法霞作霜到)
+            114 LOAD_CONST              18 (35)
+            116 STORE_NAME              28 (秋春后一后霜明此国可了)
+            118 LOAD_CONST              19 (15)
+            120 STORE_NAME              29 (虎梦中之云道此出树后作春作而道星后)
+            122 LOAD_CONST               2 (27)
+            124 STORE_NAME              30 (夏是一生海之于在不树一用笑有秋出会虎人)
+            126 LOAD_CONST               2 (27)
+            128 STORE_NAME              31 (国法用春星中日星夏煌海龙以经秋虎明)
+            130 LOAD_CONST               6 (19)
+            132 STORE_NAME              32 (煌就大所以到煌学法日到国煌在)
+            134 LOAD_CONST              12 (32)
+            136 STORE_NAME              33 (明出同里有树同梦也一会事冬是笑笑和所日)
+            138 LOAD_CONST              20 (14)
+            140 STORE_NAME              34 (大梦光人学行不虎霞于)
+            142 LOAD_CONST              21 (30)
+            144 STORE_NAME              35 (中用于是星也就一冬要秋所梦道生无风)
+            146 LOAD_CONST              22 (26)
+            148 STORE_NAME              36 (煌海霞里来里日然夏要海了所大风所之会而)
+            150 LOAD_CONST               8 (25)
+            152 STORE_NAME              37 (作然雨法无云夏不于霞而就然明所大大一了冬)
+            154 LOAD_CONST              10 (17)
+            156 STORE_NAME              38 (海不大在雪之同霞大在)
+            158 LOAD_CONST              23 (36)
+            160 STORE_NAME              39 (虎行出也以经春云此而)
+            162 LOAD_CONST              21 (30)
+            164 STORE_NAME              40 (煌作明风来到然也出道)
+            166 LOAD_CONST               9 (33)
+            168 STORE_NAME              41 (雨之一笑说以就会到也)
+            170 LOAD_CONST              22 (26)
+            172 STORE_NAME              42 (然出人无冬里来经和春的人)
+            174 LOAD_CONST               0 (13)
+            176 STORE_NAME              43 (笑会雪的有之里是学生而了)
+            178 LOAD_CONST               0 (13)
+            180 STORE_NAME              44 (同有梦生日就之雪事春来在雪树到也)
+            182 LOAD_CONST              10 (17)
+            184 STORE_NAME              45 (星国秋光海树星生雪和到)
+            186 LOAD_CONST              22 (26)
+            188 STORE_NAME              46 (煌所了雪经和可有此的此在里会和就用于)
+            190 LOAD_CONST              24 (11)
+            192 STORE_NAME              47 (在风春同风光行是事明生要霜此作和霜国笑)
+            194 LOAD_CONST               1 (21)
+            196 STORE_NAME              48 (生于有光笑而秋梦有里一一霞然雨此)
+            198 LOAD_CONST              25 (29)
+            200 STORE_NAME              49 (会后明作星生出和道日星)
+            202 LOAD_CONST               3 (22)
+            204 STORE_NAME              50 (有中虎霜会煌和人然云春雨出以人春)
+            206 LOAD_CONST              10 (17)
+            208 STORE_NAME              51 (的出笑人就无行行之明一有和到冬)
+            210 LOAD_CONST              26 (23)
+            212 STORE_NAME              52 (于同同后光和到冬大有)
+            214 LOAD_CONST              20 (14)
+            216 STORE_NAME              53 (事不明到雨在星人此学人海夏也日春霞道到不)
+            218 LOAD_CONST              19 (15)
+            220 STORE_NAME              54 (可在然一之笑后明了冬以出光可光风在以梦的)
+            222 LOAD_CONST              27 (8)
+            224 STORE_NAME              55 (是风霜不可要有的道来风雨秋煌之要秋)
+            226 LOAD_CONST               0 (13)
+            228 STORE_NAME              56 (雪春国雨道冬来事就虎学梦中此)
+            230 LOAD_CONST              26 (23)
+            232 STORE_NAME              57 (就是后然夏道而秋于雪事煌夏此里星雨不也于)
+            234 LOAD_CONST              11 (20)
+            236 STORE_NAME              58 (冬所行可而作梦中法而国虎用到可春秋所)
+            238 LOAD_CONST              28 (16)
+            240 STORE_NAME              59 (用是煌经于春光然也了)
+            242 LOAD_CONST              20 (14)
+            244 STORE_NAME              60 (光和和行春说事里春云虎会人可)
+            246 LOAD_CONST               1 (21)
+            248 STORE_NAME              61 (所以冬煌笑法也国也笑雨雨笑龙虎人煌)
+            250 LOAD_CONST               2 (27)
+            252 STORE_NAME              62 (后和然霞大说虎大海于云来经里冬雪要虎)
+            254 LOAD_CONST               1 (21)
+            256 STORE_NAME              63 (日明海冬作虎说同之大星可在学了而树来)
+            258 LOAD_CONST              26 (23)
+            260 STORE_NAME              64 (雪冬然法有雨人海春经出出然有也生就所)
+            262 LOAD_CONST               6 (19)
+            264 STORE_NAME              65 (法然有以事雨光于人虎也笑)
+            266 LOAD_CONST              28 (16)
+            268 STORE_NAME              66 (此经国之冬国用了雨和无明大云)
+            270 LOAD_CONST              24 (11)
+            272 STORE_NAME              67 (然雪之到道日在说生雨用笑有用会煌了了到)
+            274 LOAD_CONST              21 (30)
+            276 STORE_NAME              68 (海和出星用树了煌光中生中了了要事用不然)
+            278 LOAD_CONST              23 (36)
+            280 STORE_NAME              69 (中里海树来以春生所笑中雪是是然和)
+            282 LOAD_CONST              21 (30)
+            284 STORE_NAME              70 (了煌笑国国霞是来法道里事就作然雨人)
+            286 LOAD_CONST              26 (23)
+            288 STORE_NAME              71 (霜虎于树国此中霜光法生会日日来是出所)
+            290 LOAD_CONST              11 (20)
+            292 STORE_NAME              72 (道事后海也海后生学经)
+            294 LOAD_CONST              11 (20)
+            296 STORE_NAME              73 (经说虎虎于会霞此就里以了风人同的)
+            298 LOAD_CONST              26 (23)
+            300 STORE_NAME              74 (道风生出然明雨梦会经行然夏和和经出而夏同)
+            302 LOAD_CONST               9 (33)
+            304 STORE_NAME              75 (国霜秋在了所此笑于了出霜经来此学雨)
+            306 LOAD_CONST               4 (37)
+            308 STORE_NAME              76 (梦雨行中的要树就龙要行学雨里)
+            310 LOAD_CONST              10 (17)
+            312 STORE_NAME              77 (树来而星明可也龙笑作风星学也海梦要来)
+            314 LOAD_CONST              29 (7)
+            316 STORE_NAME              78 (里梦就云学国是作海光人生于海人人是)
+            318 LOAD_CONST              11 (20)
+            320 STORE_NAME              79 (来之生明不同无国一后行)
+            322 LOAD_CONST               9 (33)
+            324 STORE_NAME              80 (就法一经星在了要光一夏云秋以和风用霜道)
+            326 LOAD_CONST              12 (32)
+            328 STORE_NAME              81 (和而法同于来春星学虎可用要春光而有)
+            330 LOAD_CONST              30 (6)
+            332 STORE_NAME              82 (生雨来雪也的在生学而雨霞)
+            334 LOAD_CONST               4 (37)
+            336 STORE_NAME              83 (霜会和树于然然是而的人冬然作)
+            338 LOAD_CONST               8 (25)
+            340 STORE_NAME              84 (人秋说然之可出所海霞行明同同煌和雪然中国)
+            342 LOAD_CONST               9 (33)
+            344 STORE_NAME              85 (要此夏是行可要海国然了龙云大虎霜)
+            346 LOAD_CONST              28 (16)
+            348 STORE_NAME              86 (于然和云明就作行经梦到也夏中)
+            350 LOAD_CONST              31 (24)
+            352 STORE_NAME              87 (夏事是明有学雨不用明一秋后可作霜此海霞学)
+            354 LOAD_CONST              28 (16)
+            356 STORE_NAME              88 (雨事一梦然人煌海所国大了出春有梦笑)
+            358 LOAD_CONST               0 (13)
+            360 STORE_NAME              89 (虎然就然有梦用笑梦梦霜夏霞秋行雪)
+            362 LOAD_CONST              12 (32)
+            364 STORE_NAME              90 (不以会雪夏要行里国冬要然)
+            366 LOAD_CONST               8 (25)
+            368 STORE_NAME              91 (出然中了云同星春大大来冬到经法雪学可来)
+            370 LOAD_CONST              10 (17)
+            372 STORE_NAME              92 (道道笑作道学秋来海用经国要于和)
+            374 LOAD_CONST              14 (28)
+            376 STORE_NAME              93 (人此同海树霞大事里龙可于霞光就用雪中)
+            378 LOAD_CONST              16 (31)
+            380 STORE_NAME              94 (在也要于中之也梦雪有到经会是在云日)
+            382 LOAD_CONST              31 (24)
+            384 STORE_NAME              95 (用事霞之学云行事夏出风事梦用然秋里国风)
+            386 LOAD_CONST              28 (16)
+            388 STORE_NAME              96 (龙就冬法海到霞秋有一事树后春然生有国就)
+            390 LOAD_CONST               6 (19)
+            392 STORE_NAME              97 (学大无梦作了来是来云不日和用此然中)
+            394 LOAD_CONST               8 (25)
+            396 STORE_NAME              98 (虎了同霜说可云此说在大无要梦是海以雪就夏)
+            398 LOAD_CONST               2 (27)
+            400 STORE_NAME              99 (然星海日星了然然此无日有用后人秋然的虎)
+            402 LOAD_CONST              10 (17)
+            404 STORE_NAME             100 (于人作光事秋出学同之之)
+            406 LOAD_CONST              26 (23)
+            408 STORE_NAME             101 (龙也经人以经出不风同无风星梦来)
+            410 LOAD_CONST               3 (22)
+            412 STORE_NAME             102 (到有风学大和所煌然此可大事到星也后说)
+            414 LOAD_CONST               3 (22)
+            416 STORE_NAME             103 (事的来说光龙作人同人来龙无霞)
+            418 LOAD_CONST               9 (33)
+            420 STORE_NAME             104 (光就霜明秋大明所出是了笑来)
+            422 LOAD_CONST               1 (21)
+            424 STORE_NAME             105 (和日学要雨法后之光国然作霜出和可霞雨树人)
+            426 LOAD_CONST               8 (25)
+            428 STORE_NAME             106 (春树春此梦中中也以中生后事冬)
+            430 LOAD_CONST               3 (22)
+            432 STORE_NAME             107 (出在国里中会之龙春光要无)
+            434 LOAD_CONST              16 (31)
+            436 STORE_NAME             108 (之龙一里可之霜梦和光了之冬霜要道要在了冬)
+            438 LOAD_CONST              28 (16)
+            440 STORE_NAME             109 (一到是于日就生会龙法)
+            442 LOAD_CONST               3 (22)
+            444 STORE_NAME             110 (可里大煌秋光星夏不虎是雪煌春同春然来)
+            446 LOAD_CONST              14 (28)
+            448 STORE_NAME             111 (会经的冬星雪要说事秋龙于经和梦就)
+            450 LOAD_CONST              20 (14)
+            452 STORE_NAME             112 (学事生不梦不霜不学海法煌无)
+            454 LOAD_CONST              31 (24)
+            456 STORE_NAME             113 (同生经里然所来霞出春树行秋说梦就同学虎了)
+            458 LOAD_CONST               3 (22)
+            460 STORE_NAME             114 (了一可冬说海煌明同来秋大用有海)
+            462 LOAD_CONST               0 (13)
+            464 STORE_NAME             115 (国此笑到星到所法就要日有要而大也于然笑)
+            466 LOAD_CONST               9 (33)
+            468 STORE_NAME             116 (在后可行法光的于于此中星树霜来事要就)
+            470 LOAD_CONST              12 (32)
+            472 STORE_NAME             117 (生海也可之的不春夏树明要要之经作之雨而煌)
+            474 LOAD_CONST               1 (21)
+            476 STORE_NAME             118 (大道一以海作了霞以冬于冬经就是冬和霞以)
+            478 LOAD_CONST              24 (11)
+            480 STORE_NAME             119 (用夏云之了冬龙大然冬此)
+            482 LOAD_CONST               1 (21)
+            484 STORE_NAME             120 (无经日说是龙和到了雨里大大树)
+            486 LOAD_CONST               6 (19)
+            488 STORE_NAME             121 (风光同于雪雪而用秋中)
+            490 LOAD_CONST              32 (4)
+            492 STORE_NAME             122 (中的同梦里一以人日所和)
+            494 LOAD_CONST              19 (15)
+            496 STORE_NAME             123 (然到以冬人里云冬也里来国和大要风海是)
+            498 LOAD_CONST              13 (18)
+            500 STORE_NAME             124 (和后来日学虎法星也于梦一同然不事)
+            502 LOAD_CONST              14 (28)
+            504 STORE_NAME             125 (笑和大日冬说用然可然星然后法后后中要出)
+            506 LOAD_CONST               1 (21)
+            508 STORE_NAME             126 (法有风树煌雪霞霜笑后和可)
+            510 LOAD_CONST               0 (13)
+            512 STORE_NAME             127 (梦以学云明树和雪霜后)
+            514 LOAD_CONST              19 (15)
+            516 STORE_NAME             128 (不法霞秋事同要雪煌云此后行到雨法就后)
+            518 LOAD_CONST               8 (25)
+            520 STORE_NAME             129 (人而霜说可可所然学经海也然而云笑到就日)
+            522 LOAD_CONST               0 (13)
+            524 STORE_NAME             130 (煌中行梦同冬梦到用冬煌就冬然海风)
+            526 LOAD_CONST              28 (16)
+            528 STORE_NAME             131 (煌和生同会人里说说和树到用春和霞明说)
+            530 LOAD_CONST              28 (16)
+            532 STORE_NAME             132 (霜人后冬也星云所此后一和而作会了来道虎)
+            534 LOAD_CONST               2 (27)
+            536 STORE_NAME             133 (有法同里国出可秋虎而以星煌)
+            538 LOAD_CONST              22 (26)
+            540 STORE_NAME             134 (风秋法笑大有霜的秋国光的的学日龙此冬雪)
+            542 LOAD_CONST              30 (6)
+            544 STORE_NAME             135 (日龙春秋龙然后国光光一)
+            546 LOAD_CONST              18 (35)
+            548 STORE_NAME             136 (要就道后的要明后星光出)
+            550 LOAD_CONST               6 (19)
+            552 STORE_NAME             137 (出出用无人雨秋行国树星笑树云春的秋)
+            554 LOAD_CONST              22 (26)
+            556 STORE_NAME             138 (会光也雪说国就事可有之然道)
+            558 LOAD_CONST              26 (23)
+            560 STORE_NAME             139 (于于在树人于学同所学说此虎法海)
+            562 LOAD_CONST              15 (9)
+            564 STORE_NAME             140 (是一霞经说道就明到了大春煌道梦人作)
+            566 LOAD_CONST              10 (17)
+            568 STORE_NAME             141 (树梦经所于以来然后到了光)
+            570 LOAD_CONST              12 (32)
+            572 STORE_NAME             142 (行经事中所说然然就到不也作光明)
+            574 LOAD_CONST               5 (34)
+            576 STORE_NAME             143 (法行国梦雨学冬之有笑了中一梦虎日用霜此就)
+            578 LOAD_CONST              24 (11)
+            580 STORE_NAME             144 (树光然用在经秋学人一之夏星会在要)
+            582 LOAD_CONST              10 (17)
+            584 STORE_NAME             145 (风煌虎行光霞笑同是龙行冬后道里中)
+            586 LOAD_CONST              13 (18)
+            588 STORE_NAME             146 (而明说就笑以学然事无里光)
+            590 LOAD_CONST              13 (18)
+            592 STORE_NAME             147 (是用雪无经春法之后不法中就)
+            594 LOAD_CONST              26 (23)
+            596 STORE_NAME             148 (夏是无光光海冬事作夏生星经同所生)
+            598 LOAD_CONST               1 (21)
+            600 STORE_NAME             149 (的之春里可经在人风所经之就同不云无)
+            602 LOAD_CONST              31 (24)
+            604 STORE_NAME             150 (日笑学秋的作行说煌夏)
+            606 LOAD_CONST              12 (32)
+            608 STORE_NAME             151 (然可中光而树经之中此)
+            610 LOAD_CONST              31 (24)
+            612 STORE_NAME             152 (人人了笑然行可的夏于而夏会而树不经后)
+            614 LOAD_CONST              12 (32)
+            616 STORE_NAME             153 (可的行此梦会龙笑一和于)
+            618 LOAD_CONST              20 (14)
+            620 STORE_NAME             154 (学可龙夏里此也树来学是海国)
+            622 LOAD_CONST              17 (10)
+            624 STORE_NAME             155 (说云然无以后雪在明大明大)
+            626 LOAD_CONST              22 (26)
+            628 STORE_NAME             156 (大大到日霜春之日到大是行也作后了日)
+            630 LOAD_CONST              21 (30)
+            632 STORE_NAME             157 (同然说生霜就就来风梦国)
+            634 LOAD_CONST              16 (31)
+            636 STORE_NAME             158 (霞所冬春同在道龙明到于)
+            638 LOAD_CONST               8 (25)
+            640 STORE_NAME             159 (法煌于国一到然树不笑之梦出到出有然)
+            642 LOAD_CONST              11 (20)
+            644 STORE_NAME             160 (用星后用出雨就在用之星中出学)
+            646 LOAD_CONST              25 (29)
+            648 STORE_NAME             161 (说行然就笑秋然煌人到霞明夏煌中春光秋的)
+            650 LOAD_CONST               9 (33)
+            652 STORE_NAME             162 (雪霜里用也也后大学也星生有煌在)
+            654 LOAD_CONST              15 (9)
+            656 STORE_NAME             163 (不同来风学国来光而会然光星)
+            658 LOAD_CONST              10 (17)
+            660 STORE_NAME             164 (行而会海春雨以国中风此)
+            662 LOAD_CONST              13 (18)
+            664 STORE_NAME             165 (夏人用后雨也就梦然就会有海然)
+            666 LOAD_CONST               1 (21)
+            668 STORE_NAME             166 (以一说风春于而有中也然秋明来)
+            670 LOAD_CONST               2 (27)
+            672 STORE_NAME             167 (所不作和云雪要和人会龙法和所雪)
+            674 LOAD_CONST               0 (13)
+            676 STORE_NAME             168 (春了生经不光可海会龙后然一人夏生雨)
+            678 LOAD_CONST              14 (28)
+            680 STORE_NAME             169 (在海法风梦树出也不后经可光煌)
+            682 LOAD_CONST               1 (21)
+            684 STORE_NAME             170 (日说秋风经树中说学和可来)
+            686 LOAD_CONST              25 (29)
+            688 STORE_NAME             171 (的而不后笑龙用有无此)
+            690 LOAD_CONST              28 (16)
+            692 STORE_NAME             172 (法在有来同虎出学经一)
+            694 LOAD_CONST              25 (29)
+            696 STORE_NAME             173 (星海然来的就出到霜于里人)
+            698 LOAD_CONST               0 (13)
+            700 STORE_NAME             174 (日一的春风就到事的之道虎可星有法到里冬光)
+            702 LOAD_CONST              23 (36)
+            704 STORE_NAME             175 (用秋要中星可要作作的就是有)
+            706 LOAD_CONST               9 (33)
+            708 STORE_NAME             176 (梦此煌云了雨行明此用)
+            710 LOAD_CONST              28 (16)
+            712 STORE_NAME             177 (日秋不有冬夏用的冬无煌)
+            714 LOAD_CONST               8 (25)
+            716 STORE_NAME             178 (行树一法无然龙法之风生大人虎和)
+            718 LOAD_CONST              13 (18)
+            720 STORE_NAME             179 (就梦冬行煌煌有云到于于用)
+            722 LOAD_CONST              19 (15)
+            724 STORE_NAME             180 (日不生春的说春冬出春)
+            726 LOAD_CONST               8 (25)
+            728 STORE_NAME             181 (不作来国了是国一星作梦到的海可)
+            730 LOAD_CONST               0 (13)
+            732 STORE_NAME             182 (所树有在夏到以说夏作然光)
+            734 LOAD_CONST              19 (15)
+            736 STORE_NAME             183 (雨一然雪不不来可明春里生出法)
+            738 LOAD_CONST              27 (8)
+            740 STORE_NAME             184 (事云夏梦海行同所行同之)
+            742 LOAD_CONST              21 (30)
+            744 STORE_NAME             185 (梦冬事作说于之霞于后海秋星于)
+            746 LOAD_CONST              28 (16)
+            748 STORE_NAME             186 (和说而有要然同说然霜有人不)
+            750 LOAD_CONST              18 (35)
+            752 STORE_NAME             187 (而冬的明然于后生然春以雪)
+            754 LOAD_CONST               3 (22)
+            756 STORE_NAME             188 (行以法不行的作要说春学要风之后学)
+            758 LOAD_CONST               6 (19)
+            760 STORE_NAME             189 (雪会笑会明是之树笑煌雪秋)
+            762 LOAD_CONST              16 (31)
+            764 STORE_NAME             190 (明春雨海用夏事夏雨生明国到龙法雨学冬)
+            766 LOAD_CONST              11 (20)
+            768 STORE_NAME             191 (用云里霜此所和有不而里经大同用用生明)
+            770 LOAD_CONST               1 (21)
+            772 STORE_NAME             192 (中而中夏有星霜虎作可人学和可龙星)
+            774 LOAD_CONST              17 (10)
+            776 STORE_NAME             193 (法要光出云然国霞中人作)
+            778 LOAD_CONST               9 (33)
+            780 STORE_NAME             194 (海秋国可学霞了会要出人就煌风雨事然霞)
+            782 LOAD_CONST              28 (16)
+            784 STORE_NAME             195 (和说然也龙于事明于就云出里后用)
+            786 LOAD_CONST               1 (21)
+            788 STORE_NAME             196 (霞秋于然无梦事之雪的夏有煌到就)
+            790 LOAD_CONST              16 (31)
+            792 STORE_NAME             197 (树光春到明是星无有秋霞事雪无于经风中于)
+            794 LOAD_CONST              28 (16)
+            796 STORE_NAME             198 (以后树学的星经梦冬的道以于树于然有梦可)
+            798 LOAD_CONST              21 (30)
+            800 STORE_NAME             199 (之之学龙梦里后道日所所人无学)
+            802 LOAD_CONST               9 (33)
+            804 STORE_NAME             200 (会海学也之行大同星就作霜云雪了到海无可)
+            806 LOAD_CONST              33 (5)
+            808 STORE_NAME             201 (云到行法海行然法而然里)
+            810 LOAD_CONST              17 (10)
+            812 STORE_NAME             202 (有云风虎秋雨夏要霜大经风)
+            814 LOAD_CONST               4 (37)
+            816 STORE_NAME             203 (可就雪道和说不树同经了春一于)
+            818 LOAD_CONST              19 (15)
+            820 STORE_NAME             204 (中光也说同笑作然的学和所)
+            822 LOAD_CONST              25 (29)
+            824 STORE_NAME             205 (所出夏然来不后风国春春国以是不光里法)
+            826 LOAD_CONST              34 (12)
+            828 STORE_NAME             206 (明然会光同冬以人生在是和虎光此用日)
+            830 LOAD_CONST              20 (14)
+            832 STORE_NAME             207 (里而霜到光的风法用会经所是行生法)
+            834 LOAD_CONST               1 (21)
+            836 STORE_NAME             208 (一用生的星霞会无笑不里要事行云生龙然夏在)
+            838 LOAD_CONST              22 (26)
+            840 STORE_NAME             209 (同然里经同大有虎在雪说不夏中秋秋光就)
+            842 LOAD_CONST               3 (22)
+            844 STORE_NAME             210 (出春了来秋星雨中到和同星雨雨可梦)
+            846 LOAD_CONST              33 (5)
+            848 STORE_NAME             211 (而此冬是作人有而雪事后到的会雪了梦不不霜)
+            850 LOAD_CONST              25 (29)
+            852 STORE_NAME             212 (春雨笑人虎于云所明虎要学来)
+            854 LOAD_CONST               2 (27)
+            856 STORE_NAME             213 (的用此学然要树笑用是夏然)
+            858 LOAD_CONST               8 (25)
+            860 STORE_NAME             214 (来学说的里无树行也了生行生冬用云)
+            862 LOAD_CONST              34 (12)
+            864 STORE_NAME             215 (学同人在经国星到风的虎霜在然于然国)
+            866 LOAD_CONST              28 (16)
+            868 STORE_NAME             216 (的说然出说雪同雪然经风也)
+            870 LOAD_CONST              11 (20)
+            872 STORE_NAME             217 (然笑后生风所出了冬来有然然春的)
+            874 LOAD_CONST              31 (24)
+            876 STORE_NAME             218 (中到不会后霜然虎和雪一秋雪于梦有生有然)
+            878 LOAD_CONST              31 (24)
+            880 STORE_NAME             219 (大行学海来笑之云冬可人霞同法说风)
+            882 LOAD_CONST              19 (15)
+            884 STORE_NAME             220 (经国会事此大大在同经说)
+            886 LOAD_CONST              26 (23)
+            888 STORE_NAME             221 (一夏道是说有然法学风的出同行无)
+            890 LOAD_CONST              34 (12)
+            892 STORE_NAME             222 (学在作霜无事道霞了用出春事在)
+            894 LOAD_CONST              13 (18)
+            896 STORE_NAME             223 (然然虎会就出里用于的春同)
+            898 LOAD_CONST              19 (15)
+            900 STORE_NAME             224 (夏于然雨光春笑是说无梦明之龙的一说星)
+            902 LOAD_CONST              10 (17)
+            904 STORE_NAME             225 (作国而了海雨明后来梦行不在雨在虎会生可)
+            906 LOAD_CONST              14 (28)
+            908 STORE_NAME             226 (要然之一云人无中冬就然树明)
+            910 LOAD_CONST              23 (36)
+            912 STORE_NAME             227 (事笑人里而同然云生光出梦学日了之的和有)
+            914 LOAD_CONST               0 (13)
+            916 STORE_NAME             228 (龙行所梦风煌可所秋出煌在)
+            918 LOAD_CONST              11 (20)
+            920 STORE_NAME             229 (就然大会冬有然同日无同秋就后有霞明霞之)
+            922 LOAD_CONST              12 (32)
+            924 STORE_NAME             230 (然和日用也了霜在光不梦)
+            926 LOAD_CONST              27 (8)
+            928 STORE_NAME             231 (作也风了生日要霞事大中秋而夏以虎秋树会一)
+            930 LOAD_CONST               3 (22)
+            932 STORE_NAME             232 (是此是明道无霞就不雪虎可冬是梦了所)
+            934 LOAD_CONST              20 (14)
+            936 STORE_NAME             233 (秋此明了夏笑梦中一事不海是了)
+            938 LOAD_CONST               5 (34)
+            940 STORE_NAME             234 (明是大人笑秋夏海是以经道然夏)
+            942 LOAD_CONST              26 (23)
+            944 STORE_NAME             235 (后和霞雨用霜然学雨了是之雨不)
+            946 LOAD_CONST              26 (23)
+            948 STORE_NAME             236 (来所可里用日霜出冬来人一后要以)
+            950 LOAD_CONST              11 (20)
+            952 STORE_NAME             237 (然然梦会雨用无霞就之就)
+            954 LOAD_CONST              13 (18)
+            956 STORE_NAME             238 (有用生会有可冬要用星风所可明)
+            958 LOAD_CONST              21 (30)
+            960 STORE_NAME             239 (冬春会光云也所学冬秋了秋笑光夏里行光)
+            962 LOAD_CONST               3 (22)
+            964 STORE_NAME             240 (了梦来也用雨秋行所云法行然同春雨)
+            966 LOAD_CONST               6 (19)
+            968 STORE_NAME             241 (生然以霜煌用不有作就无云树秋)
+            970 LOAD_CONST              18 (35)
+            972 STORE_NAME             242 (不大春然生一之了以以中无春就在同后于霞)
+            974 LOAD_CONST              11 (20)
+            976 STORE_NAME             243 (虎然此不而秋同光之然同以人经道到学)
+            978 LOAD_CONST              21 (30)
+            980 STORE_NAME             244 (雨夏行海作夏树道此会雪然可法是出大)
+            982 LOAD_CONST              31 (24)
+            984 STORE_NAME             245 (树星霜说龙日用无也道就雪经经光虎不)
+            986 LOAD_CONST               9 (33)
+            988 STORE_NAME             246 (霞海也海夏要霜雪是事说来来于树和事)
+            990 LOAD_CONST               1 (21)
+            992 STORE_NAME             247 (夏法人道在了雪雨大也)
+            994 LOAD_CONST               9 (33)
+            996 STORE_NAME             248 (无星也有同经生有大也)
+            998 LOAD_CONST              11 (20)
+           1000 STORE_NAME             249 (学用以龙笑笑梦学国煌不冬有笑海)
+           1002 LOAD_CONST              20 (14)
+           1004 STORE_NAME             250 (夏说大梦此行中以里此)
+           1006 LOAD_CONST              20 (14)
+           1008 STORE_NAME             251 (然而光冬以行霞而会要在一国海)
+           1010 LOAD_CONST              14 (28)
+           1012 STORE_NAME             252 (秋法到要在事就道夏然霞就来日就)
+           1014 LOAD_CONST              11 (20)
+           1016 STORE_NAME             253 (以然煌来国然中出以是是里中用煌无云明)
+           1018 LOAD_CONST              29 (7)
+           1020 STORE_NAME             254 (就煌法就用而星一星以)
+           1022 LOAD_CONST              30 (6)
+           1024 STORE_NAME             255 (春无来春行此星大云海风也此学事明作到)
+           1026 LOAD_CONST              34 (12)
+           1028 EXTENDED_ARG             1
+           1030 STORE_NAME             256 (之树雨要雪而星学里笑光风不霞经用可一)
+           1032 LOAD_CONST              27 (8)
+           1034 EXTENDED_ARG             1
+           1036 STORE_NAME             257 (海中冬国经夏无学来到会煌)
+           1038 LOAD_CONST              26 (23)
+           1040 EXTENDED_ARG             1
+           1042 STORE_NAME             258 (人来然和可风云是而作梦)
+           1044 LOAD_CONST              14 (28)
+           1046 EXTENDED_ARG             1
+           1048 STORE_NAME             259 (而到要然笑日无行要于于用就一在就笑而)
+           1050 LOAD_CONST               1 (21)
+           1052 EXTENDED_ARG             1
+           1054 STORE_NAME             260 (来到夏风此树此梦了用里笑)
+           1056 LOAD_CONST               3 (22)
+           1058 EXTENDED_ARG             1
+           1060 STORE_NAME             261 (树笑后中秋了雨的所就然在生同事的)
+           1062 LOAD_CONST              34 (12)
+           1064 EXTENDED_ARG             1
+           1066 STORE_NAME             262 (云风梦然不龙事里国生风法夏)
+           1068 LOAD_CONST              15 (9)
+           1070 EXTENDED_ARG             1
+           1072 STORE_NAME             263 (会冬云中秋不所明说可秋是以以用)
+           1074 LOAD_CONST              16 (31)
+           1076 EXTENDED_ARG             1
+           1078 STORE_NAME             264 (然的中用同秋星和人龙和笑用不煌雨)
+           1080 LOAD_CONST               3 (22)
+           1082 EXTENDED_ARG             1
+           1084 STORE_NAME             265 (到雪法日树里里可是的有无雪和和然然)
+           1086 LOAD_CONST              10 (17)
+           1088 EXTENDED_ARG             1
+           1090 STORE_NAME             266 (云秋国出笑学霞之海在龙事星明会霞雨树)
+           1092 LOAD_CONST              22 (26)
+           1094 EXTENDED_ARG             1
+           1096 STORE_NAME             267 (冬冬夏会不春了来秋然中此树然行)
+           1098 LOAD_CONST              11 (20)
+           1100 EXTENDED_ARG             1
+           1102 STORE_NAME             268 (生所然虎人然会龙雪霞学里虎树无里云夏所要)
+           1104 LOAD_CONST              26 (23)
+           1106 EXTENDED_ARG             1
+           1108 STORE_NAME             269 (日来法来要霞后来中人不出不)
+           1110 LOAD_CONST              19 (15)
+           1112 EXTENDED_ARG             1
+           1114 STORE_NAME             270 (可以星中道煌出到和之以事之煌)
+           1116 LOAD_CONST               5 (34)
+           1118 EXTENDED_ARG             1
+           1120 STORE_NAME             271 (霞也然说于用也国来法秋光光雪无日海雪)
+           1122 LOAD_CONST              16 (31)
+           1124 EXTENDED_ARG             1
+           1126 STORE_NAME             272 (不里出在冬霜龙霞风然和于作可同龙而法要)
+           1128 LOAD_CONST               1 (21)
+           1130 EXTENDED_ARG             1
+           1132 STORE_NAME             273 (光云生是道龙同作梦风雨树大同日以)
+           1134 LOAD_CONST              34 (12)
+           1136 EXTENDED_ARG             1
+           1138 STORE_NAME             274 (然里事霜而树的一是人之行霞霞用学)
+           1140 LOAD_CONST              34 (12)
+           1142 EXTENDED_ARG             1
+           1144 STORE_NAME             275 (就法国无海用春法日生)
+           1146 LOAD_CONST               1 (21)
+           1148 EXTENDED_ARG             1
+           1150 STORE_NAME             276 (冬了霞会后是里也一冬到)
+           1152 LOAD_CONST              28 (16)
+           1154 EXTENDED_ARG             1
+           1156 STORE_NAME             277 (梦法煌大然雨要同无和用后夏雨也夏)
+           1158 LOAD_CONST              19 (15)
+           1160 EXTENDED_ARG             1
+           1162 STORE_NAME             278 (无冬说大煌龙于无在事所说说事冬一雪以然)
+           1164 LOAD_CONST              31 (24)
+           1166 EXTENDED_ARG             1
+           1168 STORE_NAME             279 (然然了了行夏有一笑所明此雨冬不于)
+           1170 LOAD_CONST              17 (10)
+           1172 EXTENDED_ARG             1
+           1174 STORE_NAME             280 (同来无以就煌一春于有然作行而不同虎同)
+           1176 LOAD_CONST              22 (26)
+           1178 EXTENDED_ARG             1
+           1180 STORE_NAME             281 (夏在而后龙要龙作经梦一树然霜)
+           1182 LOAD_CONST              25 (29)
+           1184 EXTENDED_ARG             1
+           1186 STORE_NAME             282 (雪冬国之云光以一用可)
+           1188 LOAD_CONST              27 (8)
+           1190 EXTENDED_ARG             1
+           1192 STORE_NAME             283 (星和明就可明经学来后之了经梦)
+           1194 LOAD_CONST               8 (25)
+           1196 EXTENDED_ARG             1
+           1198 STORE_NAME             284 (光人虎到中到说雨霜然然在)
+           1200 LOAD_CONST              31 (24)
+           1202 EXTENDED_ARG             1
+           1204 STORE_NAME             285 (到春中法光云无云龙云夏)
+           1206 LOAD_CONST              21 (30)
+           1208 EXTENDED_ARG             1
+           1210 STORE_NAME             286 (在雨人学秋梦树用星生)
+           1212 LOAD_CONST              14 (28)
+           1214 EXTENDED_ARG             1
+           1216 STORE_NAME             287 (日雪光就之不要以风光出来学大就和龙出)
+           1218 LOAD_CONST               5 (34)
+           1220 EXTENDED_ARG             1
+           1222 STORE_NAME             288 (之龙所树有笑了中要以雪会出说一海是)
+           1224 LOAD_CONST              15 (9)
+           1226 EXTENDED_ARG             1
+           1228 STORE_NAME             289 (中煌行于秋树之中作经说明同中雪道里)
+           1230 LOAD_CONST               1 (21)
+           1232 EXTENDED_ARG             1
+           1234 STORE_NAME             290 (一树明虎经说事用也海以之雨作之霜霞虎)
+           1236 LOAD_CONST              28 (16)
+           1238 EXTENDED_ARG             1
+           1240 STORE_NAME             291 (风法会经以在人国到然)
+           1242 LOAD_CONST               4 (37)
+           1244 EXTENDED_ARG             1
+           1246 STORE_NAME             292 (秋秋一霞龙树风出秋的树事龙就在冬云霞秋梦)
+           1248 LOAD_CONST               7 (39)
+           1250 EXTENDED_ARG             1
+           1252 STORE_NAME             293 (雪行大后道霞夏来无来以里事大此此国)
+           1254 LOAD_CONST               3 (22)
+           1256 EXTENDED_ARG             1
+           1258 STORE_NAME             294 (生国来的虎可秋笑也了于霞无之)
+           1260 LOAD_CONST               5 (34)
+           1262 EXTENDED_ARG             1
+           1264 STORE_NAME             295 (说的的了夏秋笑后光法梦大)
+           1266 LOAD_CONST              26 (23)
+           1268 EXTENDED_ARG             1
+           1270 STORE_NAME             296 (也光后了于霜来霜后不和以里)
+           1272 LOAD_CONST              26 (23)
+           1274 EXTENDED_ARG             1
+           1276 STORE_NAME             297 (大明所可不在夏无到梦以在)
+           1278 LOAD_CONST              10 (17)
+           1280 EXTENDED_ARG             1
+           1282 STORE_NAME             298 (云然霜雨不国里星就要雨到经到之到不光到作)
+           1284 LOAD_CONST              28 (16)
+           1286 EXTENDED_ARG             1
+           1288 STORE_NAME             299 (云同星然日光春法事而中生和云虎雪以)
+           1290 LOAD_CONST              13 (18)
+           1292 EXTENDED_ARG             1
+           1294 STORE_NAME             300 (霞虎然出会有就是龙大而在云在大)
+           1296 LOAD_CONST              26 (23)
+           1298 EXTENDED_ARG             1
+           1300 STORE_NAME             301 (霞梦在有就光道然霞中云国也和笑海)
+           1302 LOAD_CONST              19 (15)
+           1304 EXTENDED_ARG             1
+           1306 STORE_NAME             302 (中行来学事会虎明夏国就国有是风光一海无)
+           1308 LOAD_CONST              13 (18)
+           1310 EXTENDED_ARG             1
+           1312 STORE_NAME             303 (就虎一然有可学道人树是而然里说可夏)
+           1314 LOAD_CONST              10 (17)
+           1316 EXTENDED_ARG             1
+           1318 STORE_NAME             304 (虎事无光同经秋笑云同行同说煌)
+           1320 LOAD_CONST              12 (32)
+           1322 EXTENDED_ARG             1
+           1324 STORE_NAME             305 (夏里国夏有可大事树无云大作来在风)
+           1326 LOAD_CONST              20 (14)
+           1328 EXTENDED_ARG             1
+           1330 STORE_NAME             306 (大道之风可国此笑不法说春秋云之行光冬作)
+           1332 LOAD_CONST              12 (32)
+           1334 EXTENDED_ARG             1
+           1336 STORE_NAME             307 (可雨而是中春用有海有明雪)
+           1338 LOAD_CONST               9 (33)
+           1340 EXTENDED_ARG             1
+           1342 STORE_NAME             308 (霞龙霜后事春大说虎后风而也光来经春树)
+           1344 LOAD_CONST               8 (25)
+           1346 EXTENDED_ARG             1
+           1348 STORE_NAME             309 (无了龙经树道国里行是光云在龙然生在大树)
+           1350 LOAD_CONST              13 (18)
+           1352 EXTENDED_ARG             1
+           1354 STORE_NAME             310 (光国笑雨行说霞事海笑霜光所海梦的不)
+           1356 LOAD_CONST              11 (20)
+           1358 EXTENDED_ARG             1
+           1360 STORE_NAME             311 (了到学可是也虎同和雪会行而霜会法春说行和)
+           1362 LOAD_CONST               5 (34)
+           1364 EXTENDED_ARG             1
+           1366 STORE_NAME             312 (梦也中在星中可梦出煌于所人到国)
+           1368 LOAD_CONST               0 (13)
+           1370 EXTENDED_ARG             1
+           1372 STORE_NAME             313 (了笑到要行龙煌然了国到虎海梦不行此作生道)
+           1374 LOAD_CONST              21 (30)
+           1376 EXTENDED_ARG             1
+           1378 STORE_NAME             314 (以学雨国用无会龙树大要国所出生龙国)
+           1380 LOAD_CONST              31 (24)
+           1382 EXTENDED_ARG             1
+           1384 STORE_NAME             315 (光一国行一明星是春云光秋法和里学光也)
+           1386 LOAD_CONST              34 (12)
+           1388 EXTENDED_ARG             1
+           1390 STORE_NAME             316 (于霞春而里秋煌霞后虎有就可的)
+           1392 LOAD_CONST              15 (9)
+           1394 EXTENDED_ARG             1
+           1396 STORE_NAME             317 (可冬所到冬可同梦大和一是而国而人龙后同星)
+           1398 LOAD_CONST              16 (31)
+           1400 EXTENDED_ARG             1
+           1402 STORE_NAME             318 (不道秋之此笑同然风学)
+           1404 LOAD_CONST              12 (32)
+           1406 EXTENDED_ARG             1
+           1408 STORE_NAME             319 (就和生生然不里生大冬霞学也说生学后)
+           1410 LOAD_CONST              16 (31)
+           1412 EXTENDED_ARG             1
+           1414 STORE_NAME             320 (可此了雨日光经作是也里法笑说到冬出到的)
+           1416 LOAD_CONST               1 (21)
+           1418 EXTENDED_ARG             1
+           1420 STORE_NAME             321 (笑生以在笑海霞学明此)
+           1422 LOAD_CONST              14 (28)
+           1424 EXTENDED_ARG             1
+           1426 STORE_NAME             322 (日夏同学就后雨后不就所在是夏可无用要)
+           1428 LOAD_CONST              14 (28)
+           1430 EXTENDED_ARG             1
+           1432 STORE_NAME             323 (法会此海来道树霞一会说雨星大)
+           1434 LOAD_CONST              17 (10)
+           1436 EXTENDED_ARG             1
+           1438 STORE_NAME             324 (云和然后煌在霞作然光大学道于树不)
+           1440 LOAD_CONST              14 (28)
+           1442 EXTENDED_ARG             1
+           1444 STORE_NAME             325 (云此一龙和而之不无要夏人事树)
+           1446 LOAD_CONST               6 (19)
+           1448 EXTENDED_ARG             1
+           1450 STORE_NAME             326 (雪以的不生在要虎雨于风梦用)
+           1452 LOAD_CONST              24 (11)
+           1454 EXTENDED_ARG             1
+           1456 STORE_NAME             327 (出夏就树大了虎行是梦和)
+           1458 LOAD_CONST              12 (32)
+           1460 EXTENDED_ARG             1
+           1462 STORE_NAME             328 (冬学以后可同海在可霞道)
+           1464 LOAD_CONST              15 (9)
+           1466 EXTENDED_ARG             1
+           1468 STORE_NAME             329 (就道明有用来要煌的所来人中煌)
+           1470 LOAD_CONST              25 (29)
+           1472 EXTENDED_ARG             1
+           1474 STORE_NAME             330 (然雨会梦的一不冬煌雨)
+           1476 LOAD_CONST               6 (19)
+           1478 EXTENDED_ARG             1
+           1480 STORE_NAME             331 (国煌夏来有霜作然一在此风一出以)
+           1482 LOAD_CONST              27 (8)
+           1484 EXTENDED_ARG             1
+           1486 STORE_NAME             332 (树龙此于光要学无云同煌而)
+           1488 LOAD_CONST               1 (21)
+           1490 EXTENDED_ARG             1
+           1492 STORE_NAME             333 (星云树星光秋霞笑此雨风)
+           1494 LOAD_CONST              10 (17)
+           1496 EXTENDED_ARG             1
+           1498 STORE_NAME             334 (海是雪明了说雨道要道学会海事)
+           1500 LOAD_CONST              11 (20)
+           1502 EXTENDED_ARG             1
+           1504 STORE_NAME             335 (不之雨秋冬到无煌冬会同人以树和也不来)
+           1506 LOAD_CONST               8 (25)
+           1508 EXTENDED_ARG             1
+           1510 STORE_NAME             336 (可了学梦用是雨国后笑要要人可以星到梦)
+           1512 LOAD_CONST              29 (7)
+           1514 EXTENDED_ARG             1
+           1516 STORE_NAME             337 (笑就而中和生来风就人道不冬的雨以后无夏)
+           1518 LOAD_CONST              15 (9)
+           1520 EXTENDED_ARG             1
+           1522 STORE_NAME             338 (然以一然后龙笑然霞日)
+           1524 LOAD_CONST              14 (28)
+           1526 EXTENDED_ARG             1
+           1528 STORE_NAME             339 (夏然星冬一霜雨不的里人)
+           1530 LOAD_CONST               2 (27)
+           1532 EXTENDED_ARG             1
+           1534 STORE_NAME             340 (也到树生虎风学云春霜行梦要了也虎事无树)
+           1536 LOAD_CONST              12 (32)
+           1538 EXTENDED_ARG             1
+           1540 STORE_NAME             341 (而以是明中之法有要来日梦作而在笑经)
+           1542 LOAD_CONST              11 (20)
+           1544 EXTENDED_ARG             1
+           1546 STORE_NAME             342 (明然中会来雪煌道出无笑霜生国)
+           1548 LOAD_CONST              29 (7)
+           1550 EXTENDED_ARG             1
+           1552 STORE_NAME             343 (笑行说就然是不星云龙云)
+           1554 LOAD_CONST              18 (35)
+           1556 EXTENDED_ARG             1
+           1558 STORE_NAME             344 (无所也和日大以的不无里霜此国星然冬光)
+           1560 LOAD_CONST               6 (19)
+           1562 EXTENDED_ARG             1
+           1564 STORE_NAME             345 (然里风用树然明就星可无所无说)
+           1566 LOAD_CONST               3 (22)
+           1568 EXTENDED_ARG             1
+           1570 STORE_NAME             346 (然就霜说明可无生经有无行人道)
+           1572 LOAD_CONST              17 (10)
+           1574 EXTENDED_ARG             1
+           1576 STORE_NAME             347 (同说和霜霞经秋云里到)
+           1578 LOAD_CONST              27 (8)
+           1580 EXTENDED_ARG             1
+           1582 STORE_NAME             348 (后后中而不来光不树可要一生梦会来秋)
+           1584 LOAD_CONST              25 (29)
+           1586 EXTENDED_ARG             1
+           1588 STORE_NAME             349 (人此出以霜此明于日于笑煌龙)
+           1590 LOAD_CONST              11 (20)
+           1592 EXTENDED_ARG             1
+           1594 STORE_NAME             350 (来会到和冬同霜就虎事星要风中以之在龙然无)
+           1596 LOAD_CONST              11 (20)
+           1598 EXTENDED_ARG             1
+           1600 STORE_NAME             351 (一星一以一也春笑雪国雨和树了会是在和于要)
+           1602 LOAD_CONST              10 (17)
+           1604 EXTENDED_ARG             1
+           1606 STORE_NAME             352 (学霞不国之用中到梦龙龙的人中梦霞不行于)
+           1608 LOAD_CONST              20 (14)
+           1610 EXTENDED_ARG             1
+           1612 STORE_NAME             353 (一中和在说就要可中春行梦)
+           1614 LOAD_CONST              26 (23)
+           1616 EXTENDED_ARG             1
+           1618 STORE_NAME             354 (霜夏了法事此经经会春行风到)
+           1620 LOAD_CONST              13 (18)
+           1622 EXTENDED_ARG             1
+           1624 STORE_NAME             355 (然后生后就出所是而然)
+           1626 LOAD_CONST               6 (19)
+           1628 EXTENDED_ARG             1
+           1630 STORE_NAME             356 (星到会人海法在的而秋霜)
+           1632 LOAD_CONST              26 (23)
+           1634 EXTENDED_ARG             1
+           1636 STORE_NAME             357 (是同笑雨学风冬可云生春中可秋生秋作国)
+           1638 LOAD_CONST              34 (12)
+           1640 EXTENDED_ARG             1
+           1642 STORE_NAME             358 (出霞作用要然风法作然夏里说里不)
+           1644 LOAD_CONST              24 (11)
+           1646 EXTENDED_ARG             1
+           1648 STORE_NAME             359 (国也星树道所里来之春霜春春事雪会要生星)
+           1650 LOAD_CONST              28 (16)
+           1652 EXTENDED_ARG             1
+           1654 STORE_NAME             360 (虎梦霜冬秋后雨雪后树霞树用霜一之)
+           1656 LOAD_CONST              10 (17)
+           1658 EXTENDED_ARG             1
+           1660 STORE_NAME             361 (夏用云后此雨梦龙事法了作后以之云然)
+           1662 LOAD_CONST               5 (34)
+           1664 EXTENDED_ARG             1
+           1666 STORE_NAME             362 (国树笑云里而经冬道笑)
+           1668 LOAD_CONST              25 (29)
+           1670 EXTENDED_ARG             1
+           1672 STORE_NAME             363 (霞不要行作作是也冬和然在)
+           1674 LOAD_CONST              10 (17)
+           1676 EXTENDED_ARG             1
+           1678 STORE_NAME             364 (雨的然霜夏学龙梦光学然云日在龙的)
+           1680 LOAD_CONST               5 (34)
+           1682 EXTENDED_ARG             1
+           1684 STORE_NAME             365 (后树然了之同于就冬作)
+           1686 LOAD_CONST               0 (13)
+           1688 EXTENDED_ARG             1
+           1690 STORE_NAME             366 (里树雨雨春和此以春的人春)
+           1692 LOAD_CONST              17 (10)
+           1694 EXTENDED_ARG             1
+           1696 STORE_NAME             367 (煌和道霜作以云在而霜在而)
+           1698 LOAD_CONST              21 (30)
+           1700 EXTENDED_ARG             1
+           1702 STORE_NAME             368 (夏霜是不到梦于而道星春龙日夏不一然)
+           1704 LOAD_CONST              35 (38)
+           1706 EXTENDED_ARG             1
+           1708 STORE_NAME             369 (然作行煌的和法之会雨人日)
+           1710 LOAD_CONST              22 (26)
+           1712 EXTENDED_ARG             1
+           1714 STORE_NAME             370 (用在来然一不说雪此霞)
+           1716 LOAD_CONST               2 (27)
+           1718 EXTENDED_ARG             1
+           1720 STORE_NAME             371 (行冬春雪星中是也明不以一而到龙了)
+           1722 LOAD_CONST              16 (31)
+           1724 EXTENDED_ARG             1
+           1726 STORE_NAME             372 (以到事风夏不之就道冬春)
+           1728 LOAD_CONST               6 (19)
+           1730 EXTENDED_ARG             1
+           1732 STORE_NAME             373 (作在虎所在说同春虎作是)
+           1734 LOAD_CONST               1 (21)
+           1736 EXTENDED_ARG             1
+           1738 STORE_NAME             374 (事出经同夏了里的煌光学夏经在的)
+           1740 LOAD_CONST              28 (16)
+           1742 EXTENDED_ARG             1
+           1744 STORE_NAME             375 (一大龙虎学而经用明同会在了道秋用此煌)
+           1746 LOAD_CONST              27 (8)
+           1748 EXTENDED_ARG             1
+           1750 STORE_NAME             376 (用可以可出道了此了来一了要雪)
+           1752 LOAD_CONST              11 (20)
+           1754 EXTENDED_ARG             1
+           1756 STORE_NAME             377 (有国学以海此无笑后霜于而然和春里)
+           1758 LOAD_CONST              13 (18)
+           1760 EXTENDED_ARG             1
+           1762 STORE_NAME             378 (国树龙可所可雪春风然夏后不秋的霞是笑然)
+           1764 LOAD_CONST              28 (16)
+           1766 EXTENDED_ARG             1
+           1768 STORE_NAME             379 (秋光海所所人人雨雨然要出的人)
+           1770 LOAD_CONST              21 (30)
+           1772 EXTENDED_ARG             1
+           1774 STORE_NAME             380 (以经风作在光不煌要而法星龙到就笑经经)
+           1776 LOAD_CONST              21 (30)
+           1778 EXTENDED_ARG             1
+           1780 STORE_NAME             381 (春笑的经一此里生事行此日在了海在雨)
+           1782 LOAD_CONST               7 (39)
+           1784 EXTENDED_ARG             1
+           1786 STORE_NAME             382 (云夏人所此经虎然的有所龙)
+           1788 LOAD_CONST              11 (20)
+           1790 EXTENDED_ARG             1
+           1792 STORE_NAME             383 (而出云树而而也出风也人道学作和于梦中有)
+           1794 LOAD_CONST              29 (7)
+           1796 EXTENDED_ARG             1
+           1798 STORE_NAME             384 (以不可冬学所煌以会之)
+           1800 LOAD_CONST               2 (27)
+           1802 EXTENDED_ARG             1
+           1804 STORE_NAME             385 (雪和然道而行道有了光里)
+           1806 LOAD_CONST              22 (26)
+           1808 EXTENDED_ARG             1
+           1810 STORE_NAME             386 (到作到霜的明国所的海)
+           1812 LOAD_CONST              26 (23)
+           1814 EXTENDED_ARG             1
+           1816 STORE_NAME             387 (云此中虎秋冬秋明在法)
+           1818 LOAD_CONST              23 (36)
+           1820 EXTENDED_ARG             1
+           1822 STORE_NAME             388 (虎海是作煌无道后霞会后梦霞后云用会不)
+           1824 LOAD_CONST              12 (32)
+           1826 EXTENDED_ARG             1
+           1828 STORE_NAME             389 (出大霞和之和人不是出树用春于之法所于霜法)
+           1830 LOAD_CONST              13 (18)
+           1832 EXTENDED_ARG             1
+           1834 STORE_NAME             390 (后是风雨里来无道经明道出事人一法了要人煌)
+           1836 LOAD_CONST              15 (9)
+           1838 EXTENDED_ARG             1
+           1840 STORE_NAME             391 (树人说大作法了在笑事风的梦日不了)
+           1842 LOAD_CONST              29 (7)
+           1844 EXTENDED_ARG             1
+           1846 STORE_NAME             392 (冬然于行霜于要学道梦了之风)
+           1848 LOAD_CONST               3 (22)
+           1850 EXTENDED_ARG             1
+           1852 STORE_NAME             393 (国用后中出霜明海而之到光然明而行法笑大冬)
+           1854 LOAD_CONST               1 (21)
+           1856 EXTENDED_ARG             1
+           1858 STORE_NAME             394 (此也会风出里之明煌里可无道此作虎不)
+           1860 LOAD_CONST              17 (10)
+           1862 EXTENDED_ARG             1
+           1864 STORE_NAME             395 (风光里出学煌了后经所人同梦于之说作)
+           1866 LOAD_CONST               5 (34)
+           1868 EXTENDED_ARG             1
+           1870 STORE_NAME             396 (法风海的树出出风和到无法)
+           1872 LOAD_CONST               3 (22)
+           1874 EXTENDED_ARG             1
+           1876 STORE_NAME             397 (可里而和而国是所之同冬出要中来)
+           1878 LOAD_CONST               0 (13)
+           1880 EXTENDED_ARG             1
+           1882 STORE_NAME             398 (生到冬霞海笑梦雨煌事的雨然日冬的有龙会龙)
+           1884 LOAD_CONST              21 (30)
+           1886 EXTENDED_ARG             1
+           1888 STORE_NAME             399 (了然云要生作之里而用行霞然此事之春里而)
+           1890 LOAD_CONST              16 (31)
+           1892 EXTENDED_ARG             1
+           1894 STORE_NAME             400 (和煌一同霞会说海出中到)
+           1896 LOAD_CONST              22 (26)
+           1898 EXTENDED_ARG             1
+           1900 STORE_NAME             401 (于和有会在行行雪然作是到出日煌生秋大出)
+           1902 LOAD_CONST               6 (19)
+           1904 EXTENDED_ARG             1
+           1906 STORE_NAME             402 (说生云日以有大的一里说无星会冬事光的)
+           1908 LOAD_CONST              16 (31)
+           1910 EXTENDED_ARG             1
+           1912 STORE_NAME             403 (此然用梦树春作笑一了要和冬笑用生生就春)
+           1914 LOAD_CONST              18 (35)
+           1916 EXTENDED_ARG             1
+           1918 STORE_NAME             404 (于法以道霞树到光风海在有日中煌用的霞说)
+           1920 LOAD_CONST              28 (16)
+           1922 EXTENDED_ARG             1
+           1924 STORE_NAME             405 (了所以了不经所而和说梦来冬中生一事)
+           1926 LOAD_CONST              20 (14)
+           1928 EXTENDED_ARG             1
+           1930 STORE_NAME             406 (出风于的一树行要春要生有梦不来春夏是)
+           1932 LOAD_CONST               0 (13)
+           1934 EXTENDED_ARG             1
+           1936 STORE_NAME             407 (要用也龙法龙星法一风此)
+           1938 LOAD_CONST               8 (25)
+           1940 EXTENDED_ARG             1
+           1942 STORE_NAME             408 (然云一人有在霞春法星龙人梦秋是一霞可是树)
+           1944 LOAD_CONST               8 (25)
+           1946 EXTENDED_ARG             1
+           1948 STORE_NAME             409 (秋梦法霞一一行事日之用事所法)
+           1950 LOAD_CONST              21 (30)
+           1952 EXTENDED_ARG             1
+           1954 STORE_NAME             410 (树出秋霞可在有后无不)
+           1956 LOAD_CONST              26 (23)
+           1958 EXTENDED_ARG             1
+           1960 STORE_NAME             411 (虎中虎冬道风霜要人树此风和霜可笑此可以法)
+           1962 LOAD_CONST               9 (33)
+           1964 EXTENDED_ARG             1
+           1966 STORE_NAME             412 (笑光到作冬春梦生生星虎所)
+           1968 LOAD_CONST               3 (22)
+           1970 EXTENDED_ARG             1
+           1972 STORE_NAME             413 (来云里之日有同用然日会光然所道海秋之秋)
+           1974 LOAD_CONST              14 (28)
+           1976 EXTENDED_ARG             1
+           1978 STORE_NAME             414 (春明经会作大霜会笑大日以无有和用经出树雪)
+           1980 LOAD_CONST               3 (22)
+           1982 EXTENDED_ARG             1
+           1984 STORE_NAME             415 (也于秋来可于秋说笑作之云无光作)
+           1986 LOAD_CONST              17 (10)
+           1988 EXTENDED_ARG             1
+           1990 STORE_NAME             416 (是道春树风梦虎有行明同同然说不)
+           1992 LOAD_CONST              29 (7)
+           1994 EXTENDED_ARG             1
+           1996 STORE_NAME             417 (虎煌就秋于云要来无光云夏云云夏人和出)
+           1998 LOAD_CONST              29 (7)
+           2000 EXTENDED_ARG             1
+           2002 STORE_NAME             418 (的生国中和日是所国龙此雪法用会雪后雨和于)
+           2004 LOAD_CONST               1 (21)
+           2006 EXTENDED_ARG             1
+           2008 STORE_NAME             419 (了说会光雪春雨无云国龙可用星就)
+           2010 LOAD_CONST               0 (13)
+           2012 EXTENDED_ARG             1
+           2014 STORE_NAME             420 (同同秋后之出而然是到所虎有明要云会经作)
+           2016 LOAD_CONST              13 (18)
+           2018 EXTENDED_ARG             1
+           2020 STORE_NAME             421 (而明煌不要的所雪事法云云无而霞在日不出)
+           2022 LOAD_CONST               6 (19)
+           2024 EXTENDED_ARG             1
+           2026 STORE_NAME             422 (梦里不来日事也笑光学在树国星然说虎大的)
+           2028 LOAD_CONST              11 (20)
+           2030 EXTENDED_ARG             1
+           2032 STORE_NAME             423 (虎是夏一后霜说风到说龙海有事虎是国行在人)
+           2034 LOAD_CONST              26 (23)
+           2036 EXTENDED_ARG             1
+           2038 STORE_NAME             424 (霜有雪会一霞会虎星可)
+           2040 LOAD_CONST               4 (37)
+           2042 EXTENDED_ARG             1
+           2044 STORE_NAME             425 (生秋事说日的国云不大日所了树夏行雨云霞霜)
+           2046 LOAD_CONST               0 (13)
+           2048 EXTENDED_ARG             1
+           2050 STORE_NAME             426 (和同而之海春于龙于冬)
+           2052 LOAD_CONST              25 (29)
+           2054 EXTENDED_ARG             1
+           2056 STORE_NAME             427 (可而国明有的之煌道是中行就此不霜)
+           2058 LOAD_CONST               9 (33)
+           2060 EXTENDED_ARG             1
+           2062 STORE_NAME             428 (霞无笑了春雪煌同学会作出于)
+           2064 LOAD_CONST               5 (34)
+           2066 EXTENDED_ARG             1
+           2068 STORE_NAME             429 (日春同的大后此就雪树作也中)
+           2070 LOAD_CONST               3 (22)
+           2072 EXTENDED_ARG             1
+           2074 STORE_NAME             430 (冬雨一冬是以中光煌树)
+           2076 LOAD_CONST              30 (6)
+           2078 EXTENDED_ARG             1
+           2080 STORE_NAME             431 (就事所后道就国一春说煌夏是)
+           2082 LOAD_CONST              28 (16)
+           2084 EXTENDED_ARG             1
+           2086 STORE_NAME             432 (一霞风虎秋笑以星说冬要星事海)
+           2088 LOAD_CONST              13 (18)
+           2090 EXTENDED_ARG             1
+           2092 STORE_NAME             433 (于后中云雨此法国就人笑夏生)
+           2094 LOAD_CONST               8 (25)
+           2096 EXTENDED_ARG             1
+           2098 STORE_NAME             434 (笑有无的事明国说要虎霞道和不)
+           2100 LOAD_CONST              15 (9)
+           2102 EXTENDED_ARG             1
+           2104 STORE_NAME             435 (之云作而春树事经笑日一然经后夏到雨也光雪)
+           2106 LOAD_CONST              29 (7)
+           2108 EXTENDED_ARG             1
+           2110 STORE_NAME             436 (在虎春就到行云在也然作里霞树学然也而)
+           2112 LOAD_CONST              27 (8)
+           2114 EXTENDED_ARG             1
+           2116 STORE_NAME             437 (然出光春霞的道一之星秋后以是)
+           2118 LOAD_CONST              11 (20)
+           2120 EXTENDED_ARG             1
+           2122 STORE_NAME             438 (之说作夏经此的了中行就然云而同然之)
+           2124 LOAD_CONST              19 (15)
+           2126 EXTENDED_ARG             1
+           2128 STORE_NAME             439 (树之然所行光大此虎到)
+           2130 LOAD_CONST              26 (23)
+           2132 EXTENDED_ARG             1
+           2134 STORE_NAME             440 (此了梦春日人用不云的星有云的)
+           2136 LOAD_CONST              19 (15)
+           2138 EXTENDED_ARG             1
+           2140 STORE_NAME             441 (所煌学不可的明经夏煌夏夏就经的)
+           2142 LOAD_CONST              20 (14)
+           2144 EXTENDED_ARG             1
+           2146 STORE_NAME             442 (来雨行说树雨中出此霜来到了海同星)
+           2148 LOAD_CONST              14 (28)
+           2150 EXTENDED_ARG             1
+           2152 STORE_NAME             443 (里生云的后之行后国冬用里光有之日无无)
+           2154 LOAD_CONST              26 (23)
+           2156 EXTENDED_ARG             1
+           2158 STORE_NAME             444 (同事要然国龙此星行的所用之笑然说无)
+           2160 LOAD_CONST              28 (16)
+           2162 EXTENDED_ARG             1
+           2164 STORE_NAME             445 (光学来此经学不法出所)
+           2166 LOAD_CONST               1 (21)
+           2168 EXTENDED_ARG             1
+           2170 STORE_NAME             446 (雪而不云来道梦秋就于中海和虎云同里)
+           2172 LOAD_CONST              14 (28)
+           2174 EXTENDED_ARG             1
+           2176 STORE_NAME             447 (明而然而所说用以虎人和里道到雨生和也)
+           2178 LOAD_CONST              22 (26)
+           2180 EXTENDED_ARG             1
+           2182 STORE_NAME             448 (风来无事里星风海生有风日梦)
+           2184 LOAD_CONST              14 (28)
+           2186 EXTENDED_ARG             1
+           2188 STORE_NAME             449 (人后光以同秋于人法风事有可风的然)
+           2190 LOAD_CONST              25 (29)
+           2192 EXTENDED_ARG             1
+           2194 STORE_NAME             450 (大会冬到事学雨是就梦秋经经之)
+           2196 LOAD_CONST               0 (13)
+           2198 EXTENDED_ARG             1
+           2200 STORE_NAME             451 (经此会海和然夏中到梦可冬)
+           2202 LOAD_CONST               8 (25)
+           2204 EXTENDED_ARG             1
+           2206 STORE_NAME             452 (可有生煌龙可道之此不说后后)
+           2208 LOAD_CONST              13 (18)
+           2210 EXTENDED_ARG             1
+           2212 STORE_NAME             453 (里霜一雨风冬出同可后冬了生)
+           2214 LOAD_CONST               2 (27)
+           2216 EXTENDED_ARG             1
+           2218 STORE_NAME             454 (说光要也后树夏生说要人之一)
+           2220 LOAD_CONST              27 (8)
+           2222 EXTENDED_ARG             1
+           2224 STORE_NAME             455 (龙然以道要有雪风就秋春梦日来学生就也出)
+           2226 LOAD_CONST              25 (29)
+           2228 EXTENDED_ARG             1
+           2230 STORE_NAME             456 (云不的梦梦无虎明可大笑春此梦学)
+           2232 LOAD_CONST              13 (18)
+           2234 EXTENDED_ARG             1
+           2236 STORE_NAME             457 (国说此作煌之大然是来事霞会)
+           2238 LOAD_CONST               3 (22)
+           2240 EXTENDED_ARG             1
+           2242 STORE_NAME             458 (国学梦然会霜会龙光一云)
+           2244 LOAD_CONST              10 (17)
+           2246 EXTENDED_ARG             1
+           2248 STORE_NAME             459 (明到后以风以一作不秋海国于大海里到煌明可)
+           2250 LOAD_CONST              24 (11)
+           2252 EXTENDED_ARG             1
+           2254 STORE_NAME             460 (龙和笑不之要之的也生学笑树大道法龙)
+           2256 LOAD_CONST              28 (16)
+           2258 EXTENDED_ARG             1
+           2260 STORE_NAME             461 (所而同虎日道会道要此就煌光)
+           2262 LOAD_CONST              11 (20)
+           2264 EXTENDED_ARG             1
+           2266 STORE_NAME             462 (星光光此风而后事国明海龙说明道夏霞夏来冬)
+           2268 LOAD_CONST              34 (12)
+           2270 EXTENDED_ARG             1
+           2272 STORE_NAME             463 (后出明树所以了所也学虎中明中到冬之)
+           2274 LOAD_CONST              16 (31)
+           2276 EXTENDED_ARG             1
+           2278 STORE_NAME             464 (笑然然霞冬笑虎了光冬风)
+           2280 LOAD_CONST              24 (11)
+           2282 EXTENDED_ARG             1
+           2284 STORE_NAME             465 (就煌事也星经事说道然有于雪之在有大在一和)
+           2286 LOAD_CONST               6 (19)
+           2288 EXTENDED_ARG             1
+           2290 STORE_NAME             466 (无国说霞道出一和云光树以作里出作不然事)
+           2292 LOAD_CONST              10 (17)
+           2294 EXTENDED_ARG             1
+           2296 STORE_NAME             467 (用同会风海于在会煌了国同)
+           2298 LOAD_CONST               0 (13)
+           2300 EXTENDED_ARG             1
+           2302 STORE_NAME             468 (经云是无光了里中事也春会所在来夏和人了道)
+           2304 LOAD_CONST              34 (12)
+           2306 EXTENDED_ARG             1
+           2308 STORE_NAME             469 (煌星在人的笑行日是冬星以)
+           2310 LOAD_CONST              20 (14)
+           2312 EXTENDED_ARG             1
+           2314 STORE_NAME             470 (光出煌后一春秋云同日龙说)
+           2316 LOAD_CONST              20 (14)
+           2318 EXTENDED_ARG             1
+           2320 STORE_NAME             471 (不风之于所然此光后春明说要道道以可)
+           2322 LOAD_CONST              27 (8)
+           2324 EXTENDED_ARG             1
+           2326 STORE_NAME             472 (是风同春同风生事法事冬大用后)
+           2328 LOAD_CONST              35 (38)
+           2330 EXTENDED_ARG             1
+           2332 STORE_NAME             473 (明秋要云于有法用日雨就)
+           2334 LOAD_CONST               1 (21)
+           2336 EXTENDED_ARG             1
+           2338 STORE_NAME             474 (梦秋雨生也煌星不生国有就无作大了而里同有)
+           2340 LOAD_CONST              22 (26)
+           2342 EXTENDED_ARG             1
+           2344 STORE_NAME             475 (国也后日就同可也行不会人夏树)
+           2346 LOAD_CONST               8 (25)
+           2348 EXTENDED_ARG             1
+           2350 STORE_NAME             476 (霜雨然而一里一龙生有是霜夏要一冬光)
+           2352 LOAD_CONST              21 (30)
+           2354 EXTENDED_ARG             1
+           2356 STORE_NAME             477 (的树来以事人用光会霞雪所)
+           2358 LOAD_CONST              31 (24)
+           2360 EXTENDED_ARG             1
+           2362 STORE_NAME             478 (说霞了经然树笑是而虎霜梦说的之是日以是)
+           2364 LOAD_CONST               3 (22)
+           2366 EXTENDED_ARG             1
+           2368 STORE_NAME             479 (同的冬事经冬的而道明作法之道在事而)
+           2370 LOAD_CONST               8 (25)
+           2372 EXTENDED_ARG             1
+           2374 STORE_NAME             480 (经夏无海无一秋霜了霜出云)
+           2376 LOAD_CONST              12 (32)
+           2378 EXTENDED_ARG             1
+           2380 STORE_NAME             481 (无然冬春了了霜里会笑雨日)
+           2382 LOAD_CONST               8 (25)
+           2384 EXTENDED_ARG             1
+           2386 STORE_NAME             482 (来虎日一而后然大明梦)
+           2388 LOAD_CONST              20 (14)
+           2390 EXTENDED_ARG             1
+           2392 STORE_NAME             483 (春人后树作国一要有一于)
+           2394 LOAD_CONST               6 (19)
+           2396 EXTENDED_ARG             1
+           2398 STORE_NAME             484 (龙事出霜大一有生龙梦法)
+           2400 LOAD_CONST               3 (22)
+           2402 EXTENDED_ARG             1
+           2404 STORE_NAME             485 (然同所也然是光后到秋同学法雨春)
+           2406 LOAD_CONST              21 (30)
+           2408 EXTENDED_ARG             1
+           2410 STORE_NAME             486 (秋于有而在大来星海笑来了的光梦)
+           2412 LOAD_CONST              26 (23)
+           2414 EXTENDED_ARG             1
+           2416 STORE_NAME             487 (有于明雪夏无笑道一此不来春就用和不)
+           2418 LOAD_CONST              28 (16)
+           2420 EXTENDED_ARG             1
+           2422 STORE_NAME             488 (风会可光风可学后雨事在作雪星所就会日)
+           2424 LOAD_CONST              29 (7)
+           2426 EXTENDED_ARG             1
+           2428 STORE_NAME             489 (于而不雪于日然星用中里不冬说)
+           2430 LOAD_CONST              10 (17)
+           2432 EXTENDED_ARG             1
+           2434 STORE_NAME             490 (要到里星用煌雪光而用一生国出树龙要后同)
+           2436 LOAD_CONST              13 (18)
+           2438 EXTENDED_ARG             1
+           2440 STORE_NAME             491 (在事雨人说虎也道国以光经秋经也可龙虎)
+           2442 LOAD_CONST              13 (18)
+           2444 EXTENDED_ARG             1
+           2446 STORE_NAME             492 (同后和道风煌夏之出人煌到云)
+           2448 LOAD_CONST              16 (31)
+           2450 EXTENDED_ARG             1
+           2452 STORE_NAME             493 (龙一而煌来煌以光霜作)
+           2454 LOAD_CONST              11 (20)
+           2456 EXTENDED_ARG             1
+           2458 STORE_NAME             494 (而梦然于霞大用道之说)
+           2460 LOAD_CONST               8 (25)
+           2462 EXTENDED_ARG             1
+           2464 STORE_NAME             495 (和不事来里煌霜是以在在国明风到此也大)
+           2466 LOAD_CONST              22 (26)
+           2468 EXTENDED_ARG             1
+           2470 STORE_NAME             496 (说而是道和云人生霞日了到是笑龙)
+           2472 LOAD_CONST              16 (31)
+           2474 EXTENDED_ARG             1
+           2476 STORE_NAME             497 (要风也说以了到行霜有学说学和一经)
+           2478 LOAD_CONST              15 (9)
+           2480 EXTENDED_ARG             1
+           2482 STORE_NAME             498 (道同里说生也明虎来道龙不此)
+           2484 LOAD_CONST              25 (29)
+           2486 EXTENDED_ARG             1
+           2488 STORE_NAME             499 (用树秋冬经不了经法了)
+
+  2        2490 LOAD_CONST              36 (0)
+           2492 LOAD_CONST              37 (None)
+           2494 EXTENDED_ARG             1
+           2496 IMPORT_NAME            500 (os)
+           2498 EXTENDED_ARG             1
+           2500 STORE_NAME             500 (os)
+
+  3        2502 PUSH_NULL
+           2504 EXTENDED_ARG             1
+           2506 LOAD_NAME              501 (print)
+           2508 LOAD_CONST              38 ('--- malware succesfully executed ---')
+           2510 UNPACK_SEQUENCE          1
+           2514 CALL                     1
+           2522 CACHE
+           2524 POP_TOP
+
+  4        2526 PUSH_NULL
+           2528 EXTENDED_ARG             1
+           2530 LOAD_NAME              501 (print)
+           2532 LOAD_CONST              39 ('enumerating victim system:')
+           2534 UNPACK_SEQUENCE          1
+           2538 CALL                     1
+           2546 CACHE
+           2548 POP_TOP
+
+  5        2550 PUSH_NULL
+           2552 EXTENDED_ARG             1
+           2554 LOAD_NAME              500 (os)
+           2556 EXTENDED_ARG             1
+           2558 LOAD_ATTR              502 (然而光冬以行霞而会要在一国海)
+           2578 CACHE
+           2580 CACHE
+           2582 CACHE
+           2584 POP_TOP
+
+  6        2586 PUSH_NULL
+           2588 EXTENDED_ARG             1
+           2590 LOAD_NAME              500 (os)
+           2592 EXTENDED_ARG             1
+           2594 LOAD_ATTR              503 (NULL|self + 然而光冬以行霞而会要在一国海)
+           2614 CACHE
+           2616 CACHE
+           2618 LOAD_CONST              41 ('SK-CERT{w0w0w0w0_u_f0und_m33333_u_Pr0_M4lw_4n4ly57_6j}')
+           2620 COMPARE_OP               3 (<)
+           2624 CACHE
+           2626 POP_JUMP_IF_FALSE       14 (to 2656)
+
+  7        2628 PUSH_NULL
+           2630 EXTENDED_ARG             1
+           2632 LOAD_NAME              501 (print)
+           2634 LOAD_CONST              42 ('-------\npersistence added\nransomware will be silently executed in 5 minutes\n')
+           2636 UNPACK_SEQUENCE          1
+           2640 CALL                     1
+           2648 CACHE
+           2650 POP_TOP
+           2652 LOAD_CONST              37 (None)
+           2654 RETURN_VALUE
+
+  6     >> 2656 LOAD_CONST              37 (None)
+           2658 RETURN_VALUE

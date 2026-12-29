@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'nonce-<%= nonce %>'; style-src 'self' 'unsafe-inline' *; img-src 'self' data: *; font-src 'self' *; connect-src 'self' *;">
+  <title>Admin Panel - CachePhantom</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav>
+    <span>CachePhantom</span>
+    <a href="/dashboard">Dashboard</a>
+    <span>Admin: <%= user.username %></span>
+  </nav>
+  <div class="container">
+    <h2>Admin Panel</h2>
+
+    <div class="section">
+      <h3>Secrets Access</h3>
+      <p>View sensitive data:</p>
+      <a id="secrets-link" href="/admin/secrets?token=<%= adminToken %>">View Secrets</a>
+    </div>
+
+    <div class="section">
+      <h3>Prerender Configuration</h3>
+      <script nonce="<%= nonce %>" type="speculationrules">
+        {
+          "prerender": [
+            {
+              "where": { "selector_matches": "a[href*='/admin/secrets']" },
+              "eagerness": "moderate"
+            }
+          ]
+        }
+      </script>
+      <p>Speculation rules are active for admin endpoints.</p>
+    </div>
+  </div>
+</body>
+</html>

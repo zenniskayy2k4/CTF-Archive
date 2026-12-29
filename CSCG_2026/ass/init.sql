@@ -1,0 +1,20 @@
+DROP DATABASE IF EXISTS `ass`;
+CREATE DATABASE `ass` DEFAULT CHARACTER SET utf8mb4;
+
+USE `ass`;
+
+CREATE USER IF NOT EXISTS 'ass'@'%' IDENTIFIED BY '9lbeHAPRhN1SQ5YtOxUqfNIw';
+
+GRANT SELECT, INSERT ON `ass`.* TO 'ass'@'%';
+
+FLUSH PRIVILEGES;
+
+DROP TABLE IF EXISTS `users`;
+CREATE TABLE `users` (
+    `id`           INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    `principal`    VARCHAR(256) NOT NULL UNIQUE,
+    `token`        VARCHAR(256) NOT NULL,
+    `region`       VARCHAR(32) NOT NULL,
+    `admin`        BOOLEAN NOT NULL DEFAULT FALSE,
+    PRIMARY KEY (`id`)
+);

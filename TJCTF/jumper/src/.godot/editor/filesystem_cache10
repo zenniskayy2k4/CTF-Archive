@@ -1,0 +1,12 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1778979131
+16x16black.png::CompressedTexture2D::6065553500095901278::1778979065::1778979065::1::::<><><>0<>0<>9c8532b4c4fb3d7f15218320d30100d6<>res://.godot/imported/16x16black.png-73360077dd9b883e359acd1d7a65130d.ctex::
+f.tscn::PackedScene::991369214885791538::1778979065::0::1::::<><><>0<>0<><>::
+gdre_export.log::TextFile::-1::1778979066::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::4443587948407048578::1778979065::1778979065::1::::<><><>0<>0<>b8f4ad7743ea63ece26c1f1b8911a3f5<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+player.gd::GDScript::2532884650611058476::1778979065::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::351815886339316871::1778979065::0::1::::<><><>0<>0<><>::uid://bcc7ifulbbcmu::::res://player.gd
+tileset.tres::TileSet::442451831729298687::1778979065::0::1::::<><><>0<>0<><>::uid://csog1rvqd85sk::::res://16x16black.png
+tjctf-circle.png::CompressedTexture2D::8419714151845209187::1778979065::1778979065::1::::<><><>0<>0<>de357bb536dc689467285136ac36f8ba<>res://.godot/imported/tjctf-circle.png-c38feb2447fbcb89dde610a86e50ff98.ctex::
+world.gd::GDScript::6598018107552923088::1778979065::0::1::::<>Node2D<><>0<>0<><>::
+world.tscn::PackedScene::1982778444010738036::1778979065::0::1::::<><><>0<>0<><>::uid://c1aenn0s8lpx5::::res://world.gd<>uid://gkld8jtp6016::::res://tileset.tres<>uid://faomd261ocrn::::res://player.tscn

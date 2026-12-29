@@ -1,0 +1,56 @@
+E:\Cyber Security\CTF\UniVsThreats26 Quals\Starfield Relay>crackme.exe
+Stage 1/10: recover and enter the base prefix (4 chars)
+enter base prefix (4 chars): UVT{
+Great! Stage 1/10 done.
+
+Next:
+Stage 2/10: enter the 3-char fragment
+enter fragment (3 chars): Kr4
+Great! Stage 2/10 done.
+
+Next:
+Stage 3/10: enter the stage2 token (8 chars)
+enter stage2 token (8 chars): st4rG4te
+Great! Stage 3/10 done.
+
+Next:
+Stage 4/10: enter the token (8 chars)
+enter token (8 chars): pR0b3Z3n
+Great! Stage 4/10 done.
+
+Next:
+Stage 5/10: execute the VM (no input)
+Great! Stage 5/10 done.
+
+Next:
+Stage 6/10: extract the embedded stage2 payload (no input)
+stage5: payload already extracted (hash match)
+stage5: continue in: E:\Cyber Security\CTF\UniVsThreats26 Quals\Starfield Relay\uvt_crackme_work\stage2
+Great! Stage 6/10 done.
+
+Next:
+Stage 7/10: decode starfield pings and enter the recovered fragment
+  file: E:\Cyber Security\CTF\UniVsThreats26 Quals\Starfield Relay\uvt_crackme_work\stage2\starfield_pings\pings.txt
+enter fragment: uR_pR0b3Z_xTND-
+Great! Stage 7/10 done.
+
+Next:
+Stage 8/10: recover the hidden hint from logs and enter the decoded fragment
+  file: E:\Cyber Security\CTF\UniVsThreats26 Quals\Starfield Relay\uvt_crackme_work\stage2\logs\system.log
+enter fragment: I_h1D3_in_l0Gz_
+Great! Stage 8/10 done.
+
+Next:
+Stage 9/10: find the island in the void container and enter the extracted fragment
+  file: E:\Cyber Security\CTF\UniVsThreats26 Quals\Starfield Relay\uvt_crackme_work\stage2\void\zen_void.bin
+enter fragment: 1n_v01D_
+Great! Stage 9/10 done.
+
+Next:
+Stage 10/10: final: compute the last fragment and enter it
+  file: E:\Cyber Security\CTF\UniVsThreats26 Quals\Starfield Relay\uvt_crackme_work\stage2\void\zen_void.bin
+enter fragment: iN_ZEN}
+Great! Stage 10/10 done.
+UVT{Kr4cK_M3_N0w-cR4Km3_THEN-5T4rf13Ld_piNgS_uR_pR0b3Z_xTND-I_h1D3_in_l0Gz_1n_v01D_iN_ZEN}
+
+E:\Cyber Security\CTF\UniVsThreats26 Quals\Starfield Relay>

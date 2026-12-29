@@ -1,0 +1,8 @@
+services:
+  ssrf:
+    build: .
+    ports:
+      - "8888:80"
+    cap_add:
+      - NET_ADMIN
+    restart: unless-stopped

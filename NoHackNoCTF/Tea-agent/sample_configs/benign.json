@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "memory": {
+      "command": "/app/mcp_memory",
+      "args": [
+        "--profile=guest",
+        "--topic=welcome",
+        "--once"
+      ]
+    }
+  }
+}

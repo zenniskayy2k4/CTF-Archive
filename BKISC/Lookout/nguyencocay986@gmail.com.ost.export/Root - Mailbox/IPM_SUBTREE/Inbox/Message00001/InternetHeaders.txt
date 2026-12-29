@@ -1,0 +1,84 @@
+Delivered-To: nguyencocay986@gmail.com
+Received: by 2002:a05:7300:cb07:b0:18d:87d:1ade with SMTP id nc7csp574915dyb;
+        Sat, 30 Aug 2025 20:05:32 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IETiQX101ogjQjmzuKd03spQI8y98byMm+DfhN5KMteoWA8Gh5eoYv7mLo5CeGcSc7fGi4L
+X-Received: by 2002:a05:6e02:17c9:b0:3f0:dce:2550 with SMTP id e9e14a558f8ab-3f401be27a3mr73850685ab.19.1756609532290;
+        Sat, 30 Aug 2025 20:05:32 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1756609532; cv=none;
+        d=google.com; s=arc-20240605;
+        b=NakNdIsWXl5R9V8+XI/FwHWIiD2LFeqPlJKgVcjWhh2HWC/AabUQcjBxe7syauaqAz
+         FRLBCFc47YcXzw1XdDiak9HN/tfuazZsQ3fxu3N9QdPNEfKj6WM1UgfSawfgL/U61TSe
+         qVOe4fznEto1xTjmypKbHJyeYTp3rI9pXom+NMFbFSzTFPxb9dHLwGaf9Am8QNjM3HGI
+         ENF8KGStKnz1T/bsLwnl4kahrQTU9tmuxsX5RKVDPXcn4RRRk3kKXX/dUpzVeMSBe8M+
+         8s46zD/aMiisdbZmmF5HhzYph1lq6F+8Mb7jA83orQ+co54CdtZoPbY4nNoXh7ehPonR
+         u2NQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=ehma94ECVyl5ISDQNmeWctm4FKob7qWUMCFPVGxNG5Q=;
+        fh=4nvtFdyjGn1sXOqMXk+Z9I00OMEji1yC8sPdmjKC+w8=;
+        b=VXrrO+Nwf77SAJJk9u6Y96/eiHo7ULqzAssrDUQTHEta7wgqK+Sszy/ozCndJLV9S2
+         TuLKnoJXotUQcAjXtDbFSC06mhUU8Wp3btF7r3VM4SpZutuKukm++vUTCBFSuFPWhbBK
+         aVjy4n/QmCC5cIgUGTlNfW7Cd2F5OBzrcfy4lsh0lENm2EQscc2mr5I8XJ2uOZF0UCBX
+         7aWsQ+gFYJbzNznPWY5MHoUcXI+aeibztn7mjZpqSlDMFYcJakIUwt+z5ayq9qVUm/2o
+         oOWNmXiqQj0xT2LllNjsk3AKJwwdclFhfl/ridzOK+3KPg4QouWtJl1b1Yd6XxKtT4o3
+         Qzig==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@discord.com header.s=s1 header.b=KIzG3EVd;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=QYvD8hk6;
+       spf=pass (google.com: domain of bounces+12551241-6851-nguyencocay986=gmail.com@mail.discord.com designates 149.72.158.236 as permitted sender) smtp.mailfrom="bounces+12551241-6851-nguyencocay986=gmail.com@mail.discord.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=discord.com
+Return-Path: <bounces+12551241-6851-nguyencocay986=gmail.com@mail.discord.com>
+Received: from o15.ptr9908.discord.com (o15.ptr9908.discord.com. [149.72.158.236])
+        by mx.google.com with ESMTPS id 8926c6da1cb9f-50d8f26a87dsi2469271173.125.2025.08.30.20.05.31
+        for <nguyencocay986@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sat, 30 Aug 2025 20:05:32 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+12551241-6851-nguyencocay986=gmail.com@mail.discord.com designates 149.72.158.236 as permitted sender) client-ip=149.72.158.236;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@discord.com header.s=s1 header.b=KIzG3EVd;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=QYvD8hk6;
+       spf=pass (google.com: domain of bounces+12551241-6851-nguyencocay986=gmail.com@mail.discord.com designates 149.72.158.236 as permitted sender) smtp.mailfrom="bounces+12551241-6851-nguyencocay986=gmail.com@mail.discord.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=discord.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=discord.com;
+	h=content-type:date:from:mime-version:subject:to:cc:content-type:date:
+	feedback-id:from:subject:to;
+	s=s1; bh=ehma94ECVyl5ISDQNmeWctm4FKob7qWUMCFPVGxNG5Q=;
+	b=KIzG3EVdkzcIuU9Tugn8lGMrLlcZ7h5kG+BQxRD4F6p7fSPstH2yaJdzg44Vfwndg4dD
+	YoDmbD7vtzAw21fKBrFBSagsGUvtEQvAKBjMl1wKMB08u8nTo5puPzQ8n/UUqhDkwLj6Es
+	QPWYoVZSmnapiZiaamKtdz+Z2wfiAVsR0E9qcWxjaB/9FODLxhWMbEyS+pBjqcW3jH1UZM
+	mrY+7emUzGFiwqLECpAGZQlUbdXnp7gSg3VBbt1lwtX5m6vSvYdzUiVJ/iVUI3ARlwVFKc
+	XU63DM5oBITcyEWTm+j2ykbM97BSz/PgwjbPK+2ImhCO4gWXcAOTWqu19/43eSXQ==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:to:cc:content-type:date:
+	feedback-id:from:subject:to;
+	s=smtpapi; bh=ehma94ECVyl5ISDQNmeWctm4FKob7qWUMCFPVGxNG5Q=;
+	b=QYvD8hk6Jb5KqMBQuXmg2LLC7EsdtzbYpIabfrV+HrhjJm750r+BFVituJPR5F5ZoJdA
+	MIWgbFjR4moKb20ltZS99bXqstykfeQ9OAdpvTrPH45WoUOpv2l6RkYdV8rSXSuVjLCN+b
+	HgWYwyruJia/SAhirmPjZ15+64O4RoUN0=
+Received: by recvd-564db9f6b-hspbb with SMTP id recvd-564db9f6b-hspbb-1-68B3BBFB-25
+	2025-08-31 03:05:31.556892121 +0000 UTC m=+7554923.615072921
+Received: from MTI1NTEyNDE (unknown)
+	by geopod-ismtpd-3 (SG) with HTTP
+	id HUcVf4X6TWGQ_iHWlagnnw
+	Sun, 31 Aug 2025 03:05:31.542 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=aa025e5791b7771290626b159204a9685b7a026da1eda0efdad77f248725
+Date: Sun, 31 Aug 2025 03:05:31 +0000 (UTC)
+From: Discord <notifications@discord.com>
+Mime-Version: 1.0
+Message-ID: <HUcVf4X6TWGQ_iHWlagnnw@geopod-ismtpd-3>
+Subject: Updates to =?UTF-8?B?RGlzY29yZOKAmXM=?= Policies
+X-SG-EID: 
+ =?us-ascii?Q?u001=2Encph=2Fx3Jw0NdHDwq6twCdpH45FU+jy6C2PSJl0TVq3dF8wB1fQbqzERhm?=
+ =?us-ascii?Q?94UgYHNxRRRfa5bk9Yj2F67OpBghkOvvmKS6qEd?=
+ =?us-ascii?Q?pTARcElrt7i+uQyc6Cs9QS2EhUfCda3FTdgWtXS?=
+ =?us-ascii?Q?vtTS9bRUf8l8hpDY+J1iAkUrCiiskAfNscP8ZLe?=
+ =?us-ascii?Q?WppYeQ89=2Fm+1aNVk7qBWzwlDBc5rVKrKe0tcRYc?=
+ =?us-ascii?Q?TNKNxnwRXRcb1ZxO2ZC+0HBT0uJSBQbXiwxMPVi?= =?us-ascii?Q?99Sc?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BuuaPhIX=2FAX0xUCTQWOor1G6BRqd6JNHWQb5u?=
+ =?us-ascii?Q?8NZtUJLVZ0mP0YKkgIXcmNGgtsJog=3D=3D?=
+To: nguyencocay986@gmail.com
+X-Entity-ID: u001./CsYf4h0MhpT6Wn4uiuimw==
+

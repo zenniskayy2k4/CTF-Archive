@@ -1,0 +1,40 @@
+networks:
+  ctf-net:
+    driver: bridge
+
+services:
+  express_app:
+    build: ./sso_server
+    container_name: express_sso
+    restart: unless-stopped
+    networks:
+      - ctf-net
+    environment:
+      EXPRESS_DEBUG: ${EXPRESS_DEBUG}
+
+  flag_app:
+    build:
+      context: ./flag_server
+      args:
+        FLAG: ${FLAG1}
+        APACHE_DEBUG: ${APACHE_DEBUG}
+    ports:
+      - "8888:80"
+    restart: unless-stopped
+    environment:
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+    networks:
+      - ctf-net
+
+  redis:
+    image: redis:7
+    container_name: redis_ctf
+    command: >
+      sh -c "redis-server --protected-mode no &
+             sleep 2 &&
+             redis-cli SET ctf_flag '${FLAG}' &&
+             wait
+             "
+    networks:
+      - ctf-net

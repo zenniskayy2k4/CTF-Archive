@@ -1,0 +1,359 @@
+Feb 23 19:09:31 localhost bootlog[0]: BOOT_TIME 1771902571 0
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.cdscheduler" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.install" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.authd" sharing output destination "/var/log/asl" with ASL Module "com.apple.asl".
+	Output parameters from ASL Module "com.apple.asl" override any specified in ASL Module "com.apple.authd".
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.authd" sharing output destination "/var/log/system.log" with ASL Module "com.apple.asl".
+	Output parameters from ASL Module "com.apple.asl" override any specified in ASL Module "com.apple.authd".
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.authd" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.eventmonitor" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.mail" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.performance" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.iokit.power" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.contacts.ContactsAutocomplete" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.mkb" sharing output destination "/private/var/log/keybagd.log" with ASL Module "com.apple.mkb.internal".
+	Output parameters from ASL Module "com.apple.mkb.internal" override any specified in ASL Module "com.apple.mkb".
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.mkb" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:34 localhost syslogd[55]: Configuration Notice:
+	ASL Module "com.apple.MessageTracer" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 23 19:09:35 localhost syslogd[55]: ASL Sender Statistics
+Feb 23 19:09:48 Apple-Virtual-Machine-1 Language Chooser[169]: Creating connection
+Feb 23 19:09:48 Apple-Virtual-Machine-1 Language Chooser[169]: Connection = 0x600003c38c80, callers = (
+	    "<IASUPCaller: 0x600000f3c2f0>"
+	)
+Feb 23 19:09:48 Apple-Virtual-Machine-1 Language Chooser[169]: client 0x60000180e300: phaseName = "Language Chooser", registering connection
+Feb 23 19:09:48 Apple-Virtual-Machine-1 Language Chooser[169]: client 0x60000180e300: phaseName = "Language Chooser" was created
+Feb 23 19:09:54 Apple-Virtual-Machine-1 Language Chooser[169]: client 0x60000180e300: phaseName = "Language Chooser", hide progress UI called
+Feb 23 19:09:54 Apple-Virtual-Machine-1 Language Chooser[169]: ISAP: hide progress UI called
+Feb 23 19:10:48 Apple-Virtual-Machine-1 Language Chooser[169]: client 0x60000180e300: phaseName = "Language Chooser" is already finished
+Feb 23 19:11:18 --- last message repeated 1 time ---
+Feb 23 19:11:23 Apple-Virtual-Machine-1 loginwindow[91]: USER_PROCESS: 91 console
+Feb 23 19:11:25 Apple-Virtual-Machine-1 loginwindow[91]: DEAD_PROCESS: 91 console
+Feb 23 19:11:26 Apple-Virtual-Machine-1 loginwindow[91]: USER_PROCESS: 91 console
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: Creating connection
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: Connection = 0x6000014a40a0, callers = (
+	    "<IASUPCaller: 0x6000027a03e0>"
+	)
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: client 0x6000030a0240: phaseName = "Setup Assistant", registering connection
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: client 0x6000030a0240: phaseName = "Setup Assistant" was created
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: client 0x6000030a0240: phaseName = "Setup Assistant" is done
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: ISAP: Done with Phase "Setup Assistant"
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: client 0x6000030a0240: phaseName = "Setup Assistant", hide progress UI called
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: ISAP: hide progress UI called
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Language Chooser[169]: Calling completion handler for 0x60000180e300
+Feb 23 19:11:27 Apple-Virtual-Machine-1 Setup Assistant[418]: Calling completion handler for 0x6000030a0240
+Feb 23 19:11:28 Apple-Virtual-Machine-1 Setup Assistant[418]: client 0x6000030a0240: phaseName = "Setup Assistant" is being released
+Feb 23 19:11:28 Apple-Virtual-Machine-1 Setup Assistant[418]: Releasing Connection
+Feb 23 19:11:36 Apple-Virtual-Machine-1 Setup Assistant[418]: The connection was interrupted, calling interruption handlers
+Feb 23 19:14:50 wilsons-Virtual-Machine loginwindow[878]: USER_PROCESS: 878 console
+Feb 23 19:15:54 wilsons-Virtual-Machine mbsystemadministration[387]: Clearing phase info
+Feb 23 19:15:54 wilsons-Virtual-Machine mbsystemadministration[387]: calling progress app remoteObjectProxy
+Feb 23 19:15:54 wilsons-Virtual-Machine mbsystemadministration[387]: Creating connection
+Feb 23 19:15:54 wilsons-Virtual-Machine mbsystemadministration[387]: Connection = 0x1298404c0, callers = (
+	    "<IASUPCaller: 0x12863c9c0>"
+	)
+Feb 23 19:15:55 wilsons-Virtual-Machine mbsystemadministration[387]: version = 2
+Feb 23 19:15:55 wilsons-Virtual-Machine mbsystemadministration[387]: isModernOS = 1
+Feb 23 19:15:58 wilsons-Virtual-Machine mbsystemadministration[387]: The connection was interrupted, calling interruption handlers
+Feb 23 19:16:11 wilsons-Virtual-Machine sessionlogoutd[1210]: DEAD_PROCESS: 878 console
+Feb 23 19:16:11 wilsons-Virtual-Machine shutdown[1211]: SHUTDOWN_TIME: 1771902971 265161
+Feb 25 05:06:55 localhost bootlog[0]: BOOT_TIME 1772024815 0
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.cdscheduler" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.install" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.authd" sharing output destination "/var/log/asl" with ASL Module "com.apple.asl".
+	Output parameters from ASL Module "com.apple.asl" override any specified in ASL Module "com.apple.authd".
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.authd" sharing output destination "/var/log/system.log" with ASL Module "com.apple.asl".
+	Output parameters from ASL Module "com.apple.asl" override any specified in ASL Module "com.apple.authd".
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.authd" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.eventmonitor" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.mail" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.performance" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.iokit.power" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.contacts.ContactsAutocomplete" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.mkb" sharing output destination "/private/var/log/keybagd.log" with ASL Module "com.apple.mkb.internal".
+	Output parameters from ASL Module "com.apple.mkb.internal" override any specified in ASL Module "com.apple.mkb".
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.mkb" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:05 localhost syslogd[101]: Configuration Notice:
+	ASL Module "com.apple.MessageTracer" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 05:07:06 localhost syslogd[101]: ASL Sender Statistics
+Feb 23 19:15:45 192 loginwindow[166]: Clearing phase info
+Feb 23 19:15:45 192 loginwindow[166]: calling progress app remoteObjectProxy
+Feb 23 19:15:45 192 loginwindow[166]: Creating connection
+Feb 23 19:15:45 192 loginwindow[166]: Connection = 0x600001a08460, callers = (
+	    "<IASUPCaller: 0x600002910830>"
+	)
+Feb 23 19:15:46 192 loginwindow[166]: version = 2
+Feb 23 19:15:46 192 loginwindow[166]: isModernOS = 1
+Feb 23 19:15:46 192 loginwindow[166]: Add phase named "IOKit Boot", progress 34.082031, delayInSeconds 0
+Feb 23 19:15:46 192 loginwindow[166]: Add phase named "loginwindow Boot", progress 65.917969, delayInSeconds -1
+Feb 23 19:15:46 192 loginwindow[166]: Connection = 0x600001a08460, callers = (
+	    "<IASUPCaller: 0x600002910830>",
+	    "<IASUPCaller: 0x60000290c0b0>"
+	)
+Feb 23 19:15:46 192 loginwindow[166]: client 0x600003e21040: phaseName = "loginwindow Boot", registering connection
+Feb 23 19:15:46 192 loginwindow[166]: client 0x600003e21040: phaseName = "loginwindow Boot" was created
+Feb 23 19:15:46 192 loginwindow[166]: Connection = 0x600001a08460, callers = (
+	    "<IASUPCaller: 0x600002910830>",
+	    "<IASUPCaller: 0x60000290c0b0>",
+	    "<IASUPCaller: 0x600002904970>"
+	)
+Feb 23 19:15:46 192 loginwindow[166]: client 0x600003e11d40: phaseName = "IOKit Boot", registering connection
+Feb 23 19:15:46 192 loginwindow[166]: client 0x600003e11d40: phaseName = "IOKit Boot" was created
+Feb 23 19:15:46 192 loginwindow[166]: client 0x600003e11d40: phaseName = "IOKit Boot", show progress UI called
+Feb 23 19:15:46 192 loginwindow[166]: ISAP: Show progress UI called
+Feb 23 19:15:46 192 loginwindow[166]: client 0x600003e11d40: phaseName = "IOKit Boot" is done
+Feb 23 19:15:46 192 loginwindow[166]: ISAP: Done with Phase "IOKit Boot"
+Feb 23 19:15:46 192 loginwindow[166]: client 0x600003e11d40: phaseName = "IOKit Boot" is being released
+Feb 23 19:15:46 192 loginwindow[166]: Releasing Connection
+Feb 23 19:15:46 192 loginwindow[166]: client 0x600003e21040: handler = 0x600002512370
+Feb 25 05:07:48 192 loginwindow[166]: client 0x600003e21040: phaseName = "loginwindow Boot" is done
+Feb 25 05:07:48 192 loginwindow[166]: ISAP: Done with Phase "loginwindow Boot"
+Feb 25 05:07:49 192 loginwindow[166]: Calling completion handler for 0x600003e21040
+Feb 25 05:07:49 192 loginwindow[166]: client 0x600003e21040: phaseName = "loginwindow Boot" is already done
+Feb 25 05:07:49 192 loginwindow[166]: client 0x600003e21040: phaseName = "loginwindow Boot", hide progress UI called
+Feb 25 05:07:49 192 loginwindow[166]: ISAP: hide progress UI called
+Feb 25 05:07:49 192 loginwindow[166]: client 0x600003e21040: phaseName = "loginwindow Boot" is being released
+Feb 25 05:07:49 192 loginwindow[166]: Releasing Connection
+Feb 25 05:07:54 192 loginwindow[166]: The connection was interrupted, calling interruption handlers
+Feb 25 05:08:17 192 loginwindow[166]: There is still an active connection
+Feb 25 05:08:49 192 loginwindow[166]: There is still an active connection
+Feb 25 05:09:23 192 loginwindow[166]: USER_PROCESS: 166 console
+Feb 25 05:09:51 192 login[590]: USER_PROCESS: 590 ttys000
+Feb 25 05:17:17 192 syslogd[101]: ASL Sender Statistics
+Feb 25 05:22:50 192 login[590]: DEAD_PROCESS: 590 ttys000
+Feb 25 05:27:38 192 syslogd[101]: ASL Sender Statistics
+Feb 25 05:31:03 192 sessionlogoutd[1216]: DEAD_PROCESS: 166 console
+Feb 25 05:31:04 192 shutdown[1217]: SHUTDOWN_TIME: 1772026264 64430
+Feb 25 19:57:23 localhost bootlog[0]: BOOT_TIME 1772078243 0
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.cdscheduler" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.install" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.authd" sharing output destination "/var/log/asl" with ASL Module "com.apple.asl".
+	Output parameters from ASL Module "com.apple.asl" override any specified in ASL Module "com.apple.authd".
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.authd" sharing output destination "/var/log/system.log" with ASL Module "com.apple.asl".
+	Output parameters from ASL Module "com.apple.asl" override any specified in ASL Module "com.apple.authd".
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.authd" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.eventmonitor" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.mail" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.performance" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.iokit.power" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.contacts.ContactsAutocomplete" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.mkb" sharing output destination "/private/var/log/keybagd.log" with ASL Module "com.apple.mkb.internal".
+	Output parameters from ASL Module "com.apple.mkb.internal" override any specified in ASL Module "com.apple.mkb".
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.mkb" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:34 localhost syslogd[105]: Configuration Notice:
+	ASL Module "com.apple.MessageTracer" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 25 19:57:35 localhost syslogd[105]: ASL Sender Statistics
+Feb 25 19:57:45 192 loginwindow[170]: Clearing phase info
+Feb 25 19:57:45 192 loginwindow[170]: calling progress app remoteObjectProxy
+Feb 25 19:57:45 192 loginwindow[170]: Creating connection
+Feb 25 19:57:45 192 loginwindow[170]: Connection = 0x6000011846e0, callers = (
+	    "<IASUPCaller: 0x600002280870>"
+	)
+Feb 25 19:57:45 192 loginwindow[170]: version = 2
+Feb 25 19:57:45 192 loginwindow[170]: isModernOS = 1
+Feb 25 19:57:45 192 loginwindow[170]: Add phase named "IOKit Boot", progress 34.277344, delayInSeconds 0
+Feb 25 19:57:45 192 loginwindow[170]: Add phase named "loginwindow Boot", progress 65.722656, delayInSeconds -1
+Feb 25 19:57:45 192 loginwindow[170]: Connection = 0x6000011846e0, callers = (
+	    "<IASUPCaller: 0x600002280870>",
+	    "<IASUPCaller: 0x60000228c670>"
+	)
+Feb 25 19:57:45 192 loginwindow[170]: client 0x600003598ec0: phaseName = "loginwindow Boot", registering connection
+Feb 25 19:57:45 192 loginwindow[170]: client 0x600003598ec0: phaseName = "loginwindow Boot" was created
+Feb 25 19:57:45 192 loginwindow[170]: Connection = 0x6000011846e0, callers = (
+	    "<IASUPCaller: 0x600002280870>",
+	    "<IASUPCaller: 0x60000228c670>",
+	    "<IASUPCaller: 0x60000228c680>"
+	)
+Feb 25 19:57:45 192 loginwindow[170]: client 0x600003599040: phaseName = "IOKit Boot", registering connection
+Feb 25 19:57:45 192 loginwindow[170]: client 0x600003599040: phaseName = "IOKit Boot" was created
+Feb 25 19:57:45 192 loginwindow[170]: client 0x600003599040: phaseName = "IOKit Boot", show progress UI called
+Feb 25 19:57:45 192 loginwindow[170]: ISAP: Show progress UI called
+Feb 25 19:57:45 192 loginwindow[170]: client 0x600003599040: phaseName = "IOKit Boot" is done
+Feb 25 19:57:45 192 loginwindow[170]: ISAP: Done with Phase "IOKit Boot"
+Feb 25 19:57:45 192 loginwindow[170]: client 0x600003599040: phaseName = "IOKit Boot" is being released
+Feb 25 19:57:45 192 loginwindow[170]: Releasing Connection
+Feb 25 19:57:45 192 loginwindow[170]: client 0x600003598ec0: handler = 0x600002e96d60
+Feb 25 19:57:55 192 loginwindow[170]: client 0x600003598ec0: phaseName = "loginwindow Boot" is done
+Feb 25 19:57:55 192 loginwindow[170]: ISAP: Done with Phase "loginwindow Boot"
+Feb 25 19:57:55 192 loginwindow[170]: Calling completion handler for 0x600003598ec0
+Feb 25 19:57:55 192 loginwindow[170]: client 0x600003598ec0: phaseName = "loginwindow Boot" is already done
+Feb 25 19:57:55 192 loginwindow[170]: client 0x600003598ec0: phaseName = "loginwindow Boot", hide progress UI called
+Feb 25 19:57:55 192 loginwindow[170]: ISAP: hide progress UI called
+Feb 25 19:57:55 192 loginwindow[170]: client 0x600003598ec0: phaseName = "loginwindow Boot" is being released
+Feb 25 19:57:55 192 loginwindow[170]: Releasing Connection
+Feb 25 19:58:00 192 loginwindow[170]: The connection was interrupted, calling interruption handlers
+Feb 25 19:58:17 192 loginwindow[170]: USER_PROCESS: 170 console
+Feb 25 19:58:45 192 loginwindow[170]: There is still an active connection
+Feb 25 19:59:26 --- last message repeated 1 time ---
+Feb 25 20:03:20 192 login[996]: USER_PROCESS: 996 ttys000
+Feb 25 20:04:29 192 login[996]: DEAD_PROCESS: 996 ttys000
+Feb 25 20:04:32 192 login[1067]: USER_PROCESS: 1067 ttys000
+Feb 25 20:07:43 192 syslogd[105]: ASL Sender Statistics
+Feb 25 20:09:52 192 login[1067]: DEAD_PROCESS: 1067 ttys000
+Feb 25 20:10:49 192 login[1209]: USER_PROCESS: 1209 ttys000
+Feb 25 20:17:55 192 syslogd[105]: ASL Sender Statistics
+Feb 25 20:18:40 192 login[1209]: DEAD_PROCESS: 1209 ttys000
+Feb 25 20:19:03 192 login[1308]: USER_PROCESS: 1308 ttys000
+Feb 25 20:28:11 192 syslogd[105]: ASL Sender Statistics
+Feb 25 20:38:11 192 syslogd[105]: ASL Sender Statistics
+Feb 25 20:50:40 192 syslogd[105]: ASL Sender Statistics
+Feb 25 20:54:29 192 login[1308]: DEAD_PROCESS: 1308 ttys000
+Feb 25 20:55:21 192 login[8818]: USER_PROCESS: 8818 ttys000
+Feb 25 20:58:46 192 login[8818]: DEAD_PROCESS: 8818 ttys000
+Feb 25 21:01:39 192 syslogd[105]: ASL Sender Statistics
+Feb 25 21:10:12 192 login[8946]: USER_PROCESS: 8946 ttys000
+Feb 25 21:13:37 192 syslogd[105]: ASL Sender Statistics
+Feb 25 21:26:22 192 syslogd[105]: ASL Sender Statistics
+Feb 25 21:31:12 192 login[8946]: DEAD_PROCESS: 8946 ttys000
+Feb 25 21:31:24 192 sessionlogoutd[9573]: DEAD_PROCESS: 170 console
+Feb 25 21:31:25 192 shutdown[9574]: SHUTDOWN_TIME: 1772083885 195475
+Feb 26 06:05:37 localhost bootlog[0]: BOOT_TIME 1772114737 0
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.cdscheduler" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.install" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.authd" sharing output destination "/var/log/asl" with ASL Module "com.apple.asl".
+	Output parameters from ASL Module "com.apple.asl" override any specified in ASL Module "com.apple.authd".
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.authd" sharing output destination "/var/log/system.log" with ASL Module "com.apple.asl".
+	Output parameters from ASL Module "com.apple.asl" override any specified in ASL Module "com.apple.authd".
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.authd" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.eventmonitor" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.mail" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.performance" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.iokit.power" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.contacts.ContactsAutocomplete" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.mkb" sharing output destination "/private/var/log/keybagd.log" with ASL Module "com.apple.mkb.internal".
+	Output parameters from ASL Module "com.apple.mkb.internal" override any specified in ASL Module "com.apple.mkb".
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.mkb" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:51 localhost syslogd[109]: Configuration Notice:
+	ASL Module "com.apple.MessageTracer" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.
+Feb 26 06:05:52 localhost syslogd[109]: ASL Sender Statistics
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: Clearing phase info
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: calling progress app remoteObjectProxy
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: Creating connection
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: Connection = 0x600003bd08c0, callers = (
+	    "<IASUPCaller: 0x6000008d8620>"
+	)
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: version = 2
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: isModernOS = 1
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: Add phase named "IOKit Boot", progress 35.058594, delayInSeconds 0
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: Add phase named "loginwindow Boot", progress 64.941406, delayInSeconds -1
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: Connection = 0x600003bd08c0, callers = (
+	    "<IASUPCaller: 0x6000008d8620>",
+	    "<IASUPCaller: 0x6000008d4ca0>"
+	)
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: client 0x600001fcb9c0: phaseName = "loginwindow Boot", registering connection
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: client 0x600001fcb9c0: phaseName = "loginwindow Boot" was created
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: Connection = 0x600003bd08c0, callers = (
+	    "<IASUPCaller: 0x6000008d8620>",
+	    "<IASUPCaller: 0x6000008d4ca0>",
+	    "<IASUPCaller: 0x6000008d4cc0>"
+	)
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: client 0x600001fcbb40: phaseName = "IOKit Boot", registering connection
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: client 0x600001fcbb40: phaseName = "IOKit Boot" was created
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: client 0x600001fcbb40: phaseName = "IOKit Boot", show progress UI called
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: ISAP: Show progress UI called
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: client 0x600001fcbb40: phaseName = "IOKit Boot" is done
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: ISAP: Done with Phase "IOKit Boot"
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: client 0x600001fcbb40: phaseName = "IOKit Boot" is being released
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: Releasing Connection
+Feb 25 21:00:53 wilsons-Virtual-Machine loginwindow[174]: client 0x600001fcb9c0: handler = 0x6000004c3f00
+Feb 26 06:06:17 192 loginwindow[174]: client 0x600001fcb9c0: phaseName = "loginwindow Boot" is done
+Feb 26 06:06:17 192 loginwindow[174]: ISAP: Done with Phase "loginwindow Boot"
+Feb 26 06:06:18 192 loginwindow[174]: Calling completion handler for 0x600001fcb9c0
+Feb 26 06:06:18 192 loginwindow[174]: client 0x600001fcb9c0: phaseName = "loginwindow Boot" is already done
+Feb 26 06:06:18 192 loginwindow[174]: client 0x600001fcb9c0: phaseName = "loginwindow Boot", hide progress UI called
+Feb 26 06:06:18 192 loginwindow[174]: ISAP: hide progress UI called
+Feb 26 06:06:18 192 loginwindow[174]: client 0x600001fcb9c0: phaseName = "loginwindow Boot" is being released
+Feb 26 06:06:18 192 loginwindow[174]: Releasing Connection
+Feb 26 06:06:23 192 loginwindow[174]: The connection was interrupted, calling interruption handlers
+Feb 26 06:06:31 192 loginwindow[174]: USER_PROCESS: 174 console
+Feb 26 06:07:02 192 loginwindow[174]: There is still an active connection
+Feb 26 06:07:40 --- last message repeated 1 time ---
+Feb 26 06:07:40 192 login[643]: USER_PROCESS: 643 ttys000

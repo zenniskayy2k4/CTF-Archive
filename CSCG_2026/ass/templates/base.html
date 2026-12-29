@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Authentication Service System (ASS) v4.5.5 - Enterprise Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --enterprise-blue: #003366;
+            --oracle-gray: #f7f7f7;
+            --border-color: #cccccc;
+            --header-gradient: linear-gradient(to bottom, #005aa7, #003366);
+        }
+
+        body {
+            background-color: #dee2e6;
+            font-family: "Tahoma", "Geneva", sans-serif;
+            font-size: 13px;
+        }
+
+        header {
+            background: var(--header-gradient);
+            border-bottom: 3px solid #f2a900;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .btn-enterprise {
+            background: linear-gradient(to bottom, #ffffff 0%, #e0e0e0 100%);
+            border: 1px solid #707070;
+            color: #333;
+            font-weight: bold;
+            padding: 4px 12px;
+            box-shadow: inset 0 1px 0 white;
+            cursor: pointer;
+        }
+
+        .btn-enterprise:hover {
+            background: linear-gradient(to bottom, #e0e0e0 0%, #bdbdbd 100%);
+        }
+
+        .panel {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--enterprise-blue);
+        }
+
+        .panel-header {
+            background-color: #f0f0f0;
+            border-bottom: 1px solid var(--border-color);
+            padding: 5px 10px;
+            font-weight: bold;
+            color: var(--enterprise-blue);
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        .enterprise-input {
+            border: 1px solid #abadb3;
+            padding: 3px;
+            background: white;
+        }
+
+        .enterprise-input:focus {
+            border-color: #3d7bad;
+            outline: none;
+        }
+
+        footer {
+            border-top: 1px solid var(--border-color);
+            background: #eeeeee;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <header class="p-2 text-white">
+        <div class="container mx-auto flex justify-between items-center">
+            <div>
+                <span class="text-xl font-bold tracking-tight">Authentication Service System</span>
+                <span class="ml-4 text-xs italic text-blue-200 uppercase">Build: ASS.v4.5.5.Enterprise.Edition</span>
+            </div>
+            <nav class="space-x-4">
+                <a href="/" class="hover:underline text-xs">HOME</a>
+                <a href="/login" class="hover:underline text-xs">AUTHENTICATE</a>
+                <a href="/register" class="hover:underline text-xs">PROVISION_USER</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="bg-gray-200 border-b border-gray-400 text-[10px] px-4 py-1 flex justify-between text-gray-600">
+        <div>Server Status: <span class="text-green-700 font-bold">● OPERATIONAL</span> | Node: ASS-PROD-01</div>
+        <div>Session Timeout: <span id="session-timer">30:00</span></div>
+    </div>
+
+    <main class="flex-grow container mx-auto py-10">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="p-2 text-[11px] text-gray-500">
+        <div class="container mx-auto flex justify-between">
+            <span>© 2026 Authentication Service System (ASS) | Confidential</span>
+            <span>Unauthorized access to ASS is strictly prohibited.</span>
+        </div>
+    </footer>
+    <script>
+        let seconds = 1800; // 30 minutes
+        setInterval(() => {
+            seconds--;
+            let min = Math.floor(seconds / 60);
+            let sec = seconds % 60;
+            document.getElementById('session-timer').innerText = 
+                `${min}:${sec < 10 ? '0' : ''}${sec}`;
+        }, 1000);
+    </script>
+</body>
+</html>

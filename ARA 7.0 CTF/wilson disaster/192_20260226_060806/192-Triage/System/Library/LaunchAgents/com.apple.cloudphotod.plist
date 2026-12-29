@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnablePressuredExit</key>
+	<true/>
+	<key>EnableTransactions</key>
+	<true/>
+	<key>Label</key>
+	<string>com.apple.cloudphotod</string>
+	<key>LaunchEvents</key>
+	<dict>
+		<key>com.apple.notifyd.matching</key>
+		<dict>
+			<key>com.apple.datamigrator.migrationDidFinish</key>
+			<dict>
+				<key>Notification</key>
+				<string>com.apple.datamigrator.migrationDidFinish</string>
+			</dict>
+		</dict>
+		<key>com.apple.xpc.activity</key>
+		<dict>
+			<key>com.apple.cloudphotod.maintenance</key>
+			<dict>
+				<key>AllowBattery</key>
+				<false/>
+				<key>GracePeriod</key>
+				<integer>43200</integer>
+				<key>Interval</key>
+				<integer>86400</integer>
+				<key>PowerNap</key>
+				<true/>
+				<key>Priority</key>
+				<string>Maintenance</string>
+				<key>Repeating</key>
+				<true/>
+				<key>RequireScreenSleep</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.aps.photos.cloud.datarepair</key>
+		<true/>
+		<key>com.apple.cloudphotod</key>
+		<true/>
+		<key>com.apple.photos.cloud.pushnotification</key>
+		<true/>
+	</dict>
+	<key>POSIXSpawnType</key>
+	<string>Adaptive</string>
+	<key>Program</key>
+	<string>/System/Library/PrivateFrameworks/CloudPhotoLibrary.framework/Versions/A/Support//cloudphotod</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>cloudphotod</string>
+	</array>
+</dict>
+</plist>

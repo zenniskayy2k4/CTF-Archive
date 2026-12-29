@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Created-By: 0xV01D challenge builder
+Name: AshCache
+SHA-256-Digest: a3cb1e8b2fbcba0266fda0aea515b5265c93e33ebab131ac3399f72be1e12881

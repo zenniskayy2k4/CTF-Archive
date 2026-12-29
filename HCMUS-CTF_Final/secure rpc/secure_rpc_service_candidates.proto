@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+service Pybck08Service {
+  rpc Enroll (EnrollRequest) returns (EnrollResponse);
+  rpc GetFlag (GetFlagRequest) returns (GetFlagResponse);
+}
+
+message EnrollRequest {
+  string enroll_key = 1;
+  string common_name = 2;
+}
+
+message EnrollResponse {
+  string client_cert_pem = 1;
+  string client_key_pem = 2;
+  string ca_cert_pem = 3;
+}
+
+message GetFlagRequest {}
+
+message GetFlagResponse {
+  string flag = 1;
+}

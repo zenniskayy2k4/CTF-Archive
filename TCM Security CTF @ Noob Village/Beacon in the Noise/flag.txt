@@ -1,0 +1,1 @@
+NOOB{dns_chunks_tell_stories}|domain=exfil.first-signal.local|chunks=4
