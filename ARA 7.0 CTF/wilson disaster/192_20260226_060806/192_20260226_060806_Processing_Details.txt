@@ -1,0 +1,1485 @@
+
+Computername: 192
+
+mkdir -p 192_20260226_060806
+
+** Now running Mac-fseventsd.sh target **
+
+Comamnd Run: mkdir -p 192_20260226_060806/192-Triage/fsevents
+
+Command Run: cp -r /System/Volumes/Data/.fseventsd 192_20260226_060806/192-Triage/fsevents
+
+The FSEvents files under the directory /.fseventsd were not found on this system.
+** Completed running Mac-fseventsd.sh target **
+
+
+** Now running Mac-UnifiedLogs.sh target **
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/UnifiedLogs
+
+Command Run: sudo log collect --output 192_20260226_060806/192-Triage/UnifiedLogs/192_20260226_060806.logarchive
+log: uuid text missing: /private/var/db/uuidtext/B2/FD246DE26B3B628A115A0B83B5382A: No such file or directory (2)
+log: uuid text missing: /private/var/db/uuidtext/B2/FD246DE26B3B628A115A0B83B5382A: No such file or directory (2)
+log: uuid text missing: /private/var/db/uuidtext/B2/FD246DE26B3B628A115A0B83B5382A: No such file or directory (2)
+log: uuid text missing: /private/var/db/uuidtext/06/C1339C985B34AB9C1D41923D754693: No such file or directory (2)
+log: uuid text missing: /private/var/db/uuidtext/06/C1339C985B34AB9C1D41923D754693: No such file or directory (2)
+log: uuid text missing: /private/var/db/uuidtext/06/C1339C985B34AB9C1D41923D754693: No such file or directory (2)
+** Completed running Mac-UnifiedLogs.sh target **
+
+
+** Now running Mac-Spotlight.sh target **
+
+** Either directory /.Spotlight-V100/ does not exist
+or you do not have the needed permissions to copy the file ***
+
+** Now running SpotLight **
+
+Comamnd Run: mkdir -p 192_20260226_060806/192-Triage/spotlight
+
+Command Run: cp -r /System/Volumes/Data/.Spotlight-V100 192_20260226_060806/192-Triage/spotlight
+** Completed running SpotLight **
+
+** Completed running Mac-Spotlight.sh target **
+
+
+** Now running Mac-AllUsers.sh target **
+** File /Users/.localized/.ssh/known_hosts does not exist ***
+** Directory /Users/.localized/Library/ does not exist ***
+** Directory /Library/ does not exist ***
+
+** Directory /Users/.localized/.bash_sessions does not exist ***
+** File /Users/.xixixi/.ssh/known_hosts does not exist ***
+** Directory /Users/.xixixi/Library/ does not exist ***
+** Directory /Library/ does not exist ***
+
+** Directory /Users/.xixixi/.bash_sessions does not exist ***
+** File /Users/Shared/.ssh/known_hosts does not exist ***
+** Directory /Users/Shared/Library/ does not exist ***
+** Directory /Library/ does not exist ***
+
+** Directory /Users/Shared/.bash_sessions does not exist ***
+** File /Users/w1ls0n/.ssh/known_hosts does not exist ***
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Users/w1ls0n/Library
+** Directory /Users/w1ls0n/Library/Safari does not exist ***
+** Directory /Users/w1ls0n/Library/LaunchAgents does not exist ***
+
+Command Run: cp -rf /Users/w1ls0n/Library/Keychains/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Keychains
+
+Command Run: cp -rf /Users/w1ls0n/Library/Logs/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Logs
+cp: /Users/w1ls0n/Library/Logs/*: No such file or directory
+cp: /Users/w1ls0n/Library/Logs/*: No such file or directory
+cp: /Users/w1ls0n/Library/Logs/*: No such file or directory
+cp: /Users/w1ls0n/Library/Logs/*: No such file or directory
+cp: /Users/w1ls0n/Library/Logs/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Preferences/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Preferences
+
+Command Run: cp -rf /Users/w1ls0n/Library/Mail/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Mail
+cp: /Users/w1ls0n/Library/Mail/*: No such file or directory
+cp: /Users/w1ls0n/Library/Mail/*: No such file or directory
+cp: /Users/w1ls0n/Library/Mail/*: No such file or directory
+cp: /Users/w1ls0n/Library/Mail/*: No such file or directory
+cp: /Users/w1ls0n/Library/Mail/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Favorites/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Favorites
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Favorites/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Favorites
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+cp: /Users/w1ls0n/Library/Favorites/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Application Support/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Application-Support
+cp: /Users/w1ls0n/Library/Application Support/*: No such file or directory
+cp: /Users/w1ls0n/Library/Application Support/*: No such file or directory
+cp: /Users/w1ls0n/Library/Application Support/*: No such file or directory
+cp: /Users/w1ls0n/Library/Application Support/*: No such file or directory
+cp: /Users/w1ls0n/Library/Application Support/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Accounts/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Accounts
+cp: /Users/w1ls0n/Library/Accounts/*: No such file or directory
+cp: /Users/w1ls0n/Library/Accounts/*: No such file or directory
+cp: /Users/w1ls0n/Library/Accounts/*: No such file or directory
+cp: /Users/w1ls0n/Library/Accounts/*: No such file or directory
+cp: /Users/w1ls0n/Library/Accounts/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Cookies/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Cookies
+cp: /Users/w1ls0n/Library/Cookies/*: No such file or directory
+cp: /Users/w1ls0n/Library/Cookies/*: No such file or directory
+cp: /Users/w1ls0n/Library/Cookies/*: No such file or directory
+cp: /Users/w1ls0n/Library/Cookies/*: No such file or directory
+cp: /Users/w1ls0n/Library/Cookies/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Audio/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Audio
+
+Command Run: cp -rf /Users/w1ls0n/Library/Calendars/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Calendars
+cp: /Users/w1ls0n/Library/Calendars/*: No such file or directory
+cp: /Users/w1ls0n/Library/Calendars/*: No such file or directory
+cp: /Users/w1ls0n/Library/Calendars/*: No such file or directory
+cp: /Users/w1ls0n/Library/Calendars/*: No such file or directory
+cp: /Users/w1ls0n/Library/Calendars/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Reminders/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Reminders
+cp: /Users/w1ls0n/Library/Reminders/*: No such file or directory
+cp: /Users/w1ls0n/Library/Reminders/*: No such file or directory
+cp: /Users/w1ls0n/Library/Reminders/*: No such file or directory
+cp: /Users/w1ls0n/Library/Reminders/*: No such file or directory
+cp: /Users/w1ls0n/Library/Reminders/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Library/Group Containers/* 192_20260226_060806/192-Triage/Users/w1ls0n/Library/Group-Containers
+cp: /Users/w1ls0n/Library/Group Containers/*: No such file or directory
+cp: /Users/w1ls0n/Library/Group Containers/*: No such file or directory
+cp: /Users/w1ls0n/Library/Group Containers/*: No such file or directory
+cp: /Users/w1ls0n/Library/Group Containers/*: No such file or directory
+cp: /Users/w1ls0n/Library/Group Containers/*: No such file or directory
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Users/w1ls0n/Desktop
+
+Command Run: cp -rf /Users/w1ls0n/Desktop/* 192_20260226_060806/192-Triage/Users/w1ls0n/Desktop
+cp: /Users/w1ls0n/Desktop/*: No such file or directory
+cp: /Users/w1ls0n/Desktop/*: No such file or directory
+cp: /Users/w1ls0n/Desktop/*: No such file or directory
+cp: /Users/w1ls0n/Desktop/*: No such file or directory
+cp: /Users/w1ls0n/Desktop/*: No such file or directory
+
+Command Run: cp -rf /Users/w1ls0n/Documents/* 192_20260226_060806/192-Triage/Users/w1ls0n/Documents
+cp: /Users/w1ls0n/Documents/*: No such file or directory
+cp: /Users/w1ls0n/Documents/*: No such file or directory
+cp: /Users/w1ls0n/Documents/*: No such file or directory
+cp: /Users/w1ls0n/Documents/*: No such file or directory
+cp: /Users/w1ls0n/Documents/*: No such file or directory
+** Directory /Users/w1ls0n/.zsh_sessions does not exist ***
+** Directory /Users/w1ls0n/.bash_history does not exist ***
+** Directory /Users/w1ls0n/.DS_Store does not exist ***
+** Directory /Users/w1ls0n/.zsh_history does not exist ***
+** Directory /Users/w1ls0n/.sh_history does not exist ***
+
+** Directory /Users/w1ls0n/.bash_sessions does not exist ***
+** File /Users/wilson/.ssh/known_hosts does not exist ***
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Users/wilson/Library
+
+Command Run: cp -rf /Users/wilson/Library/Safari/* 192_20260226_060806/192-Triage/Users/wilson/Library/Safari
+cp: /Users/wilson/Library/Safari/Databases/___IndexedDB/v0: directory causes a cycle
+cp: /Users/wilson/Library/Safari/Databases/___IndexedDB/v0: directory causes a cycle
+cp: /Users/wilson/Library/Safari/Databases/___IndexedDB/v0: directory causes a cycle
+cp: /Users/wilson/Library/Safari/Databases/___IndexedDB/v0: directory causes a cycle
+cp: /Users/wilson/Library/Safari/Databases/___IndexedDB/v0: directory causes a cycle
+** Directory /Users/wilson/Library/LaunchAgents does not exist ***
+
+Command Run: cp -rf /Users/wilson/Library/Keychains/* 192_20260226_060806/192-Triage/Users/wilson/Library/Keychains
+
+Command Run: cp -rf /Users/wilson/Library/Logs/* 192_20260226_060806/192-Triage/Users/wilson/Library/Logs
+
+Command Run: cp -rf /Users/wilson/Library/Preferences/* 192_20260226_060806/192-Triage/Users/wilson/Library/Preferences
+
+Command Run: cp -rf /Users/wilson/Library/Mail/* 192_20260226_060806/192-Triage/Users/wilson/Library/Mail
+
+Command Run: cp -rf /Users/wilson/Library/Favorites/* 192_20260226_060806/192-Triage/Users/wilson/Library/Favorites
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+
+Command Run: cp -rf /Users/wilson/Library/Favorites/* 192_20260226_060806/192-Triage/Users/wilson/Library/Favorites
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+cp: /Users/wilson/Library/Favorites/*: No such file or directory
+
+Command Run: cp -rf /Users/wilson/Library/Application Support/* 192_20260226_060806/192-Triage/Users/wilson/Library/Application-Support
+
+Command Run: cp -rf /Users/wilson/Library/Accounts/* 192_20260226_060806/192-Triage/Users/wilson/Library/Accounts
+
+Command Run: cp -rf /Users/wilson/Library/Cookies/* 192_20260226_060806/192-Triage/Users/wilson/Library/Cookies
+cp: /Users/wilson/Library/Cookies/*: No such file or directory
+cp: /Users/wilson/Library/Cookies/*: No such file or directory
+cp: /Users/wilson/Library/Cookies/*: No such file or directory
+cp: /Users/wilson/Library/Cookies/*: No such file or directory
+cp: /Users/wilson/Library/Cookies/*: No such file or directory
+
+Command Run: cp -rf /Users/wilson/Library/Audio/* 192_20260226_060806/192-Triage/Users/wilson/Library/Audio
+
+Command Run: cp -rf /Users/wilson/Library/Calendars/* 192_20260226_060806/192-Triage/Users/wilson/Library/Calendars
+
+Command Run: cp -rf /Users/wilson/Library/Reminders/* 192_20260226_060806/192-Triage/Users/wilson/Library/Reminders
+
+Command Run: cp -rf /Users/wilson/Library/Group Containers/* 192_20260226_060806/192-Triage/Users/wilson/Library/Group-Containers
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Users/wilson/Desktop
+
+Command Run: cp -rf /Users/wilson/Desktop/* 192_20260226_060806/192-Triage/Users/wilson/Desktop
+
+Command Run: cp -rf /Users/wilson/Documents/* 192_20260226_060806/192-Triage/Users/wilson/Documents
+
+Command Run: cp -rf /Users/wilson/.zsh_sessions/* 192_20260226_060806/192-Triage/Users/wilson/.zsh_sessions
+** Directory /Users/wilson/.bash_history does not exist ***
+
+Command Run: cp -rf /Users/wilson/.DS_Store 192_20260226_060806/192-Triage/Users/wilson/.DS_Store
+
+Command Run: cp -rf /Users/wilson/.zsh_history 192_20260226_060806/192-Triage/Users/wilson/.zsh_history
+** Directory /Users/wilson/.sh_history does not exist ***
+
+** Directory /Users/wilson/.bash_sessions does not exist ***
+** Completed running Mac-AllUsers.sh target **
+
+
+** Now running Mac-privCopy.sh target **
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/private/etc
+
+Command Run: cp -rf /private/etc/* 192_20260226_060806/192-Triage/private/etc
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/private/var/root/Library
+
+Command Run: cp -f /private/var/root/.bash_history 192_20260226_060806/192-Triage/private/var/root/.bash_history
+cp: /private/var/root/.bash_history: No such file or directory
+cp: /private/var/root/.bash_history: No such file or directory
+cp: /private/var/root/.bash_history: No such file or directory
+cp: /private/var/root/.bash_history: No such file or directory
+cp: /private/var/root/.bash_history: No such file or directory
+cp: /private/var/root/.bash_history: No such file or directory
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/private/var/tmp
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/private/var/log
+
+Command Run: cp -rf /private/var/log/* 192_20260226_060806/192-Triage/private/var/log
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/private/var/db/powerlog/Library/BatteryLife
+
+Command Run: cp -rf /private/var/db/powerlog/Library/BatteryLife/* 192_20260226_060806/192-Triage/private/var/db/powerlog/Library/BatteryLife
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/private/var/db/CoreDuet/Knowledge
+
+Command Run: cp -rf /private/var/db/CoreDuet/Knowledge/* 192_20260226_060806/192-Triage/private/var/db/CoreDuet/Knowledge
+cp: /private/var/db/CoreDuet/Knowledge/*: No such file or directory
+cp: /private/var/db/CoreDuet/Knowledge/*: No such file or directory
+cp: /private/var/db/CoreDuet/Knowledge/*: No such file or directory
+cp: /private/var/db/CoreDuet/Knowledge/*: No such file or directory
+cp: /private/var/db/CoreDuet/Knowledge/*: No such file or directory
+cp: /private/var/db/CoreDuet/Knowledge/*: No such file or directory
+** Completed running Mac-privCopy.sh target **
+
+
+** Now running Mac-Libcopy.sh target **
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Library/Preferences
+cp: /Library/Preferences/Audio/Data: unable to copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/Audio/Data: Operation not permitted
+cp: /Library/Preferences/Audio/Data: unable to copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/Audio/Data: Operation not permitted
+cp: /Library/Preferences/Audio/Data: unable to copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/Audio/Data: Operation not permitted
+cp: /Library/Preferences/Audio/Data: unable to copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/Audio/Data: Operation not permitted
+cp: /Library/Preferences/Audio/Data: unable to copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/Audio/Data: Operation not permitted
+cp: /Library/Preferences/Audio/Data: unable to copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/Audio/Data: Operation not permitted
+cp: /Library/Preferences/Audio/Data: unable to copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/Audio/Data: Operation not permitted
+cp: /Library/Preferences/SystemConfiguration/com.apple.Boot.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/SystemConfiguration/com.apple.Boot.plist: Operation not permitted
+cp: /Library/Preferences/SystemConfiguration/com.apple.Boot.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/SystemConfiguration/com.apple.Boot.plist: Operation not permitted
+cp: /Library/Preferences/SystemConfiguration/com.apple.Boot.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/SystemConfiguration/com.apple.Boot.plist: Operation not permitted
+cp: /Library/Preferences/SystemConfiguration/com.apple.Boot.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/SystemConfiguration/com.apple.Boot.plist: Operation not permitted
+cp: /Library/Preferences/SystemConfiguration/com.apple.Boot.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/SystemConfiguration/com.apple.Boot.plist: Operation not permitted
+cp: /Library/Preferences/SystemConfiguration/com.apple.Boot.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/SystemConfiguration/com.apple.Boot.plist: Operation not permitted
+cp: /Library/Preferences/SystemConfiguration/com.apple.Boot.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/Library/Preferences/SystemConfiguration/com.apple.Boot.plist: Operation not permitted
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Library/Logs
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Library/LaunchDaemons
+cp: /Library/LaunchDaemons/*: No such file or directory
+cp: /Library/LaunchDaemons/*: No such file or directory
+cp: /Library/LaunchDaemons/*: No such file or directory
+cp: /Library/LaunchDaemons/*: No such file or directory
+cp: /Library/LaunchDaemons/*: No such file or directory
+cp: /Library/LaunchDaemons/*: No such file or directory
+cp: /Library/LaunchDaemons/*: No such file or directory
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Library/Application Support/com.apple.TCC
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Library/Application Support/logKext
+cp: /Library/Application Support/logKext/*: No such file or directory
+cp: /Library/Application Support/logKext/*: No such file or directory
+cp: /Library/Application Support/logKext/*: No such file or directory
+cp: /Library/Application Support/logKext/*: No such file or directory
+cp: /Library/Application Support/logKext/*: No such file or directory
+cp: /Library/Application Support/logKext/*: No such file or directory
+cp: /Library/Application Support/logKext/*: No such file or directory
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/Library/Application Support/CrashReporter
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/System/Library/LaunchDaemons
+cp: /System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: Operation not permitted
+cp: /System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: Operation not permitted
+cp: /System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: Operation not permitted
+cp: /System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: Operation not permitted
+cp: /System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: Operation not permitted
+cp: /System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: Operation not permitted
+cp: /System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: could not copy extended attributes to 192_20260226_060806/192-Triage/System/Library/LaunchDaemons/com.apple.UpdateSettings.plist: Operation not permitted
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/System/Library/LaunchAgents
+
+Command Run: mkdir -p 192_20260226_060806/192-Triage/System/Library/CoreServices/SystemVersion.plist
+** Completed running Mac-Libcopy.sh target **
+
+
+Command Run: ls -alR /
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: /Library/Caches: Operation not permitted
+ls: /Library/Caches: Operation not permitted
+ls: /Library/Caches: Operation not permitted
+ls: /Library/Caches: Operation not permitted
+ls: /Library/Caches: Operation not permitted
+ls: /Library/Caches: Operation not permitted
+ls: /Library/Caches: Operation not permitted
+ls: /System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: com.apple.aned: Operation not permitted
+ls: /System/Volumes/Data/Library/Caches: Operation not permitted
+ls: /System/Volumes/Data/Library/Caches: Operation not permitted
+ls: /System/Volumes/Data/Library/Caches: Operation not permitted
+ls: /System/Volumes/Data/Library/Caches: Operation not permitted
+ls: /System/Volumes/Data/Library/Caches: Operation not permitted
+ls: /System/Volumes/Data/Library/Caches: Operation not permitted
+ls: /System/Volumes/Data/Library/Caches: Operation not permitted
+ls: /System/Volumes/Data/MobileSoftwareUpdate: No such file or directory
+ls: /System/Volumes/Data/MobileSoftwareUpdate: No such file or directory
+ls: /System/Volumes/Data/MobileSoftwareUpdate: No such file or directory
+ls: /System/Volumes/Data/MobileSoftwareUpdate: No such file or directory
+ls: /System/Volumes/Data/MobileSoftwareUpdate: No such file or directory
+ls: /System/Volumes/Data/MobileSoftwareUpdate: No such file or directory
+ls: /System/Volumes/Data/MobileSoftwareUpdate: No such file or directory
+ls: /System/Volumes/Data/System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/System/Library/Templates/Data/private/var/db/oah: Operation not permitted
+ls: Volumes: directory causes a cycle
+ls: Volumes: directory causes a cycle
+ls: Volumes: directory causes a cycle
+ls: Volumes: directory causes a cycle
+ls: Volumes: directory causes a cycle
+ls: Volumes: directory causes a cycle
+ls: Volumes: directory causes a cycle
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ConfigurationProfiles: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/CoreDuet: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/CoreDuet: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/CoreDuet: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/CoreDuet: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/CoreDuet: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/CoreDuet: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/CoreDuet: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/DumpPanic: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/DumpPanic: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/DumpPanic: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/DumpPanic: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/DumpPanic: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/DumpPanic: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/DumpPanic: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/MobileIdentityService: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/MobileIdentityService: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/MobileIdentityService: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/MobileIdentityService: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/MobileIdentityService: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/MobileIdentityService: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/MobileIdentityService: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight-V100: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight-V100: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight-V100: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight-V100: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight-V100: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight-V100: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/Spotlight-V100: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/appinstalld: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/appinstalld: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/appinstalld: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/appinstalld: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/appinstalld: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/appinstalld: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/appinstalld: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/installcoordinationd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/installcoordinationd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/installcoordinationd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/installcoordinationd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/installcoordinationd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/installcoordinationd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/installcoordinationd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/lockdown: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/lockdown: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/lockdown: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/lockdown: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/lockdown: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/lockdown: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/lockdown: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/oah: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/oah: Operation not permitted
+ls: secure: Operation not permitted
+ls: secure: Operation not permitted
+ls: secure: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/rmd: Operation not permittedls: secure: Operation not permitted
+
+ls: /System/Volumes/Data/private/var/db/rmd: Operation not permitted
+ls: secure: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/rmd: Operation not permitted
+ls: secure: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/rmd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/searchparty: Operation not permitted
+ls: secure: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/rmd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/searchparty: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/rmd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/searchparty: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/rmd: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/searchparty: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/searchparty: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/searchparty: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/searchparty: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /System/Volumes/Data/private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /System/Volumes/Data/private/var/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/db: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: dv: Operation not permitted
+ls: dv: Operation not permitted
+ls: dv: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: dv: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: dv: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /System/Volumes/Data/private/var/networkd/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/networkd/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/networkd/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/networkd/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/networkd/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/networkd/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/networkd/db: Operation not permitted
+ls: /System/Volumes/Data/private/var/protected/trustd/private: Operation not permitted
+ls: /System/Volumes/Data/private/var/protected/trustd/private: Operation not permitted
+ls: /System/Volumes/Data/private/var/protected/trustd/private: Operation not permitted
+ls: /System/Volumes/Data/private/var/protected/trustd/private: Operation not permitted
+ls: /System/Volumes/Data/private/var/protected/trustd/private: Operation not permitted
+ls: /System/Volumes/Data/private/var/protected/trustd/private: Operation not permitted
+ls: /System/Volumes/Data/private/var/protected/trustd/private: Operation not permitted
+ls: /System/Volumes/Data/sw: No such file or directory
+ls: /System/Volumes/Data/sw: No such file or directory
+ls: /System/Volumes/Data/sw: No such file or directory
+ls: /System/Volumes/Data/sw: No such file or directory
+ls: /System/Volumes/Data/sw: No such file or directory
+ls: /System/Volumes/Data/sw: No such file or directory
+ls: /System/Volumes/Data/sw: No such file or directory
+ls: /System/Volumes/FieldService: No such file or directory
+ls: /System/Volumes/FieldServiceDiagnostic: No such file or directory
+ls: /System/Volumes/FieldServiceRepair: No such file or directory
+ls: /System/Volumes/Hardware: No such file or directory
+ls: /System/Volumes/Preboot: No such file or directory
+ls: ls: /System/Volumes/FieldService: No such file or directory
+ls: /System/Volumes/FieldServiceDiagnostic: No such file or directory
+ls: /System/Volumes/FieldServiceRepair: No such file or directory
+ls: /System/Volumes/Hardware: No such file or directory
+ls: /System/Volumes/Recovery: No such file or directory
+/System/Volumes/Preboot: No such file or directory
+ls: /System/Volumes/Recovery: No such file or directory
+ls: /System/Volumes/Update: No such file or directory
+ls: /System/Volumes/VM: No such file or directory
+ls: /System/Volumes/Update: No such file or directory
+ls: ls: /System/Volumes/VM: No such file or directory
+/System/Volumes/iSCPreboot: No such file or directory
+ls: /System/Volumes/iSCPreboot: No such file or directory
+ls: /System/Volumes/FieldService: No such file or directory
+ls: /System/Volumes/FieldServiceDiagnostic: No such file or directory
+ls: /System/Volumes/FieldServiceRepair: No such file or directory
+ls: /System/Volumes/Hardware: No such file or directory
+ls: /System/Volumes/Preboot: No such file or directory
+ls: /System/Volumes/Recovery: No such file or directory
+ls: /System/Volumes/xarts: No such file or directory
+ls: /System/Volumes/Update: No such file or directory
+ls: /System/Volumes/VM: No such file or directory
+ls: /System/Volumes/iSCPreboot: No such file or directory
+ls: /System/Volumes/xarts: No such file or directory
+ls: /System/Volumes/xarts: No such file or directory
+ls: /System/iOSSupport: No such file or directory
+ls: /System/iOSSupport: No such file or directory
+ls: /System/iOSSupport: No such file or directory
+ls: /System/Volumes/FieldService: No such file or directory
+ls: /System/Volumes/FieldServiceDiagnostic: No such file or directory
+ls: /System/Volumes/FieldServiceRepair: No such file or directory
+ls: /System/Volumes/Hardware: No such file or directory
+ls: /System/Volumes/Preboot: No such file or directory
+ls: /System/Volumes/Recovery: No such file or directory
+ls: /System/Volumes/Update: No such file or directory
+ls: /System/Volumes/VM: No such file or directory
+ls: /System/Volumes/iSCPreboot: No such file or directory
+ls: /System/Volumes/xarts: No such file or directory
+ls: /System/iOSSupport: No such file or directory
+ls: /System/Volumes/FieldService: No such file or directory
+ls: /System/Volumes/FieldServiceDiagnostic: No such file or directory
+ls: /System/Volumes/FieldServiceRepair: No such file or directory
+ls: /System/Volumes/Hardware: No such file or directory
+ls: /System/Volumes/Preboot: No such file or directory
+ls: /System/Volumes/Recovery: No such file or directory
+ls: /System/Volumes/Update: No such file or directory
+ls: /System/Volumes/VM: No such file or directory
+ls: /System/Volumes/iSCPreboot: No such file or directory
+ls: /System/Volumes/xarts: No such file or directory
+ls: /System/iOSSupport: No such file or directory
+ls: /System/Volumes/FieldService: No such file or directory
+ls: /System/Volumes/FieldServiceDiagnostic: No such file or directory
+ls: /System/Volumes/FieldServiceRepair: No such file or directory
+ls: /System/Volumes/Hardware: No such file or directory
+ls: /System/Volumes/Preboot: No such file or directory
+ls: /System/Volumes/Recovery: No such file or directory
+ls: /System/Volumes/Update: No such file or directory
+ls: /System/Volumes/VM: No such file or directory
+ls: /System/Volumes/iSCPreboot: No such file or directory
+ls: /System/Volumes/xarts: No such file or directory
+ls: /System/iOSSupport: No such file or directory
+ls: /System/Volumes/FieldService: No such file or directory
+ls: /System/Volumes/FieldServiceDiagnostic: No such file or directory
+ls: /System/Volumes/FieldServiceRepair: No such file or directory
+ls: /System/Volumes/Hardware: No such file or directory
+ls: /System/Volumes/Preboot: No such file or directory
+ls: /System/Volumes/Recovery: No such file or directory
+ls: /System/Volumes/Update: No such file or directory
+ls: /System/Volumes/VM: No such file or directory
+ls: /System/Volumes/iSCPreboot: No such file or directory
+ls: /System/Volumes/xarts: No such file or directory
+ls: /System/iOSSupport: No such file or directory
+ls: /dev/fd/3: Not a directory
+ls: 4: directory causes a cycle
+ls: /dev/fd/3: Not a directory
+ls: 4: directory causes a cycle
+ls: /dev/fd/3: Not a directory
+ls: 4: directory causes a cycle
+ls: /dev/fd/3: Not a directory
+ls: 4: directory causes a cycle
+ls: /dev/fd/3: Not a directory
+ls: 4: directory causes a cycle
+ls: /dev/fd/3: Not a directory
+ls: 4: directory causes a cycle
+ls: /dev/fd/3: Not a directory
+ls: 4: directory causes a cycle
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: DifferentialPrivacy: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /private/var/db/ConfigurationProfiles: Operation not permitted
+ls: /private/var/db/ConfigurationProfiles: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: Knowledge: Operation not permitted
+ls: /private/var/db/CoreDuet: Operation not permitted
+ls: /private/var/db/CoreDuet: Operation not permitted
+ls: /private/var/db/CoreDuet: Operation not permitted
+ls: /private/var/db/CoreDuet: Operation not permitted
+ls: /private/var/db/CoreDuet: Operation not permitted
+ls: /private/var/db/CoreDuet: Operation not permitted
+ls: /private/var/db/CoreDuet: Operation not permitted
+ls: /private/var/db/DumpPanic: Operation not permitted
+ls: /private/var/db/DumpPanic: Operation not permitted
+ls: /private/var/db/DumpPanic: Operation not permitted
+ls: /private/var/db/DumpPanic: Operation not permitted
+ls: /private/var/db/DumpPanic: Operation not permitted
+ls: /private/var/db/DumpPanic: Operation not permitted
+ls: /private/var/db/DumpPanic: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: PlatformSSO: Operation not permitted
+ls: /private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: /private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+ls: /private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /private/var/db/MobileIdentityService: Operation not permitted
+ls: /private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /private/var/db/MobileIdentityService: Operation not permitted
+ls: /private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+ls: /private/var/db/MobileIdentityService: Operation not permitted
+ls: /private/var/db/MobileIdentityService: Operation not permitted
+ls: /private/var/db/MobileIdentityService: Operation not permitted
+ls: /private/var/db/MobileIdentityService: Operation not permitted
+ls: /private/var/db/MobileIdentityService: Operation not permitted
+ls: /private/var/db/Spotlight: Operation not permitted
+ls: /private/var/db/Spotlight: Operation not permitted
+ls: /private/var/db/Spotlight-V100: Operation not permitted
+ls: /private/var/db/Spotlight: Operation not permitted
+ls: /private/var/db/Spotlight-V100: Operation not permitted
+ls: /private/var/db/Spotlight: Operation not permitted
+ls: /private/var/db/Spotlight-V100: Operation not permitted
+ls: /private/var/db/Spotlight: Operation not permitted
+ls: /private/var/db/Spotlight-V100: Operation not permitted
+ls: /private/var/db/Spotlight: Operation not permitted
+ls: /private/var/db/Spotlight-V100: Operation not permitted
+ls: /private/var/db/Spotlight: Operation not permitted
+ls: /private/var/db/Spotlight-V100: Operation not permitted
+ls: /private/var/db/Spotlight-V100: Operation not permitted
+ls: /private/var/db/appinstalld: Operation not permitted
+ls: /private/var/db/appinstalld: Operation not permitted
+ls: /private/var/db/appinstalld: Operation not permitted
+ls: /private/var/db/appinstalld: Operation not permitted
+ls: /private/var/db/appinstalld: Operation not permitted
+ls: /private/var/db/appinstalld: Operation not permitted
+ls: /private/var/db/appinstalld: Operation not permitted
+ls: /private/var/db/installcoordinationd: Operation not permitted
+ls: /private/var/db/installcoordinationd: Operation not permitted
+ls: /private/var/db/installcoordinationd: Operation not permitted
+ls: /private/var/db/installcoordinationd: Operation not permitted
+ls: /private/var/db/installcoordinationd: Operation not permitted
+ls: /private/var/db/installcoordinationd: Operation not permitted
+ls: /private/var/db/installcoordinationd: Operation not permitted
+ls: /private/var/db/lockdown: Operation not permitted
+ls: /private/var/db/lockdown: Operation not permitted
+ls: /private/var/db/lockdown: Operation not permitted
+ls: /private/var/db/lockdown: Operation not permitted
+ls: /private/var/db/lockdown: Operation not permitted
+ls: /private/var/db/lockdown: Operation not permitted
+ls: /private/var/db/lockdown: Operation not permitted
+ls: /private/var/db/oah: Operation not permitted
+ls: /private/var/db/oah: Operation not permitted
+ls: /private/var/db/oah: Operation not permitted
+ls: /private/var/db/oah: Operation not permitted
+ls: /private/var/db/oah: Operation not permitted
+ls: /private/var/db/oah: Operation not permitted
+ls: /private/var/db/oah: Operation not permitted
+ls: secure: Operation not permitted
+ls: /private/var/db/rmd: Operation not permitted
+ls: secure: Operation not permitted
+ls: /private/var/db/rmd: Operation not permitted
+ls: secure: Operation not permitted
+ls: /private/var/db/rmd: Operation not permitted
+ls: /private/var/db/searchparty: Operation not permitted
+ls: secure: Operation not permitted
+ls: /private/var/db/rmd: Operation not permitted
+ls: /private/var/db/searchparty: Operation not permitted
+ls: /private/var/db/searchparty: Operation not permitted
+ls: secure: Operation not permitted
+ls: /private/var/db/rmd: Operation not permitted
+ls: /private/var/db/searchparty: Operation not permitted
+ls: secure: Operation not permitted
+ls: /private/var/db/rmd: Operation not permitted
+ls: /private/var/db/searchparty: Operation not permitted
+ls: /private/var/db/searchparty: Operation not permitted
+ls: secure: Operation not permitted
+ls: /private/var/db/rmd: Operation not permitted
+ls: /private/var/db/searchparty: Operation not permitted
+ls: /private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+ls: /private/var/db: Operation not permitted
+ls: /private/var/db: Operation not permitted
+ls: /private/var/db: Operation not permitted
+ls: /private/var/db: Operation not permitted
+ls: /private/var/db: Operation not permitted
+ls: /private/var/db: Operation not permitted
+ls: /private/var/db: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: /private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: /private/var/folders/61/611g_vrx1mx4b394d32th3k80000gp/0: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permittedls: com.apple.lockoutagent: Operation not permitted
+
+ls: com.apple.nsurlsessiond: Operation not permittedls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: com.apple.exchangesync: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: Store: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: ClassKit: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.progressd: Operation not permitted
+ls: dv: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0/com.apple.routined: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/0: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.GPU.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: /private/var/folders/cv/gh340v7d3cdcpxz00qy03xf80000gn/C: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: com.apple.LaunchServices.dv: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/0: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n0000000000000/C: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000sm00006d/C: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000y800007k/0: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.SharedWebCredentials: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.lockoutagent: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: com.apple.nsurlsessiond: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: dmd: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: Store: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.ScreenTimeAgent: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: dv: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0/com.apple.routined: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/0: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.WebKit.Networking.Sandbox: Operation not permitted
+ls: com.apple.WebKit.WebContent.Sandbox: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: com.apple.QuickLook.thumbnailcache: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C/com.apple.quicklook.ThumbnailsAgent: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /private/var/folders/zz/zyxvpxvq6csfxvn_n00000z000007r/C: Operation not permitted
+ls: /private/var/networkd/db: Operation not permitted
+ls: /private/var/networkd/db: Operation not permitted
+ls: /private/var/networkd/db: Operation not permitted
+ls: /private/var/networkd/db: Operation not permitted
+ls: /private/var/networkd/db: Operation not permitted
+ls: /private/var/networkd/db: Operation not permitted
+ls: /private/var/networkd/db: Operation not permitted
+ls: /private/var/protected/trustd/private: Operation not permitted
+ls: /private/var/protected/trustd/private: Operation not permitted
+ls: /private/var/protected/trustd/private: Operation not permitted
+ls: /private/var/protected/trustd/private: Operation not permitted
+ls: /private/var/protected/trustd/private: Operation not permitted
+ls: /private/var/protected/trustd/private: Operation not permitted
+ls: /private/var/protected/trustd/private: Operation not permitted
+
+** Now running Mac-LRCHashing.sh target **
+** Completed running Mac-LRCHashing.sh target **
+
+
+***** Beginning chmod cleanup *****
+
+** sudo chmod -R 0755 192_20260226_060806/ ***
+
+***** Ending chmod cleanup *****
+
+The script took a total of 6 minutes and 34 seconds to run
+
+
+...Exiting script now.
+End Of Line.
+
+
+
+***** Creating compressed archive *****

