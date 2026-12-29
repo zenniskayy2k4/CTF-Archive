@@ -1,0 +1,1683 @@
+// positive sp value has been detected, the output may be wrong!
+void __fastcall __noreturn start(__int64 a1, __int64 a2, void (*a3)(void))
+{
+  __int64 v3; // rax
+  int v4; // esi
+  __int64 v5; // [rsp-8h] [rbp-8h] BYREF
+  char *retaddr; // [rsp+0h] [rbp+0h] BYREF
+
+  v4 = v5;
+  v5 = v3;
+  _libc_start_main(main, v4, &retaddr, 0LL, 0LL, a3, &v5);
+  __halt();
+}
+
+char *sub_401250()
+{
+  return &byte_405088;
+}
+
+char *sub_4012C0()
+{
+  char *result; // rax
+
+  if ( !byte_405088 )
+  {
+    result = sub_401250();
+    byte_405088 = 1;
+  }
+  return result;
+}
+
+__int64 sub_4012F0()
+{
+  return 0LL;
+}
+
+unsigned __int64 sub_4012F6()
+{
+  unsigned int v0; // eax
+  char v2; // [rsp+20h] [rbp-610h]
+  unsigned int i; // [rsp+28h] [rbp-608h]
+  unsigned int j; // [rsp+2Ch] [rbp-604h]
+  unsigned int v5; // [rsp+30h] [rbp-600h]
+  unsigned int k; // [rsp+34h] [rbp-5FCh]
+  unsigned int m; // [rsp+38h] [rbp-5F8h]
+  unsigned int n; // [rsp+3Ch] [rbp-5F4h]
+  int v9; // [rsp+40h] [rbp-5F0h]
+  unsigned int v10; // [rsp+44h] [rbp-5ECh]
+  int ii; // [rsp+48h] [rbp-5E8h]
+  unsigned int jj; // [rsp+4Ch] [rbp-5E4h]
+  int v13; // [rsp+50h] [rbp-5E0h]
+  unsigned int kk; // [rsp+54h] [rbp-5DCh]
+  unsigned int mm; // [rsp+58h] [rbp-5D8h]
+  int v16; // [rsp+5Ch] [rbp-5D4h]
+  int i1; // [rsp+60h] [rbp-5D0h]
+  int i3; // [rsp+80h] [rbp-5B0h]
+  unsigned int i4; // [rsp+88h] [rbp-5A8h]
+  unsigned int v20; // [rsp+94h] [rbp-59Ch]
+  int fd; // [rsp+A4h] [rbp-58Ch]
+  unsigned int v22; // [rsp+A8h] [rbp-588h]
+  char *buf; // [rsp+B8h] [rbp-578h]
+  __int16 *nn; // [rsp+C0h] [rbp-570h]
+  ssize_t v25; // [rsp+C8h] [rbp-568h]
+  void *dest; // [rsp+D8h] [rbp-558h]
+  __int16 *v27; // [rsp+158h] [rbp-4D8h]
+  unsigned __int64 v28; // [rsp+160h] [rbp-4D0h]
+  unsigned __int64 i2; // [rsp+168h] [rbp-4C8h]
+  __int64 v30[14]; // [rsp+1B0h] [rbp-480h]
+  char v31[112]; // [rsp+220h] [rbp-410h] BYREF
+  __int64 v32[2]; // [rsp+290h] [rbp-3A0h] BYREF
+  __int16 *v33; // [rsp+2A0h] [rbp-390h]
+  __int64 v34; // [rsp+2A8h] [rbp-388h]
+  __int16 *v35; // [rsp+2B0h] [rbp-380h]
+  void *v36; // [rsp+2B8h] [rbp-378h]
+  char *v37; // [rsp+2C0h] [rbp-370h]
+  __int16 *v38; // [rsp+2C8h] [rbp-368h]
+  char *v39; // [rsp+2D0h] [rbp-360h]
+  __int64 *v40; // [rsp+2D8h] [rbp-358h]
+  char *v41; // [rsp+2E0h] [rbp-350h]
+  char *v42; // [rsp+2E8h] [rbp-348h]
+  __int64 *v43; // [rsp+2F0h] [rbp-340h]
+  char *v44; // [rsp+2F8h] [rbp-338h]
+  void *v45; // [rsp+300h] [rbp-330h]
+  char v46[16]; // [rsp+310h] [rbp-320h] BYREF
+  char v47[32]; // [rsp+320h] [rbp-310h] BYREF
+  __int64 v48; // [rsp+340h] [rbp-2F0h] BYREF
+  __int64 v49; // [rsp+348h] [rbp-2E8h]
+  __int64 v50; // [rsp+350h] [rbp-2E0h]
+  __int64 v51; // [rsp+358h] [rbp-2D8h]
+  char v52[32]; // [rsp+360h] [rbp-2D0h]
+  char v53[32]; // [rsp+3A0h] [rbp-290h] BYREF
+  __int64 v54[4]; // [rsp+3C0h] [rbp-270h] BYREF
+  int v55; // [rsp+3E0h] [rbp-250h]
+  __int64 v56[4]; // [rsp+3F0h] [rbp-240h] BYREF
+  char v57; // [rsp+410h] [rbp-220h]
+  char v58; // [rsp+411h] [rbp-21Fh]
+  int v59; // [rsp+412h] [rbp-21Eh]
+  char v60[520]; // [rsp+420h] [rbp-210h]
+  unsigned __int64 v61; // [rsp+628h] [rbp-8h]
+
+  v61 = __readfsqword(0x28u);
+  buf = (char *)mmap((void *)0x133700, 0x1000uLL, 3, 50, -1, 0LL);
+  if ( buf != (char *)-1LL || (buf = (char *)mmap(0LL, 0x1000uLL, 3, 34, -1, 0LL), buf != (char *)-1LL) )
+  {
+    v25 = read(0, buf, 0x100uLL);
+    if ( v25 > 0 )
+    {
+      for ( i = 0; i <= 0x1D; ++i )
+        v47[i] = byte_403060[i] ^ 0xA5;
+      for ( j = 0; j <= 0xF; ++j )
+        v46[j] = byte_403090[j] ^ byte_403080[j];
+      v5 = 32 - (unsigned int)v25 % 0x20;
+      if ( (unsigned int)v25 % 0x20 == 32 )
+        v5 = 32;
+      v20 = v25 + v5;
+      dest = buf + 1024;
+      memcpy(buf + 1024, buf, (unsigned int)v25);
+      memset(&buf[(unsigned int)v25 + 1024], (unsigned __int8)v5, v5);
+      SHA256_Init(v32);
+      SHA256_Update(v32, v47, 30LL);
+      SHA256_Update(v32, v46, 16LL);
+      SHA256_Final();
+      for ( k = 0; k <= 0x1D; ++k )
+        v47[k] = 0;
+      for ( m = 0; m <= 0xF; ++m )
+        v46[m] = 0;
+      for ( n = 0; n <= 0xFF; ++n )
+        v60[n] = n;
+      v9 = 0;
+      v10 = 32;
+      v54[0] = v48;
+      v54[1] = v49;
+      v54[2] = v50;
+      v54[3] = v51;
+      for ( ii = 255; ii > 0; --ii )
+      {
+        if ( v10 > 0x1F )
+        {
+          v55 = v9;
+          SHA256_Init(v32);
+          SHA256_Update(v32, v54, 36LL);
+          SHA256_Final();
+          ++v9;
+          v10 = 0;
+        }
+        v0 = v10++;
+        v22 = (unsigned __int8)v52[v0] % (unsigned int)(ii + 1);
+        v2 = v60[ii];
+        v60[ii] = v60[v22];
+        v60[v22] = v2;
+      }
+      for ( jj = 0; jj <= 0xFF; ++jj )
+        v60[(unsigned __int8)v60[jj] + 256] = jj;
+      v56[0] = v48;
+      v56[1] = v49;
+      v56[2] = v50;
+      v56[3] = v51;
+      v57 = 75;
+      v58 = 83;
+      v13 = -2128831035;
+      for ( kk = 0; kk <= 0x1D; ++kk )
+        v13 = 16777619 * (byte_403060[kk] ^ v13);
+      for ( mm = 0; mm <= 0xF; ++mm )
+        v13 = 16777619 * (byte_403090[mm] ^ (16777619 * (byte_403080[mm] ^ v13)));
+      v16 = -2128831035;
+      if ( &word_4020DE < (__int16 *)&loc_40274B )
+      {
+        for ( nn = &word_4020DE; nn < (__int16 *)&loc_40274B; nn = (__int16 *)((char *)nn + 1) )
+          v16 = 16777619 * (*(unsigned __int8 *)nn ^ v16);
+      }
+      v32[0] = (__int64)byte_401FD3;
+      v32[1] = (__int64)byte_402089;
+      v33 = &word_4020DE;
+      v34 = (__int64)&loc_402121 + 2;
+      v35 = word_40218A;
+      v36 = &loc_4021F7;
+      v37 = byte_402215;
+      v38 = &word_40228E;
+      v39 = byte_4022E1;
+      v40 = qword_4023F0;
+      v41 = byte_402493;
+      v42 = byte_40254D;
+      v43 = qword_402648;
+      v44 = byte_4026B3;
+      v45 = &loc_40274B;
+      for ( i1 = 0; i1 <= 13; ++i1 )
+        v30[i1] = v32[i1 + 1] - v32[i1];
+      mprotect(
+        (void *)(v32[0] & 0xFFFFFFFFFFFFF000LL),
+        (((unsigned __int64)v45 + 4095) & 0xFFFFFFFFFFFFF000LL) - (v32[0] & 0xFFFFFFFFFFFFF000LL),
+        7);
+      if ( v20 / 0x20 )
+      {
+        memcpy(v53, dest, sizeof(v53));
+        v59 = 0;
+        SHA256_Init(v31);
+        SHA256_Update(v31, v56, 38LL);
+        SHA256_Final();
+        v27 = v33;
+        v28 = v30[2];
+        for ( i2 = 0LL; i2 < v28; ++i2 )
+          *((_BYTE *)v27 + i2) ^= (unsigned __int8)(13 * i2 + 74) ^ 0xCB;
+        __asm { jmp     rax }
+      }
+      if ( getenv("X") )
+      {
+        dprintf(1, "# block_id  vaddr  size\n");
+        for ( i3 = 0; i3 <= 13; ++i3 )
+          dprintf(1, "%d  0x%lx  %zu\n", (unsigned int)i3, v32[i3], v30[i3]);
+        dprintf(1, "NOP  0x%lx  %zu\n", &loc_401BDA, &loc_401CC2 - &loc_401BDA);
+        _exit(0);
+      }
+      for ( i4 = 0; i4 <= 0x1F; ++i4 )
+        *((_BYTE *)&v48 + i4) = 0;
+      fd = open("enc.sky", 577, 420LL);
+      if ( fd >= 0 )
+      {
+        write(fd, dest, v20);
+        close(fd);
+      }
+    }
+  }
+  return v61 - __readfsqword(0x28u);
+}
+
+__int64 __fastcall main(int a1, char **a2, char **a3)
+{
+  sub_4012F6();
+  return 0LL;
+}
+
+
+text:0000000000401210 ; =============== S U B R O U T I N E =======================================
+.text:0000000000401210
+.text:0000000000401210 ; Attributes: noreturn fuzzy-sp
+.text:0000000000401210
+.text:0000000000401210 ; void __fastcall __noreturn start(__int64, __int64, void (*)(void))
+.text:0000000000401210                 public start
+.text:0000000000401210 start           proc near               ; DATA XREF: LOAD:0000000000400018↑o
+.text:0000000000401210 ; __unwind {
+.text:0000000000401210                 endbr64
+.text:0000000000401214                 xor     ebp, ebp
+.text:0000000000401216                 mov     r9, rdx         ; rtld_fini
+.text:0000000000401219                 pop     rsi             ; argc
+.text:000000000040121A                 mov     rdx, rsp        ; ubp_av
+.text:000000000040121D                 and     rsp, 0FFFFFFFFFFFFFFF0h
+.text:0000000000401221                 push    rax
+.text:0000000000401222                 push    rsp             ; stack_end
+.text:0000000000401223                 xor     r8d, r8d        ; fini
+.text:0000000000401226                 xor     ecx, ecx        ; init
+.text:0000000000401228                 mov     rdi, offset main ; main
+.text:000000000040122F                 call    cs:__libc_start_main_ptr
+.text:0000000000401235                 hlt
+.text:0000000000401235 ; } // starts at 401210
+.text:0000000000401235 start           endp
+.text:0000000000401235
+.text:0000000000401235 ; ---------------------------------------------------------------------------
+.text:0000000000401236                 align 20h
+.text:0000000000401240 ; __unwind {
+.text:0000000000401240                 endbr64
+.text:0000000000401244                 retn
+.text:0000000000401244 ; } // starts at 401240
+.text:0000000000401244 ; ---------------------------------------------------------------------------
+.text:0000000000401245                 align 10h
+.text:0000000000401250
+.text:0000000000401250 ; =============== S U B R O U T I N E =======================================
+.text:0000000000401250
+.text:0000000000401250
+.text:0000000000401250 ; char *sub_401250()
+.text:0000000000401250 sub_401250      proc near               ; CODE XREF: sub_4012C0+11↓p
+.text:0000000000401250                 mov     eax, offset byte_405088
+.text:0000000000401255                 cmp     rax, offset byte_405088
+.text:000000000040125B                 jz      short locret_401270
+.text:000000000040125D                 mov     eax, 0
+.text:0000000000401262                 test    rax, rax
+.text:0000000000401265                 jz      short locret_401270
+.text:0000000000401267                 mov     edi, offset byte_405088
+.text:000000000040126C                 jmp     rax
+.text:000000000040126C ; ---------------------------------------------------------------------------
+.text:000000000040126E                 align 10h
+.text:0000000000401270
+.text:0000000000401270 locret_401270:                          ; CODE XREF: sub_401250+B↑j
+.text:0000000000401270                                         ; sub_401250+15↑j
+.text:0000000000401270                 retn
+.text:0000000000401270 sub_401250      endp
+.text:0000000000401270
+.text:0000000000401270 ; ---------------------------------------------------------------------------
+.text:0000000000401271                 align 20h
+.text:0000000000401280 ; START OF FUNCTION CHUNK FOR sub_4012F0
+.text:0000000000401280
+.text:0000000000401280 loc_401280:                             ; CODE XREF: sub_4012F0+4↓j
+.text:0000000000401280                 mov     esi, offset byte_405088
+.text:0000000000401285                 sub     rsi, offset byte_405088
+.text:000000000040128C                 mov     rax, rsi
+.text:000000000040128F                 shr     rsi, 3Fh
+.text:0000000000401293                 sar     rax, 3
+.text:0000000000401297                 add     rsi, rax
+.text:000000000040129A                 sar     rsi, 1
+.text:000000000040129D                 jz      short locret_4012B0
+.text:000000000040129F                 mov     eax, 0
+.text:00000000004012A4                 test    rax, rax
+.text:00000000004012A7                 jz      short locret_4012B0
+.text:00000000004012A9                 mov     edi, offset byte_405088
+.text:00000000004012AE                 jmp     rax
+.text:00000000004012B0 ; ---------------------------------------------------------------------------
+.text:00000000004012B0
+.text:00000000004012B0 locret_4012B0:                          ; CODE XREF: sub_4012F0-53↑j
+.text:00000000004012B0                                         ; sub_4012F0-49↑j
+.text:00000000004012B0                 retn
+.text:00000000004012B0 ; END OF FUNCTION CHUNK FOR sub_4012F0
+.text:00000000004012B0 ; ---------------------------------------------------------------------------
+.text:00000000004012B1                 align 20h
+.text:00000000004012C0
+.text:00000000004012C0 ; =============== S U B R O U T I N E =======================================
+.text:00000000004012C0
+.text:00000000004012C0
+.text:00000000004012C0 ; char *sub_4012C0()
+.text:00000000004012C0 sub_4012C0      proc near               ; DATA XREF: .fini_array:0000000000404DF0↓o
+.text:00000000004012C0                 endbr64
+.text:00000000004012C4                 cmp     cs:byte_405088, 0
+.text:00000000004012CB                 jnz     short locret_4012E0
+.text:00000000004012CD                 push    rbp
+.text:00000000004012CE                 mov     rbp, rsp
+.text:00000000004012D1                 call    sub_401250
+.text:00000000004012D6                 mov     cs:byte_405088, 1
+.text:00000000004012DD                 pop     rbp
+.text:00000000004012DE                 retn
+.text:00000000004012DE ; ---------------------------------------------------------------------------
+.text:00000000004012DF                 align 20h
+.text:00000000004012E0
+.text:00000000004012E0 locret_4012E0:                          ; CODE XREF: sub_4012C0+B↑j
+.text:00000000004012E0                 retn
+.text:00000000004012E0 sub_4012C0      endp
+.text:00000000004012E0
+.text:00000000004012E0 ; ---------------------------------------------------------------------------
+.text:00000000004012E1                 align 10h
+.text:00000000004012F0
+.text:00000000004012F0 ; =============== S U B R O U T I N E =======================================
+.text:00000000004012F0
+.text:00000000004012F0
+.text:00000000004012F0 sub_4012F0      proc near               ; DATA XREF: .init_array:off_404DE8↓o
+.text:00000000004012F0
+.text:00000000004012F0 ; FUNCTION CHUNK AT .text:0000000000401280 SIZE 00000031 BYTES
+.text:00000000004012F0
+.text:00000000004012F0                 endbr64
+.text:00000000004012F4                 jmp     short loc_401280
+.text:00000000004012F4 sub_4012F0      endp
+.text:00000000004012F4
+.text:00000000004012F6
+.text:00000000004012F6 ; =============== S U B R O U T I N E =======================================
+.text:00000000004012F6
+.text:00000000004012F6 ; Attributes: bp-based frame
+.text:00000000004012F6
+.text:00000000004012F6 ; unsigned __int64 sub_4012F6()
+.text:00000000004012F6 sub_4012F6      proc near               ; CODE XREF: main+D↓p
+.text:00000000004012F6
+.text:00000000004012F6 var_626         = byte ptr -626h
+.text:00000000004012F6 var_625         = byte ptr -625h
+.text:00000000004012F6 var_624         = byte ptr -624h
+.text:00000000004012F6 var_623         = byte ptr -623h
+.text:00000000004012F6 var_622         = byte ptr -622h
+.text:00000000004012F6 var_621         = byte ptr -621h
+.text:00000000004012F6 var_620         = byte ptr -620h
+.text:00000000004012F6 var_61F         = byte ptr -61Fh
+.text:00000000004012F6 var_61E         = byte ptr -61Eh
+.text:00000000004012F6 var_611         = byte ptr -611h
+.text:00000000004012F6 var_610         = byte ptr -610h
+.text:00000000004012F6 var_60E         = byte ptr -60Eh
+.text:00000000004012F6 var_60D         = byte ptr -60Dh
+.text:00000000004012F6 var_60C         = dword ptr -60Ch
+.text:00000000004012F6 var_608         = dword ptr -608h
+.text:00000000004012F6 var_604         = dword ptr -604h
+.text:00000000004012F6 var_600         = qword ptr -600h
+.text:00000000004012F6 var_5F8         = dword ptr -5F8h
+.text:00000000004012F6 var_5F4         = dword ptr -5F4h
+.text:00000000004012F6 var_5F0         = dword ptr -5F0h
+.text:00000000004012F6 var_5EC         = dword ptr -5ECh
+.text:00000000004012F6 var_5E8         = dword ptr -5E8h
+.text:00000000004012F6 var_5E4         = dword ptr -5E4h
+.text:00000000004012F6 var_5E0         = dword ptr -5E0h
+.text:00000000004012F6 var_5DC         = dword ptr -5DCh
+.text:00000000004012F6 var_5D8         = dword ptr -5D8h
+.text:00000000004012F6 var_5D4         = dword ptr -5D4h
+.text:00000000004012F6 var_5D0         = dword ptr -5D0h
+.text:00000000004012F6 var_5C8         = dword ptr -5C8h
+.text:00000000004012F6 var_5C4         = dword ptr -5C4h
+.text:00000000004012F6 var_5C0         = dword ptr -5C0h
+.text:00000000004012F6 var_5BC         = dword ptr -5BCh
+.text:00000000004012F6 var_5B8         = dword ptr -5B8h
+.text:00000000004012F6 var_5B4         = dword ptr -5B4h
+.text:00000000004012F6 var_5B0         = dword ptr -5B0h
+.text:00000000004012F6 var_5AC         = dword ptr -5ACh
+.text:00000000004012F6 var_5A8         = dword ptr -5A8h
+.text:00000000004012F6 n               = qword ptr -5A4h
+.text:00000000004012F6 var_59C         = qword ptr -59Ch
+.text:00000000004012F6 var_594         = dword ptr -594h
+.text:00000000004012F6 var_590         = dword ptr -590h
+.text:00000000004012F6 fd              = dword ptr -58Ch
+.text:00000000004012F6 var_588         = dword ptr -588h
+.text:00000000004012F6 var_580         = dword ptr -580h
+.text:00000000004012F6 var_57C         = dword ptr -57Ch
+.text:00000000004012F6 buf             = qword ptr -578h
+.text:00000000004012F6 var_570         = qword ptr -570h
+.text:00000000004012F6 var_568         = qword ptr -568h
+.text:00000000004012F6 src             = qword ptr -560h
+.text:00000000004012F6 dest            = qword ptr -558h
+.text:00000000004012F6 var_550         = qword ptr -550h
+.text:00000000004012F6 var_548         = qword ptr -548h
+.text:00000000004012F6 var_540         = qword ptr -540h
+.text:00000000004012F6 var_538         = qword ptr -538h
+.text:00000000004012F6 var_530         = qword ptr -530h
+.text:00000000004012F6 var_528         = qword ptr -528h
+.text:00000000004012F6 addr            = qword ptr -520h
+.text:00000000004012F6 var_518         = qword ptr -518h
+.text:00000000004012F6 var_510         = qword ptr -510h
+.text:00000000004012F6 var_4F0         = qword ptr -4F0h
+.text:00000000004012F6 var_4E8         = qword ptr -4E8h
+.text:00000000004012F6 var_4E0         = qword ptr -4E0h
+.text:00000000004012F6 var_4D8         = qword ptr -4D8h
+.text:00000000004012F6 var_4D0         = qword ptr -4D0h
+.text:00000000004012F6 var_4C8         = qword ptr -4C8h
+.text:00000000004012F6 var_4C0         = dword ptr -4C0h
+.text:00000000004012F6 var_4BC         = dword ptr -4BCh
+.text:00000000004012F6 var_4B8         = dword ptr -4B8h
+.text:00000000004012F6 var_4B4         = dword ptr -4B4h
+.text:00000000004012F6 var_4B0         = dword ptr -4B0h
+.text:00000000004012F6 var_4AC         = dword ptr -4ACh
+.text:00000000004012F6 var_4A0         = dword ptr -4A0h
+.text:00000000004012F6 var_49C         = dword ptr -49Ch
+.text:00000000004012F6 var_498         = dword ptr -498h
+.text:00000000004012F6 var_494         = dword ptr -494h
+.text:00000000004012F6 var_490         = dword ptr -490h
+.text:00000000004012F6 var_48C         = dword ptr -48Ch
+.text:00000000004012F6 var_488         = dword ptr -488h
+.text:00000000004012F6 var_484         = dword ptr -484h
+.text:00000000004012F6 var_480         = qword ptr -480h
+.text:00000000004012F6 var_410         = byte ptr -410h
+.text:00000000004012F6 var_3A0         = qword ptr -3A0h
+.text:00000000004012F6 var_398         = qword ptr -398h
+.text:00000000004012F6 var_390         = qword ptr -390h
+.text:00000000004012F6 var_388         = qword ptr -388h
+.text:00000000004012F6 var_380         = qword ptr -380h
+.text:00000000004012F6 var_378         = qword ptr -378h
+.text:00000000004012F6 var_370         = qword ptr -370h
+.text:00000000004012F6 var_368         = qword ptr -368h
+.text:00000000004012F6 var_360         = qword ptr -360h
+.text:00000000004012F6 var_358         = qword ptr -358h
+.text:00000000004012F6 var_350         = qword ptr -350h
+.text:00000000004012F6 var_348         = qword ptr -348h
+.text:00000000004012F6 var_340         = qword ptr -340h
+.text:00000000004012F6 var_338         = qword ptr -338h
+.text:00000000004012F6 var_330         = qword ptr -330h
+.text:00000000004012F6 var_320         = byte ptr -320h
+.text:00000000004012F6 var_310         = byte ptr -310h
+.text:00000000004012F6 var_2F0         = qword ptr -2F0h
+.text:00000000004012F6 var_2E8         = qword ptr -2E8h
+.text:00000000004012F6 var_2E0         = qword ptr -2E0h
+.text:00000000004012F6 var_2D8         = qword ptr -2D8h
+.text:00000000004012F6 var_2D0         = byte ptr -2D0h
+.text:00000000004012F6 var_2B0         = byte ptr -2B0h
+.text:00000000004012F6 var_290         = byte ptr -290h
+.text:00000000004012F6 var_270         = qword ptr -270h
+.text:00000000004012F6 var_268         = qword ptr -268h
+.text:00000000004012F6 var_260         = qword ptr -260h
+.text:00000000004012F6 var_258         = qword ptr -258h
+.text:00000000004012F6 var_250         = dword ptr -250h
+.text:00000000004012F6 var_240         = qword ptr -240h
+.text:00000000004012F6 var_238         = qword ptr -238h
+.text:00000000004012F6 var_230         = qword ptr -230h
+.text:00000000004012F6 var_228         = qword ptr -228h
+.text:00000000004012F6 var_220         = byte ptr -220h
+.text:00000000004012F6 var_21F         = byte ptr -21Fh
+.text:00000000004012F6 var_21E         = dword ptr -21Eh
+.text:00000000004012F6 var_210         = byte ptr -210h
+.text:00000000004012F6 var_110         = byte ptr -110h
+.text:00000000004012F6 var_8           = qword ptr -8
+.text:00000000004012F6
+.text:00000000004012F6 ; __unwind {
+.text:00000000004012F6                 endbr64
+.text:00000000004012FA                 push    rbp
+.text:00000000004012FB                 mov     rbp, rsp
+.text:00000000004012FE                 sub     rsp, 630h
+.text:0000000000401305                 mov     rax, fs:28h
+.text:000000000040130E                 mov     [rbp+var_8], rax
+.text:0000000000401312                 xor     eax, eax
+.text:0000000000401314                 mov     r9d, 0          ; offset
+.text:000000000040131A                 mov     r8d, 0FFFFFFFFh ; fd
+.text:0000000000401320                 mov     ecx, 32h ; '2'  ; flags
+.text:0000000000401325                 mov     edx, 3          ; prot
+.text:000000000040132A                 mov     esi, 1000h      ; len
+.text:000000000040132F                 mov     edi, 133700h    ; addr
+.text:0000000000401334                 call    _mmap
+.text:0000000000401339                 mov     [rbp+buf], rax
+.text:0000000000401340                 cmp     [rbp+buf], 0FFFFFFFFFFFFFFFFh
+.text:0000000000401348                 jnz     short loc_401384
+.text:000000000040134A                 mov     r9d, 0          ; offset
+.text:0000000000401350                 mov     r8d, 0FFFFFFFFh ; fd
+.text:0000000000401356                 mov     ecx, 22h ; '"'  ; flags
+.text:000000000040135B                 mov     edx, 3          ; prot
+.text:0000000000401360                 mov     esi, 1000h      ; len
+.text:0000000000401365                 mov     edi, 0          ; addr
+.text:000000000040136A                 call    _mmap
+.text:000000000040136F                 mov     [rbp+buf], rax
+.text:0000000000401376                 cmp     [rbp+buf], 0FFFFFFFFFFFFFFFFh
+.text:000000000040137E                 jz      loc_402977
+.text:0000000000401384
+.text:0000000000401384 loc_401384:                             ; CODE XREF: sub_4012F6+52↑j
+.text:0000000000401384                 mov     rax, [rbp+buf]
+.text:000000000040138B                 mov     edx, 100h       ; nbytes
+.text:0000000000401390                 mov     rsi, rax        ; buf
+.text:0000000000401393                 mov     edi, 0          ; fd
+.text:0000000000401398                 call    _read
+.text:000000000040139D                 mov     [rbp+var_568], rax
+.text:00000000004013A4                 cmp     [rbp+var_568], 0
+.text:00000000004013AC                 jle     loc_40297A
+.text:00000000004013B2                 mov     [rbp+var_608], 0
+.text:00000000004013BC                 jmp     short loc_4013E8
+.text:00000000004013BE ; ---------------------------------------------------------------------------
+.text:00000000004013BE
+.text:00000000004013BE loc_4013BE:                             ; CODE XREF: sub_4012F6+F9↓j
+.text:00000000004013BE                 mov     eax, [rbp+var_608]
+.text:00000000004013C4                 lea     rdx, byte_403060
+.text:00000000004013CB                 movzx   eax, byte ptr [rax+rdx]
+.text:00000000004013CF                 xor     eax, 0FFFFFFA5h
+.text:00000000004013D2                 mov     edx, eax
+.text:00000000004013D4                 mov     eax, [rbp+var_608]
+.text:00000000004013DA                 mov     [rbp+rax+var_310], dl
+.text:00000000004013E1                 add     [rbp+var_608], 1
+.text:00000000004013E8
+.text:00000000004013E8 loc_4013E8:                             ; CODE XREF: sub_4012F6+C6↑j
+.text:00000000004013E8                 cmp     [rbp+var_608], 1Dh
+.text:00000000004013EF                 jbe     short loc_4013BE
+.text:00000000004013F1                 mov     [rbp+var_604], 0
+.text:00000000004013FB                 jmp     short loc_401437
+.text:00000000004013FD ; ---------------------------------------------------------------------------
+.text:00000000004013FD
+.text:00000000004013FD loc_4013FD:                             ; CODE XREF: sub_4012F6+148↓j
+.text:00000000004013FD                 mov     eax, [rbp+var_604]
+.text:0000000000401403                 lea     rdx, byte_403080
+.text:000000000040140A                 movzx   ecx, byte ptr [rax+rdx]
+.text:000000000040140E                 mov     eax, [rbp+var_604]
+.text:0000000000401414                 lea     rdx, byte_403090
+.text:000000000040141B                 movzx   eax, byte ptr [rax+rdx]
+.text:000000000040141F                 xor     ecx, eax
+.text:0000000000401421                 mov     edx, ecx
+.text:0000000000401423                 mov     eax, [rbp+var_604]
+.text:0000000000401429                 mov     [rbp+rax+var_320], dl
+.text:0000000000401430                 add     [rbp+var_604], 1
+.text:0000000000401437
+.text:0000000000401437 loc_401437:                             ; CODE XREF: sub_4012F6+105↑j
+.text:0000000000401437                 cmp     [rbp+var_604], 0Fh
+.text:000000000040143E                 jbe     short loc_4013FD
+.text:0000000000401440                 mov     dword ptr [rbp+n], 20h ; ' '
+.text:000000000040144A                 mov     rax, [rbp+buf]
+.text:0000000000401451                 mov     [rbp+src], rax
+.text:0000000000401458                 mov     rax, [rbp+var_568]
+.text:000000000040145F                 mov     dword ptr [rbp+n+4], eax
+.text:0000000000401465                 mov     eax, dword ptr [rbp+n+4]
+.text:000000000040146B                 mov     edx, 0
+.text:0000000000401470                 div     dword ptr [rbp+n]
+.text:0000000000401476                 mov     eax, dword ptr [rbp+n]
+.text:000000000040147C                 sub     eax, edx
+.text:000000000040147E                 mov     dword ptr [rbp+var_600], eax
+.text:0000000000401484                 cmp     dword ptr [rbp+var_600], 0
+.text:000000000040148B                 jnz     short loc_401499
+.text:000000000040148D                 mov     eax, dword ptr [rbp+n]
+.text:0000000000401493                 mov     dword ptr [rbp+var_600], eax
+.text:0000000000401499
+.text:0000000000401499 loc_401499:                             ; CODE XREF: sub_4012F6+195↑j
+.text:0000000000401499                 mov     edx, dword ptr [rbp+n+4]
+.text:000000000040149F                 mov     eax, dword ptr [rbp+var_600]
+.text:00000000004014A5                 add     eax, edx
+.text:00000000004014A7                 mov     dword ptr [rbp+var_59C], eax
+.text:00000000004014AD                 mov     rax, [rbp+src]
+.text:00000000004014B4                 add     rax, 400h
+.text:00000000004014BA                 mov     [rbp+dest], rax
+.text:00000000004014C1                 mov     edx, dword ptr [rbp+n+4] ; n
+.text:00000000004014C7                 mov     rcx, [rbp+src]
+.text:00000000004014CE                 mov     rax, [rbp+dest]
+.text:00000000004014D5                 mov     rsi, rcx        ; src
+.text:00000000004014D8                 mov     rdi, rax        ; dest
+.text:00000000004014DB                 call    _memcpy
+.text:00000000004014E0                 mov     edx, dword ptr [rbp+var_600] ; n
+.text:00000000004014E6                 mov     eax, dword ptr [rbp+var_600]
+.text:00000000004014EC                 movzx   eax, al
+.text:00000000004014EF                 mov     esi, dword ptr [rbp+n+4]
+.text:00000000004014F5                 mov     rcx, [rbp+dest]
+.text:00000000004014FC                 add     rcx, rsi
+.text:00000000004014FF                 mov     esi, eax        ; c
+.text:0000000000401501                 mov     rdi, rcx        ; s
+.text:0000000000401504                 call    _memset
+.text:0000000000401509                 lea     rax, [rbp+var_3A0]
+.text:0000000000401510                 mov     rdi, rax
+.text:0000000000401513                 call    _SHA256_Init
+.text:0000000000401518                 lea     rcx, [rbp+var_310]
+.text:000000000040151F                 lea     rax, [rbp+var_3A0]
+.text:0000000000401526                 mov     edx, 1Eh
+.text:000000000040152B                 mov     rsi, rcx
+.text:000000000040152E                 mov     rdi, rax
+.text:0000000000401531                 call    _SHA256_Update
+.text:0000000000401536                 lea     rcx, [rbp+var_320]
+.text:000000000040153D                 lea     rax, [rbp+var_3A0]
+.text:0000000000401544                 mov     edx, 10h
+.text:0000000000401549                 mov     rsi, rcx
+.text:000000000040154C                 mov     rdi, rax
+.text:000000000040154F                 call    _SHA256_Update
+.text:0000000000401554                 lea     rdx, [rbp+var_3A0]
+.text:000000000040155B                 lea     rax, [rbp+var_2F0]
+.text:0000000000401562                 mov     rsi, rdx
+.text:0000000000401565                 mov     rdi, rax
+.text:0000000000401568                 call    _SHA256_Final
+.text:000000000040156D                 lea     rax, [rbp+var_310]
+.text:0000000000401574                 mov     [rbp+var_550], rax
+.text:000000000040157B                 lea     rax, [rbp+var_320]
+.text:0000000000401582                 mov     [rbp+var_548], rax
+.text:0000000000401589                 mov     dword ptr [rbp+var_600+4], 0
+.text:0000000000401593                 jmp     short loc_4015AF
+.text:0000000000401595 ; ---------------------------------------------------------------------------
+.text:0000000000401595
+.text:0000000000401595 loc_401595:                             ; CODE XREF: sub_4012F6+2C0↓j
+.text:0000000000401595                 mov     edx, dword ptr [rbp+var_600+4]
+.text:000000000040159B                 mov     rax, [rbp+var_550]
+.text:00000000004015A2                 add     rax, rdx
+.text:00000000004015A5                 mov     byte ptr [rax], 0
+.text:00000000004015A8                 add     dword ptr [rbp+var_600+4], 1
+.text:00000000004015AF
+.text:00000000004015AF loc_4015AF:                             ; CODE XREF: sub_4012F6+29D↑j
+.text:00000000004015AF                 cmp     dword ptr [rbp+var_600+4], 1Dh
+.text:00000000004015B6                 jbe     short loc_401595
+.text:00000000004015B8                 mov     [rbp+var_5F8], 0
+.text:00000000004015C2                 jmp     short loc_4015DE
+.text:00000000004015C4 ; ---------------------------------------------------------------------------
+.text:00000000004015C4
+.text:00000000004015C4 loc_4015C4:                             ; CODE XREF: sub_4012F6+2EF↓j
+.text:00000000004015C4                 mov     edx, [rbp+var_5F8]
+.text:00000000004015CA                 mov     rax, [rbp+var_548]
+.text:00000000004015D1                 add     rax, rdx
+.text:00000000004015D4                 mov     byte ptr [rax], 0
+.text:00000000004015D7                 add     [rbp+var_5F8], 1
+.text:00000000004015DE
+.text:00000000004015DE loc_4015DE:                             ; CODE XREF: sub_4012F6+2CC↑j
+.text:00000000004015DE                 cmp     [rbp+var_5F8], 0Fh
+.text:00000000004015E5                 jbe     short loc_4015C4
+.text:00000000004015E7                 mov     [rbp+var_5F4], 0
+.text:00000000004015F1                 jmp     short loc_40160F
+.text:00000000004015F3 ; ---------------------------------------------------------------------------
+.text:00000000004015F3
+.text:00000000004015F3 loc_4015F3:                             ; CODE XREF: sub_4012F6+323↓j
+.text:00000000004015F3                 mov     eax, [rbp+var_5F4]
+.text:00000000004015F9                 mov     edx, eax
+.text:00000000004015FB                 mov     eax, [rbp+var_5F4]
+.text:0000000000401601                 mov     [rbp+rax+var_210], dl
+.text:0000000000401608                 add     [rbp+var_5F4], 1
+.text:000000000040160F
+.text:000000000040160F loc_40160F:                             ; CODE XREF: sub_4012F6+2FB↑j
+.text:000000000040160F                 cmp     [rbp+var_5F4], 0FFh
+.text:0000000000401619                 jbe     short loc_4015F3
+.text:000000000040161B                 mov     [rbp+var_5F0], 0
+.text:0000000000401625                 mov     [rbp+var_5EC], 20h ; ' '
+.text:000000000040162F                 mov     rax, [rbp+var_2F0]
+.text:0000000000401636                 mov     rdx, [rbp+var_2E8]
+.text:000000000040163D                 mov     [rbp+var_270], rax
+.text:0000000000401644                 mov     [rbp+var_268], rdx
+.text:000000000040164B                 mov     rax, [rbp+var_2E0]
+.text:0000000000401652                 mov     rdx, [rbp+var_2D8]
+.text:0000000000401659                 mov     [rbp+var_260], rax
+.text:0000000000401660                 mov     [rbp+var_258], rdx
+.text:0000000000401667                 mov     [rbp+var_5E8], 0FFh
+.text:0000000000401671                 jmp     loc_40179F
+.text:0000000000401676 ; ---------------------------------------------------------------------------
+.text:0000000000401676
+.text:0000000000401676 loc_401676:                             ; CODE XREF: sub_4012F6+4B0↓j
+.text:0000000000401676                 cmp     [rbp+var_5EC], 1Fh
+.text:000000000040167D                 jbe     loc_401713
+.text:0000000000401683                 mov     eax, [rbp+var_5F0]
+.text:0000000000401689                 mov     byte ptr [rbp+var_250], al
+.text:000000000040168F                 mov     eax, [rbp+var_5F0]
+.text:0000000000401695                 shr     eax, 8
+.text:0000000000401698                 mov     byte ptr [rbp+var_250+1], al
+.text:000000000040169E                 mov     eax, [rbp+var_5F0]
+.text:00000000004016A4                 shr     eax, 10h
+.text:00000000004016A7                 mov     byte ptr [rbp+var_250+2], al
+.text:00000000004016AD                 mov     eax, [rbp+var_5F0]
+.text:00000000004016B3                 shr     eax, 18h
+.text:00000000004016B6                 mov     byte ptr [rbp+var_250+3], al
+.text:00000000004016BC                 lea     rax, [rbp+var_3A0]
+.text:00000000004016C3                 mov     rdi, rax
+.text:00000000004016C6                 call    _SHA256_Init
+.text:00000000004016CB                 lea     rcx, [rbp+var_270]
+.text:00000000004016D2                 lea     rax, [rbp+var_3A0]
+.text:00000000004016D9                 mov     edx, 24h ; '$'
+.text:00000000004016DE                 mov     rsi, rcx
+.text:00000000004016E1                 mov     rdi, rax
+.text:00000000004016E4                 call    _SHA256_Update
+.text:00000000004016E9                 lea     rdx, [rbp+var_3A0]
+.text:00000000004016F0                 lea     rax, [rbp+var_2D0]
+.text:00000000004016F7                 mov     rsi, rdx
+.text:00000000004016FA                 mov     rdi, rax
+.text:00000000004016FD                 call    _SHA256_Final
+.text:0000000000401702                 add     [rbp+var_5F0], 1
+.text:0000000000401709                 mov     [rbp+var_5EC], 0
+.text:0000000000401713
+.text:0000000000401713 loc_401713:                             ; CODE XREF: sub_4012F6+387↑j
+.text:0000000000401713                 mov     eax, [rbp+var_5EC]
+.text:0000000000401719                 lea     edx, [rax+1]
+.text:000000000040171C                 mov     [rbp+var_5EC], edx
+.text:0000000000401722                 mov     eax, eax
+.text:0000000000401724                 movzx   eax, [rbp+rax+var_2D0]
+.text:000000000040172C                 mov     [rbp+var_611], al
+.text:0000000000401732                 movzx   eax, [rbp+var_611]
+.text:0000000000401739                 mov     edx, [rbp+var_5E8]
+.text:000000000040173F                 add     edx, 1
+.text:0000000000401742                 mov     ecx, edx
+.text:0000000000401744                 mov     edx, 0
+.text:0000000000401749                 div     ecx
+.text:000000000040174B                 mov     [rbp+var_588], edx
+.text:0000000000401751                 mov     eax, [rbp+var_5E8]
+.text:0000000000401757                 cdqe
+.text:0000000000401759                 movzx   eax, [rbp+rax+var_210]
+.text:0000000000401761                 mov     [rbp+var_610], al
+.text:0000000000401767                 mov     eax, [rbp+var_588]
+.text:000000000040176D                 movzx   edx, [rbp+rax+var_210]
+.text:0000000000401775                 mov     eax, [rbp+var_5E8]
+.text:000000000040177B                 cdqe
+.text:000000000040177D                 mov     [rbp+rax+var_210], dl
+.text:0000000000401784                 mov     eax, [rbp+var_588]
+.text:000000000040178A                 movzx   edx, [rbp+var_610]
+.text:0000000000401791                 mov     [rbp+rax+var_210], dl
+.text:0000000000401798                 sub     [rbp+var_5E8], 1
+.text:000000000040179F
+.text:000000000040179F loc_40179F:                             ; CODE XREF: sub_4012F6+37B↑j
+.text:000000000040179F                 cmp     [rbp+var_5E8], 0
+.text:00000000004017A6                 jg      loc_401676
+.text:00000000004017AC                 mov     [rbp+var_5E4], 0
+.text:00000000004017B6                 jmp     short loc_4017DF
+.text:00000000004017B8 ; ---------------------------------------------------------------------------
+.text:00000000004017B8
+.text:00000000004017B8 loc_4017B8:                             ; CODE XREF: sub_4012F6+4F3↓j
+.text:00000000004017B8                 mov     eax, [rbp+var_5E4]
+.text:00000000004017BE                 movzx   eax, [rbp+rax+var_210]
+.text:00000000004017C6                 movzx   eax, al
+.text:00000000004017C9                 mov     edx, [rbp+var_5E4]
+.text:00000000004017CF                 cdqe
+.text:00000000004017D1                 mov     [rbp+rax+var_110], dl
+.text:00000000004017D8                 add     [rbp+var_5E4], 1
+.text:00000000004017DF
+.text:00000000004017DF loc_4017DF:                             ; CODE XREF: sub_4012F6+4C0↑j
+.text:00000000004017DF                 cmp     [rbp+var_5E4], 0FFh
+.text:00000000004017E9                 jbe     short loc_4017B8
+.text:00000000004017EB                 mov     eax, dword ptr [rbp+var_59C]
+.text:00000000004017F1                 mov     edx, 0
+.text:00000000004017F6                 div     dword ptr [rbp+n]
+.text:00000000004017FC                 mov     dword ptr [rbp+var_59C+4], eax
+.text:0000000000401802                 mov     rax, [rbp+var_2F0]
+.text:0000000000401809                 mov     rdx, [rbp+var_2E8]
+.text:0000000000401810                 mov     [rbp+var_240], rax
+.text:0000000000401817                 mov     [rbp+var_238], rdx
+.text:000000000040181E                 mov     rax, [rbp+var_2E0]
+.text:0000000000401825                 mov     rdx, [rbp+var_2D8]
+.text:000000000040182C                 mov     [rbp+var_230], rax
+.text:0000000000401833                 mov     [rbp+var_228], rdx
+.text:000000000040183A                 mov     [rbp+var_220], 4Bh ; 'K'
+.text:0000000000401841                 mov     [rbp+var_21F], 53h ; 'S'
+.text:0000000000401848                 mov     [rbp+var_5E0], 811C9DC5h
+.text:0000000000401852                 mov     [rbp+var_5DC], 0
+.text:000000000040185C                 jmp     short loc_401891
+.text:000000000040185E ; ---------------------------------------------------------------------------
+.text:000000000040185E
+.text:000000000040185E loc_40185E:                             ; CODE XREF: sub_4012F6+5A2↓j
+.text:000000000040185E                 mov     eax, [rbp+var_5DC]
+.text:0000000000401864                 lea     rdx, byte_403060
+.text:000000000040186B                 movzx   eax, byte ptr [rax+rdx]
+.text:000000000040186F                 movzx   eax, al
+.text:0000000000401872                 xor     [rbp+var_5E0], eax
+.text:0000000000401878                 mov     eax, [rbp+var_5E0]
+.text:000000000040187E                 imul    eax, 1000193h
+.text:0000000000401884                 mov     [rbp+var_5E0], eax
+.text:000000000040188A                 add     [rbp+var_5DC], 1
+.text:0000000000401891
+.text:0000000000401891 loc_401891:                             ; CODE XREF: sub_4012F6+566↑j
+.text:0000000000401891                 cmp     [rbp+var_5DC], 1Dh
+.text:0000000000401898                 jbe     short loc_40185E
+.text:000000000040189A                 mov     [rbp+var_5D8], 0
+.text:00000000004018A4                 jmp     short loc_401905
+.text:00000000004018A6 ; ---------------------------------------------------------------------------
+.text:00000000004018A6
+.text:00000000004018A6 loc_4018A6:                             ; CODE XREF: sub_4012F6+616↓j
+.text:00000000004018A6                 mov     eax, [rbp+var_5D8]
+.text:00000000004018AC                 lea     rdx, byte_403080
+.text:00000000004018B3                 movzx   eax, byte ptr [rax+rdx]
+.text:00000000004018B7                 movzx   eax, al
+.text:00000000004018BA                 xor     [rbp+var_5E0], eax
+.text:00000000004018C0                 mov     eax, [rbp+var_5E0]
+.text:00000000004018C6                 imul    eax, 1000193h
+.text:00000000004018CC                 mov     [rbp+var_5E0], eax
+.text:00000000004018D2                 mov     eax, [rbp+var_5D8]
+.text:00000000004018D8                 lea     rdx, byte_403090
+.text:00000000004018DF                 movzx   eax, byte ptr [rax+rdx]
+.text:00000000004018E3                 movzx   eax, al
+.text:00000000004018E6                 xor     [rbp+var_5E0], eax
+.text:00000000004018EC                 mov     eax, [rbp+var_5E0]
+.text:00000000004018F2                 imul    eax, 1000193h
+.text:00000000004018F8                 mov     [rbp+var_5E0], eax
+.text:00000000004018FE                 add     [rbp+var_5D8], 1
+.text:0000000000401905
+.text:0000000000401905 loc_401905:                             ; CODE XREF: sub_4012F6+5AE↑j
+.text:0000000000401905                 cmp     [rbp+var_5D8], 0Fh
+.text:000000000040190C                 jbe     short loc_4018A6
+.text:000000000040190E                 mov     [rbp+var_5D4], 811C9DC5h
+.text:0000000000401918                 lea     rax, word_4020DE
+.text:000000000040191F                 mov     [rbp+var_540], rax
+.text:0000000000401926                 lea     rax, loc_40274B
+.text:000000000040192D                 mov     [rbp+var_538], rax
+.text:0000000000401934                 mov     rax, [rbp+var_538]
+.text:000000000040193B                 cmp     [rbp+var_540], rax
+.text:0000000000401942                 jnb     short loc_401991
+.text:0000000000401944                 mov     rax, [rbp+var_540]
+.text:000000000040194B                 mov     [rbp+var_570], rax
+.text:0000000000401952                 jmp     short loc_401981
+.text:0000000000401954 ; ---------------------------------------------------------------------------
+.text:0000000000401954
+.text:0000000000401954 loc_401954:                             ; CODE XREF: sub_4012F6+699↓j
+.text:0000000000401954                 mov     rax, [rbp+var_570]
+.text:000000000040195B                 movzx   eax, byte ptr [rax]
+.text:000000000040195E                 movzx   eax, al
+.text:0000000000401961                 xor     [rbp+var_5D4], eax
+.text:0000000000401967                 mov     eax, [rbp+var_5D4]
+.text:000000000040196D                 imul    eax, 1000193h
+.text:0000000000401973                 mov     [rbp+var_5D4], eax
+.text:0000000000401979                 add     [rbp+var_570], 1
+.text:0000000000401981
+.text:0000000000401981 loc_401981:                             ; CODE XREF: sub_4012F6+65C↑j
+.text:0000000000401981                 mov     rax, [rbp+var_570]
+.text:0000000000401988                 cmp     rax, [rbp+var_538]
+.text:000000000040198F                 jb      short loc_401954
+.text:0000000000401991
+.text:0000000000401991 loc_401991:                             ; CODE XREF: sub_4012F6+64C↑j
+.text:0000000000401991                 mov     eax, [rbp+var_5E0]
+.text:0000000000401997                 rol     eax, 7
+.text:000000000040199A                 xor     eax, [rbp+var_5D4]
+.text:00000000004019A0                 xor     eax, 9E3779B9h
+.text:00000000004019A5                 mov     [rbp+var_594], eax
+.text:00000000004019AB                 mov     [rbp+var_590], 0
+.text:00000000004019B5                 lea     rax, byte_401FD3
+.text:00000000004019BC                 mov     [rbp+var_3A0], rax
+.text:00000000004019C3                 lea     rax, byte_402089
+.text:00000000004019CA                 mov     [rbp+var_398], rax
+.text:00000000004019D1                 lea     rax, word_4020DE
+.text:00000000004019D8                 mov     [rbp+var_390], rax
+.text:00000000004019DF                 lea     rax, loc_402121+2
+.text:00000000004019E6                 mov     [rbp+var_388], rax
+.text:00000000004019ED                 lea     rax, word_40218A
+.text:00000000004019F4                 mov     [rbp+var_380], rax
+.text:00000000004019FB                 lea     rax, loc_4021F7
+.text:0000000000401A02                 mov     [rbp+var_378], rax
+.text:0000000000401A09                 lea     rax, byte_402215
+.text:0000000000401A10                 mov     [rbp+var_370], rax
+.text:0000000000401A17                 lea     rax, word_40228E
+.text:0000000000401A1E                 mov     [rbp+var_368], rax
+.text:0000000000401A25                 lea     rax, byte_4022E1
+.text:0000000000401A2C                 mov     [rbp+var_360], rax
+.text:0000000000401A33                 lea     rax, qword_4023F0
+.text:0000000000401A3A                 mov     [rbp+var_358], rax
+.text:0000000000401A41                 lea     rax, byte_402493
+.text:0000000000401A48                 mov     [rbp+var_350], rax
+.text:0000000000401A4F                 lea     rax, byte_40254D
+.text:0000000000401A56                 mov     [rbp+var_348], rax
+.text:0000000000401A5D                 lea     rax, qword_402648
+.text:0000000000401A64                 mov     [rbp+var_340], rax
+.text:0000000000401A6B                 lea     rax, byte_4026B3
+.text:0000000000401A72                 mov     [rbp+var_338], rax
+.text:0000000000401A79                 lea     rax, loc_40274B
+.text:0000000000401A80                 mov     [rbp+var_330], rax
+.text:0000000000401A87                 mov     [rbp+var_5D0], 0
+.text:0000000000401A91                 jmp     short loc_401AD3
+.text:0000000000401A93 ; ---------------------------------------------------------------------------
+.text:0000000000401A93
+.text:0000000000401A93 loc_401A93:                             ; CODE XREF: sub_4012F6+7E4↓j
+.text:0000000000401A93                 mov     eax, [rbp+var_5D0]
+.text:0000000000401A99                 add     eax, 1
+.text:0000000000401A9C                 cdqe
+.text:0000000000401A9E                 mov     rax, [rbp+rax*8+var_3A0]
+.text:0000000000401AA6                 mov     rdx, rax
+.text:0000000000401AA9                 mov     eax, [rbp+var_5D0]
+.text:0000000000401AAF                 cdqe
+.text:0000000000401AB1                 mov     rax, [rbp+rax*8+var_3A0]
+.text:0000000000401AB9                 sub     rdx, rax
+.text:0000000000401ABC                 mov     eax, [rbp+var_5D0]
+.text:0000000000401AC2                 cdqe
+.text:0000000000401AC4                 mov     [rbp+rax*8+var_480], rdx
+.text:0000000000401ACC                 add     [rbp+var_5D0], 1
+.text:0000000000401AD3
+.text:0000000000401AD3 loc_401AD3:                             ; CODE XREF: sub_4012F6+79B↑j
+.text:0000000000401AD3                 cmp     [rbp+var_5D0], 0Dh
+.text:0000000000401ADA                 jle     short loc_401A93
+.text:0000000000401ADC                 mov     [rbp+var_4A0], 2
+.text:0000000000401AE6                 mov     [rbp+var_49C], 4
+.text:0000000000401AF0                 mov     [rbp+var_498], 5
+.text:0000000000401AFA                 mov     [rbp+var_494], 0
+.text:0000000000401B04                 mov     [rbp+var_490], 1
+.text:0000000000401B0E                 mov     [rbp+var_48C], 3
+.text:0000000000401B18                 mov     [rbp+var_488], 6
+.text:0000000000401B22                 mov     [rbp+var_484], 7
+.text:0000000000401B2C                 mov     [rbp+var_4C0], 0Ah
+.text:0000000000401B36                 mov     [rbp+var_4BC], 8
+.text:0000000000401B40                 mov     [rbp+var_4B8], 9
+.text:0000000000401B4A                 mov     [rbp+var_4B4], 0Ch
+.text:0000000000401B54                 mov     [rbp+var_4B0], 0Bh
+.text:0000000000401B5E                 mov     [rbp+var_4AC], 0Dh
+.text:0000000000401B68                 mov     rax, [rbp+var_3A0]
+.text:0000000000401B6F                 mov     [rbp+var_530], rax
+.text:0000000000401B76                 mov     rax, [rbp+var_330]
+.text:0000000000401B7D                 mov     [rbp+var_528], rax
+.text:0000000000401B84                 mov     rax, [rbp+var_530]
+.text:0000000000401B8B                 and     rax, 0FFFFFFFFFFFFF000h
+.text:0000000000401B91                 mov     [rbp+addr], rax
+.text:0000000000401B98                 mov     rax, [rbp+var_528]
+.text:0000000000401B9F                 add     rax, 0FFFh
+.text:0000000000401BA5                 and     rax, 0FFFFFFFFFFFFF000h
+.text:0000000000401BAB                 mov     [rbp+var_518], rax
+.text:0000000000401BB2                 mov     rax, [rbp+var_518]
+.text:0000000000401BB9                 sub     rax, [rbp+addr]
+.text:0000000000401BC0                 mov     rcx, rax
+.text:0000000000401BC3                 mov     rax, [rbp+addr]
+.text:0000000000401BCA                 mov     edx, 7          ; prot
+.text:0000000000401BCF                 mov     rsi, rcx        ; len
+.text:0000000000401BD2                 mov     rdi, rax        ; addr
+.text:0000000000401BD5                 call    _mprotect
+.text:0000000000401BDA
+.text:0000000000401BDA loc_401BDA:                             ; DATA XREF: sub_4012F6+1548↓o
+.text:0000000000401BDA                                         ; sub_4012F6+1552↓o
+.text:0000000000401BDA                 nop
+.text:0000000000401BDB                 nop
+.text:0000000000401BDC                 nop
+.text:0000000000401BDD                 nop
+.text:0000000000401BDE                 nop
+.text:0000000000401BDF                 nop
+.text:0000000000401BE0                 nop
+.text:0000000000401BE1                 nop
+.text:0000000000401BE2                 nop
+.text:0000000000401BE3                 nop
+.text:0000000000401BE4                 nop
+.text:0000000000401BE5                 nop
+.text:0000000000401BE6                 nop
+.text:0000000000401BE7                 nop
+.text:0000000000401BE8                 nop
+.text:0000000000401BE9                 nop
+.text:0000000000401BEA                 nop
+.text:0000000000401BEB                 nop
+.text:0000000000401BEC                 nop
+.text:0000000000401BED                 nop
+.text:0000000000401BEE                 nop
+.text:0000000000401BEF                 nop
+.text:0000000000401BF0                 nop
+.text:0000000000401BF1                 nop
+.text:0000000000401BF2                 nop
+.text:0000000000401BF3                 nop
+.text:0000000000401BF4                 nop
+.text:0000000000401BF5                 nop
+.text:0000000000401BF6                 nop
+.text:0000000000401BF7                 nop
+.text:0000000000401BF8                 nop
+.text:0000000000401BF9                 nop
+.text:0000000000401BFA                 nop
+.text:0000000000401BFB                 nop
+.text:0000000000401BFC                 nop
+.text:0000000000401BFD                 nop
+.text:0000000000401BFE                 nop
+.text:0000000000401BFF                 nop
+.text:0000000000401C00                 nop
+.text:0000000000401C01                 nop
+.text:0000000000401C02                 nop
+.text:0000000000401C03                 nop
+.text:0000000000401C04                 nop
+.text:0000000000401C05                 nop
+.text:0000000000401C06                 nop
+.text:0000000000401C07                 nop
+.text:0000000000401C08                 nop
+.text:0000000000401C09                 nop
+.text:0000000000401C0A                 nop
+.text:0000000000401C0B                 nop
+.text:0000000000401C0C                 nop
+.text:0000000000401C0D                 nop
+.text:0000000000401C0E                 nop
+.text:0000000000401C0F                 nop
+.text:0000000000401C10                 nop
+.text:0000000000401C11                 nop
+.text:0000000000401C12                 nop
+.text:0000000000401C13                 nop
+.text:0000000000401C14                 nop
+.text:0000000000401C15                 nop
+.text:0000000000401C16                 nop
+.text:0000000000401C17                 nop
+.text:0000000000401C18                 nop
+.text:0000000000401C19                 nop
+.text:0000000000401C1A                 nop
+.text:0000000000401C1B                 nop
+.text:0000000000401C1C                 nop
+.text:0000000000401C1D                 nop
+.text:0000000000401C1E                 nop
+.text:0000000000401C1F                 nop
+.text:0000000000401C20                 nop
+.text:0000000000401C21                 nop
+.text:0000000000401C22                 nop
+.text:0000000000401C23                 nop
+.text:0000000000401C24                 nop
+.text:0000000000401C25                 nop
+.text:0000000000401C26                 nop
+.text:0000000000401C27                 nop
+.text:0000000000401C28                 nop
+.text:0000000000401C29                 nop
+.text:0000000000401C2A                 nop
+.text:0000000000401C2B                 nop
+.text:0000000000401C2C                 nop
+.text:0000000000401C2D                 nop
+.text:0000000000401C2E                 nop
+.text:0000000000401C2F                 nop
+.text:0000000000401C30                 nop
+.text:0000000000401C31                 nop
+.text:0000000000401C32                 nop
+.text:0000000000401C33                 nop
+.text:0000000000401C34                 nop
+.text:0000000000401C35                 nop
+.text:0000000000401C36                 nop
+.text:0000000000401C37                 nop
+.text:0000000000401C38                 nop
+.text:0000000000401C39                 nop
+.text:0000000000401C3A                 nop
+.text:0000000000401C3B                 nop
+.text:0000000000401C3C                 nop
+.text:0000000000401C3D                 nop
+.text:0000000000401C3E                 nop
+.text:0000000000401C3F                 nop
+.text:0000000000401C40                 nop
+.text:0000000000401C41                 nop
+.text:0000000000401C42                 nop
+.text:0000000000401C43                 nop
+.text:0000000000401C44                 nop
+.text:0000000000401C45                 nop
+.text:0000000000401C46                 nop
+.text:0000000000401C47                 nop
+.text:0000000000401C48                 nop
+.text:0000000000401C49                 nop
+.text:0000000000401C4A                 nop
+.text:0000000000401C4B                 nop
+.text:0000000000401C4C                 nop
+.text:0000000000401C4D                 nop
+.text:0000000000401C4E                 nop
+.text:0000000000401C4F                 nop
+.text:0000000000401C50                 nop
+.text:0000000000401C51                 nop
+.text:0000000000401C52                 nop
+.text:0000000000401C53                 nop
+.text:0000000000401C54                 nop
+.text:0000000000401C55                 nop
+.text:0000000000401C56                 nop
+.text:0000000000401C57                 nop
+.text:0000000000401C58                 nop
+.text:0000000000401C59                 nop
+.text:0000000000401C5A                 nop
+.text:0000000000401C5B                 nop
+.text:0000000000401C5C                 nop
+.text:0000000000401C5D                 nop
+.text:0000000000401C5E                 nop
+.text:0000000000401C5F                 nop
+.text:0000000000401C60                 nop
+.text:0000000000401C61                 nop
+.text:0000000000401C62                 nop
+.text:0000000000401C63                 nop
+.text:0000000000401C64                 nop
+.text:0000000000401C65                 nop
+.text:0000000000401C66                 nop
+.text:0000000000401C67                 nop
+.text:0000000000401C68                 nop
+.text:0000000000401C69                 nop
+.text:0000000000401C6A                 nop
+.text:0000000000401C6B                 nop
+.text:0000000000401C6C                 nop
+.text:0000000000401C6D                 nop
+.text:0000000000401C6E                 nop
+.text:0000000000401C6F                 nop
+.text:0000000000401C70                 nop
+.text:0000000000401C71                 nop
+.text:0000000000401C72                 nop
+.text:0000000000401C73                 nop
+.text:0000000000401C74                 nop
+.text:0000000000401C75                 nop
+.text:0000000000401C76                 nop
+.text:0000000000401C77                 nop
+.text:0000000000401C78                 nop
+.text:0000000000401C79                 nop
+.text:0000000000401C7A                 nop
+.text:0000000000401C7B                 nop
+.text:0000000000401C7C                 nop
+.text:0000000000401C7D                 nop
+.text:0000000000401C7E                 nop
+.text:0000000000401C7F                 nop
+.text:0000000000401C80                 nop
+.text:0000000000401C81                 nop
+.text:0000000000401C82                 nop
+.text:0000000000401C83                 nop
+.text:0000000000401C84                 nop
+.text:0000000000401C85                 nop
+.text:0000000000401C86                 nop
+.text:0000000000401C87                 nop
+.text:0000000000401C88                 nop
+.text:0000000000401C89                 nop
+.text:0000000000401C8A                 nop
+.text:0000000000401C8B                 nop
+.text:0000000000401C8C                 nop
+.text:0000000000401C8D                 nop
+.text:0000000000401C8E                 nop
+.text:0000000000401C8F                 nop
+.text:0000000000401C90                 nop
+.text:0000000000401C91                 nop
+.text:0000000000401C92                 nop
+.text:0000000000401C93                 nop
+.text:0000000000401C94                 nop
+.text:0000000000401C95                 nop
+.text:0000000000401C96                 nop
+.text:0000000000401C97                 nop
+.text:0000000000401C98                 nop
+.text:0000000000401C99                 nop
+.text:0000000000401C9A                 nop
+.text:0000000000401C9B                 nop
+.text:0000000000401C9C                 nop
+.text:0000000000401C9D                 nop
+.text:0000000000401C9E                 nop
+.text:0000000000401C9F                 nop
+.text:0000000000401CA0                 nop
+.text:0000000000401CA1                 nop
+.text:0000000000401CA2                 nop
+.text:0000000000401CA3                 nop
+.text:0000000000401CA4                 nop
+.text:0000000000401CA5                 nop
+.text:0000000000401CA6                 nop
+.text:0000000000401CA7                 nop
+.text:0000000000401CA8                 nop
+.text:0000000000401CA9                 nop
+.text:0000000000401CAA                 nop
+.text:0000000000401CAB                 nop
+.text:0000000000401CAC                 nop
+.text:0000000000401CAD                 nop
+.text:0000000000401CAE                 nop
+.text:0000000000401CAF                 nop
+.text:0000000000401CB0                 nop
+.text:0000000000401CB1                 nop
+.text:0000000000401CB2                 nop
+.text:0000000000401CB3                 nop
+.text:0000000000401CB4                 nop
+.text:0000000000401CB5                 nop
+.text:0000000000401CB6                 nop
+.text:0000000000401CB7                 nop
+.text:0000000000401CB8                 nop
+.text:0000000000401CB9                 nop
+.text:0000000000401CBA                 nop
+.text:0000000000401CBB                 nop
+.text:0000000000401CBC                 nop
+.text:0000000000401CBD                 nop
+.text:0000000000401CBE                 nop
+.text:0000000000401CBF                 nop
+.text:0000000000401CC0                 nop
+.text:0000000000401CC1                 nop
+.text:0000000000401CC2
+.text:0000000000401CC2 loc_401CC2:                             ; DATA XREF: sub_4012F6+1541↓o
+.text:0000000000401CC2                 endbr64
+.text:0000000000401CC6                 mov     [rbp+var_5C8], 0FFFFFFFFh
+.text:0000000000401CD0                 mov     [rbp+var_5C4], 0
+.text:0000000000401CDA                 jmp     loc_402791
+.text:0000000000401CDF ; ---------------------------------------------------------------------------
+.text:0000000000401CDF
+.text:0000000000401CDF loc_401CDF:                             ; CODE XREF: sub_4012F6+14A7↓j
+.text:0000000000401CDF                 mov     edx, dword ptr [rbp+n] ; n
+.text:0000000000401CE5                 mov     eax, [rbp+var_5C4]
+.text:0000000000401CEB                 imul    eax, dword ptr [rbp+n]
+.text:0000000000401CF2                 mov     ecx, eax
+.text:0000000000401CF4                 mov     rax, [rbp+dest]
+.text:0000000000401CFB                 add     rcx, rax
+.text:0000000000401CFE                 lea     rax, [rbp+var_290]
+.text:0000000000401D05                 mov     rsi, rcx        ; src
+.text:0000000000401D08                 mov     rdi, rax        ; dest
+.text:0000000000401D0B                 call    _memcpy
+.text:0000000000401D10                 mov     eax, [rbp+var_5C4]
+.text:0000000000401D16                 mov     byte ptr [rbp+var_21E], al
+.text:0000000000401D1C                 mov     eax, [rbp+var_5C4]
+.text:0000000000401D22                 shr     eax, 8
+.text:0000000000401D25                 mov     byte ptr [rbp+var_21E+1], al
+.text:0000000000401D2B                 mov     eax, [rbp+var_5C4]
+.text:0000000000401D31                 shr     eax, 10h
+.text:0000000000401D34                 mov     byte ptr [rbp+var_21E+2], al
+.text:0000000000401D3A                 mov     eax, [rbp+var_5C4]
+.text:0000000000401D40                 shr     eax, 18h
+.text:0000000000401D43                 mov     byte ptr [rbp+var_21E+3], al
+.text:0000000000401D49                 lea     rax, [rbp+var_410]
+.text:0000000000401D50                 mov     rdi, rax
+.text:0000000000401D53                 call    _SHA256_Init
+.text:0000000000401D58                 lea     rcx, [rbp+var_240]
+.text:0000000000401D5F                 lea     rax, [rbp+var_410]
+.text:0000000000401D66                 mov     edx, 26h ; '&'
+.text:0000000000401D6B                 mov     rsi, rcx
+.text:0000000000401D6E                 mov     rdi, rax
+.text:0000000000401D71                 call    _SHA256_Update
+.text:0000000000401D76                 lea     rdx, [rbp+var_410]
+.text:0000000000401D7D                 lea     rax, [rbp+var_2B0]
+.text:0000000000401D84                 mov     rsi, rdx
+.text:0000000000401D87                 mov     rdi, rax
+.text:0000000000401D8A                 call    _SHA256_Final
+.text:0000000000401D8F                 mov     [rbp+var_5C0], 0
+.text:0000000000401D99                 mov     [rbp+var_626], 0
+.text:0000000000401DA0                 mov     [rbp+var_625], 0
+.text:0000000000401DA7                 mov     [rbp+var_622], 0
+.text:0000000000401DAE                 mov     [rbp+var_621], 0
+.text:0000000000401DB5                 mov     [rbp+var_620], 0
+.text:0000000000401DBC                 mov     [rbp+var_61F], 0
+.text:0000000000401DC3                 mov     [rbp+var_61E], 0
+.text:0000000000401DCA                 mov     [rbp+var_624], 0
+.text:0000000000401DD1                 mov     [rbp+var_623], 0
+.text:0000000000401DD8                 mov     eax, [rbp+var_5C4]
+.text:0000000000401DDE                 xor     eax, dword ptr [rbp+n]
+.text:0000000000401DE4                 xor     eax, 9E37h
+.text:0000000000401DE9                 mov     [rbp+var_60C], eax
+.text:0000000000401DEF                 mov     [rbp+var_5BC], 0
+.text:0000000000401DF9                 mov     [rbp+var_5B8], 0
+.text:0000000000401E03                 mov     eax, [rbp+var_5BC]
+.text:0000000000401E09                 cdqe
+.text:0000000000401E0B                 mov     eax, [rbp+rax*4+var_4A0]
+.text:0000000000401E12                 mov     [rbp+var_5B4], eax
+.text:0000000000401E18                 cmp     [rbp+var_5C8], 0
+.text:0000000000401E1F                 js      loc_401EE6
+.text:0000000000401E25                 mov     eax, [rbp+var_5C8]
+.text:0000000000401E2B                 cdqe
+.text:0000000000401E2D                 mov     rax, [rbp+rax*8+var_480]
+.text:0000000000401E35                 mov     edx, [rbp+var_5C8]
+.text:0000000000401E3B                 movsxd  rdx, edx
+.text:0000000000401E3E                 mov     rdx, [rbp+rdx*8+var_3A0]
+.text:0000000000401E46                 mov     [rbp+var_4F0], rdx
+.text:0000000000401E4D                 mov     [rbp+var_4E8], rax
+.text:0000000000401E54                 mov     eax, [rbp+var_5C8]
+.text:0000000000401E5A                 mov     [rbp+var_580], eax
+.text:0000000000401E60                 mov     [rbp+var_4E0], 0
+.text:0000000000401E6B                 jmp     short loc_401ED5
+.text:0000000000401E6D ; ---------------------------------------------------------------------------
+.text:0000000000401E6D
+.text:0000000000401E6D loc_401E6D:                             ; CODE XREF: sub_4012F6+BED↓j
+.text:0000000000401E6D                 mov     eax, [rbp+var_580]
+.text:0000000000401E73                 mov     edx, eax
+.text:0000000000401E75                 mov     eax, edx
+.text:0000000000401E77                 shl     eax, 3
+.text:0000000000401E7A                 add     eax, edx
+.text:0000000000401E7C                 shl     eax, 2
+.text:0000000000401E7F                 add     edx, eax
+.text:0000000000401E81                 mov     rax, [rbp+var_4E0]
+.text:0000000000401E88                 mov     ecx, eax
+.text:0000000000401E8A                 mov     eax, ecx
+.text:0000000000401E8C                 add     eax, eax
+.text:0000000000401E8E                 add     eax, ecx
+.text:0000000000401E90                 shl     eax, 2
+.text:0000000000401E93                 add     eax, ecx
+.text:0000000000401E95                 add     eax, edx
+.text:0000000000401E97                 xor     eax, 0FFFFFFCBh
+.text:0000000000401E9A                 mov     [rbp+var_60E], al
+.text:0000000000401EA0                 mov     rdx, [rbp+var_4F0]
+.text:0000000000401EA7                 mov     rax, [rbp+var_4E0]
+.text:0000000000401EAE                 add     rax, rdx
+.text:0000000000401EB1                 movzx   eax, byte ptr [rax]
+.text:0000000000401EB4                 mov     rcx, [rbp+var_4F0]
+.text:0000000000401EBB                 mov     rdx, [rbp+var_4E0]
+.text:0000000000401EC2                 add     rdx, rcx
+.text:0000000000401EC5                 xor     al, [rbp+var_60E]
+.text:0000000000401ECB                 mov     [rdx], al
+.text:0000000000401ECD                 add     [rbp+var_4E0], 1
+.text:0000000000401ED5
+.text:0000000000401ED5 loc_401ED5:                             ; CODE XREF: sub_4012F6+B75↑j
+.text:0000000000401ED5                 mov     rax, [rbp+var_4E8]
+.text:0000000000401EDC                 cmp     [rbp+var_4E0], rax
+.text:0000000000401EE3                 jb      short loc_401E6D
+.text:0000000000401EE5                 nop
+.text:0000000000401EE6
+.text:0000000000401EE6 loc_401EE6:                             ; CODE XREF: sub_4012F6+B29↑j
+.text:0000000000401EE6                 cmp     [rbp+var_5B4], 0
+.text:0000000000401EED                 js      loc_40274A
+.text:0000000000401EF3                 mov     eax, [rbp+var_5B4]
+.text:0000000000401EF9                 mov     [rbp+var_5C8], eax
+.text:0000000000401EFF                 mov     eax, [rbp+var_5C8]
+.text:0000000000401F05                 cdqe
+.text:0000000000401F07                 mov     rax, [rbp+rax*8+var_480]
+.text:0000000000401F0F                 mov     edx, [rbp+var_5C8]
+.text:0000000000401F15                 movsxd  rdx, edx
+.text:0000000000401F18                 mov     rdx, [rbp+rdx*8+var_3A0]
+.text:0000000000401F20                 mov     [rbp+var_4D8], rdx
+.text:0000000000401F27                 mov     [rbp+var_4D0], rax
+.text:0000000000401F2E                 mov     eax, [rbp+var_5C8]
+.text:0000000000401F34                 mov     [rbp+var_57C], eax
+.text:0000000000401F3A                 mov     [rbp+var_4C8], 0
+.text:0000000000401F45                 jmp     short loc_401FAF
+.text:0000000000401F47 ; ---------------------------------------------------------------------------
+.text:0000000000401F47
+.text:0000000000401F47 loc_401F47:                             ; CODE XREF: sub_4012F6+CC7↓j
+.text:0000000000401F47                 mov     eax, [rbp+var_57C]
+.text:0000000000401F4D                 mov     edx, eax
+.text:0000000000401F4F                 mov     eax, edx
+.text:0000000000401F51                 shl     eax, 3
+.text:0000000000401F54                 add     eax, edx
+.text:0000000000401F56                 shl     eax, 2
+.text:0000000000401F59                 add     edx, eax
+.text:0000000000401F5B                 mov     rax, [rbp+var_4C8]
+.text:0000000000401F62                 mov     ecx, eax
+.text:0000000000401F64                 mov     eax, ecx
+.text:0000000000401F66                 add     eax, eax
+.text:0000000000401F68                 add     eax, ecx
+.text:0000000000401F6A                 shl     eax, 2
+.text:0000000000401F6D                 add     eax, ecx
+.text:0000000000401F6F                 add     eax, edx
+.text:0000000000401F71                 xor     eax, 0FFFFFFCBh
+.text:0000000000401F74                 mov     [rbp+var_60D], al
+.text:0000000000401F7A                 mov     rdx, [rbp+var_4D8]
+.text:0000000000401F81                 mov     rax, [rbp+var_4C8]
+.text:0000000000401F88                 add     rax, rdx
+.text:0000000000401F8B                 movzx   eax, byte ptr [rax]
+.text:0000000000401F8E                 mov     rcx, [rbp+var_4D8]
+.text:0000000000401F95                 mov     rdx, [rbp+var_4C8]
+.text:0000000000401F9C                 add     rdx, rcx
+.text:0000000000401F9F                 xor     al, [rbp+var_60D]
+.text:0000000000401FA5                 mov     [rdx], al
+.text:0000000000401FA7                 add     [rbp+var_4C8], 1
+.text:0000000000401FAF
+.text:0000000000401FAF loc_401FAF:                             ; CODE XREF: sub_4012F6+C4F↑j
+.text:0000000000401FAF                 mov     rax, [rbp+var_4D0]
+.text:0000000000401FB6                 cmp     [rbp+var_4C8], rax
+.text:0000000000401FBD                 jb      short loc_401F47
+.text:0000000000401FBF                 nop
+.text:0000000000401FC0                 mov     eax, [rbp+var_5C8]
+.text:0000000000401FC6                 cdqe
+.text:0000000000401FC8                 mov     rax, [rbp+rax*8+var_3A0]
+.text:0000000000401FD0                 nop
+.text:0000000000401FD1                 jmp     rax
+.text:0000000000401FD1 ; ---------------------------------------------------------------------------
+.text:0000000000401FD3 byte_401FD3     db 38h, 0C9h, 0CFh, 16h, 0F0h
+.text:0000000000401FD3                                         ; DATA XREF: sub_4012F6+6BF↑o
+.text:0000000000401FD8                 dq 0BF84B6415A4A003Ch, 0C0C3DEEFC58DF566h, 471766710A3A506Ch
+.text:0000000000401FD8                 dq 10F38E9FB4DDC5BDh, 1F2416213AEBA09Ch, 60A3BE4F5B2D1586h
+.text:0000000000401FD8                 dq 27B7C6D1EADBF0CCh, 0B0536E7F6A7D65DDh, 0F7C5F6819A8EC0FCh
+.text:0000000000401FD8                 dq 761D6460D40AB426h, 9E8EDCC663A96A65h, 2035D1A39D17F28Dh
+.text:0000000000401FD8                 dq 1AB6B1787102415h, 0A7CC0889849182C7h, 5A713F112C39EEBFh
+.text:0000000000401FD8                 dq 86B0D4804A47526Bh, 283E81BBE410FAF5h, 0B3966969B88FE1Dh
+.text:0000000000401FD8                 dq 0AC14190E719FAAA0h, 1414B919142289B7h, 0F2ED96A1B8D0202Eh
+.text:0000000000401FD8                 dq 10214EDFC4D7E74Eh
+.text:0000000000402088                 db 5
+.text:0000000000402089 byte_402089     db 1Dh, 0F6h, 0EAh, 7Dh, 19h, 28h, 0F8h
+.text:0000000000402089                                         ; DATA XREF: sub_4012F6+6CD↑o
+.text:0000000000402090                 dq 0E9DF9FC963AEB9B1h, 770092D25041C1DCh, 0E3AAA5B5FC241D64h
+.text:0000000000402090                 dq 3488428D6900FB3h, 4DD5BF1B040E1912h, 0D7E2F833E1AEA1BCh
+.text:0000000000402090                 dq 7AB17F64DCC1363Eh, 18E8D6CC2CF1516Ch, 2F3F86BAA5EEF9F0h
+.text:00000000004020D8                 db 1Ch, 17h, 0B3h, 79h, 68h, 5Dh
+.text:00000000004020DE word_4020DE     dw 9372h                ; DATA XREF: sub_4012F6+622↑o
+.text:00000000004020DE                                         ; sub_4012F6+6DB↑o
+.text:00000000004020E0                 dq 8B869413C53E40B1h, 0E3A33934C271973Ch, 0BBB6415C6AC90F38h
+.text:00000000004020E0                 dq 0FBDEE9E611949DA8h, 94998F0C1F2F9E4Ah, 448E99911CC839A7h
+.text:00000000004020E0                 dq 1B1625A3B5A1A187h, 0A9A8494452D1077Eh
+.text:0000000000402120 ; ---------------------------------------------------------------------------
+.text:0000000000402120                 xchg    eax, ebx
+.text:0000000000402121
+.text:0000000000402121 loc_402121:                             ; DATA XREF: sub_4012F6+6E9↑o
+.text:0000000000402121                 test    [rdx-58A347A9h], ecx
+.text:0000000000402127
+.text:0000000000402127 loc_402127:                             ; CODE XREF: sub_4012F6:loc_402127↓j
+.text:0000000000402127                 jmp     short loc_402127
+.text:0000000000402127 ; ---------------------------------------------------------------------------
+.text:0000000000402129                 db 36h, 0FBh, 0E3h, 0D0h, 38h, 0BEh, 55h
+.text:0000000000402130                 dq 586C420E0B061727h, 0EFFF4AFAE793474Eh, 58CCE2D7D79E3BDCh
+.text:0000000000402130                 dq 0F5DEA5B045551312h, 2139B7ACEBE6F787h, 0B01DADEA4EC81914h
+.text:0000000000402130                 dq 281ABA728F695E43h, 7F0A00AB5948363Bh, 0E025ADB84EFD2B18h
+.text:0000000000402130                 dq 593A35C44C948280h, 0B4334B687B73B266h
+.text:0000000000402188                 db 0A4h, 0A9h
+.text:000000000040218A word_40218A     dw 65ACh, 8A7Bh, 9B88h  ; DATA XREF: sub_4012F6+6F7↑o
+.text:0000000000402190                 dq 0F37F5ED23DC8DE69h, 9789C53D455061F1h, 3934C26D978C8B86h
+.text:0000000000402190                 dq 3A159F4503FE2C52h, 0CD9E80829DAA344Ch, 710A3D501C30C3D8h
+.text:0000000000402190                 dq 9994A19137619466h, 0DE3CCFDF629ACB71h, 4941EC1845F7E4E9h
+.text:0000000000402190                 dq 6A968B757A6F5EBEh, 30F73759A38CBC3h, 842FD5CCB54057F1h
+.text:00000000004021F0 ; ---------------------------------------------------------------------------
+.text:00000000004021F0                 idiv    bl
+.text:00000000004021F2                 inc     byte ptr [rbx]
+.text:00000000004021F4                 sal     dword ptr [rdi], 24h
+.text:00000000004021F7
+.text:00000000004021F7 loc_4021F7:                             ; DATA XREF: sub_4012F6+705↑o
+.text:00000000004021F7                 add     dword ptr [rdx], 0B4ADD106h
+.text:00000000004021FD                 test    cs:1BF83C18h, ah
+.text:0000000000402203                 adc     eax, 0B9F7212Dh
+.text:0000000000402208                 mov     ds:0DCC5D0E64DF3F297h, al
+.text:0000000000402211                 retn
+.text:0000000000402211 ; ---------------------------------------------------------------------------
+.text:0000000000402212                 dw 112Fh
+.text:0000000000402214                 db 6
+.text:0000000000402215 byte_402215     db 0E6h, 2Fh, 2Dh       ; DATA XREF: sub_4012F6+713↑o
+.text:0000000000402218                 dq 0C2677208A7515234h, 2E0E86E02D38A66h, 4112947BC03391Eh
+.text:0000000000402218                 dq 0ACB9413F264CB009h, 0AC7D2EBF3F1F291h, 5A6400013D65D626h
+.text:0000000000402218                 dq 92D8747BBF85B641h, 7655E2530C5D593h, 0ABDD4C52246B6677h
+.text:0000000000402218                 dq 2830252A1FB47612h, 3E219D82F7E651DBh, 0E944F0F190A3BBF2h
+.text:0000000000402218                 dq 0EB7D69595F7CC6D1h, 9CAA09CF36536E7Dh
+.text:0000000000402288                 db 81h, 0E0h, 8Eh, 0ECh, 0DDh, 0C2h
+.text:000000000040228E word_40228E     dw 0D43Bh               ; DATA XREF: sub_4012F6+721↑o
+.text:0000000000402290                 dq 4C5F6C6E0A771BC8h, 8EBD386376454843h, 0AF0E5F8EBC99483h
+.text:0000000000402290                 dq 8FFDD6BD485D5D1Bh, 2C39C1BFA4E3FE8Fh, 0FDB76D078836C011h
+.text:0000000000402290                 dq 0A8EFFAF03BE9D886h, 1010B51D283E8DBBh, 0F6E9AAA5B4DC2412h
+.text:0000000000402290                 dq 1423FADBD8EBE342h
+.text:00000000004022E0                 db 19h
+.text:00000000004022E1 byte_4022E1     db 10h, 0F1h, 97h, 7Eh, 17h, 1Fh, 61h
+.text:00000000004022E1                                         ; DATA XREF: sub_4012F6+72F↑o
+.text:00000000004022E8                 dq 0A315060861A9A4B1h, 82F50C2B2637E8A5h, 0E0E2A0B3487C2E2Eh
+.text:00000000004022E8                 dq 241E8AA4D6E1FA9Ch, 0F53F2497F5F60417h, 2BF906B4FA91ACBAh
+.text:00000000004022E8                 dq 200132B864EB3h, 875ED2CFB6415A7Dh, 351B1FB5E39FE4F7h
+.text:00000000004022E8                 dq 0D804A855105EDAE5h, 0C5EBCF858E9992B5h, 73077F2CE80EC234h
+.text:00000000004022E8                 dq 8C96EAEA4E494451h, 122D3EDABC1CECFFh, 0BAB3532927894971h
+.text:00000000004022E8                 dq 3CDDE8FDE7FB41AFh, 6A6363796906DA08h, 0D8D98AD85F3335Fh
+.text:00000000004022E8                 dq 1A1333498729246Ch, 0B6BD485D721B0B0Fh, 0CAC5D6F084C07465h
+.text:00000000004022E8                 dq 1012780B00345648h, 0A280A6CAEB9B265h, 3561283B30D3A6A6h
+.text:00000000004022E8                 dq 0D05BAF3F61209489h, 0CD322716A10907A0h, 4EAA9F8CF45EE733h
+.text:00000000004022E8                 dq 988B7764695DFBB5h, 0FBE6A1B3EC9C160h, 0E8D947B4B9AC6C7Fh
+.text:00000000004022E8                 dq 4141A764EEF9F13Ch, 0F1271E7B76058355h, 0EAE5F55488A9A4B2h
+.text:00000000004023F0 qword_4023F0    dq 9A8CF8CA45B29E75h, 5E7E322B6304F681h, 5AF92717003180Dh
+.text:00000000004023F0                                         ; DATA XREF: sub_4012F6+73D↑o
+.text:00000000004023F0                 dq 0C19D858D98AD83CBh, 7A1A605CD033CEDFh, 8283D8CA5F745661h
+.text:00000000004023F0                 dq 2C39DEBF9913FE89h, 0CB47526B6D71C911h, 3A6405F580958DFBh
+.text:00000000004023F0                 dq 1377021B3D417F31h, 37E592A5B0457A13h, 0D8CD3224EBE6F4h
+.text:00000000004023F0                 dq 0BC4F5C401A3AFECEh, 0BEEEE2FD8EBEECD6h, 0DB0532FB102338EAh
+.text:00000000004023F0                 dq 0CC786D52474B4654h, 0E3D0C735C0D65583h, 13B74258D30102FEh
+.text:00000000004023F0                 dq 0CCDFEE7A8AF8EACEh, 2E71720D1D985C47h
+.text:0000000000402490                 db 5Fh, 4Eh, 0B3h
+.text:0000000000402493 byte_402493     db 4Ah, 0BBh, 59h, 0A8h, 0EDh
+.text:0000000000402493                                         ; DATA XREF: sub_4012F6+74B↑o
+.text:0000000000402498                 dq 0CEBE3FD3EEFFD7C5h, 7D21687B73BE665Bh, 0EAE04FF9EA50B049h
+.text:0000000000402498                 dq 0D0D182D3E4BBBDFh, 6C1E5FB34E5F7725h, 363DC8DDF29BB57Fh
+.text:0000000000402498                 dq 4A4556460440F4EFh, 9B1DF88B8086D6C8h, 8A12B7132E3F2CBDh
+.text:0000000000402498                 dq 0F59DA8B919BB2726h, 506CC0C3DEEFF28Dh, 0B45A22A466710A09h
+.text:0000000000402498                 dq 0DAD5E6D0CCE694A7h, 646A7252E6D1B730h, 8A859687C43E4457h
+.text:0000000000402498                 dq 122B2FB18F211EEBh, 82B540554B030307h, 3D2216FBF6842BD5h
+.text:0000000000402498                 dq 97657006A5531CC8h, 0F28823D1D24EB3A0h, 1E8A5A48BABE63E7h
+.text:0000000000402498                 dq 0A2BD4DE82C177C0Fh
+.text:0000000000402548                 db 81h, 0B0h, 8Eh, 0FEh, 0E3h
+.text:000000000040254D byte_40254D     db 0AFh, 60h, 64h       ; DATA XREF: sub_4012F6+759↑o
+.text:0000000000402550                 dq 0D238CBC0F2AE808Fh, 0B54056D10300F399h, 62928F0F956290C6h
+.text:0000000000402550                 dq 657619645E2437C7h, 7298ABA0920E206Ah, 152617B490241179h
+.text:0000000000402550                 dq 0BB6D211F91841B1Ah, 0C5D0E5E7F3F397A2h, 0DA780B000B56763Ah
+.text:0000000000402550                 dq 0F5823C54C2FDB735h, 6AD0244A36E393FAh, 0CFF9B35E69626A78h
+.text:0000000000402550                 dq 0D0A2A216F18C99B3h, 237D5F306F142734h, 0FB91F1DF51853975h
+.text:0000000000402550                 dq 5163E448034D7E2h, 93CEB3592D4B770Ah, 4FB7DC18D68282BEh
+.text:0000000000402550                 dq 5B4B3909011C2923h, 9FB97378225BB742h, 0B3C515131CCD9F3h
+.text:0000000000402550                 dq 95A0B6F5236C6772h, 74380CC21E037061h, 602A147E09020E58h
+.text:0000000000402550                 dq 0EDFEA8FCA8ACBF4Ch, 75001699430C39D2h, 9813C18EBEA39086h
+.text:0000000000402550                 dq 5F443C211619F782h, 362C0CD1710C1A91h, 669A858E999038C8h
+.text:0000000000402550                 dq 7D081339373CCFDFh
+.text:0000000000402648 qword_402648    dq 251D8BBBD2030D84h, 310FA18AF4F50510h, 9A1E9E438792AB9Ch
+.text:0000000000402648                                         ; DATA XREF: sub_4012F6+767↑o
+.text:0000000000402648                 dq 101011C2D35CFBBh, 0CA6E41B0B7425B4Ch, 0DB4186CCDFECC08Ah
+.text:0000000000402648                 dq 0C44E595668887651h, 6CACD9FC8F9CB0DAh, 5B81F6FBEC223DCDh
+.text:0000000000402648                 dq 74796CACBF4FFE2Ah, 0A42E39317CA89907h, 0BBB645C315010167h
+.text:0000000000402648                 dq 59C8E9E4F231E7DEh
+.text:00000000004026B0                 db 38h, 25h, 2Ah
+.text:00000000004026B3 byte_4026B3     db 0D9h, 2Ah, 2Eh, 39h, 5Eh
+.text:00000000004026B3                                         ; DATA XREF: sub_4012F6+775↑o
+.text:00000000004026B8                 dq 0BFCFA8627D0E3854h, 0C5ECFF8CA1EAEA4Eh, 7974013757713B3Eh
+.text:00000000004026B8                 dq 0C86CAFBAB35C2919h, 73134BC2DDEEE78Ch, 0F8BC5F6A636B7969h
+.text:00000000004026B8                 dq 517B95F28D9EB0DCh, 4EB20F1A132B49BAh, 0F3F097A2BB432120h
+.text:00000000004026B8                 dq 0EE16D4B8C5D0E5F5h, 0B9B24C281987F4F9h, 0BBAAC00C1797ADAEh
+.text:00000000004026B8                 dq 6CD30D3A1D283D3Dh, 8BB460555A4E435Eh, 0E6EBD8CFCDD8EE5Dh
+.text:00000000004026B8                 dq 0C60B4F5A50DB097Ah, 0BFC4D7E662F2E0E2h, 585D690A05159044h
+.text:0000000000402748                 db 46h, 4Bh
+.text:000000000040274A ; ---------------------------------------------------------------------------
+.text:000000000040274A
+.text:000000000040274A loc_40274A:                             ; CODE XREF: sub_4012F6+BF7↑j
+.text:000000000040274A                 xlat
+.text:000000000040274B
+.text:000000000040274B loc_40274B:                             ; DATA XREF: sub_4012F6+630↑o
+.text:000000000040274B                                         ; sub_4012F6+783↑o
+.text:000000000040274B                 endbr64
+.text:000000000040274F                 mov     [rbp+var_5C8], 0FFFFFFFFh
+.text:0000000000402759                 mov     edx, dword ptr [rbp+n] ; n
+.text:000000000040275F                 mov     eax, [rbp+var_5C4]
+.text:0000000000402765                 imul    eax, dword ptr [rbp+n]
+.text:000000000040276C                 mov     ecx, eax
+.text:000000000040276E                 mov     rax, [rbp+dest]
+.text:0000000000402775                 add     rcx, rax
+.text:0000000000402778                 lea     rax, [rbp+var_290]
+.text:000000000040277F                 mov     rsi, rax        ; src
+.text:0000000000402782                 mov     rdi, rcx        ; dest
+.text:0000000000402785                 call    _memcpy
+.text:000000000040278A                 add     [rbp+var_5C4], 1
+.text:0000000000402791
+.text:0000000000402791 loc_402791:                             ; CODE XREF: sub_4012F6+9E4↑j
+.text:0000000000402791                 mov     eax, [rbp+var_5C4]
+.text:0000000000402797                 cmp     eax, dword ptr [rbp+var_59C+4]
+.text:000000000040279D                 jb      loc_401CDF
+.text:00000000004027A3                 lea     rax, name       ; "X"
+.text:00000000004027AA                 mov     rdi, rax        ; name
+.text:00000000004027AD                 call    _getenv
+.text:00000000004027B2                 test    rax, rax
+.text:00000000004027B5                 jz      loc_402878
+.text:00000000004027BB                 lea     rax, fmt        ; "# block_id  vaddr  size\n"
+.text:00000000004027C2                 mov     rsi, rax        ; fmt
+.text:00000000004027C5                 mov     edi, 1          ; fd
+.text:00000000004027CA                 mov     eax, 0
+.text:00000000004027CF                 call    _dprintf
+.text:00000000004027D4                 mov     [rbp+var_5B0], 0
+.text:00000000004027DE                 jmp     short loc_40282E
+.text:00000000004027E0 ; ---------------------------------------------------------------------------
+.text:00000000004027E0
+.text:00000000004027E0 loc_4027E0:                             ; CODE XREF: sub_4012F6+153F↓j
+.text:00000000004027E0                 mov     eax, [rbp+var_5B0]
+.text:00000000004027E6                 cdqe
+.text:00000000004027E8                 mov     rdx, [rbp+rax*8+var_480]
+.text:00000000004027F0                 mov     eax, [rbp+var_5B0]
+.text:00000000004027F6                 cdqe
+.text:00000000004027F8                 mov     rax, [rbp+rax*8+var_3A0]
+.text:0000000000402800                 mov     rcx, rax
+.text:0000000000402803                 mov     eax, [rbp+var_5B0]
+.text:0000000000402809                 mov     r8, rdx
+.text:000000000040280C                 mov     edx, eax
+.text:000000000040280E                 lea     rax, aD0xLxZu   ; "%d  0x%lx  %zu\n"
+.text:0000000000402815                 mov     rsi, rax        ; fmt
+.text:0000000000402818                 mov     edi, 1          ; fd
+.text:000000000040281D                 mov     eax, 0
+.text:0000000000402822                 call    _dprintf
+.text:0000000000402827                 add     [rbp+var_5B0], 1
+.text:000000000040282E
+.text:000000000040282E loc_40282E:                             ; CODE XREF: sub_4012F6+14E8↑j
+.text:000000000040282E                 cmp     [rbp+var_5B0], 0Dh
+.text:0000000000402835                 jle     short loc_4027E0
+.text:0000000000402837                 lea     rdx, loc_401CC2
+.text:000000000040283E                 lea     rax, loc_401BDA
+.text:0000000000402845                 sub     rdx, rax
+.text:0000000000402848                 lea     rax, loc_401BDA
+.text:000000000040284F                 mov     rcx, rdx
+.text:0000000000402852                 mov     rdx, rax
+.text:0000000000402855                 lea     rax, aNop0xLxZu ; "NOP  0x%lx  %zu\n"
+.text:000000000040285C                 mov     rsi, rax        ; fmt
+.text:000000000040285F                 mov     edi, 1          ; fd
+.text:0000000000402864                 mov     eax, 0
+.text:0000000000402869                 call    _dprintf
+.text:000000000040286E                 mov     edi, 0          ; status
+.text:0000000000402873                 call    __exit
+.text:0000000000402878 ; ---------------------------------------------------------------------------
+.text:0000000000402878
+.text:0000000000402878 loc_402878:                             ; CODE XREF: sub_4012F6+14BF↑j
+.text:0000000000402878                 cmp     [rbp+var_590], 0
+.text:000000000040287F                 jz      short loc_4028E1
+.text:0000000000402881                 mov     [rbp+var_5AC], 0
+.text:000000000040288B                 jmp     short loc_4028D3
+.text:000000000040288D ; ---------------------------------------------------------------------------
+.text:000000000040288D
+.text:000000000040288D loc_40288D:                             ; CODE XREF: sub_4012F6+15E9↓j
+.text:000000000040288D                 mov     edx, [rbp+var_5AC]
+.text:0000000000402893                 mov     rax, [rbp+dest]
+.text:000000000040289A                 add     rax, rdx
+.text:000000000040289D                 movzx   ecx, byte ptr [rax]
+.text:00000000004028A0                 mov     eax, [rbp+var_5AC]
+.text:00000000004028A6                 mov     edx, eax
+.text:00000000004028A8                 mov     eax, edx
+.text:00000000004028AA                 add     eax, eax
+.text:00000000004028AC                 add     eax, edx
+.text:00000000004028AE                 shl     eax, 2
+.text:00000000004028B1                 add     eax, edx
+.text:00000000004028B3                 lea     esi, [rax+5Bh]
+.text:00000000004028B6                 mov     edx, [rbp+var_5AC]
+.text:00000000004028BC                 mov     rax, [rbp+dest]
+.text:00000000004028C3                 add     rax, rdx
+.text:00000000004028C6                 xor     ecx, esi
+.text:00000000004028C8                 mov     edx, ecx
+.text:00000000004028CA                 mov     [rax], dl
+.text:00000000004028CC                 add     [rbp+var_5AC], 1
+.text:00000000004028D3
+.text:00000000004028D3 loc_4028D3:                             ; CODE XREF: sub_4012F6+1595↑j
+.text:00000000004028D3                 mov     eax, [rbp+var_5AC]
+.text:00000000004028D9                 cmp     eax, dword ptr [rbp+var_59C]
+.text:00000000004028DF                 jb      short loc_40288D
+.text:00000000004028E1
+.text:00000000004028E1 loc_4028E1:                             ; CODE XREF: sub_4012F6+1589↑j
+.text:00000000004028E1                 lea     rax, [rbp+var_2F0]
+.text:00000000004028E8                 mov     [rbp+var_510], rax
+.text:00000000004028EF                 mov     [rbp+var_5A8], 0
+.text:00000000004028F9                 jmp     short loc_402915
+.text:00000000004028FB ; ---------------------------------------------------------------------------
+.text:00000000004028FB
+.text:00000000004028FB loc_4028FB:                             ; CODE XREF: sub_4012F6+1626↓j
+.text:00000000004028FB                 mov     edx, [rbp+var_5A8]
+.text:0000000000402901                 mov     rax, [rbp+var_510]
+.text:0000000000402908                 add     rax, rdx
+.text:000000000040290B                 mov     byte ptr [rax], 0
+.text:000000000040290E                 add     [rbp+var_5A8], 1
+.text:0000000000402915
+.text:0000000000402915 loc_402915:                             ; CODE XREF: sub_4012F6+1603↑j
+.text:0000000000402915                 cmp     [rbp+var_5A8], 1Fh
+.text:000000000040291C                 jbe     short loc_4028FB
+.text:000000000040291E                 mov     edx, 1A4h
+.text:0000000000402923                 mov     esi, 241h       ; oflag
+.text:0000000000402928                 lea     rax, file       ; "enc.sky"
+.text:000000000040292F                 mov     rdi, rax        ; file
+.text:0000000000402932                 mov     eax, 0
+.text:0000000000402937                 call    _open
+.text:000000000040293C                 mov     [rbp+fd], eax
+.text:0000000000402942                 cmp     [rbp+fd], 0
+.text:0000000000402949                 js      short loc_40297D
+.text:000000000040294B                 mov     edx, dword ptr [rbp+var_59C] ; n
+.text:0000000000402951                 mov     rcx, [rbp+dest]
+.text:0000000000402958                 mov     eax, [rbp+fd]
+.text:000000000040295E                 mov     rsi, rcx        ; buf
+.text:0000000000402961                 mov     edi, eax        ; fd
+.text:0000000000402963                 call    _write
+.text:0000000000402968                 mov     eax, [rbp+fd]
+.text:000000000040296E                 mov     edi, eax        ; fd
+.text:0000000000402970                 call    _close
+.text:0000000000402975                 jmp     short loc_40297E
+.text:0000000000402977 ; ---------------------------------------------------------------------------
+.text:0000000000402977
+.text:0000000000402977 loc_402977:                             ; CODE XREF: sub_4012F6+88↑j
+.text:0000000000402977                 nop
+.text:0000000000402978                 jmp     short loc_40297E
+.text:000000000040297A ; ---------------------------------------------------------------------------
+.text:000000000040297A
+.text:000000000040297A loc_40297A:                             ; CODE XREF: sub_4012F6+B6↑j
+.text:000000000040297A                 nop
+.text:000000000040297B                 jmp     short loc_40297E
+.text:000000000040297D ; ---------------------------------------------------------------------------
+.text:000000000040297D
+.text:000000000040297D loc_40297D:                             ; CODE XREF: sub_4012F6+1653↑j
+.text:000000000040297D                 nop
+.text:000000000040297E
+.text:000000000040297E loc_40297E:                             ; CODE XREF: sub_4012F6+167F↑j
+.text:000000000040297E                                         ; sub_4012F6+1682↑j ...
+.text:000000000040297E                 mov     rax, [rbp+var_8]
+.text:0000000000402982                 sub     rax, fs:28h
+.text:000000000040298B                 jz      short locret_402992
+.text:000000000040298D                 call    ___stack_chk_fail
+.text:0000000000402992 ; ---------------------------------------------------------------------------
+.text:0000000000402992
+.text:0000000000402992 locret_402992:                          ; CODE XREF: sub_4012F6+1695↑j
+.text:0000000000402992                 leave
+.text:0000000000402993                 retn
+.text:0000000000402993 ; } // starts at 4012F6
+.text:0000000000402993 sub_4012F6      endp
+.text:0000000000402993
+.text:0000000000402994
+.text:0000000000402994 ; =============== S U B R O U T I N E =======================================
+.text:0000000000402994
+.text:0000000000402994 ; Attributes: bp-based frame
+.text:0000000000402994
+.text:0000000000402994 ; __int64 __fastcall main(int, char **, char **)
+.text:0000000000402994 main            proc near               ; DATA XREF: start+18↑o
+.text:0000000000402994 ; __unwind {
+.text:0000000000402994                 endbr64
+.text:0000000000402998                 push    rbp
+.text:0000000000402999                 mov     rbp, rsp
+.text:000000000040299C                 mov     eax, 0
+.text:00000000004029A1                 call    sub_4012F6
+.text:00000000004029A6                 mov     eax, 0
+.text:00000000004029AB                 pop     rbp
+.text:00000000004029AC                 retn
+.text:00000000004029AC ; } // starts at 402994
+.text:00000000004029AC main            endp
+.text:00000000004029AC
+.text:00000000004029AC _text           ends
+.text:00000000004029AC
+LOAD:00000000004029AD ; ===========================================================================
+LOAD:00000000004029AD
+LOAD:00000000004029AD ; Segment type: Pure code
+LOAD:00000000004029AD ; Segment permissions: Read/Execute
+LOAD:00000000004029AD LOAD            segment mempage public 'CODE' use64
+LOAD:00000000004029AD                 assume cs:LOAD
+LOAD:00000000004029AD                 ;org 4029ADh
+LOAD:00000000004029AD                 assume es:nothing, ss:nothing, ds:_data, fs:nothing, gs:nothing
+LOAD:00000000004029AD                 align 10h
+LOAD:00000000004029AD LOAD            ends
+LOAD:00000000004029AD
+.fini:00000000004029B0 ; ===========================================================================
+.fini:00000000004029B0
+.fini:00000000004029B0 ; Segment type: Pure code
+.fini:00000000004029B0 ; Segment permissions: Read/Execute
+.fini:00000000004029B0 _fini           segment dword public 'CODE' use64
+.fini:00000000004029B0                 assume cs:_fini
+.fini:00000000004029B0                 ;org 4029B0h
+.fini:00000000004029B0                 assume es:nothing, ss:nothing, ds:_data, fs:nothing, gs:nothing
+.fini:00000000004029B0
+.fini:00000000004029B0 ; =============== S U B R O U T I N E =======================================
+.fini:00000000004029B0
