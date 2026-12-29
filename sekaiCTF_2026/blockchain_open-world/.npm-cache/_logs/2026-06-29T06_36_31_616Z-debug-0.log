@@ -1,0 +1,815 @@
+0 verbose cli D:\Code_dao\nodejs\node.exe D:\Code_dao\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.19.5
+3 silly config load:file:D:\Code_dao\nodejs\node_modules\npm\npmrc
+4 silly config load:file:E:\Cyber Security\CTF\sekaiCTF_2026\blockchain_open-world\.npmrc
+5 silly config load:file:C:\Users\Admin\.npmrc
+6 silly config load:file:C:\Users\Admin\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--cache" ".\\.npm-cache" "--prefer-offline" "false"
+9 verbose logfile logs-max:10 dir:E:\Cyber Security\CTF\sekaiCTF_2026\blockchain_open-world\.npm-cache\_logs\2026-06-29T06_36_31_616Z-
+10 verbose logfile E:\Cyber Security\CTF\sekaiCTF_2026\blockchain_open-world\.npm-cache\_logs\2026-06-29T06_36_31_616Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 silly audit bulk request {
+15 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+15 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+15 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+15 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.0' ],
+15 silly audit   '@ton/core': [ '0.63.1' ],
+15 silly audit   '@ton/crypto': [ '3.3.0' ],
+15 silly audit   '@ton/crypto-primitives': [ '2.1.0' ],
+15 silly audit   '@ton/ton': [ '16.2.2' ],
+15 silly audit   '@tsconfig/node10': [ '1.0.11' ],
+15 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+15 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+15 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+15 silly audit   '@types/body-parser': [ '1.19.6' ],
+15 silly audit   '@types/connect': [ '3.4.38' ],
+15 silly audit   '@types/express': [ '5.0.6' ],
+15 silly audit   '@types/express-serve-static-core': [ '5.0.7' ],
+15 silly audit   '@types/http-errors': [ '2.0.5' ],
+15 silly audit   '@types/mime': [ '1.3.5' ],
+15 silly audit   '@types/node': [ '22.19.13' ],
+15 silly audit   '@types/qs': [ '6.14.0' ],
+15 silly audit   '@types/range-parser': [ '1.2.7' ],
+15 silly audit   '@types/send': [ '0.17.5' ],
+15 silly audit   '@types/serve-static': [ '2.2.0' ],
+15 silly audit   accepts: [ '2.0.0' ],
+15 silly audit   'mime-db': [ '1.54.0', '1.52.0' ],
+15 silly audit   'mime-types': [ '3.0.1', '2.1.35' ],
+15 silly audit   acorn: [ '8.14.1' ],
+15 silly audit   'acorn-walk': [ '8.3.4' ],
+15 silly audit   asynckit: [ '0.4.0' ],
+15 silly audit   axios: [ '1.13.6' ],
+15 silly audit   'body-parser': [ '2.2.2' ],
+15 silly audit   'iconv-lite': [ '0.7.2' ],
+15 silly audit   bytes: [ '3.1.2' ],
+15 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+15 silly audit   'call-bound': [ '1.0.4' ],
+15 silly audit   'combined-stream': [ '1.0.8' ],
+15 silly audit   'content-disposition': [ '1.0.0' ],
+15 silly audit   'content-type': [ '1.0.5' ],
+15 silly audit   cookie: [ '0.7.2' ],
+15 silly audit   'cookie-signature': [ '1.2.2' ],
+15 silly audit   'create-require': [ '1.1.1' ],
+15 silly audit   dataloader: [ '2.2.3' ],
+15 silly audit   debug: [ '4.4.3' ],
+15 silly audit   'delayed-stream': [ '1.0.0' ],
+15 silly audit   depd: [ '2.0.0' ],
+15 silly audit   diff: [ '4.0.2' ],
+15 silly audit   'dunder-proto': [ '1.0.1' ],
+15 silly audit   'ee-first': [ '1.1.1' ],
+15 silly audit   encodeurl: [ '2.0.0' ],
+15 silly audit   'es-define-property': [ '1.0.1' ],
+15 silly audit   'es-errors': [ '1.3.0' ],
+15 silly audit   'es-object-atoms': [ '1.1.1' ],
+15 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+15 silly audit   'escape-html': [ '1.0.3' ],
+15 silly audit   etag: [ '1.8.1' ],
+15 silly audit   express: [ '5.2.1' ],
+15 silly audit   finalhandler: [ '2.1.0' ],
+15 silly audit   'follow-redirects': [ '1.15.11' ],
+15 silly audit   'form-data': [ '4.0.5' ],
+15 silly audit   forwarded: [ '0.2.0' ],
+15 silly audit   fresh: [ '2.0.0' ],
+15 silly audit   'function-bind': [ '1.1.2' ],
+15 silly audit   'get-intrinsic': [ '1.3.0' ],
+15 silly audit   'get-proto': [ '1.0.1' ],
+15 silly audit   gopd: [ '1.2.0' ],
+15 silly audit   'has-symbols': [ '1.1.0' ],
+15 silly audit   'has-tostringtag': [ '1.0.2' ],
+15 silly audit   hasown: [ '2.0.2' ],
+15 silly audit   'http-errors': [ '2.0.1' ],
+15 silly audit   inherits: [ '2.0.4' ],
+15 silly audit   'ipaddr.js': [ '1.9.1' ],
+15 silly audit   'is-promise': [ '4.0.0' ],
+15 silly audit   jssha: [ '3.2.0' ],
+15 silly audit   'make-error': [ '1.3.6' ],
+15 silly audit   'math-intrinsics': [ '1.1.0' ],
+15 silly audit   'media-typer': [ '1.1.0' ],
+15 silly audit   'merge-descriptors': [ '2.0.0' ],
+15 silly audit   ms: [ '2.1.3' ],
+15 silly audit   negotiator: [ '1.0.0' ],
+15 silly audit   'object-inspect': [ '1.13.4' ],
+15 silly audit   'on-finished': [ '2.4.1' ],
+15 silly audit   once: [ '1.4.0' ],
+15 silly audit   parseurl: [ '1.3.3' ],
+15 silly audit   'path-to-regexp': [ '8.2.0' ],
+15 silly audit   prettier: [ '3.8.1' ],
+15 silly audit   'proxy-addr': [ '2.0.7' ],
+15 silly audit   'proxy-from-env': [ '1.1.0' ],
+15 silly audit   qs: [ '6.15.0' ],
+15 silly audit   'range-parser': [ '1.2.1' ],
+15 silly audit   'raw-body': [ '3.0.2' ],
+15 silly audit   router: [ '2.2.0' ],
+15 silly audit   'safe-buffer': [ '5.2.1' ],
+15 silly audit   'safer-buffer': [ '2.1.2' ],
+15 silly audit   send: [ '1.2.0' ],
+15 silly audit   'serve-static': [ '2.2.0' ],
+15 silly audit   setprototypeof: [ '1.2.0' ],
+15 silly audit   'side-channel': [ '1.1.0' ],
+15 silly audit   'side-channel-list': [ '1.0.0' ],
+15 silly audit   'side-channel-map': [ '1.0.1' ],
+15 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+15 silly audit   statuses: [ '2.0.2' ],
+15 silly audit   toidentifier: [ '1.0.1' ],
+15 silly audit   'ts-node': [ '10.9.2' ],
+15 silly audit   arg: [ '4.1.3' ],
+15 silly audit   tweetnacl: [ '1.0.3' ],
+15 silly audit   'type-is': [ '2.0.1' ],
+15 silly audit   typescript: [ '5.9.3' ],
+15 silly audit   'undici-types': [ '6.21.0' ],
+15 silly audit   unpipe: [ '1.0.0' ],
+15 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+15 silly audit   vary: [ '1.1.2' ],
+15 silly audit   wrappy: [ '1.0.2' ],
+15 silly audit   yn: [ '3.1.1' ],
+15 silly audit   zod: [ '3.24.2' ]
+15 silly audit }
+16 silly tarball no local data for yn@https://registry.npmjs.org/yn/-/yn-3.1.1.tgz. Extracting by manifest.
+17 silly tarball no local data for wrappy@https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz. Extracting by manifest.
+18 silly tarball no local data for vary@https://registry.npmjs.org/vary/-/vary-1.1.2.tgz. Extracting by manifest.
+19 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-3.24.2.tgz. Extracting by manifest.
+20 silly tarball no local data for v8-compile-cache-lib@https://registry.npmjs.org/v8-compile-cache-lib/-/v8-compile-cache-lib-3.0.1.tgz. Extracting by manifest.
+21 silly tarball no local data for unpipe@https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz. Extracting by manifest.
+22 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz. Extracting by manifest.
+23 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz. Extracting by manifest.
+24 silly tarball no local data for toidentifier@https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz. Extracting by manifest.
+25 silly tarball no local data for type-is@https://registry.npmjs.org/type-is/-/type-is-2.0.1.tgz. Extracting by manifest.
+26 silly tarball no local data for tweetnacl@https://registry.npmjs.org/tweetnacl/-/tweetnacl-1.0.3.tgz. Extracting by manifest.
+27 silly tarball no local data for statuses@https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz. Extracting by manifest.
+28 silly tarball no local data for ts-node@https://registry.npmjs.org/ts-node/-/ts-node-10.9.2.tgz. Extracting by manifest.
+29 silly tarball no local data for side-channel-map@https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz. Extracting by manifest.
+30 silly tarball no local data for side-channel-weakmap@https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz. Extracting by manifest.
+31 silly tarball no local data for side-channel-list@https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.0.tgz. Extracting by manifest.
+32 silly tarball no local data for side-channel@https://registry.npmjs.org/side-channel/-/side-channel-1.1.0.tgz. Extracting by manifest.
+33 silly tarball no local data for setprototypeof@https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz. Extracting by manifest.
+34 silly tarball no local data for serve-static@https://registry.npmjs.org/serve-static/-/serve-static-2.2.0.tgz. Extracting by manifest.
+35 silly tarball no local data for send@https://registry.npmjs.org/send/-/send-1.2.0.tgz. Extracting by manifest.
+36 silly tarball no local data for safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz. Extracting by manifest.
+37 silly tarball no local data for safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz. Extracting by manifest.
+38 silly tarball no local data for router@https://registry.npmjs.org/router/-/router-2.2.0.tgz. Extracting by manifest.
+39 silly tarball no local data for raw-body@https://registry.npmjs.org/raw-body/-/raw-body-3.0.2.tgz. Extracting by manifest.
+40 silly tarball no local data for range-parser@https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz. Extracting by manifest.
+41 silly tarball no local data for proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz. Extracting by manifest.
+42 silly tarball no local data for qs@https://registry.npmjs.org/qs/-/qs-6.15.0.tgz. Extracting by manifest.
+43 silly tarball no local data for prettier@https://registry.npmjs.org/prettier/-/prettier-3.8.1.tgz. Extracting by manifest.
+44 silly tarball no local data for proxy-addr@https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz. Extracting by manifest.
+45 silly tarball no local data for path-to-regexp@https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-8.2.0.tgz. Extracting by manifest.
+46 silly tarball no local data for parseurl@https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz. Extracting by manifest.
+47 silly tarball no local data for once@https://registry.npmjs.org/once/-/once-1.4.0.tgz. Extracting by manifest.
+48 silly tarball no local data for on-finished@https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz. Extracting by manifest.
+49 silly tarball no local data for object-inspect@https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz. Extracting by manifest.
+50 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+51 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+52 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+53 silly tarball no local data for negotiator@https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz. Extracting by manifest.
+54 silly tarball no local data for media-typer@https://registry.npmjs.org/media-typer/-/media-typer-1.1.0.tgz. Extracting by manifest.
+55 silly tarball no local data for math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz. Extracting by manifest.
+56 silly tarball no local data for merge-descriptors@https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-2.0.0.tgz. Extracting by manifest.
+57 silly tarball no local data for make-error@https://registry.npmjs.org/make-error/-/make-error-1.3.6.tgz. Extracting by manifest.
+58 silly tarball no local data for ipaddr.js@https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz. Extracting by manifest.
+59 silly tarball no local data for is-promise@https://registry.npmjs.org/is-promise/-/is-promise-4.0.0.tgz. Extracting by manifest.
+60 silly tarball no local data for jssha@https://registry.npmjs.org/jssha/-/jssha-3.2.0.tgz. Extracting by manifest.
+61 silly tarball no local data for inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz. Extracting by manifest.
+62 silly tarball no local data for http-errors@https://registry.npmjs.org/http-errors/-/http-errors-2.0.1.tgz. Extracting by manifest.
+63 silly tarball no local data for hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz. Extracting by manifest.
+64 silly tarball no local data for has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz. Extracting by manifest.
+65 silly tarball no local data for gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz. Extracting by manifest.
+66 silly tarball no local data for get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz. Extracting by manifest.
+67 silly tarball no local data for has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz. Extracting by manifest.
+68 silly tarball no local data for get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz. Extracting by manifest.
+69 silly tarball no local data for function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+70 silly tarball no local data for forwarded@https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz. Extracting by manifest.
+71 silly tarball no local data for form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz. Extracting by manifest.
+72 silly tarball no local data for fresh@https://registry.npmjs.org/fresh/-/fresh-2.0.0.tgz. Extracting by manifest.
+73 silly tarball no local data for follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz. Extracting by manifest.
+74 silly tarball no local data for express@https://registry.npmjs.org/express/-/express-5.2.1.tgz. Extracting by manifest.
+75 silly tarball no local data for finalhandler@https://registry.npmjs.org/finalhandler/-/finalhandler-2.1.0.tgz. Extracting by manifest.
+76 silly tarball no local data for etag@https://registry.npmjs.org/etag/-/etag-1.8.1.tgz. Extracting by manifest.
+77 silly tarball no local data for escape-html@https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz. Extracting by manifest.
+78 silly tarball no local data for es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz. Extracting by manifest.
+79 silly tarball no local data for es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+80 silly tarball no local data for encodeurl@https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.0.tgz. Extracting by manifest.
+81 silly tarball no local data for es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz. Extracting by manifest.
+82 silly tarball no local data for es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz. Extracting by manifest.
+83 silly tarball no local data for ee-first@https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz. Extracting by manifest.
+84 silly tarball no local data for dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz. Extracting by manifest.
+85 silly tarball no local data for delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz. Extracting by manifest.
+86 silly tarball no local data for depd@https://registry.npmjs.org/depd/-/depd-2.0.0.tgz. Extracting by manifest.
+87 silly tarball no local data for diff@https://registry.npmjs.org/diff/-/diff-4.0.2.tgz. Extracting by manifest.
+88 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz. Extracting by manifest.
+89 silly tarball no local data for dataloader@https://registry.npmjs.org/dataloader/-/dataloader-2.2.3.tgz. Extracting by manifest.
+90 silly tarball no local data for create-require@https://registry.npmjs.org/create-require/-/create-require-1.1.1.tgz. Extracting by manifest.
+91 silly tarball no local data for cookie@https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz. Extracting by manifest.
+92 silly tarball no local data for cookie-signature@https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.2.2.tgz. Extracting by manifest.
+93 silly tarball no local data for combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz. Extracting by manifest.
+94 silly tarball no local data for content-disposition@https://registry.npmjs.org/content-disposition/-/content-disposition-1.0.0.tgz. Extracting by manifest.
+95 silly tarball no local data for content-type@https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz. Extracting by manifest.
+96 silly tarball no local data for call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz. Extracting by manifest.
+97 silly tarball no local data for call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz. Extracting by manifest.
+98 silly tarball no local data for bytes@https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz. Extracting by manifest.
+99 silly tarball no local data for body-parser@https://registry.npmjs.org/body-parser/-/body-parser-2.2.2.tgz. Extracting by manifest.
+100 silly tarball no local data for axios@https://registry.npmjs.org/axios/-/axios-1.13.6.tgz. Extracting by manifest.
+101 silly tarball no local data for acorn-walk@https://registry.npmjs.org/acorn-walk/-/acorn-walk-8.3.4.tgz. Extracting by manifest.
+102 silly tarball no local data for acorn@https://registry.npmjs.org/acorn/-/acorn-8.14.1.tgz. Extracting by manifest.
+103 silly tarball no local data for asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz. Extracting by manifest.
+104 silly tarball no local data for @types/serve-static@https://registry.npmjs.org/@types/serve-static/-/serve-static-2.2.0.tgz. Extracting by manifest.
+105 silly tarball no local data for @types/send@https://registry.npmjs.org/@types/send/-/send-0.17.5.tgz. Extracting by manifest.
+106 silly tarball no local data for @types/range-parser@https://registry.npmjs.org/@types/range-parser/-/range-parser-1.2.7.tgz. Extracting by manifest.
+107 silly tarball no local data for accepts@https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz. Extracting by manifest.
+108 silly tarball no local data for @types/qs@https://registry.npmjs.org/@types/qs/-/qs-6.14.0.tgz. Extracting by manifest.
+109 silly tarball no local data for @types/mime@https://registry.npmjs.org/@types/mime/-/mime-1.3.5.tgz. Extracting by manifest.
+110 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-22.19.13.tgz. Extracting by manifest.
+111 silly tarball no local data for @types/http-errors@https://registry.npmjs.org/@types/http-errors/-/http-errors-2.0.5.tgz. Extracting by manifest.
+112 silly tarball no local data for @types/express@https://registry.npmjs.org/@types/express/-/express-5.0.6.tgz. Extracting by manifest.
+113 silly tarball no local data for @types/express-serve-static-core@https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-5.0.7.tgz. Extracting by manifest.
+114 silly tarball no local data for @types/connect@https://registry.npmjs.org/@types/connect/-/connect-3.4.38.tgz. Extracting by manifest.
+115 silly tarball no local data for @tsconfig/node16@https://registry.npmjs.org/@tsconfig/node16/-/node16-1.0.4.tgz. Extracting by manifest.
+116 silly tarball no local data for @types/body-parser@https://registry.npmjs.org/@types/body-parser/-/body-parser-1.19.6.tgz. Extracting by manifest.
+117 silly tarball no local data for @tsconfig/node14@https://registry.npmjs.org/@tsconfig/node14/-/node14-1.0.3.tgz. Extracting by manifest.
+118 silly tarball no local data for @tsconfig/node12@https://registry.npmjs.org/@tsconfig/node12/-/node12-1.0.11.tgz. Extracting by manifest.
+119 silly tarball no local data for @tsconfig/node10@https://registry.npmjs.org/@tsconfig/node10/-/node10-1.0.11.tgz. Extracting by manifest.
+120 silly tarball no local data for @ton/crypto@https://registry.npmjs.org/@ton/crypto/-/crypto-3.3.0.tgz. Extracting by manifest.
+121 silly tarball no local data for @ton/ton@https://registry.npmjs.org/@ton/ton/-/ton-16.2.2.tgz. Extracting by manifest.
+122 silly tarball no local data for @ton/crypto-primitives@https://registry.npmjs.org/@ton/crypto-primitives/-/crypto-primitives-2.1.0.tgz. Extracting by manifest.
+123 silly tarball no local data for @ton/core@https://registry.npmjs.org/@ton/core/-/core-0.63.1.tgz. Extracting by manifest.
+124 silly tarball no local data for @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.0.tgz. Extracting by manifest.
+125 silly tarball no local data for @cspotcode/source-map-support@https://registry.npmjs.org/@cspotcode/source-map-support/-/source-map-support-0.8.1.tgz. Extracting by manifest.
+126 silly tarball no local data for arg@https://registry.npmjs.org/arg/-/arg-4.1.3.tgz. Extracting by manifest.
+127 silly tarball no local data for @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz. Extracting by manifest.
+128 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-3.0.1.tgz. Extracting by manifest.
+129 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-3.0.1.tgz. Extracting by manifest.
+130 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz. Extracting by manifest.
+131 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz. Extracting by manifest.
+132 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz. Extracting by manifest.
+133 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz. Extracting by manifest.
+134 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-3.0.1.tgz. Extracting by manifest.
+135 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz. Extracting by manifest.
+136 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-3.0.1.tgz. Extracting by manifest.
+137 silly tarball no local data for @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.9.tgz. Extracting by manifest.
+138 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz. Extracting by manifest.
+139 http fetch GET 200 https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz 418ms (cache miss)
+140 http fetch GET 200 https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz 426ms (cache miss)
+141 http fetch GET 200 https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz 423ms (cache miss)
+142 http fetch GET 200 https://registry.npmjs.org/vary/-/vary-1.1.2.tgz 430ms (cache miss)
+143 http fetch GET 200 https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz 440ms (cache miss)
+144 http fetch GET 200 https://registry.npmjs.org/yn/-/yn-3.1.1.tgz 455ms (cache miss)
+145 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 526ms
+146 silly audit report {
+146 silly audit report   axios: [
+146 silly audit report     {
+146 silly audit report       id: 1118607,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-q8qp-cvcw-x6jj',
+146 silly audit report       title: 'Axios has prototype pollution read-side gadgets in HTTP adapter that allow credential injection and request hijacking',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1119404,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-fvcv-3m26-pcqx',
+146 silly audit report       title: 'Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1119667,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-pjwm-pj3p-43mv',
+146 silly audit report       title: "axios's shouldBypassProxy does not recognize IPv4-mapped IPv6 addresses, allowing NO_PROXY bypass (incomplete fix for CVE-2025-62718)",
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1120125,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-62hf-57xw-28j9',
+146 silly audit report       title: 'Axios: unbounded recursion in toFormData causes DoS via deeply nested request data',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1120547,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-hfxv-24rg-xrqf',
+146 silly audit report       title: 'Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1120643,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-777c-7fjr-54vf',
+146 silly audit report       title: 'Allocation of Resources Without Limits or Throttling in Axios',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.7.0 <1.16.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1120645,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-p92q-9vqr-4j8v',
+146 silly audit report       title: 'Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1120647,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-j5f8-grm9-p9fc',
+146 silly audit report       title: 'Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1120649,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-3g43-6gmg-66jw',
+146 silly audit report       title: 'axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1120650,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-35jp-ww65-95wh',
+146 silly audit report       title: 'axios Vulnerable to Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy`',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1120652,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-898c-q2cr-xwhg',
+146 silly audit report       title: 'axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.16.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1116673,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-3p68-rc4w-qgx5',
+146 silly audit report       title: 'Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117574,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-w9j2-pvgh-6h63',
+146 silly audit report       title: 'Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117576,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-pmwg-cvhr-8vh7',
+146 silly audit report       title: 'Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117577,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-3w6x-2g7m-8v23',
+146 silly audit report       title: 'Axios: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver`',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.2',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117580,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-xhjh-pmcv-23jw',
+146 silly audit report       title: 'Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams',
+146 silly audit report       severity: 'low',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117581,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-445q-vr5w-6q77',
+146 silly audit report       title: 'Axios: CRLF Injection in multipart/form-data body via unsanitized blob.type in formDataToStream',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117583,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-m7pr-hjqh-92cm',
+146 silly audit report       title: 'Axios: no_proxy bypass via IP alias allows SSRF',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117587,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-5c9x-8gcm-mpgx',
+146 silly audit report       title: "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117589,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-vf2m-468p-8v99',
+146 silly audit report       title: 'Axios: HTTP adapter streamed responses bypass maxContentLength',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117591,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-pf86-5x62-jrwf',
+146 silly audit report       title: 'Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117593,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-6chq-wfr3-2hj9',
+146 silly audit report       title: 'Axios: Header Injection via Prototype Pollution',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1117595,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-xx6v-rp6x-q39c',
+146 silly audit report       title: 'Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=1.0.0 <1.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     }
+146 silly audit report   ],
+146 silly audit report   diff: [
+146 silly audit report     {
+146 silly audit report       id: 1112704,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-73rr-hh4g-fpgx',
+146 silly audit report       title: 'jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch',
+146 silly audit report       severity: 'low',
+146 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.4',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     }
+146 silly audit report   ],
+146 silly audit report   'follow-redirects': [
+146 silly audit report     {
+146 silly audit report       id: 1116560,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-r4q5-vmmm-2653',
+146 silly audit report       title: 'follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '<=1.15.11',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     }
+146 silly audit report   ],
+146 silly audit report   'form-data': [
+146 silly audit report     {
+146 silly audit report       id: 1120743,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-hmw2-7cc7-3qxx',
+146 silly audit report       title: 'form-data: CRLF injection in form-data via unescaped multipart field names and filenames',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.6',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     }
+146 silly audit report   ],
+146 silly audit report   'path-to-regexp': [
+146 silly audit report     {
+146 silly audit report       id: 1115573,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-j3q9-mxjg-w52f',
+146 silly audit report       title: 'path-to-regexp vulnerable to Denial of Service via sequential optional groups',
+146 silly audit report       severity: 'high',
+146 silly audit report       vulnerable_versions: '>=8.0.0 <8.4.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     },
+146 silly audit report     {
+146 silly audit report       id: 1115582,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-27v5-c462-wpq7',
+146 silly audit report       title: 'path-to-regexp vulnerable to Regular Expression Denial of Service via multiple wildcards',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=8.0.0 <8.4.0',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     }
+146 silly audit report   ],
+146 silly audit report   qs: [
+146 silly audit report     {
+146 silly audit report       id: 1119502,
+146 silly audit report       url: 'https://github.com/advisories/GHSA-q8mj-m7cp-5q26',
+146 silly audit report       title: 'qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set',
+146 silly audit report       severity: 'moderate',
+146 silly audit report       vulnerable_versions: '>=6.11.1 <=6.15.1',
+146 silly audit report       cwe: [Array],
+146 silly audit report       cvss: [Object]
+146 silly audit report     }
+146 silly audit report   ]
+146 silly audit report }
+147 silly packumentCache corgi:https://registry.npmjs.org/axios cache-miss
+148 silly packumentCache corgi:https://registry.npmjs.org/diff cache-miss
+149 silly packumentCache corgi:https://registry.npmjs.org/follow-redirects cache-miss
+150 silly packumentCache corgi:https://registry.npmjs.org/form-data cache-miss
+151 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp cache-miss
+152 silly packumentCache corgi:https://registry.npmjs.org/qs cache-miss
+153 http fetch GET 200 https://registry.npmjs.org/v8-compile-cache-lib/-/v8-compile-cache-lib-3.0.1.tgz 485ms (cache miss)
+154 http fetch GET 200 https://registry.npmjs.org/type-is/-/type-is-2.0.1.tgz 490ms (cache miss)
+155 http fetch GET 200 https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz 497ms (cache miss)
+156 http fetch GET 200 https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz 501ms (cache miss)
+157 http fetch GET 200 https://registry.npmjs.org/once/-/once-1.4.0.tgz 522ms (cache miss)
+158 http fetch GET 200 https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz 531ms (cache miss)
+159 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 526ms (cache miss)
+160 http fetch GET 200 https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz 530ms (cache miss)
+161 http fetch GET 200 https://registry.npmjs.org/serve-static/-/serve-static-2.2.0.tgz 537ms (cache miss)
+162 http fetch GET 200 https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz 541ms (cache miss)
+163 http fetch GET 200 https://registry.npmjs.org/media-typer/-/media-typer-1.1.0.tgz 535ms (cache miss)
+164 http fetch GET 200 https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 547ms (cache miss)
+165 http fetch GET 200 https://registry.npmjs.org/raw-body/-/raw-body-3.0.2.tgz 548ms (cache miss)
+166 http fetch GET 200 https://registry.npmjs.org/router/-/router-2.2.0.tgz 555ms (cache miss)
+167 http fetch GET 200 https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz 553ms (cache miss)
+168 http fetch GET 200 https://registry.npmjs.org/send/-/send-1.2.0.tgz 561ms (cache miss)
+169 http fetch GET 200 https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz 556ms (cache miss)
+170 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 556ms (cache miss)
+171 http fetch GET 200 https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-2.0.0.tgz 552ms (cache miss)
+172 http fetch GET 200 https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz 571ms (cache miss)
+173 http fetch GET 200 https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 576ms (cache miss)
+174 http fetch GET 200 https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.0.tgz 578ms (cache miss)
+175 http fetch GET 200 https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz 566ms (cache miss)
+176 http fetch GET 200 https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-8.2.0.tgz 572ms (cache miss)
+177 http fetch GET 200 https://registry.npmjs.org/is-promise/-/is-promise-4.0.0.tgz 564ms (cache miss)
+178 http fetch GET 200 https://registry.npmjs.org/make-error/-/make-error-1.3.6.tgz 567ms (cache miss)
+179 http fetch GET 200 https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 564ms (cache miss)
+180 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 574ms (cache miss)
+181 http fetch GET 200 https://registry.npmjs.org/side-channel/-/side-channel-1.1.0.tgz 587ms (cache miss)
+182 http fetch GET 200 https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz 589ms (cache miss)
+183 http fetch GET 200 https://registry.npmjs.org/tweetnacl/-/tweetnacl-1.0.3.tgz 626ms (cache miss)
+184 http fetch GET 200 https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz 632ms (cache miss)
+185 http fetch GET 200 https://registry.npmjs.org/fresh/-/fresh-2.0.0.tgz 632ms (cache miss)
+186 http fetch GET 200 https://registry.npmjs.org/http-errors/-/http-errors-2.0.1.tgz 657ms (cache miss)
+187 http fetch GET 200 https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 667ms (cache miss)
+188 http fetch GET 200 https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 668ms (cache miss)
+189 http fetch GET 200 https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz 671ms (cache miss)
+190 http fetch GET 200 https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz 695ms (cache miss)
+191 http fetch GET 200 https://registry.npmjs.org/etag/-/etag-1.8.1.tgz 693ms (cache miss)
+192 http fetch GET 200 https://registry.npmjs.org/finalhandler/-/finalhandler-2.1.0.tgz 696ms (cache miss)
+193 http fetch GET 200 https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 715ms (cache miss)
+194 http fetch GET 200 https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz 714ms (cache miss)
+195 http fetch GET 200 https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 742ms (cache miss)
+196 http fetch GET 200 https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.0.tgz 764ms (cache miss)
+197 http fetch GET 200 https://registry.npmjs.org/qs/-/qs-6.15.0.tgz 794ms (cache miss)
+198 http fetch GET 200 https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 777ms (cache miss)
+199 http fetch GET 200 https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz 779ms (cache miss)
+200 http fetch GET 200 https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 796ms (cache miss)
+201 http fetch GET 200 https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 810ms (cache miss)
+202 http fetch GET 200 https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 819ms (cache miss)
+203 http fetch GET 200 https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.2.2.tgz 803ms (cache miss)
+204 http fetch GET 200 https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz 815ms (cache miss)
+205 http fetch GET 200 https://registry.npmjs.org/depd/-/depd-2.0.0.tgz 826ms (cache miss)
+206 http fetch GET 200 https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 825ms (cache miss)
+207 http fetch GET 200 https://registry.npmjs.org/express/-/express-5.2.1.tgz 840ms (cache miss)
+208 http fetch GET 200 https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz 826ms (cache miss)
+209 http fetch GET 200 https://registry.npmjs.org/create-require/-/create-require-1.1.1.tgz 837ms (cache miss)
+210 http fetch GET 200 https://registry.npmjs.org/content-disposition/-/content-disposition-1.0.0.tgz 847ms (cache miss)
+211 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 857ms (cache miss)
+212 http fetch GET 200 https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 866ms (cache miss)
+213 http fetch GET 200 https://registry.npmjs.org/dataloader/-/dataloader-2.2.3.tgz 871ms (cache miss)
+214 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz 909ms (cache miss)
+215 http fetch GET 200 https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz 873ms (cache miss)
+216 http fetch GET 200 https://registry.npmjs.org/@types/serve-static/-/serve-static-2.2.0.tgz 866ms (cache miss)
+217 http fetch GET 200 https://registry.npmjs.org/@types/send/-/send-0.17.5.tgz 882ms (cache miss)
+218 http fetch GET 200 https://registry.npmjs.org/@types/http-errors/-/http-errors-2.0.5.tgz 886ms (cache miss)
+219 http fetch GET 200 https://registry.npmjs.org/@types/qs/-/qs-6.14.0.tgz 893ms (cache miss)
+220 http fetch GET 200 https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz 914ms (cache miss)
+221 http fetch GET 200 https://registry.npmjs.org/@types/express/-/express-5.0.6.tgz 896ms (cache miss)
+222 http fetch GET 200 https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 933ms (cache miss)
+223 http fetch GET 200 https://registry.npmjs.org/@types/mime/-/mime-1.3.5.tgz 900ms (cache miss)
+224 http fetch GET 200 https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz 940ms (cache miss)
+225 http fetch GET 200 https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 924ms (cache miss)
+226 http fetch GET 200 https://registry.npmjs.org/acorn-walk/-/acorn-walk-8.3.4.tgz 917ms (cache miss)
+227 http fetch GET 200 https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz 918ms (cache miss)
+228 http fetch GET 200 https://registry.npmjs.org/@types/connect/-/connect-3.4.38.tgz 915ms (cache miss)
+229 http fetch GET 200 https://registry.npmjs.org/@tsconfig/node16/-/node16-1.0.4.tgz 917ms (cache miss)
+230 http fetch GET 200 https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 932ms (cache miss)
+231 http fetch GET 200 https://registry.npmjs.org/@types/body-parser/-/body-parser-1.19.6.tgz 918ms (cache miss)
+232 http fetch GET 200 https://registry.npmjs.org/body-parser/-/body-parser-2.2.2.tgz 937ms (cache miss)
+233 http fetch GET 200 https://registry.npmjs.org/@tsconfig/node14/-/node14-1.0.3.tgz 933ms (cache miss)
+234 http fetch GET 200 https://registry.npmjs.org/@tsconfig/node12/-/node12-1.0.11.tgz 934ms (cache miss)
+235 http fetch GET 200 https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-5.0.7.tgz 942ms (cache miss)
+236 http fetch GET 200 https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 977ms (cache miss)
+237 http fetch GET 200 https://registry.npmjs.org/@tsconfig/node10/-/node10-1.0.11.tgz 941ms (cache miss)
+238 http fetch GET 200 https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 975ms (cache miss)
+239 http fetch GET 200 https://registry.npmjs.org/arg/-/arg-4.1.3.tgz 947ms (cache miss)
+240 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 980ms (cache miss)
+241 http fetch GET 200 https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 1002ms (cache miss)
+242 http fetch GET 200 https://registry.npmjs.org/@cspotcode/source-map-support/-/source-map-support-0.8.1.tgz 987ms (cache miss)
+243 http fetch GET 200 https://registry.npmjs.org/jssha/-/jssha-3.2.0.tgz 1034ms (cache miss)
+244 http fetch GET 200 https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 993ms (cache miss)
+245 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-3.0.1.tgz 998ms (cache miss)
+246 http fetch GET 200 https://registry.npmjs.org/acorn/-/acorn-8.14.1.tgz 1021ms (cache miss)
+247 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-3.0.1.tgz 1007ms (cache miss)
+248 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-3.0.1.tgz 1021ms (cache miss)
+249 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz 1028ms (cache miss)
+250 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz 1028ms (cache miss)
+251 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz 1027ms (cache miss)
+252 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-3.24.2.tgz 1100ms (cache miss)
+253 http fetch GET 200 https://registry.npmjs.org/diff/-/diff-4.0.2.tgz 1064ms (cache miss)
+254 http fetch GET 200 https://registry.npmjs.org/diff 672ms (cache miss)
+255 silly packumentCache corgi:https://registry.npmjs.org/diff set size:undefined disposed:false
+256 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-3.0.1.tgz 1078ms (cache miss)
+257 http fetch GET 200 https://registry.npmjs.org/follow-redirects 698ms (cache miss)
+258 silly packumentCache corgi:https://registry.npmjs.org/follow-redirects set size:undefined disposed:false
+259 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz 1091ms (cache miss)
+260 http fetch GET 200 https://registry.npmjs.org/axios 704ms (cache miss)
+261 silly packumentCache corgi:https://registry.npmjs.org/axios set size:undefined disposed:false
+262 http fetch GET 200 https://registry.npmjs.org/path-to-regexp 766ms (cache miss)
+263 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp set size:undefined disposed:false
+264 http fetch GET 200 https://registry.npmjs.org/form-data 798ms (cache miss)
+265 silly packumentCache corgi:https://registry.npmjs.org/form-data set size:undefined disposed:false
+266 http fetch GET 200 https://registry.npmjs.org/@types/range-parser/-/range-parser-1.2.7.tgz 1257ms (cache miss)
+267 http fetch GET 200 https://registry.npmjs.org/qs 848ms (cache miss)
+268 silly packumentCache corgi:https://registry.npmjs.org/qs set size:undefined disposed:false
+269 silly packumentCache corgi:https://registry.npmjs.org/@ton%2fton cache-miss
+270 http fetch GET 200 https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.0.tgz 1278ms (cache miss)
+271 http fetch GET 200 https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.9.tgz 1276ms (cache miss)
+272 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 1285ms (cache miss)
+273 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 1359ms (cache miss)
+274 http fetch GET 200 https://registry.npmjs.org/@ton/crypto-primitives/-/crypto-primitives-2.1.0.tgz 1463ms (cache miss)
+275 http fetch GET 200 https://registry.npmjs.org/ts-node/-/ts-node-10.9.2.tgz 1568ms (cache miss)
+276 http fetch GET 200 https://registry.npmjs.org/@ton/crypto/-/crypto-3.3.0.tgz 1533ms (cache miss)
+277 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-22.19.13.tgz 1576ms (cache miss)
+278 http fetch GET 200 https://registry.npmjs.org/axios/-/axios-1.13.6.tgz 1613ms (cache miss)
+279 http fetch GET 200 https://registry.npmjs.org/@ton/ton/-/ton-16.2.2.tgz 1626ms (cache miss)
+280 http fetch GET 200 https://registry.npmjs.org/prettier/-/prettier-3.8.1.tgz 1683ms (cache miss)
+281 http fetch GET 200 https://registry.npmjs.org/@ton%2fton 474ms (cache miss)
+282 silly packumentCache corgi:https://registry.npmjs.org/@ton%2fton set size:undefined disposed:false
+283 silly packumentCache corgi:https://registry.npmjs.org/ts-node cache-miss
+284 http fetch GET 200 https://registry.npmjs.org/ts-node 77ms (cache miss)
+285 silly packumentCache corgi:https://registry.npmjs.org/ts-node set size:undefined disposed:false
+286 http fetch GET 200 https://registry.npmjs.org/@ton/core/-/core-0.63.1.tgz 1879ms (cache miss)
+287 silly packumentCache corgi:https://registry.npmjs.org/router cache-miss
+288 http fetch GET 200 https://registry.npmjs.org/router 63ms (cache miss)
+289 silly packumentCache corgi:https://registry.npmjs.org/router set size:undefined disposed:false
+290 silly packumentCache corgi:https://registry.npmjs.org/body-parser cache-miss
+291 silly packumentCache corgi:https://registry.npmjs.org/express cache-miss
+292 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 2066ms (cache miss)
+293 http fetch GET 200 https://registry.npmjs.org/body-parser 108ms (cache miss)
+294 silly packumentCache corgi:https://registry.npmjs.org/body-parser set size:undefined disposed:false
+295 http fetch GET 200 https://registry.npmjs.org/express 137ms (cache miss)
+296 silly packumentCache corgi:https://registry.npmjs.org/express set size:undefined disposed:false
+297 silly ADD node_modules/zod
+298 silly ADD node_modules/yn
+299 silly ADD node_modules/wrappy
+300 silly ADD node_modules/vary
+301 silly ADD node_modules/v8-compile-cache-lib
+302 silly ADD node_modules/unpipe
+303 silly ADD node_modules/undici-types
+304 silly ADD node_modules/typescript
+305 silly ADD node_modules/type-is
+306 silly ADD node_modules/type-is/node_modules/mime-types
+307 silly ADD node_modules/type-is/node_modules/mime-db
+308 silly ADD node_modules/tweetnacl
+309 silly ADD node_modules/ts-node
+310 silly ADD node_modules/ts-node/node_modules/arg
+311 silly ADD node_modules/toidentifier
+312 silly ADD node_modules/statuses
+313 silly ADD node_modules/side-channel-weakmap
+314 silly ADD node_modules/side-channel-map
+315 silly ADD node_modules/side-channel-list
+316 silly ADD node_modules/side-channel
+317 silly ADD node_modules/setprototypeof
+318 silly ADD node_modules/serve-static
+319 silly ADD node_modules/send
+320 silly ADD node_modules/send/node_modules/mime-types
+321 silly ADD node_modules/send/node_modules/mime-db
+322 silly ADD node_modules/safer-buffer
+323 silly ADD node_modules/safe-buffer
+324 silly ADD node_modules/router
+325 silly ADD node_modules/raw-body
+326 silly ADD node_modules/raw-body/node_modules/iconv-lite
+327 silly ADD node_modules/range-parser
+328 silly ADD node_modules/qs
+329 silly ADD node_modules/proxy-from-env
+330 silly ADD node_modules/proxy-addr
+331 silly ADD node_modules/prettier
+332 silly ADD node_modules/path-to-regexp
+333 silly ADD node_modules/parseurl
+334 silly ADD node_modules/once
+335 silly ADD node_modules/on-finished
+336 silly ADD node_modules/object-inspect
+337 silly ADD node_modules/negotiator
+338 silly ADD node_modules/ms
+339 silly ADD node_modules/mime-types
+340 silly ADD node_modules/mime-db
+341 silly ADD node_modules/merge-descriptors
+342 silly ADD node_modules/media-typer
+343 silly ADD node_modules/math-intrinsics
+344 silly ADD node_modules/make-error
+345 silly ADD node_modules/jssha
+346 silly ADD node_modules/is-promise
+347 silly ADD node_modules/ipaddr.js
+348 silly ADD node_modules/inherits
+349 silly ADD node_modules/http-errors
+350 silly ADD node_modules/hasown
+351 silly ADD node_modules/has-tostringtag
+352 silly ADD node_modules/has-symbols
+353 silly ADD node_modules/gopd
+354 silly ADD node_modules/get-proto
+355 silly ADD node_modules/get-intrinsic
+356 silly ADD node_modules/function-bind
+357 silly ADD node_modules/fresh
+358 silly ADD node_modules/forwarded
+359 silly ADD node_modules/form-data
+360 silly ADD node_modules/follow-redirects
+361 silly ADD node_modules/finalhandler
+362 silly ADD node_modules/express
+363 silly ADD node_modules/express/node_modules/mime-types
+364 silly ADD node_modules/express/node_modules/mime-db
+365 silly ADD node_modules/etag
+366 silly ADD node_modules/escape-html
+367 silly ADD node_modules/es-set-tostringtag
+368 silly ADD node_modules/es-object-atoms
+369 silly ADD node_modules/es-errors
+370 silly ADD node_modules/es-define-property
+371 silly ADD node_modules/encodeurl
+372 silly ADD node_modules/ee-first
+373 silly ADD node_modules/dunder-proto
+374 silly ADD node_modules/diff
+375 silly ADD node_modules/depd
+376 silly ADD node_modules/delayed-stream
+377 silly ADD node_modules/debug
+378 silly ADD node_modules/dataloader
+379 silly ADD node_modules/create-require
+380 silly ADD node_modules/cookie-signature
+381 silly ADD node_modules/cookie
+382 silly ADD node_modules/content-type
+383 silly ADD node_modules/content-disposition
+384 silly ADD node_modules/combined-stream
+385 silly ADD node_modules/call-bound
+386 silly ADD node_modules/call-bind-apply-helpers
+387 silly ADD node_modules/bytes
+388 silly ADD node_modules/body-parser
+389 silly ADD node_modules/body-parser/node_modules/iconv-lite
+390 silly ADD node_modules/axios
+391 silly ADD node_modules/asynckit
+392 silly ADD node_modules/acorn-walk
+393 silly ADD node_modules/acorn
+394 silly ADD node_modules/accepts
+395 silly ADD node_modules/accepts/node_modules/mime-types
+396 silly ADD node_modules/accepts/node_modules/mime-db
+397 silly ADD node_modules/@types/serve-static
+398 silly ADD node_modules/@types/send
+399 silly ADD node_modules/@types/range-parser
+400 silly ADD node_modules/@types/qs
+401 silly ADD node_modules/@types/node
+402 silly ADD node_modules/@types/mime
+403 silly ADD node_modules/@types/http-errors
+404 silly ADD node_modules/@types/express-serve-static-core
+405 silly ADD node_modules/@types/express
+406 silly ADD node_modules/@types/connect
+407 silly ADD node_modules/@types/body-parser
+408 silly ADD node_modules/@tsconfig/node16
+409 silly ADD node_modules/@tsconfig/node14
+410 silly ADD node_modules/@tsconfig/node12
+411 silly ADD node_modules/@tsconfig/node10
+412 silly ADD node_modules/@ton/ton
+413 silly ADD node_modules/@ton/crypto-primitives
+414 silly ADD node_modules/@ton/crypto
+415 silly ADD node_modules/@ton/core
+416 silly ADD node_modules/@jridgewell/sourcemap-codec
+417 silly ADD node_modules/@jridgewell/resolve-uri
+418 silly ADD node_modules/@cspotcode/source-map-support
+419 silly ADD node_modules/@cspotcode/source-map-support/node_modules/@jridgewell/trace-mapping
+420 verbose cwd E:\Cyber Security\CTF\sekaiCTF_2026\blockchain_open-world
+421 verbose os Windows_NT 10.0.19045
+422 verbose node v20.19.5
+423 verbose npm  v10.8.2
+424 verbose exit 0
+425 info ok
