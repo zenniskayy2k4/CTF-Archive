@@ -1,0 +1,19 @@
+﻿  Building 'SigmaVuln' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  Stamping x64\Release\SigmaVuln.inf
+  Stamping [Version] section with DriverVer=02/24/2026,18.51.11.225
+  SigmaVuln.vcxproj -> D:\Desktop\ARA7-MyChallenges\pwn\SigmaVuln\x64\Release\SigmaVuln.sys
+  Driver is 'Universal'.
+  .........................
+  Signability test complete.
+  
+  Errors:
+  None
+  
+  Warnings:
+  None
+  
+  Catalog generation complete.
+  D:\Desktop\ARA7-MyChallenges\pwn\SigmaVuln\x64\Release\SigmaVuln\sigmavuln.cat
+  Done Adding Additional Store
+  Successfully signed: D:\Desktop\ARA7-MyChallenges\pwn\SigmaVuln\x64\Release\SigmaVuln\sigmavuln.cat
+  
