@@ -1,0 +1,252 @@
+00000000: nu`n na' na na kho^ ga` loa.i 2 hoa ki ki food XDDDDDDDDDDDD
+00000040: 6942069420694206942069420694206942069420694206942069420 he. he. he. nguuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuSV
+000001f8: mmbvc
+0000021f: `svsvsv
+00000247: @khoga
+00000270: loai2`
+00000297: @?????
+000002bf: @!?!?!?
+00000f47: D$"A3
+00000fd6: D$"A3
+00001065: D$"A3
+000010de: D$"A3
+0000113b: HcD$$H
+0000115a: D$ HcD$$H
+0000117c: D$!HcD$$H
+0000119e: D$"HcD$$H
+00001466: HcL$$H
+00001786: HcL$$H
+00001ab8: HcL$$H
+00001dea: HcL$$H
+000023d0: D$`H9D$ s;H
+0000251c: D$PH9D$x
+00002568: D$XH9D$8
+000025c0: HcD$ H
+000025d4: t=HcD$ H
+000025de: ?s2HcD$ H
+000025fb: HcL$ 
+00002613: HcD$ H
+0000261f: |$`@s
+00002734: 9D$$ss
+000040c0: L$0H3
+000045de: |$ 'w
+0000480f: HcD$lH
+000058f2: D$@H9D$
+000059d7: }WHcD$
+00005a51: D$@H9D$
+00005a99: H;D$@r
+00005b16: D$@H9D$
+00005bfe: H9D$ s#H
+00005c78: D$0HcD$0H
+00005c8a: HcD$0Hi
+00005cae: HcD$0Hi
+00005cc9: H9D$`s
+00005cd6: wHcD$0Hi
+00005cf2: HcL$0Hi
+00005d27: HcD$0Hi
+00005fa5: D$PH9D$H
+00006070: HcL$(H+
+0000624c: D$pH9D$8v
+0000627a: D$8H9D$(scH
+0000647e: 9D$ s)
+000065a3: L$@H3
+000066e1: L$ E3
+00006758: kD$X 
+00006791: HcL$`L
+000067e8: D$ E3
+0000681a: HcD$`H
+000068a4: HcD$`H
+00006f97: ;D$@r/
+000072bf: D$@9D$`tBH
+000075ef: HcD$0
+00007600: HcD$0
+0000761e: HcD$0H
+00007652: D$8HcD$0H
+00007664: D$@E3
+00007684: L$pH+
+000076f1: L$pH+
+00007758: L$pH+
+000077bb: L$pH+
+0000782a: L$pH+
+00007920: L$HE3
+000079bf: L$hH3
+00007f2c: L$8H+
+0000800e: D$@H9D$xsRH
+0000806c: D$@H9D$x
+00008095: D$XH9D$xv
+000080cd: L$xH+
+0000817e: D$@H9D$xsRH
+000081dc: D$@H9D$x
+00008205: D$XH9D$xv
+0000823d: L$xH+
+00008369: L$HH3
+00008528: H9D$8v
+00008777: L$0H+
+00008792: H+D$pH9
+000087fd: L$ H+
+00008882: D$0H9D$ u
+0000892d: L$0H+
+0000895e: L$0H+
+00008990: L$0H+
+00008bfe: L$pH3
+00008ce4: L$@H3
+00008e56: L$pH3
+00008f37: L$HH3
+0000914d: L$(H+
+00009156: H9D$ v
+00009185: D$XH9D$0s
+000092fe: L$PH3
+0000937b: L$(H+
+000093ce: D$(H9D$ t
+0000940a: L$PH3
+0000944b: D$8H9D$0t+H
+000094d7: D$8H9D$0t
+00009530: L$$Hc
+000095d4: L$(H+
+00009768: L$PH+
+00009808: L$HH+
+0000981d: L$PH+
+000098e9: D$PH9D$(w
+00009c6e: \$ WH
+00009cdc: @SVWH
+0000a572: ED$`H
+0000a5a1: u/HcH<H
+0000a6ca: UWAVH
+0000a6e4: ineIA
+0000a6eb: ntelD
+0000aae9: x AVH
+0000b930: bad allocation
+0000be70: Unknown exception
+0000be88: bad array new length
+0000bea0: vector too long
+0000c414: D:\Reversing\dispatcher\x64\Release\dispatcher.pdb
+0000c468: .text$di
+0000c47c: .text$mn
+0000c490: .text$mn$00
+0000c4a4: .text$x
+0000c4b4: .idata$5
+0000c4c8: .00cfg
+0000c4d8: .CRT$XCA
+0000c4ec: .CRT$XCAA
+0000c500: .CRT$XCU
+0000c514: .CRT$XCZ
+0000c528: .CRT$XIA
+0000c53c: .CRT$XIAA
+0000c550: .CRT$XIAC
+0000c564: .CRT$XIZ
+0000c578: .CRT$XLA
+0000c58c: .CRT$XLZ
+0000c5a0: .CRT$XPA
+0000c5b4: .CRT$XPZ
+0000c5c8: .CRT$XTA
+0000c5dc: .CRT$XTZ
+0000c5f0: .rdata
+0000c600: .rdata$T
+0000c614: .rdata$r
+0000c628: .rdata$voltmd
+0000c640: .rdata$zzzdbg
+0000c658: .rtc$IAA
+0000c66c: .rtc$IZZ
+0000c680: .rtc$TAA
+0000c694: .rtc$TZZ
+0000c6b8: .tls$
+0000c6c8: .tls$ZZZ
+0000c6dc: .xdata
+0000c6ec: .xdata$x
+0000c700: .idata$2
+0000c714: .idata$3
+0000c728: .idata$4
+0000c73c: .idata$6
+0000c750: .data
+0000c760: .data$r
+0000c770: .data$rs
+0000c794: .pdata
+0000c7a4: .rsrc$01
+0000c7b8: .rsrc$02
+0000d74a: ?_Xlength_error@std@@YAXPEBD@Z
+0000d76a: MSVCP140.dll
+0000d77a: __CxxFrameHandler4
+0000d790: _purecall
+0000d79c: __std_exception_destroy
+0000d7b6: __std_exception_copy
+0000d7ce: __C_specific_handler
+0000d7e6: _CxxThrowException
+0000d7fc: __current_exception
+0000d812: __current_exception_context
+0000d830: memset
+0000d838: VCRUNTIME140_1.dll
+0000d84c: VCRUNTIME140.dll
+0000d860: toupper
+0000d86a: realloc
+0000d87c: _invalid_parameter_noinfo_noreturn
+0000d8a2: malloc
+0000d8ac: _callnewh
+0000d8b8: _seh_filter_exe
+0000d8ca: _set_app_type
+0000d8da: __setusermatherr
+0000d8ee: _configure_narrow_argv
+0000d908: _initialize_narrow_environment
+0000d92a: _get_narrow_winmain_command_line
+0000d94e: _initterm
+0000d95a: _initterm_e
+0000d970: _exit
+0000d978: _set_fmode
+0000d986: _cexit
+0000d990: _c_exit
+0000d99a: _register_thread_local_exe_atexit_callback
+0000d9c8: _configthreadlocale
+0000d9de: _set_new_mode
+0000d9ee: __p__commode
+0000d9fe: _initialize_onexit_table
+0000da1a: _register_onexit_function
+0000da36: _crt_atexit
+0000da44: terminate
+0000da4e: api-ms-win-crt-string-l1-1-0.dll
+0000da70: api-ms-win-crt-heap-l1-1-0.dll
+0000da90: api-ms-win-crt-runtime-l1-1-0.dll
+0000dab2: api-ms-win-crt-math-l1-1-0.dll
+0000dad2: api-ms-win-crt-stdio-l1-1-0.dll
+0000daf2: api-ms-win-crt-locale-l1-1-0.dll
+0000db16: ReleaseSRWLockExclusive
+0000db30: AcquireSRWLockExclusive
+0000db4a: WakeAllConditionVariable
+0000db66: SleepConditionVariableSRW
+0000db82: RtlCaptureContext
+0000db96: RtlLookupFunctionEntry
+0000dbb0: RtlVirtualUnwind
+0000dbc4: UnhandledExceptionFilter
+0000dbe0: SetUnhandledExceptionFilter
+0000dbfe: GetCurrentProcess
+0000dc12: TerminateProcess
+0000dc26: IsProcessorFeaturePresent
+0000dc42: QueryPerformanceCounter
+0000dc5c: GetCurrentProcessId
+0000dc72: GetCurrentThreadId
+0000dc88: GetSystemTimeAsFileTime
+0000dca2: InitializeSListHead
+0000dcb8: IsDebuggerPresent
+0000dccc: GetStartupInfoW
+0000dcde: GetModuleHandleW
+0000dcf0: KERNEL32.dll
+0000dd00: memmove
+0000dd0a: memcpy
+0000e463: }M#;>$
+0000ece4: sG38z
+0000ede2: FUm%R
+0000f620: ]#&0s
+0000f8c0: .?AVbad_alloc@std@@
+0000f8e8: .?AVexception@std@@
+0000f910: .?AVbad_array_new_length@std@@
+0000f940: .?AVtype_info@@
+0000f960: .?AVvftable@@
+0000f980: .?AVVT_Imp@@
+00010860: <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+00010899: <assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+000108e4:   <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+0001091c:     <security>
+0001092c:       <requestedPrivileges>
+00010949:         <requestedExecutionLevel level='requireAdministrator' uiAccess='false' />
+0001099c:       </requestedPrivileges>
+000109ba:     </security>
+000109cb:   </trustInfo>
+000109db: </assembly>
