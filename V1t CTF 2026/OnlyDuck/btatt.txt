@@ -1,0 +1,2111 @@
+Frame 681: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:22.902132000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:22.902132000 UTC
+    Epoch Arrival Time: 1782256342.902132000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001418000 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 1.432001000 seconds]
+    Frame Number: 681
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 0]
+    [Connection Parameters in: 586]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Exchange MTU Request (0x02)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 0010 = Method: Exchange MTU Request (0x02)
+    Client Rx MTU: 247
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 712: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:22.962830000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:22.962830000 UTC
+    Epoch Arrival Time: 1782256342.962830000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000339000 seconds]
+    [Time delta from previous displayed frame: 0.060698000 seconds]
+    [Time since reference or first frame: 1.492699000 seconds]
+    Frame Number: 712
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 1]
+    [Connection Parameters in: 586]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Exchange MTU Response (0x03)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 0011 = Method: Exchange MTU Response (0x03)
+    Server Rx MTU: 247
+    [Request in Frame: 681]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 746: 17 bytes on wire (136 bits), 17 bytes captured (136 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.018379000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.018379000 UTC
+    Epoch Arrival Time: 1782256343.018379000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001781000 seconds]
+    [Time delta from previous displayed frame: 0.055549000 seconds]
+    [Time since reference or first frame: 1.548248000 seconds]
+    Frame Number: 746
+    Frame Length: 17 bytes (136 bits)
+    Capture Length: 17 bytes (136 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 11
+    [L2CAP Index: 2]
+    [Connection Parameters in: 586]
+Bluetooth L2CAP Protocol
+    Length: 7
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read By Group Type Request (0x10)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0000 = Method: Read By Group Type Request (0x10)
+    Starting Handle: 0x0001
+    Ending Handle: 0xffff
+    UUID: Primary Service (0x2800)
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 773: 24 bytes on wire (192 bits), 24 bytes captured (192 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.069913000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.069913000 UTC
+    Epoch Arrival Time: 1782256343.069913000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000352000 seconds]
+    [Time delta from previous displayed frame: 0.051534000 seconds]
+    [Time since reference or first frame: 1.599782000 seconds]
+    Frame Number: 773
+    Frame Length: 24 bytes (192 bits)
+    Capture Length: 24 bytes (192 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 18
+    [L2CAP Index: 3]
+    [Connection Parameters in: 586]
+Bluetooth L2CAP Protocol
+    Length: 14
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read By Group Type Response (0x11)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0001 = Method: Read By Group Type Response (0x11)
+    Length: 6
+    Attribute Data, Handle: 0x0001, Group End Handle: 0x0005, UUID: Generic Access
+        Handle: 0x0001 (Unknown)
+        Group End Handle: 0x0005
+        UUID: Generic Access (0x1800)
+    Attribute Data, Handle: 0x0006, Group End Handle: 0x0009, UUID: Generic Attribute
+        Handle: 0x0006 (Generic Access: Unknown)
+            [Service UUID: Generic Access (0x1800)]
+        Group End Handle: 0x0009
+        UUID: Generic Attribute (0x1801)
+    [UUID: Primary Service (0x2800)]
+    [Request in Frame: 746]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 802: 17 bytes on wire (136 bits), 17 bytes captured (136 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.128915000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.128915000 UTC
+    Epoch Arrival Time: 1782256343.128915000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001544000 seconds]
+    [Time delta from previous displayed frame: 0.059002000 seconds]
+    [Time since reference or first frame: 1.658784000 seconds]
+    Frame Number: 802
+    Frame Length: 17 bytes (136 bits)
+    Capture Length: 17 bytes (136 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 11
+    [L2CAP Index: 4]
+    [Connection Parameters in: 586]
+Bluetooth L2CAP Protocol
+    Length: 7
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read By Group Type Request (0x10)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0000 = Method: Read By Group Type Request (0x10)
+    Starting Handle: 0x000a
+    Ending Handle: 0xffff
+    UUID: Primary Service (0x2800)
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 833: 32 bytes on wire (256 bits), 32 bytes captured (256 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.189013000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.189013000 UTC
+    Epoch Arrival Time: 1782256343.189013000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000704000 seconds]
+    [Time delta from previous displayed frame: 0.060098000 seconds]
+    [Time since reference or first frame: 1.718882000 seconds]
+    Frame Number: 833
+    Frame Length: 32 bytes (256 bits)
+    Capture Length: 32 bytes (256 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 26
+    [L2CAP Index: 5]
+    [Connection Parameters in: 586]
+Bluetooth L2CAP Protocol
+    Length: 22
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read By Group Type Response (0x11)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0001 = Method: Read By Group Type Response (0x11)
+    Length: 20
+    Attribute Data, Handle: 0x000a, Group End Handle: 0x0012, UUID128: Unknown
+        Handle: 0x000a (Generic Attribute: Unknown)
+            [Service UUID: Generic Attribute (0x1801)]
+        Group End Handle: 0x0012
+        UUID: 7b1c3f9a2d5e0b8c6a4f7e1d2c3b9f4a
+    [UUID: Primary Service (0x2800)]
+    [Request in Frame: 802]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 865: 17 bytes on wire (136 bits), 17 bytes captured (136 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.246273000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.246273000 UTC
+    Epoch Arrival Time: 1782256343.246273000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.003678000 seconds]
+    [Time delta from previous displayed frame: 0.057260000 seconds]
+    [Time since reference or first frame: 1.776142000 seconds]
+    Frame Number: 865
+    Frame Length: 17 bytes (136 bits)
+    Capture Length: 17 bytes (136 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 11
+    [L2CAP Index: 6]
+    [Connection Parameters in: 586]
+Bluetooth L2CAP Protocol
+    Length: 7
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read By Group Type Request (0x10)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0000 = Method: Read By Group Type Request (0x10)
+    Starting Handle: 0x0013
+    Ending Handle: 0xffff
+    UUID: Primary Service (0x2800)
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 884: 15 bytes on wire (120 bits), 15 bytes captured (120 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.303204000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.303204000 UTC
+    Epoch Arrival Time: 1782256343.303204000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.002794000 seconds]
+    [Time delta from previous displayed frame: 0.056931000 seconds]
+    [Time since reference or first frame: 1.833073000 seconds]
+    Frame Number: 884
+    Frame Length: 15 bytes (120 bits)
+    Capture Length: 15 bytes (120 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 9
+    [L2CAP Index: 7]
+    [Connection Parameters in: 586]
+Bluetooth L2CAP Protocol
+    Length: 5
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Error Response (0x01)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 0001 = Method: Error Response (0x01)
+    Request Opcode in Error: Read By Group Type Request (0x10)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0000 = Method: Read By Group Type Request (0x10)
+    Handle in Error: 0x0013 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+    Error Code: Attribute Not Found (0x0a)
+    [UUID: Primary Service (0x2800)]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 977: 17 bytes on wire (136 bits), 17 bytes captured (136 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.536611000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.536611000 UTC
+    Epoch Arrival Time: 1782256343.536611000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.011363000 seconds]
+    [Time delta from previous displayed frame: 0.233407000 seconds]
+    [Time since reference or first frame: 2.066480000 seconds]
+    Frame Number: 977
+    Frame Length: 17 bytes (136 bits)
+    Capture Length: 17 bytes (136 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 11
+    [L2CAP Index: 8]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 7
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read By Type Request (0x08)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1000 = Method: Read By Type Request (0x08)
+    Starting Handle: 0x000a
+    Ending Handle: 0x0012
+    UUID: Characteristic (0x2803)
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1002: 96 bytes on wire (768 bits), 96 bytes captured (768 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.583754000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.583754000 UTC
+    Epoch Arrival Time: 1782256343.583754000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.002424000 seconds]
+    [Time delta from previous displayed frame: 0.047143000 seconds]
+    [Time since reference or first frame: 2.113623000 seconds]
+    Frame Number: 1002
+    Frame Length: 96 bytes (768 bits)
+    Capture Length: 96 bytes (768 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 90
+    [L2CAP Index: 9]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 86
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read By Type Response (0x09)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1001 = Method: Read By Type Response (0x09)
+    Length: 21
+    Attribute Data, Handle: 0x000b, Characteristic Handle: 0x000c, UUID128: Unknown
+        Handle: 0x000b (Unknown: Characteristic)
+            [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+            [UUID: Characteristic (0x2803)]
+        Characteristic Properties: 0x02, Read
+            0... .... = Extended Properties: False
+            .0.. .... = Authenticated Signed Writes: False
+            ..0. .... = Indicate: False
+            ...0 .... = Notify: False
+            .... 0... = Write: False
+            .... .0.. = Write without Response: False
+            .... ..1. = Read: True
+            .... ...0 = Broadcast: False
+        Characteristic Value Handle: 0x000c (Unknown: Unknown)
+            [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        UUID: 7c1c3f9a2d5e0b8c6a4f7e1d2c3b9f4a
+    Attribute Data, Handle: 0x000d, Characteristic Handle: 0x000e, UUID128: Unknown
+        Handle: 0x000d (Unknown: Unknown: Characteristic)
+            [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+            [Characteristic UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7c]
+            [UUID: Characteristic (0x2803)]
+        Characteristic Properties: 0x02, Read
+            0... .... = Extended Properties: False
+            .0.. .... = Authenticated Signed Writes: False
+            ..0. .... = Indicate: False
+            ...0 .... = Notify: False
+            .... 0... = Write: False
+            .... .0.. = Write without Response: False
+            .... ..1. = Read: True
+            .... ...0 = Broadcast: False
+        Characteristic Value Handle: 0x000e (Unknown: Unknown: Unknown)
+            [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+            [Characteristic UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7c]
+        UUID: 7d1c3f9a2d5e0b8c6a4f7e1d2c3b9f4a
+    Attribute Data, Handle: 0x000f, Characteristic Handle: 0x0010, UUID128: Unknown
+        Handle: 0x000f (Unknown: Unknown: Characteristic)
+            [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+            [Characteristic UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+            [UUID: Characteristic (0x2803)]
+        Characteristic Properties: 0x08, Write
+            0... .... = Extended Properties: False
+            .0.. .... = Authenticated Signed Writes: False
+            ..0. .... = Indicate: False
+            ...0 .... = Notify: False
+            .... 1... = Write: True
+            .... .0.. = Write without Response: False
+            .... ..0. = Read: False
+            .... ...0 = Broadcast: False
+        Characteristic Value Handle: 0x0010 (Unknown: Unknown: Unknown)
+            [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+            [Characteristic UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+        UUID: 7e1c3f9a2d5e0b8c6a4f7e1d2c3b9f4a
+    Attribute Data, Handle: 0x0011, Characteristic Handle: 0x0012, UUID128: Unknown
+        Handle: 0x0011 (Unknown: Unknown: Characteristic)
+            [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+            [Characteristic UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+            [UUID: Characteristic (0x2803)]
+        Characteristic Properties: 0x02, Read
+            0... .... = Extended Properties: False
+            .0.. .... = Authenticated Signed Writes: False
+            ..0. .... = Indicate: False
+            ...0 .... = Notify: False
+            .... 0... = Write: False
+            .... .0.. = Write without Response: False
+            .... ..1. = Read: True
+            .... ...0 = Broadcast: False
+        Characteristic Value Handle: 0x0012 (Unknown: Unknown: Unknown)
+            [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+            [Characteristic UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+        UUID: 7f1c3f9a2d5e0b8c6a4f7e1d2c3b9f4a
+    [UUID: Characteristic (0x2803)]
+    [Request in Frame: 977]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1023: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.636504000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.636504000 UTC
+    Epoch Arrival Time: 1782256343.636504000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000144000 seconds]
+    [Time delta from previous displayed frame: 0.052750000 seconds]
+    [Time since reference or first frame: 2.166373000 seconds]
+    Frame Number: 1023
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 10]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x000c (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7c]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1057: 106 bytes on wire (848 bits), 106 bytes captured (848 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.698484000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.698484000 UTC
+    Epoch Arrival Time: 1782256343.698484000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.004954000 seconds]
+    [Time delta from previous displayed frame: 0.061980000 seconds]
+    [Time since reference or first frame: 2.228353000 seconds]
+    Frame Number: 1057
+    Frame Length: 106 bytes (848 bits)
+    Capture Length: 106 bytes (848 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 100
+    [L2CAP Index: 11]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 96
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x000c (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7c]
+    Value: 7b226877223a2245535033322d5333222c226677223a22332e312e30222c22736e223a22515541434b485542222c22623634223a22516b46535255785a54455648515578525655464453773d3d222c227473223a313733363933353230307d
+    [Request in Frame: 1023]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1091: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.755658000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.755658000 UTC
+    Epoch Arrival Time: 1782256343.755658000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001352000 seconds]
+    [Time delta from previous displayed frame: 0.057174000 seconds]
+    [Time since reference or first frame: 2.285527000 seconds]
+    Frame Number: 1091
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 12]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x000e (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1119: 27 bytes on wire (216 bits), 27 bytes captured (216 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.814865000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.814865000 UTC
+    Epoch Arrival Time: 1782256343.814865000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.006137000 seconds]
+    [Time delta from previous displayed frame: 0.059207000 seconds]
+    [Time since reference or first frame: 2.344734000 seconds]
+    Frame Number: 1119
+    Frame Length: 27 bytes (216 bits)
+    Capture Length: 27 bytes (216 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 21
+    [L2CAP Index: 13]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 17
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x000e (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+    Value: 042184e30a3e07ec60fc97cb43480385
+    [Request in Frame: 1091]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1143: 29 bytes on wire (232 bits), 29 bytes captured (232 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.866287000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.866287000 UTC
+    Epoch Arrival Time: 1782256343.866287000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001144000 seconds]
+    [Time delta from previous displayed frame: 0.051422000 seconds]
+    [Time since reference or first frame: 2.396156000 seconds]
+    Frame Number: 1143
+    Frame Length: 29 bytes (232 bits)
+    Capture Length: 29 bytes (232 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 23
+    [L2CAP Index: 14]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 19
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Write Request (0x12)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0010 = Method: Write Request (0x12)
+    Handle: 0x0010 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+    Value: 00000000000000000000000000000000
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1165: 11 bytes on wire (88 bits), 11 bytes captured (88 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.924406000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.924406000 UTC
+    Epoch Arrival Time: 1782256343.924406000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.005283000 seconds]
+    [Time delta from previous displayed frame: 0.058119000 seconds]
+    [Time since reference or first frame: 2.454275000 seconds]
+    Frame Number: 1165
+    Frame Length: 11 bytes (88 bits)
+    Capture Length: 11 bytes (88 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 5
+    [L2CAP Index: 15]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 1
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Write Response (0x13)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0011 = Method: Write Response (0x13)
+    [Handle: 0x0010 (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+    [Request in Frame: 1143]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1196: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:23.971940000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:23.971940000 UTC
+    Epoch Arrival Time: 1782256343.971940000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001767000 seconds]
+    [Time delta from previous displayed frame: 0.047534000 seconds]
+    [Time since reference or first frame: 2.501809000 seconds]
+    Frame Number: 1196
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 16]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x0012 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7f]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1223: 27 bytes on wire (216 bits), 27 bytes captured (216 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.023040000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.023040000 UTC
+    Epoch Arrival Time: 1782256344.023040000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000101000 seconds]
+    [Time delta from previous displayed frame: 0.051100000 seconds]
+    [Time since reference or first frame: 2.552909000 seconds]
+    Frame Number: 1223
+    Frame Length: 27 bytes (216 bits)
+    Capture Length: 27 bytes (216 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 21
+    [L2CAP Index: 17]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 17
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x0012 (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7f]
+    Value: e001acce55de4d00e001acce55de4d00
+    [Request in Frame: 1196]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1289: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.142877000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.142877000 UTC
+    Epoch Arrival Time: 1782256344.142877000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.004104000 seconds]
+    [Time delta from previous displayed frame: 0.119837000 seconds]
+    [Time since reference or first frame: 2.672746000 seconds]
+    Frame Number: 1289
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 18]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x000e (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1316: 27 bytes on wire (216 bits), 27 bytes captured (216 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.186617000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.186617000 UTC
+    Epoch Arrival Time: 1782256344.186617000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.002953000 seconds]
+    [Time delta from previous displayed frame: 0.043740000 seconds]
+    [Time since reference or first frame: 2.716486000 seconds]
+    Frame Number: 1316
+    Frame Length: 27 bytes (216 bits)
+    Capture Length: 27 bytes (216 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 21
+    [L2CAP Index: 19]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 17
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x000e (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+    Value: e28c3e0a9118ceb7447f04260036f77d
+    [Request in Frame: 1289]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1339: 29 bytes on wire (232 bits), 29 bytes captured (232 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.244388000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.244388000 UTC
+    Epoch Arrival Time: 1782256344.244388000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.004372000 seconds]
+    [Time delta from previous displayed frame: 0.057771000 seconds]
+    [Time since reference or first frame: 2.774257000 seconds]
+    Frame Number: 1339
+    Frame Length: 29 bytes (232 bits)
+    Capture Length: 29 bytes (232 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 23
+    [L2CAP Index: 20]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 19
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Write Request (0x12)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0010 = Method: Write Request (0x12)
+    Handle: 0x0010 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+    Value: a0cd6c4fdd4182f2033e48775577b436
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1364: 11 bytes on wire (88 bits), 11 bytes captured (88 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.302459000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.302459000 UTC
+    Epoch Arrival Time: 1782256344.302459000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.005359000 seconds]
+    [Time delta from previous displayed frame: 0.058071000 seconds]
+    [Time since reference or first frame: 2.832328000 seconds]
+    Frame Number: 1364
+    Frame Length: 11 bytes (88 bits)
+    Capture Length: 11 bytes (88 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 5
+    [L2CAP Index: 21]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 1
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Write Response (0x13)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0011 = Method: Write Response (0x13)
+    [Handle: 0x0010 (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+    [Request in Frame: 1339]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1384: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.357134000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.357134000 UTC
+    Epoch Arrival Time: 1782256344.357134000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.005470000 seconds]
+    [Time delta from previous displayed frame: 0.054675000 seconds]
+    [Time since reference or first frame: 2.887003000 seconds]
+    Frame Number: 1384
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 22]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x0012 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7f]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1414: 27 bytes on wire (216 bits), 27 bytes captured (216 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.406156000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.406156000 UTC
+    Epoch Arrival Time: 1782256344.406156000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001690000 seconds]
+    [Time delta from previous displayed frame: 0.049022000 seconds]
+    [Time since reference or first frame: 2.936025000 seconds]
+    Frame Number: 1414
+    Frame Length: 27 bytes (216 bits)
+    Capture Length: 27 bytes (216 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 21
+    [L2CAP Index: 23]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 17
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x0012 (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7f]
+    Value: e001acce55de4d00e001acce55de4d00
+    [Request in Frame: 1384]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1445: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.481988000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.481988000 UTC
+    Epoch Arrival Time: 1782256344.481988000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000366000 seconds]
+    [Time delta from previous displayed frame: 0.075832000 seconds]
+    [Time since reference or first frame: 3.011857000 seconds]
+    Frame Number: 1445
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 24]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x000e (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1470: 27 bytes on wire (216 bits), 27 bytes captured (216 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.533342000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.533342000 UTC
+    Epoch Arrival Time: 1782256344.533342000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.004416000 seconds]
+    [Time delta from previous displayed frame: 0.051354000 seconds]
+    [Time since reference or first frame: 3.063211000 seconds]
+    Frame Number: 1470
+    Frame Length: 27 bytes (216 bits)
+    Capture Length: 27 bytes (216 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 21
+    [L2CAP Index: 25]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 17
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x000e (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+    Value: 2f67f4c75304fc3ef71698dc49f268be
+    [Request in Frame: 1445]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1493: 29 bytes on wire (232 bits), 29 bytes captured (232 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.590413000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.590413000 UTC
+    Epoch Arrival Time: 1782256344.590413000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001451000 seconds]
+    [Time delta from previous displayed frame: 0.057071000 seconds]
+    [Time since reference or first frame: 3.120282000 seconds]
+    Frame Number: 1493
+    Frame Length: 29 bytes (232 bits)
+    Capture Length: 29 bytes (232 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 23
+    [L2CAP Index: 26]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 19
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Write Request (0x12)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0010 = Method: Write Request (0x12)
+    Handle: 0x0010 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+    Value: 3e0fc0de35b2dff55c0e361da7ecd18c
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1521: 11 bytes on wire (88 bits), 11 bytes captured (88 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.642831000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.642831000 UTC
+    Epoch Arrival Time: 1782256344.642831000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.002203000 seconds]
+    [Time delta from previous displayed frame: 0.052418000 seconds]
+    [Time since reference or first frame: 3.172700000 seconds]
+    Frame Number: 1521
+    Frame Length: 11 bytes (88 bits)
+    Capture Length: 11 bytes (88 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 5
+    [L2CAP Index: 27]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 1
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Write Response (0x13)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0011 = Method: Write Response (0x13)
+    [Handle: 0x0010 (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+    [Request in Frame: 1493]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1554: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.697259000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.697259000 UTC
+    Epoch Arrival Time: 1782256344.697259000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.002236000 seconds]
+    [Time delta from previous displayed frame: 0.054428000 seconds]
+    [Time since reference or first frame: 3.227128000 seconds]
+    Frame Number: 1554
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 28]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x0012 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7f]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 1569: 27 bytes on wire (216 bits), 27 bytes captured (216 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:24.742562000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:24.742562000 UTC
+    Epoch Arrival Time: 1782256344.742562000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.006330000 seconds]
+    [Time delta from previous displayed frame: 0.045303000 seconds]
+    [Time since reference or first frame: 3.272431000 seconds]
+    Frame Number: 1569
+    Frame Length: 27 bytes (216 bits)
+    Capture Length: 27 bytes (216 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0xf44cca4d
+    [Master Address: cyberblueLtd_9f:37:8e (00:1a:7d:9f:37:8e)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 21
+    [L2CAP Index: 29]
+    [Connection Parameters in: 952]
+Bluetooth L2CAP Protocol
+    Length: 17
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x0012 (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7f]
+    Value: e001acce55de4d00e001acce55de4d00
+    [Request in Frame: 1554]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2092: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:25.736795000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:25.736795000 UTC
+    Epoch Arrival Time: 1782256345.736795000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.003002000 seconds]
+    [Time delta from previous displayed frame: 0.994233000 seconds]
+    [Time since reference or first frame: 4.266664000 seconds]
+    Frame Number: 2092
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 30]
+    [Connection Parameters in: 1994]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Exchange MTU Request (0x02)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 0010 = Method: Exchange MTU Request (0x02)
+    Client Rx MTU: 247
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2124: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:25.785599000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:25.785599000 UTC
+    Epoch Arrival Time: 1782256345.785599000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.003901000 seconds]
+    [Time delta from previous displayed frame: 0.048804000 seconds]
+    [Time since reference or first frame: 4.315468000 seconds]
+    Frame Number: 2124
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 31]
+    [Connection Parameters in: 1994]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Exchange MTU Response (0x03)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 0011 = Method: Exchange MTU Response (0x03)
+    Server Rx MTU: 247
+    [Request in Frame: 2092]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2238: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:26.033437000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:26.033437000 UTC
+    Epoch Arrival Time: 1782256346.033437000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.007381000 seconds]
+    [Time delta from previous displayed frame: 0.247838000 seconds]
+    [Time since reference or first frame: 4.563306000 seconds]
+    Frame Number: 2238
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 32]
+    [Connection Parameters in: 2197]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x000c (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7c]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2262: 106 bytes on wire (848 bits), 106 bytes captured (848 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:26.093800000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:26.093800000 UTC
+    Epoch Arrival Time: 1782256346.093800000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000568000 seconds]
+    [Time delta from previous displayed frame: 0.060363000 seconds]
+    [Time since reference or first frame: 4.623669000 seconds]
+    Frame Number: 2262
+    Frame Length: 106 bytes (848 bits)
+    Capture Length: 106 bytes (848 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 100
+    [L2CAP Index: 33]
+    [Connection Parameters in: 2197]
+Bluetooth L2CAP Protocol
+    Length: 96
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x000c (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7c]
+    Value: 7b226877223a2245535033322d5333222c226677223a22332e312e30222c22736e223a22515541434b485542222c22623634223a22516b46535255785a54455648515578525655464453773d3d222c227473223a313733363933353230307d
+    [Request in Frame: 2238]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2365: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:26.265338000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:26.265338000 UTC
+    Epoch Arrival Time: 1782256346.265338000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000437000 seconds]
+    [Time delta from previous displayed frame: 0.171538000 seconds]
+    [Time since reference or first frame: 4.795207000 seconds]
+    Frame Number: 2365
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 34]
+    [Connection Parameters in: 2197]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x000e (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2389: 27 bytes on wire (216 bits), 27 bytes captured (216 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:26.319829000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:26.319829000 UTC
+    Epoch Arrival Time: 1782256346.319829000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.003242000 seconds]
+    [Time delta from previous displayed frame: 0.054491000 seconds]
+    [Time since reference or first frame: 4.849698000 seconds]
+    Frame Number: 2389
+    Frame Length: 27 bytes (216 bits)
+    Capture Length: 27 bytes (216 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 21
+    [L2CAP Index: 35]
+    [Connection Parameters in: 2197]
+Bluetooth L2CAP Protocol
+    Length: 17
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x000e (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7d]
+    Value: 718d548bf9f25084be182d52c44b1bc4
+    [Request in Frame: 2365]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2415: 29 bytes on wire (232 bits), 29 bytes captured (232 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:26.370719000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:26.370719000 UTC
+    Epoch Arrival Time: 1782256346.370719000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001821000 seconds]
+    [Time delta from previous displayed frame: 0.050890000 seconds]
+    [Time since reference or first frame: 4.900588000 seconds]
+    Frame Number: 2415
+    Frame Length: 29 bytes (232 bits)
+    Capture Length: 29 bytes (232 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 23
+    [L2CAP Index: 36]
+    [Connection Parameters in: 2197]
+Bluetooth L2CAP Protocol
+    Length: 19
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Write Request (0x12)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0010 = Method: Write Request (0x12)
+    Handle: 0x0010 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+    Value: 98d27ce80f2d3628def3038e2f7b3b65
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2436: 11 bytes on wire (88 bits), 11 bytes captured (88 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:26.432892000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:26.432892000 UTC
+    Epoch Arrival Time: 1782256346.432892000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001897000 seconds]
+    [Time delta from previous displayed frame: 0.062173000 seconds]
+    [Time since reference or first frame: 4.962761000 seconds]
+    Frame Number: 2436
+    Frame Length: 11 bytes (88 bits)
+    Capture Length: 11 bytes (88 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 5
+    [L2CAP Index: 37]
+    [Connection Parameters in: 2197]
+Bluetooth L2CAP Protocol
+    Length: 1
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Write Response (0x13)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..01 0011 = Method: Write Response (0x13)
+    [Handle: 0x0010 (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7e]
+    [Request in Frame: 2415]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2541: 13 bytes on wire (104 bits), 13 bytes captured (104 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:26.644453000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:26.644453000 UTC
+    Epoch Arrival Time: 1782256346.644453000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.003230000 seconds]
+    [Time delta from previous displayed frame: 0.211561000 seconds]
+    [Time since reference or first frame: 5.174322000 seconds]
+    Frame Number: 2541
+    Frame Length: 13 bytes (104 bits)
+    Capture Length: 13 bytes (104 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 7
+    [L2CAP Index: 38]
+    [Connection Parameters in: 2197]
+Bluetooth L2CAP Protocol
+    Length: 3
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Request (0x0a)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1010 = Method: Read Request (0x0a)
+    Handle: 0x0012 (Unknown: Unknown)
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7f]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
+Frame 2569: 197 bytes on wire (1576 bits), 197 bytes captured (1576 bits) on interface unknown, id 0
+    Section number: 1
+    Interface id: 0 (unknown)
+        Interface name: unknown
+    Encapsulation type: Bluetooth Low Energy Link Layer (154)
+    Arrival Time: Jun 24, 2026 06:12:26.699206000 +07
+    UTC Arrival Time: Jun 23, 2026 23:12:26.699206000 UTC
+    Epoch Arrival Time: 1782256346.699206000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000039000 seconds]
+    [Time delta from previous displayed frame: 0.054753000 seconds]
+    [Time since reference or first frame: 5.229075000 seconds]
+    Frame Number: 2569
+    Frame Length: 197 bytes (1576 bits)
+    Capture Length: 197 bytes (1576 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: bluetooth:btle:btl2cap:btatt]
+Bluetooth
+Bluetooth Low Energy Link Layer
+    Access Address: 0x1339a15a
+    [Master Address: LGElectronic_de:39:37 (f8:95:c7:de:39:37)]
+    [Slave Address: Espressif_73:a0:5d (24:dc:c3:73:a0:5d)]
+    Data Header
+        .... ..10 = LLID: Start of an L2CAP message or a complete L2CAP message with no fragmentation (0x2)
+        .... .0.. = Next Expected Sequence Number: 0
+        .... 0... = Sequence Number: 0
+        ...0 .... = More Data: False
+        ..0. .... = CTE Info: Not Present
+        00.. .... = RFU: 0
+        Length: 191
+    [L2CAP Index: 39]
+    [Connection Parameters in: 2197]
+Bluetooth L2CAP Protocol
+    Length: 187
+    CID: Attribute Protocol (0x0004)
+Bluetooth Attribute Protocol
+    Opcode: Read Response (0x0b)
+        0... .... = Authentication Signature: False
+        .0.. .... = Command: False
+        ..00 1011 = Method: Read Response (0x0b)
+    [Handle: 0x0012 (Unknown: Unknown)]
+        [Service UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7b]
+        [UUID: 4a9f3b2c1d7e4f6a8c0b5e2d9a3f1c7f]
+    Value [truncated]: 7245536ca3c1cbd46c65939e8f035baa718f936f1c8dfa4fd5db3cf27f5b0b155b364371a4d0d48140679f83931911ef1fcab6645296e04fd5cf23fb2d0e0c184c364c73b6c3869d5033a0dda91166ff3ef0ee7a41bdbc75b98e2ae7006c480954380a5bb884c89b57339999891a
+    [Request in Frame: 2541]
+[Malformed Packet: BT LE LL]
+    [Expert Info (Error/Malformed): Malformed Packet (Exception occurred)]
+        [Malformed Packet (Exception occurred)]
+        [Severity level: Error]
+        [Group: Malformed]
+
