@@ -1,0 +1,35 @@
+KUBAN STATE TECHNOLOGICAL UNIVERSITY
+FEDERAL STATE BUDGETARY EDUCATIONAL INSTITUT
+FINANCIAL DEPARTMENT - ANNUAL REPORT 2025
+REPORT ID: FIN-KUBGTU-2025-01-80074
+DATE OF ISSUE: 23 JANUARY 2025
+CONFIDENTIALITY LEVEL: RESTRICTED - LEVEL 3
+DOCUMENT VERSION: 2.7.91
+1. EXECUTIVE SUMMARY
+Total Institutional Revenue: 3,157,430,120 RUB
+Operating Expenditures: 2,123,750,890 RUB
+Net Financial Result: 1,033,679,230 RUB
+Research Funding Allocation: 745,320,150 RUB
+Infrastructure Development: 487,192,090 RUB
+2. ATTACHED DOCUMENTATION
+Detailed financial statements, audit reports, and supporting
+documentation are contained in the encrypted archive file.
+Archive requires password for access as per security protocol.
+
+ARCHIVE FILENAME: KUBGTU_FINANCIAL_DATA_2025.ZIP
+FILE SIZE: 577 bytes | CHECKSUM: d9da3d7a3239a1fd4e1a370c2aab8508
+
+ARCHIVE ACCESS PASSWORD: FinanceKubSTU2025!
+3. SECURITY PROTOCOLS
+This document contains Level 3 confidential information.
+Unauthorized access, copying, or distribution prohibited.
+All attached files encrypted using AES-256-CBC protocol.
+Digital signatures and audit trails are maintained.
+continued on page 2...
+
+KUBAN STATE TECHNOLOGICAL UNIVERSITY
+FINANCIAL REPORT 2025 - PAGE 2 OF 2
+4. APPROVALS AND VERIFICATION
+Chief Financial Officer: ___________________________
+
+
