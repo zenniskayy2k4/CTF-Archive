@@ -1,0 +1,2197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.0 (3878275 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <create>
+  <node id="13707046962" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006931" lon="81.0238221"/>
+ </create>
+ <create>
+  <node id="13707046963" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994774" lon="81.0239519"/>
+ </create>
+ <create>
+  <node id="13707046964" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8001103" lon="81.0250177"/>
+ </create>
+ <create>
+  <node id="13707046965" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006607" lon="81.0236629"/>
+ </create>
+ <create>
+  <node id="13707046966" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8012923" lon="81.0249734"/>
+ </create>
+ <create>
+  <node id="13707046967" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007260" lon="81.0238197"/>
+ </create>
+ <create>
+  <node id="13707046968" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006607" lon="81.0236629"/>
+ </create>
+ <create>
+  <node id="13707046969" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994846" lon="81.0241644"/>
+ </create>
+ <create>
+  <node id="13707046970" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006780" lon="81.0239764"/>
+ </create>
+ <create>
+  <node id="13707046971" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005104" lon="81.0240060"/>
+ </create>
+ <create>
+  <node id="13707046972" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997404" lon="81.0236955"/>
+ </create>
+ <create>
+  <node id="13707046973" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007054" lon="81.0236931"/>
+ </create>
+ <create>
+  <node id="13707046974" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994941" lon="81.0239058"/>
+ </create>
+ <create>
+  <node id="13707046975" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996086" lon="81.0243232"/>
+ </create>
+ <create>
+  <node id="13707046976" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006607" lon="81.0236629"/>
+ </create>
+ <create>
+  <node id="13707046977" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005587" lon="81.0240036"/>
+ </create>
+ <create>
+  <node id="13707046978" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006626" lon="81.0236962"/>
+ </create>
+ <create>
+  <node id="13707046979" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999526" lon="81.0242841"/>
+ </create>
+ <create>
+  <node id="13707046980" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006952" lon="81.0236938">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707046981" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006914" lon="81.0237932"/>
+ </create>
+ <create>
+  <node id="13707046982" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8003960" lon="81.0238629"/>
+ </create>
+ <create>
+  <node id="13707046983" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000269" lon="81.0238531"/>
+ </create>
+ <create>
+  <node id="13707046984" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006607" lon="81.0236629"/>
+ </create>
+ <create>
+  <node id="13707046985" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005676" lon="81.0238823"/>
+ </create>
+ <create>
+  <node id="13707046986" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8001347" lon="81.0250302"/>
+ </create>
+ <create>
+  <node id="13707046987" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007321" lon="81.0236578"/>
+ </create>
+ <create>
+  <node id="13707046988" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996113" lon="81.0237478"/>
+ </create>
+ <create>
+  <node id="13707046989" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007012" lon="81.0239749"/>
+ </create>
+ <create>
+  <node id="13707046990" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007414" lon="81.0238185"/>
+ </create>
+ <create>
+  <node id="13707046991" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004214" lon="81.0238841"/>
+ </create>
+ <create>
+  <node id="13707046992" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8002917" lon="81.0238410"/>
+ </create>
+ <create>
+  <node id="13707046993" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000102" lon="81.0244400"/>
+ </create>
+ <create>
+  <node id="13707046994" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007012" lon="81.0239749"/>
+ </create>
+ <create>
+  <node id="13707046995" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007356" lon="81.0237188"/>
+ </create>
+ <create>
+  <node id="13707046996" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007356" lon="81.0237188"/>
+ </create>
+ <create>
+  <node id="13707046997" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006952" lon="81.0236938">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707046998" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006953" lon="81.0238639"/>
+ </create>
+ <create>
+  <node id="13707046999" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007282" lon="81.0238617"/>
+ </create>
+ <create>
+  <node id="13707047000" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006735" lon="81.0238942">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="4"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079301" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006780" lon="81.0239764"/>
+ </create>
+ <create>
+  <node id="13707079302" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007282" lon="81.0238617"/>
+ </create>
+ <create>
+  <node id="13707079303" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007061" lon="81.0237059">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079304" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998865" lon="81.0243648"/>
+ </create>
+ <create>
+  <node id="13707079305" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007054" lon="81.0236931"/>
+ </create>
+ <create>
+  <node id="13707079306" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004857" lon="81.0245117"/>
+ </create>
+ <create>
+  <node id="13707079307" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007054" lon="81.0236931"/>
+ </create>
+ <create>
+  <node id="13707079308" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000237" lon="81.0244723"/>
+ </create>
+ <create>
+  <node id="13707079309" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007321" lon="81.0236578"/>
+ </create>
+ <create>
+  <node id="13707079310" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007260" lon="81.0238197"/>
+ </create>
+ <create>
+  <node id="13707079311" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007054" lon="81.0236931"/>
+ </create>
+ <create>
+  <node id="13707079312" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999630" lon="81.0237703"/>
+ </create>
+ <create>
+  <node id="13707079313" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995802" lon="81.0242960"/>
+ </create>
+ <create>
+  <node id="13707079314" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007321" lon="81.0236578"/>
+ </create>
+ <create>
+  <node id="13707079315" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006914" lon="81.0237932"/>
+ </create>
+ <create>
+  <node id="13707079316" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006952" lon="81.0236938">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079317" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007054" lon="81.0236931"/>
+ </create>
+ <create>
+  <node id="13707079318" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079319" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7984242" lon="81.0240537"/>
+ </create>
+ <create>
+  <node id="13707079320" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8001891" lon="81.0239190"/>
+ </create>
+ <create>
+  <node id="13707079321" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006626" lon="81.0236962"/>
+ </create>
+ <create>
+  <node id="13707079322" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000295" lon="81.0244991"/>
+ </create>
+ <create>
+  <node id="13707079323" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006780" lon="81.0239764"/>
+ </create>
+ <create>
+  <node id="13707079324" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000656" lon="81.0249761"/>
+ </create>
+ <create>
+  <node id="13707079325" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007260" lon="81.0238197"/>
+ </create>
+ <create>
+  <node id="13707079326" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006626" lon="81.0236962"/>
+ </create>
+ <create>
+  <node id="13707079327" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007356" lon="81.0237188"/>
+ </create>
+ <create>
+  <node id="13707079328" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007061" lon="81.0237059">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079329" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006914" lon="81.0237932"/>
+ </create>
+ <create>
+  <node id="13707079330" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006952" lon="81.0236938">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079331" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998321" lon="81.0237015"/>
+ </create>
+ <create>
+  <node id="13707079332" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006780" lon="81.0239764"/>
+ </create>
+ <create>
+  <node id="13707079333" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995422" lon="81.0238155"/>
+ </create>
+ <create>
+  <node id="13707079334" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079335" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007356" lon="81.0237188"/>
+ </create>
+ <create>
+  <node id="13707079336" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005107" lon="81.0240590"/>
+ </create>
+ <create>
+  <node id="13707079337" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997897" lon="81.0243776"/>
+ </create>
+ <create>
+  <node id="13707079338" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006953" lon="81.0238639"/>
+ </create>
+ <create>
+  <node id="13707079339" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079340" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006874" lon="81.0237223"/>
+ </create>
+ <create>
+  <node id="13707079341" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006874" lon="81.0237223"/>
+ </create>
+ <create>
+  <node id="13707079342" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005808" lon="81.0237702"/>
+ </create>
+ <create>
+  <node id="13707079343" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999680" lon="81.0243901"/>
+ </create>
+ <create>
+  <node id="13707079344" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996513" lon="81.0237230"/>
+ </create>
+ <create>
+  <node id="13707079345" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007260" lon="81.0238197"/>
+ </create>
+ <create>
+  <node id="13707079346" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004403" lon="81.0241460"/>
+ </create>
+ <create>
+  <node id="13707079347" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007061" lon="81.0237059">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079348" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007414" lon="81.0238185"/>
+ </create>
+ <create>
+  <node id="13707079349" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997872" lon="81.0236952"/>
+ </create>
+ <create>
+  <node id="13707079350" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8001561" lon="81.0250354"/>
+ </create>
+ <create>
+  <node id="13707079351" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079352" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006914" lon="81.0237932"/>
+ </create>
+ <create>
+  <node id="13707079353" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995133" lon="81.0238631"/>
+ </create>
+ <create>
+  <node id="13707079354" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005988" lon="81.0237692"/>
+ </create>
+ <create>
+  <node id="13707079355" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006607" lon="81.0236629"/>
+ </create>
+ <create>
+  <node id="13707079356" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006874" lon="81.0237223"/>
+ </create>
+ <create>
+  <node id="13707079357" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007061" lon="81.0237059">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079358" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006952" lon="81.0236938">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079359" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006952" lon="81.0236938">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079360" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006953" lon="81.0238639"/>
+ </create>
+ <create>
+  <node id="13707079361" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007356" lon="81.0237188"/>
+ </create>
+ <create>
+  <node id="13707079362" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999924" lon="81.0244136"/>
+ </create>
+ <create>
+  <node id="13707079363" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005766" lon="81.0240553">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079364" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996838" lon="81.0243618"/>
+ </create>
+ <create>
+  <node id="13707079365" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007282" lon="81.0238617"/>
+ </create>
+ <create>
+  <node id="13707079366" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007061" lon="81.0237059">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079367" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997208" lon="81.0243696"/>
+ </create>
+ <create>
+  <node id="13707079368" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007282" lon="81.0238617"/>
+ </create>
+ <create>
+  <node id="13707079369" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007685" lon="81.0246397"/>
+ </create>
+ <create>
+  <node id="13707079370" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007069" lon="81.0237209"/>
+ </create>
+ <create>
+  <node id="13707079371" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079372" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995214" lon="81.0242301"/>
+ </create>
+ <create>
+  <node id="13707079373" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007282" lon="81.0238617"/>
+ </create>
+ <create>
+  <node id="13707079374" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079375" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006626" lon="81.0236962"/>
+ </create>
+ <create>
+  <node id="13707079376" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007061" lon="81.0237059">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079377" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8002108" lon="81.0238918"/>
+ </create>
+ <create>
+  <node id="13707079378" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006931" lon="81.0238221"/>
+ </create>
+ <create>
+  <node id="13707079379" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994527" lon="81.0241362"/>
+ </create>
+ <create>
+  <node id="13707079380" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994964" lon="81.0241894"/>
+ </create>
+ <create>
+  <node id="13707079381" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007676" lon="81.0245954"/>
+ </create>
+ <create>
+  <node id="13707079382" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004777" lon="81.0242959"/>
+ </create>
+ <create>
+  <node id="13707079383" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007054" lon="81.0236931"/>
+ </create>
+ <create>
+  <node id="13707079384" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999240" lon="81.0237395"/>
+ </create>
+ <create>
+  <node id="13707079385" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007414" lon="81.0238185"/>
+ </create>
+ <create>
+  <node id="13707079386" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000969" lon="81.0239627"/>
+ </create>
+ <create>
+  <node id="13707079387" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006931" lon="81.0238221"/>
+ </create>
+ <create>
+  <node id="13707079388" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079389" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007069" lon="81.0237209"/>
+ </create>
+ <create>
+  <node id="13707079390" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994667" lon="81.0239668"/>
+ </create>
+ <create>
+  <node id="13707079391" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000848" lon="81.0249982"/>
+ </create>
+ <create>
+  <node id="13707079392" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007356" lon="81.0237188"/>
+ </create>
+ <create>
+  <node id="13707079393" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007012" lon="81.0239749"/>
+ </create>
+ <create>
+  <node id="13707079394" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000409" lon="81.0249003"/>
+ </create>
+ <create>
+  <node id="13707079395" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006463" lon="81.0241199">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079396" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000660" lon="81.0239341"/>
+ </create>
+ <create>
+  <node id="13707079397" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997517" lon="81.0243760"/>
+ </create>
+ <create>
+  <node id="13707079398" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999991" lon="81.0238117"/>
+ </create>
+ <create>
+  <node id="13707079399" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995759" lon="81.0237800"/>
+ </create>
+ <create>
+  <node id="13707079400" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079401" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000503" lon="81.0239017"/>
+ </create>
+ <create>
+  <node id="13707079402" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005604" lon="81.0237261">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="4"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079403" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998790" lon="81.0237151"/>
+ </create>
+ <create>
+  <node id="13707079404" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000788" lon="81.0239528"/>
+ </create>
+ <create>
+  <node id="13707079405" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006874" lon="81.0237223"/>
+ </create>
+ <create>
+  <node id="13707079406" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006874" lon="81.0237223"/>
+ </create>
+ <create>
+  <node id="13707079407" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998274" lon="81.0243738"/>
+ </create>
+ <create>
+  <node id="13707079408" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006952" lon="81.0236938">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079409" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006953" lon="81.0238639"/>
+ </create>
+ <create>
+  <node id="13707079410" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007260" lon="81.0238197"/>
+ </create>
+ <create>
+  <node id="13707079411" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994646" lon="81.0241416"/>
+ </create>
+ <create>
+  <node id="13707079412" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8001651" lon="81.0239446"/>
+ </create>
+ <create>
+  <node id="13707079413" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006626" lon="81.0236962"/>
+ </create>
+ <create>
+  <node id="13707079414" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8003267" lon="81.0238391"/>
+ </create>
+ <create>
+  <node id="13707079415" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8001416" lon="81.0239582"/>
+ </create>
+ <create>
+  <node id="13707079416" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006922" lon="81.0239755">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079417" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006914" lon="81.0237932"/>
+ </create>
+ <create>
+  <node id="13707079418" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004452" lon="81.0238908"/>
+ </create>
+ <create>
+  <node id="13707079419" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994362" lon="81.0239850"/>
+ </create>
+ <create>
+  <node id="13707079420" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7984246" lon="81.0242089"/>
+ </create>
+ <create>
+  <node id="13707079421" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005858" lon="81.0238813"/>
+ </create>
+ <create>
+  <node id="13707079422" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006780" lon="81.0239764"/>
+ </create>
+ <create>
+  <node id="13707079423" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996914" lon="81.0237065"/>
+ </create>
+ <create>
+  <node id="13707079424" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007321" lon="81.0236578"/>
+ </create>
+ <create>
+  <node id="13707079425" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996449" lon="81.0243468"/>
+ </create>
+ <create>
+  <node id="13707079426" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8009709" lon="81.0244879"/>
+ </create>
+ <create>
+  <node id="13707079427" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005625" lon="81.0237712"/>
+ </create>
+ <create>
+  <node id="13707079428" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999131" lon="81.0243657"/>
+ </create>
+ <create>
+  <node id="13707079429" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007203" lon="81.0245977"/>
+ </create>
+ <create>
+  <node id="13707079430" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8003592" lon="81.0238434"/>
+ </create>
+ <create>
+  <node id="13707079431" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006607" lon="81.0236629"/>
+ </create>
+ <create>
+  <node id="13707079432" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007054" lon="81.0236931"/>
+ </create>
+ <create>
+  <node id="13707079433" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006626" lon="81.0236962"/>
+ </create>
+ <create>
+  <node id="13707079434" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007414" lon="81.0238185"/>
+ </create>
+ <create>
+  <node id="13707079435" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006914" lon="81.0237932"/>
+ </create>
+ <create>
+  <node id="13707079436" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007012" lon="81.0239749"/>
+ </create>
+ <create>
+  <node id="13707079437" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007069" lon="81.0237209"/>
+ </create>
+ <create>
+  <node id="13707079438" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007212" lon="81.0246421"/>
+ </create>
+ <create>
+  <node id="13707079439" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8002344" lon="81.0238699"/>
+ </create>
+ <create>
+  <node id="13707079440" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994763" lon="81.0241522"/>
+ </create>
+ <create>
+  <node id="13707079441" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999411" lon="81.0243746"/>
+ </create>
+ <create>
+  <node id="13707079442" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006626" lon="81.0236962"/>
+ </create>
+ <create>
+  <node id="13707079443" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994373" lon="81.0241340"/>
+ </create>
+ <create>
+  <node id="13707079444" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005608" lon="81.0240562"/>
+ </create>
+ <create>
+  <node id="13707079445" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007069" lon="81.0237209"/>
+ </create>
+ <create>
+  <node id="13707079446" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004351" lon="81.0241447"/>
+ </create>
+ <create>
+  <node id="13707079447" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007069" lon="81.0237209"/>
+ </create>
+ <create>
+  <node id="13707079448" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8001170" lon="81.0239643"/>
+ </create>
+ <create>
+  <node id="13707079449" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8002609" lon="81.0238528"/>
+ </create>
+ <create>
+  <node id="13707079450" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006038" lon="81.0238803"/>
+ </create>
+ <create>
+  <node id="13707079451" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007061" lon="81.0237059">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079452" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007054" lon="81.0236931"/>
+ </create>
+ <create>
+  <node id="13707079453" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007069" lon="81.0237209"/>
+ </create>
+ <create>
+  <node id="13707079454" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007414" lon="81.0238185"/>
+ </create>
+ <create>
+  <node id="13707079455" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007035" lon="81.0236599"/>
+ </create>
+ <create>
+  <node id="13707079456" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006931" lon="81.0238221"/>
+ </create>
+ <create>
+  <node id="13707079457" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006931" lon="81.0238221"/>
+ </create>
+ <create>
+  <node id="13707079458" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995500" lon="81.0242666"/>
+ </create>
+ <create>
+  <node id="13707079459" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006952" lon="81.0236938">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </create>
+ <create>
+  <node id="13707079460" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000490" lon="81.0249373"/>
+ </create>
+ <create>
+  <node id="13707079461" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007069" lon="81.0237209"/>
+ </create>
+ <create>
+  <node id="13707079462" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994531" lon="81.0239780"/>
+ </create>
+ <create>
+  <way id="1496333341" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079435"/>
+   <nd ref="13707079405"/>
+   <nd ref="13707079389"/>
+   <nd ref="13707079392"/>
+   <nd ref="13707079385"/>
+   <nd ref="13707046967"/>
+   <nd ref="13707079457"/>
+   <tag k="indoor" v="wall"/>
+   <tag k="level" v="3"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333342" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="12739866073"/>
+   <nd ref="13707079416"/>
+   <nd ref="13707079301"/>
+   <nd ref="13707079326"/>
+   <nd ref="13707079359"/>
+   <nd ref="13707079317"/>
+   <nd ref="13707079366"/>
+   <nd ref="13707079447"/>
+   <nd ref="13707079406"/>
+   <nd ref="13707079329"/>
+   <nd ref="13707079406"/>
+   <nd ref="13707079327"/>
+   <nd ref="13707079348"/>
+   <nd ref="13707079325"/>
+   <nd ref="13707046962"/>
+   <nd ref="13707079325"/>
+   <nd ref="13707079373"/>
+   <nd ref="12739866054"/>
+   <nd ref="12739866073"/>
+   <tag k="indoor" v="corridor"/>
+   <tag k="level" v="0"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333343" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079413"/>
+   <nd ref="13707046980"/>
+   <nd ref="13707079383"/>
+   <nd ref="13707079455"/>
+   <nd ref="13707046968"/>
+   <nd ref="13707079413"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="female" v="yes"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="3"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333344" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079382"/>
+   <nd ref="13707079306"/>
+   <nd ref="13707079426"/>
+   <tag k="barrier" v="hedge"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333345" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079442"/>
+   <nd ref="13707079459"/>
+   <nd ref="13707079305"/>
+   <nd ref="13707079351"/>
+   <nd ref="13707079431"/>
+   <nd ref="13707079442"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="female" v="yes"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="2"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333346" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="12739866037"/>
+   <nd ref="12739861859"/>
+   <nd ref="13707079363"/>
+   <nd ref="13702993974"/>
+   <nd ref="13707079301"/>
+   <nd ref="13707079416"/>
+   <nd ref="12739866073"/>
+   <nd ref="12739861880"/>
+   <nd ref="12739866037"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="0"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333347" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079315"/>
+   <nd ref="13707079341"/>
+   <nd ref="13707079453"/>
+   <nd ref="13707079335"/>
+   <nd ref="13707046990"/>
+   <nd ref="13707079310"/>
+   <nd ref="13707079456"/>
+   <tag k="indoor" v="wall"/>
+   <tag k="level" v="1"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333348" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079342"/>
+   <nd ref="13707079421"/>
+   <tag k="highway" v="steps"/>
+   <tag k="level" v="3;4"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333349" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079393"/>
+   <nd ref="13707079422"/>
+   <nd ref="13707079433"/>
+   <nd ref="13707079358"/>
+   <nd ref="13707079311"/>
+   <nd ref="13707079347"/>
+   <nd ref="13707079453"/>
+   <nd ref="13707079341"/>
+   <nd ref="13707079315"/>
+   <nd ref="13707079341"/>
+   <nd ref="13707079335"/>
+   <nd ref="13707046990"/>
+   <nd ref="13707079310"/>
+   <nd ref="13707079456"/>
+   <nd ref="13707079310"/>
+   <nd ref="13707079368"/>
+   <nd ref="13707079360"/>
+   <nd ref="13707079393"/>
+   <tag k="indoor" v="corridor"/>
+   <tag k="level" v="1"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333350" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079370"/>
+   <nd ref="13707046995"/>
+   <nd ref="13707046987"/>
+   <nd ref="13707079400"/>
+   <nd ref="13707079452"/>
+   <nd ref="13707079451"/>
+   <nd ref="13707079370"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="4"/>
+   <tag k="male" v="yes"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333351" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707046989"/>
+   <nd ref="13707079323"/>
+   <nd ref="13707046978"/>
+   <nd ref="13707079316"/>
+   <nd ref="13707079307"/>
+   <nd ref="13707079328"/>
+   <nd ref="13707079437"/>
+   <nd ref="13707079356"/>
+   <nd ref="13707079352"/>
+   <nd ref="13707079356"/>
+   <nd ref="13707079361"/>
+   <nd ref="13707079454"/>
+   <nd ref="13707079410"/>
+   <nd ref="13707079387"/>
+   <nd ref="13707079410"/>
+   <nd ref="13707046999"/>
+   <nd ref="13707046998"/>
+   <nd ref="13707046989"/>
+   <tag k="indoor" v="corridor"/>
+   <tag k="level" v="2"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333352" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="9032478484"/>
+   <nd ref="13707046971"/>
+   <tag k="highway" v="footway"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333353" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079319"/>
+   <nd ref="13707079419"/>
+   <nd ref="13707079462"/>
+   <nd ref="13707079390"/>
+   <nd ref="13707046963"/>
+   <nd ref="13707046974"/>
+   <nd ref="13707079353"/>
+   <nd ref="13707079333"/>
+   <nd ref="13707079399"/>
+   <nd ref="13707046988"/>
+   <nd ref="13707079344"/>
+   <nd ref="13707079423"/>
+   <nd ref="13707046972"/>
+   <nd ref="13707079349"/>
+   <nd ref="13707079331"/>
+   <nd ref="13707079403"/>
+   <nd ref="13707079384"/>
+   <nd ref="13707079312"/>
+   <nd ref="13707079398"/>
+   <nd ref="13707046983"/>
+   <nd ref="13707079401"/>
+   <nd ref="13707079396"/>
+   <nd ref="13707079404"/>
+   <nd ref="13707079386"/>
+   <nd ref="13707079448"/>
+   <nd ref="13707079415"/>
+   <nd ref="13707079412"/>
+   <nd ref="13707079320"/>
+   <nd ref="13707079377"/>
+   <nd ref="13707079439"/>
+   <nd ref="13707079449"/>
+   <nd ref="13707046992"/>
+   <nd ref="13707079414"/>
+   <nd ref="13707079430"/>
+   <nd ref="13707046982"/>
+   <nd ref="13707046991"/>
+   <nd ref="13707079418"/>
+   <tag k="footway" v="sidewalk"/>
+   <tag k="highway" v="footway"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333354" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079453"/>
+   <nd ref="13707079335"/>
+   <nd ref="13707079314"/>
+   <nd ref="13707079339"/>
+   <nd ref="13707079311"/>
+   <nd ref="13707079347"/>
+   <nd ref="13707079453"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="1"/>
+   <tag k="male" v="yes"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333355" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079461"/>
+   <nd ref="13707079361"/>
+   <nd ref="13707079424"/>
+   <nd ref="13707079374"/>
+   <nd ref="13707046973"/>
+   <nd ref="13707079357"/>
+   <nd ref="13707079461"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="2"/>
+   <tag k="male" v="yes"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333356" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707046971"/>
+   <nd ref="13707046977"/>
+   <nd ref="13707079444"/>
+   <nd ref="13707079363"/>
+   <tag k="highway" v="footway"/>
+   <tag k="incline" v="up"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333357" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13702993973"/>
+   <nd ref="13707046965"/>
+   <nd ref="13707047000"/>
+   <nd ref="13707079301"/>
+   <nd ref="13702993974"/>
+   <nd ref="13707046985"/>
+   <nd ref="13707079427"/>
+   <nd ref="13707079402"/>
+   <nd ref="13702993973"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="4"/>
+   <tag k="room" v="hall"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333358" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079447"/>
+   <nd ref="13707079327"/>
+   <nd ref="12739866035"/>
+   <nd ref="13707079334"/>
+   <nd ref="13707079317"/>
+   <nd ref="13707079366"/>
+   <nd ref="13707079447"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="0"/>
+   <tag k="male" v="yes"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333359" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="12739866016"/>
+   <nd ref="13704936066"/>
+   <nd ref="12739866021"/>
+   <nd ref="12739861876"/>
+   <nd ref="12739866016"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="0"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333360" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079352"/>
+   <nd ref="13707079356"/>
+   <nd ref="13707079445"/>
+   <nd ref="13707079361"/>
+   <nd ref="13707079454"/>
+   <nd ref="13707079410"/>
+   <nd ref="13707079387"/>
+   <tag k="indoor" v="wall"/>
+   <tag k="level" v="2"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333361" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079321"/>
+   <nd ref="13707079408"/>
+   <nd ref="13707079452"/>
+   <nd ref="13707079318"/>
+   <nd ref="13707046984"/>
+   <nd ref="13707079321"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="female" v="yes"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="4"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333362" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079433"/>
+   <nd ref="13707079358"/>
+   <nd ref="13707079311"/>
+   <nd ref="13707079388"/>
+   <nd ref="13707079355"/>
+   <nd ref="13707079433"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="female" v="yes"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="1"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333363" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079444"/>
+   <nd ref="13707079336"/>
+   <tag k="highway" v="steps"/>
+   <tag k="incline" v="down"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333364" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079336"/>
+   <nd ref="9032478484"/>
+   <tag k="highway" v="footway"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333365" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079450"/>
+   <nd ref="13707079421"/>
+   <nd ref="13707046985"/>
+   <nd ref="13707079427"/>
+   <nd ref="13707079342"/>
+   <nd ref="13707079354"/>
+   <nd ref="13707079450"/>
+   <tag k="area:highway" v="steps"/>
+   <tag k="level" v="3;4"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333366" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079329"/>
+   <nd ref="13707079406"/>
+   <nd ref="13707079447"/>
+   <nd ref="13707079327"/>
+   <nd ref="13707079348"/>
+   <nd ref="13707079325"/>
+   <nd ref="13707046962"/>
+   <tag k="indoor" v="wall"/>
+   <tag k="level" v="0"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333367" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079326"/>
+   <nd ref="13707079359"/>
+   <nd ref="13707079317"/>
+   <nd ref="13707079334"/>
+   <nd ref="13707046965"/>
+   <nd ref="13707079326"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="female" v="yes"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="0"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333368" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079436"/>
+   <nd ref="13707046970"/>
+   <nd ref="13707079413"/>
+   <nd ref="13707046980"/>
+   <nd ref="13707079383"/>
+   <nd ref="13707079451"/>
+   <nd ref="13707079389"/>
+   <nd ref="13707079405"/>
+   <nd ref="13707079417"/>
+   <nd ref="13707079405"/>
+   <nd ref="13707079392"/>
+   <nd ref="13707079385"/>
+   <nd ref="13707046967"/>
+   <nd ref="13707079457"/>
+   <nd ref="13707046967"/>
+   <nd ref="13707079302"/>
+   <nd ref="13707079338"/>
+   <nd ref="13707079436"/>
+   <tag k="indoor" v="corridor"/>
+   <tag k="level" v="3"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333369" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079420"/>
+   <nd ref="13707079443"/>
+   <nd ref="13707079379"/>
+   <nd ref="13707079411"/>
+   <nd ref="13707079440"/>
+   <nd ref="13707046969"/>
+   <nd ref="13707079380"/>
+   <nd ref="13707079372"/>
+   <nd ref="13707079458"/>
+   <nd ref="13707079313"/>
+   <nd ref="13707046975"/>
+   <nd ref="13707079425"/>
+   <nd ref="13707079364"/>
+   <nd ref="13707079367"/>
+   <nd ref="13707079397"/>
+   <nd ref="13707079337"/>
+   <nd ref="13707079407"/>
+   <nd ref="13707079304"/>
+   <nd ref="13707079428"/>
+   <nd ref="13707079441"/>
+   <nd ref="13707079343"/>
+   <nd ref="13707079362"/>
+   <nd ref="13707046993"/>
+   <nd ref="13707079308"/>
+   <nd ref="13707079322"/>
+   <nd ref="13707079394"/>
+   <nd ref="13707079460"/>
+   <nd ref="13707079324"/>
+   <nd ref="13707079391"/>
+   <nd ref="13707046964"/>
+   <nd ref="13707046986"/>
+   <nd ref="13707079350"/>
+   <nd ref="13707046966"/>
+   <tag k="footway" v="sidewalk"/>
+   <tag k="highway" v="footway"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333370" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079389"/>
+   <nd ref="13707079392"/>
+   <nd ref="13707079309"/>
+   <nd ref="13707079455"/>
+   <nd ref="13707079383"/>
+   <nd ref="13707079303"/>
+   <nd ref="13707079389"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="3"/>
+   <tag k="male" v="yes"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333371" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707079375"/>
+   <nd ref="13707046997"/>
+   <nd ref="13707079432"/>
+   <nd ref="13707079371"/>
+   <nd ref="13707046976"/>
+   <nd ref="13707079375"/>
+   <tag k="amenity" v="toilets"/>
+   <tag k="fee" v="no"/>
+   <tag k="female" v="yes"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="20"/>
+   <tag k="toilets:disposal" v="flush"/>
+   <tag k="toilets:handwashing" v="yes"/>
+   <tag k="toilets:position" v="seated;squat;urinal"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333372" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13707046994"/>
+   <nd ref="13707079332"/>
+   <nd ref="13707047000"/>
+   <nd ref="13707079321"/>
+   <nd ref="13707079330"/>
+   <nd ref="13707079452"/>
+   <nd ref="13707079376"/>
+   <nd ref="13707079370"/>
+   <nd ref="13707079340"/>
+   <nd ref="13707046981"/>
+   <nd ref="13707079340"/>
+   <nd ref="13707046996"/>
+   <nd ref="13707079434"/>
+   <nd ref="13707079345"/>
+   <nd ref="13707079378"/>
+   <nd ref="13707079345"/>
+   <nd ref="13707079365"/>
+   <nd ref="13707079409"/>
+   <nd ref="13707046994"/>
+   <tag k="indoor" v="corridor"/>
+   <tag k="level" v="4"/>
+  </way>
+ </create>
+ <create>
+  <way id="1496333373" visible="true" version="1" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="12739861872"/>
+   <nd ref="12739861892"/>
+   <nd ref="12739866015"/>
+   <nd ref="13704936067"/>
+   <nd ref="12739861872"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="0"/>
+   <tag k="room" v="office"/>
+  </way>
+ </create>
+ <modify>
+  <node id="12749624843" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998944" lon="81.0243745"/>
+ </modify>
+ <modify>
+  <node id="12749624848" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995566" lon="81.0242953"/>
+ </modify>
+ <modify>
+  <node id="12749624865" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998782" lon="81.0243769"/>
+ </modify>
+ <modify>
+  <node id="12749624880" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7986204" lon="81.0242093"/>
+ </modify>
+ <modify>
+  <node id="12749624887" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998411" lon="81.0243875"/>
+ </modify>
+ <modify>
+  <node id="12749624890" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994912" lon="81.0241989"/>
+ </modify>
+ <modify>
+  <node id="12749633208" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997511" lon="81.0243927"/>
+ </modify>
+ <modify>
+  <node id="12749633211" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7983463" lon="81.0240594"/>
+ </modify>
+ <modify>
+  <node id="12749633225" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994615" lon="81.0241579"/>
+ </modify>
+ <modify>
+  <node id="12749633231" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996144" lon="81.0243438"/>
+ </modify>
+ <modify>
+  <node id="12749633248" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994742" lon="81.0241685"/>
+ </modify>
+ <modify>
+  <node id="12749633266" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995098" lon="81.0242337"/>
+ </modify>
+ <modify>
+  <node id="12749633281" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997872" lon="81.0243940"/>
+ </modify>
+ <modify>
+  <node id="12749633303" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998588" lon="81.0243831"/>
+ </modify>
+ <modify>
+  <node id="12749633321" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996977" lon="81.0243824"/>
+ </modify>
+ <modify>
+  <node id="12749633324" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998233" lon="81.0243908"/>
+ </modify>
+ <modify>
+  <node id="12749633332" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996803" lon="81.0243768"/>
+ </modify>
+ <modify>
+  <node id="12749633349" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997331" lon="81.0243904"/>
+ </modify>
+ <modify>
+  <node id="12749633350" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7983519" lon="81.0241576"/>
+ </modify>
+ <modify>
+  <node id="12749633355" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997692" lon="81.0243939"/>
+ </modify>
+ <modify>
+  <node id="12749633376" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998053" lon="81.0243929"/>
+ </modify>
+ <modify>
+  <node id="12749633377" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995701" lon="81.0243087"/>
+ </modify>
+ <modify>
+  <node id="12749633379" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994833" lon="81.0241807"/>
+ </modify>
+ <modify>
+  <node id="12749633390" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996302" lon="81.0243536"/>
+ </modify>
+ <modify>
+  <node id="12749633391" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7994476" lon="81.0241525"/>
+ </modify>
+ <modify>
+  <node id="12749633393" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996632" lon="81.0243701"/>
+ </modify>
+ <modify>
+  <node id="12749633400" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995001" lon="81.0242166"/>
+ </modify>
+ <modify>
+  <node id="12749633407" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995843" lon="81.0243213"/>
+ </modify>
+ <modify>
+  <node id="12749633409" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995438" lon="81.0242810"/>
+ </modify>
+ <modify>
+  <node id="12749633419" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997153" lon="81.0243870"/>
+ </modify>
+ <modify>
+  <node id="12749633421" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995203" lon="81.0242501"/>
+ </modify>
+ <modify>
+  <node id="12749633426" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995317" lon="81.0242659"/>
+ </modify>
+ <modify>
+  <node id="12749633428" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7983499" lon="81.0241216"/>
+ </modify>
+ <modify>
+  <node id="12749633431" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995991" lon="81.0243330"/>
+ </modify>
+ <modify>
+  <node id="12749633433" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996465" lon="81.0243623"/>
+ </modify>
+ <modify>
+  <node id="13042568149" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004435" lon="81.0241498"/>
+ </modify>
+ <modify>
+  <node id="13704936027" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8011697" lon="81.0246510"/>
+ </modify>
+ <modify>
+  <node id="13704936028" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8008344" lon="81.0241051">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </modify>
+ <delete>
+  <node id="13704936030" visible="false" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <modify>
+  <node id="13704936031" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007625" lon="81.0241123"/>
+ </modify>
+ <modify>
+  <node id="13704936032" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007939" lon="81.0242582"/>
+ </modify>
+ <modify>
+  <node id="13704936033" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8011686" lon="81.0246222"/>
+ </modify>
+ <modify>
+  <node id="13704936034" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8008340" lon="81.0240914"/>
+ </modify>
+ <modify>
+  <node id="13704936035" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007358" lon="81.0238522">
+   <tag k="capacity:persons" v="13"/>
+   <tag k="highway" v="elevator"/>
+   <tag k="level" v="0;1;2;3;4"/>
+  </node>
+ </modify>
+ <modify>
+  <node id="13704936038" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8008217" lon="81.0240919"/>
+ </modify>
+ <modify>
+  <node id="13704936042" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8008223" lon="81.0241094"/>
+ </modify>
+ <modify>
+  <node id="13704936044" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8010340" lon="81.0240499"/>
+ </modify>
+ <modify>
+  <node id="13704936046" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007986" lon="81.0241106"/>
+ </modify>
+ <delete>
+  <node id="13704936048" visible="false" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <modify>
+  <node id="13704936049" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8008222" lon="81.0241063">
+   <tag k="indoor" v="door"/>
+   <tag k="level" v="0"/>
+  </node>
+ </modify>
+ <modify>
+  <node id="13704936050" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007390" lon="81.0241151"/>
+ </modify>
+ <modify>
+  <node id="13704936051" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007593" lon="81.0240308"/>
+ </modify>
+ <modify>
+  <node id="13704936059" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8010694" lon="81.0246270"/>
+ </modify>
+ <modify>
+  <node id="13704936061" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007893" lon="81.0241392"/>
+ </modify>
+ <modify>
+  <node id="13704936062" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8008346" lon="81.0241089"/>
+ </modify>
+ <modify>
+  <node id="13704936063" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8010427" lon="81.0246264"/>
+ </modify>
+ <modify>
+  <node id="13704936065" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8010234" lon="81.0241278"/>
+ </modify>
+ <modify>
+  <node id="13704936068" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007358" lon="81.0240320"/>
+ </modify>
+ <modify>
+  <node id="13704936070" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8010228" lon="81.0241003"/>
+ </modify>
+ <modify>
+  <way id="976034920" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="9032478497"/>
+   <nd ref="9032478498"/>
+   <nd ref="9032478499"/>
+   <nd ref="9032478500"/>
+   <nd ref="9032478501"/>
+   <nd ref="9032478483"/>
+   <nd ref="9032478484"/>
+   <nd ref="9032478485"/>
+   <nd ref="9032478490"/>
+   <nd ref="9032478491"/>
+   <nd ref="9032478492"/>
+   <nd ref="9032478493"/>
+   <nd ref="9032478494"/>
+   <nd ref="9032478495"/>
+   <nd ref="9032478496"/>
+   <nd ref="9032478486"/>
+   <nd ref="9032478487"/>
+   <nd ref="9032478503"/>
+   <nd ref="9032478488"/>
+   <nd ref="9032478489"/>
+   <nd ref="9032478497"/>
+   <tag k="highway" v="service"/>
+  </way>
+ </modify>
+ <modify>
+  <way id="1376957804" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="12749633359"/>
+   <nd ref="12749633203"/>
+   <nd ref="12749624867"/>
+   <nd ref="12749633429"/>
+   <nd ref="12749633422"/>
+   <nd ref="12749633252"/>
+   <nd ref="12749624869"/>
+   <nd ref="12749633347"/>
+   <nd ref="12749633210"/>
+   <nd ref="12749633370"/>
+   <nd ref="12749633270"/>
+   <nd ref="12749624891"/>
+   <nd ref="12749633319"/>
+   <nd ref="12749633274"/>
+   <nd ref="12749624856"/>
+   <nd ref="12749624868"/>
+   <nd ref="12749633398"/>
+   <nd ref="12749633302"/>
+   <nd ref="12749624866"/>
+   <nd ref="12749633323"/>
+   <nd ref="12749633253"/>
+   <nd ref="12749633201"/>
+   <nd ref="12749633219"/>
+   <nd ref="12749633356"/>
+   <nd ref="12749633342"/>
+   <nd ref="12749633336"/>
+   <nd ref="12749633245"/>
+   <nd ref="12749633329"/>
+   <nd ref="12749624850"/>
+   <nd ref="12749633298"/>
+   <nd ref="12749633314"/>
+   <nd ref="12749633305"/>
+   <nd ref="12749633417"/>
+   <nd ref="12749633396"/>
+   <nd ref="12749633405"/>
+   <nd ref="12749633385"/>
+   <nd ref="12749633290"/>
+   <nd ref="12749633288"/>
+   <nd ref="12749633415"/>
+   <nd ref="12749633380"/>
+   <nd ref="12749633389"/>
+   <nd ref="12749633205"/>
+   <nd ref="12749624876"/>
+   <nd ref="12749633297"/>
+   <nd ref="12749633412"/>
+   <nd ref="12749633366"/>
+   <nd ref="12749624889"/>
+   <nd ref="12749624859"/>
+   <nd ref="12749633368"/>
+   <nd ref="12749633313"/>
+   <nd ref="12749633296"/>
+   <nd ref="12749633378"/>
+   <nd ref="12749633316"/>
+   <nd ref="12749624882"/>
+   <nd ref="12749633394"/>
+   <nd ref="12749633354"/>
+   <nd ref="12749624842"/>
+   <nd ref="12749624900"/>
+   <nd ref="12749633318"/>
+   <nd ref="12749633295"/>
+   <nd ref="12749633307"/>
+   <nd ref="12749633216"/>
+   <nd ref="12749624852"/>
+   <nd ref="12749633247"/>
+   <nd ref="12749624899"/>
+   <nd ref="12749633289"/>
+   <nd ref="12749633410"/>
+   <nd ref="12749633261"/>
+   <nd ref="12749633294"/>
+   <nd ref="12749624845"/>
+   <nd ref="12749633273"/>
+   <nd ref="12749633263"/>
+   <nd ref="12749633218"/>
+   <nd ref="12749633214"/>
+   <nd ref="12749633383"/>
+   <nd ref="12749633257"/>
+   <nd ref="12749633320"/>
+   <nd ref="12749633341"/>
+   <nd ref="12749624874"/>
+   <tag k="barrier" v="hedge"/>
+  </way>
+ </modify>
+ <delete>
+  <way id="1376957806" visible="false" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <delete>
+  <way id="1376957809" visible="false" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <modify>
+  <way id="1496006102" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="12739866037"/>
+   <nd ref="12739861859"/>
+   <nd ref="13707079363"/>
+   <nd ref="13702993974"/>
+   <nd ref="13707079301"/>
+   <nd ref="13707079416"/>
+   <nd ref="12739866073"/>
+   <nd ref="12739861880"/>
+   <nd ref="12739866037"/>
+   <tag k="building" v="yes"/>
+   <tag k="roof:shape" v="flat"/>
+  </way>
+ </modify>
+ <modify>
+  <way id="1496006103" visible="true" version="2" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13704936032"/>
+   <nd ref="12739866025"/>
+   <nd ref="12739861881"/>
+   <nd ref="12739861859"/>
+   <nd ref="13707079395"/>
+   <nd ref="12739866037"/>
+   <nd ref="13704936050"/>
+   <nd ref="13704936068"/>
+   <nd ref="13704936051"/>
+   <nd ref="13704936031"/>
+   <nd ref="13704936046"/>
+   <nd ref="13704936042"/>
+   <nd ref="13704936049"/>
+   <nd ref="13704936038"/>
+   <nd ref="13704936034"/>
+   <nd ref="13704936028"/>
+   <nd ref="13704936062"/>
+   <nd ref="12739866057"/>
+   <nd ref="13704936070"/>
+   <nd ref="12739866029"/>
+   <nd ref="13704936044"/>
+   <nd ref="12739866088"/>
+   <nd ref="13704936059"/>
+   <nd ref="13704936033"/>
+   <nd ref="13704936027"/>
+   <nd ref="12739866085"/>
+   <nd ref="12739861884"/>
+   <nd ref="13707079438"/>
+   <nd ref="13707079429"/>
+   <nd ref="13707079381"/>
+   <nd ref="13707079369"/>
+   <nd ref="13704936063"/>
+   <nd ref="13704936065"/>
+   <nd ref="13704936061"/>
+   <nd ref="13704936032"/>
+  </way>
+ </modify>
+ <modify>
+  <node id="7206326475" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7982799" lon="81.0240888"/>
+ </modify>
+ <modify>
+  <node id="7206326476" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7983479" lon="81.0240869"/>
+ </modify>
+ <modify>
+  <node id="7206371986" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000663" lon="81.0244718"/>
+ </modify>
+ <modify>
+  <node id="7206371987" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000512" lon="81.0243875"/>
+ </modify>
+ <delete>
+  <node id="12739861861" visible="false" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <delete>
+  <node id="12739861878" visible="false" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <delete>
+  <node id="12739866010" visible="false" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <delete>
+  <node id="12739866020" visible="false" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <delete>
+  <node id="12739866027" visible="false" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <delete>
+  <node id="12739866033" visible="false" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <modify>
+  <node id="12739866035" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007321" lon="81.0236578"/>
+ </modify>
+ <modify>
+  <node id="12739866054" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8006953" lon="81.0238639"/>
+ </modify>
+ <modify>
+  <node id="12739866065" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007440" lon="81.0238605"/>
+ </modify>
+ <modify>
+  <node id="12739866073" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007012" lon="81.0239749"/>
+ </modify>
+ <modify>
+  <node id="12749624841" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996455" lon="81.0243077"/>
+ </modify>
+ <modify>
+  <node id="12749624844" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999153" lon="81.0242552"/>
+ </modify>
+ <modify>
+  <node id="12749624847" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000168" lon="81.0240101"/>
+ </modify>
+ <modify>
+  <node id="12749624854" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996852" lon="81.0237841"/>
+ </modify>
+ <modify>
+  <node id="12749624863" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995902" lon="81.0242056"/>
+ </modify>
+ <modify>
+  <node id="12749624870" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996917" lon="81.0242871"/>
+ </modify>
+ <modify>
+  <node id="12749624872" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995471" lon="81.0241175"/>
+ </modify>
+ <modify>
+  <node id="12749624873" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997827" lon="81.0237641"/>
+ </modify>
+ <modify>
+  <node id="12749624875" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996151" lon="81.0242349"/>
+ </modify>
+ <modify>
+  <node id="12749624878" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995694" lon="81.0241726"/>
+ </modify>
+ <modify>
+  <node id="12749624879" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995451" lon="81.0239582"/>
+ </modify>
+ <modify>
+  <node id="12749624881" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997731" lon="81.0237640"/>
+ </modify>
+ <modify>
+  <node id="12749624884" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998336" lon="81.0242967"/>
+ </modify>
+ <modify>
+  <node id="12749624896" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000175" lon="81.0240442">
+   <tag k="barrier" v="entrance"/>
+  </node>
+ </modify>
+ <modify>
+  <node id="12749624897" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997911" lon="81.0237645"/>
+ </modify>
+ <modify>
+  <node id="12749633202" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999923" lon="81.0239135"/>
+ </modify>
+ <modify>
+  <node id="12749633206" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999777" lon="81.0241832"/>
+ </modify>
+ <modify>
+  <node id="12749633212" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995380" lon="81.0238707"/>
+ </modify>
+ <modify>
+  <node id="12749633213" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998091" lon="81.0237664"/>
+ </modify>
+ <modify>
+  <node id="12749633215" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995974" lon="81.0238532"/>
+ </modify>
+ <modify>
+  <node id="12749633217" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997022" lon="81.0237771"/>
+ </modify>
+ <modify>
+  <node id="12749633220" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997195" lon="81.0237716"/>
+ </modify>
+ <modify>
+  <node id="12749633222" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996436" lon="81.0242596"/>
+ </modify>
+ <modify>
+  <node id="12749633223" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000132" lon="81.0238656"/>
+ </modify>
+ <modify>
+  <node id="12749633228" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999557" lon="81.0242151"/>
+ </modify>
+ <modify>
+  <node id="12749633229" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998269" lon="81.0237699"/>
+ </modify>
+ <modify>
+  <node id="12749633232" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999998" lon="81.0239319"/>
+ </modify>
+ <modify>
+  <node id="12749633234" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995533" lon="81.0241365"/>
+ </modify>
+ <modify>
+  <node id="12749633235" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997218" lon="81.0237241"/>
+ </modify>
+ <modify>
+  <node id="12749633236" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995859" lon="81.0238687"/>
+ </modify>
+ <modify>
+  <node id="12749633237" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999242" lon="81.0238205"/>
+ </modify>
+ <modify>
+  <node id="12749633240" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996100" lon="81.0238387"/>
+ </modify>
+ <modify>
+  <node id="12749633254" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998443" lon="81.0237749"/>
+ </modify>
+ <modify>
+  <node id="12749633255" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996688" lon="81.0237924"/>
+ </modify>
+ <modify>
+  <node id="12749633256" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995591" lon="81.0242252"/>
+ </modify>
+ <modify>
+  <node id="12749633259" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997620" lon="81.0243039"/>
+ </modify>
+ <modify>
+  <node id="12749633260" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996530" lon="81.0238021"/>
+ </modify>
+ <modify>
+  <node id="12749633262" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997372" lon="81.0237676"/>
+ </modify>
+ <modify>
+  <node id="12749633269" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000023" lon="81.0241293"/>
+ </modify>
+ <modify>
+  <node id="12749633271" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997980" lon="81.0243033"/>
+ </modify>
+ <modify>
+  <node id="12749633272" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999096" lon="81.0238088"/>
+ </modify>
+ <modify>
+  <node id="12749633276" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998843" lon="81.0242759"/>
+ </modify>
+ <modify>
+  <node id="12749633277" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996379" lon="81.0238131"/>
+ </modify>
+ <modify>
+  <node id="12749633280" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000124" lon="81.0240905"/>
+ </modify>
+ <modify>
+  <node id="12749633282" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996750" lon="81.0242793"/>
+ </modify>
+ <modify>
+  <node id="12749633283" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996021" lon="81.0242208"/>
+ </modify>
+ <modify>
+  <node id="12749633284" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995354" lon="81.0240353"/>
+ </modify>
+ <modify>
+  <node id="12749633287" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999510" lon="81.0238476"/>
+ </modify>
+ <modify>
+  <node id="12749633292" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995578" lon="81.0239204"/>
+ </modify>
+ <modify>
+  <node id="12749633300" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998614" lon="81.0237813"/>
+ </modify>
+ <modify>
+  <node id="12749633301" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999001" lon="81.0242662"/>
+ </modify>
+ <modify>
+  <node id="12749633304" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997669" lon="81.0243434"/>
+ </modify>
+ <modify>
+  <node id="12749633306" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995042" lon="81.0240861"/>
+ </modify>
+ <modify>
+  <node id="12749633309" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000177" lon="81.0240370"/>
+ </modify>
+ <modify>
+  <node id="12749633310" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995422" lon="81.0240981"/>
+ </modify>
+ <modify>
+  <node id="12749633315" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998941" lon="81.0237983"/>
+ </modify>
+ <modify>
+  <node id="12749633317" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000155" lon="81.0240706"/>
+ </modify>
+ <modify>
+  <node id="12749633322" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998159" lon="81.0243008"/>
+ </modify>
+ <modify>
+  <node id="12749633325" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000109" lon="81.0239703"/>
+ </modify>
+ <modify>
+  <node id="12749633326" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995792" lon="81.0241896"/>
+ </modify>
+ <modify>
+  <node id="12749633331" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999629" lon="81.0238627"/>
+ </modify>
+ <modify>
+  <node id="12749633333" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995363" lon="81.0240582"/>
+ </modify>
+ <modify>
+  <node id="12749633335" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995754" lon="81.0238852"/>
+ </modify>
+ <modify>
+  <node id="12749633337" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995660" lon="81.0239024"/>
+ </modify>
+ <modify>
+  <node id="12749633340" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995358" lon="81.0240178"/>
+ </modify>
+ <modify>
+  <node id="12749633343" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999296" lon="81.0242430"/>
+ </modify>
+ <modify>
+  <node id="12749633346" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996289" lon="81.0242478"/>
+ </modify>
+ <modify>
+  <node id="12749633348" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998509" lon="81.0242912"/>
+ </modify>
+ <modify>
+  <node id="12749633351" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999837" lon="81.0238957"/>
+ </modify>
+ <modify>
+  <node id="12749633352" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995508" lon="81.0239391"/>
+ </modify>
+ <modify>
+  <node id="12749633357" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999381" lon="81.0238335"/>
+ </modify>
+ <modify>
+  <node id="12749633358" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995407" lon="81.0239778"/>
+ </modify>
+ <modify>
+  <node id="12749633362" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998781" lon="81.0237891"/>
+ </modify>
+ <modify>
+  <node id="12749633364" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000080" lon="81.0241101"/>
+ </modify>
+ <modify>
+  <node id="12749633369" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998679" lon="81.0242843"/>
+ </modify>
+ <modify>
+  <node id="12749633372" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999672" lon="81.0241996"/>
+ </modify>
+ <modify>
+  <node id="12749633375" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997088" lon="81.0242935"/>
+ </modify>
+ <modify>
+  <node id="12749633381" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000399" lon="81.0241623"/>
+ </modify>
+ <modify>
+  <node id="12749633382" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000145" lon="81.0239901"/>
+ </modify>
+ <modify>
+  <node id="12749633384" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995386" lon="81.0240783"/>
+ </modify>
+ <modify>
+  <node id="12749633386" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997800" lon="81.0243043"/>
+ </modify>
+ <modify>
+  <node id="12749633387" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998703" lon="81.0237338"/>
+ </modify>
+ <modify>
+  <node id="12749633388" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996590" lon="81.0242701"/>
+ </modify>
+ <modify>
+  <node id="12749633395" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997263" lon="81.0242984"/>
+ </modify>
+ <modify>
+  <node id="12749633397" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996235" lon="81.0238253"/>
+ </modify>
+ <modify>
+  <node id="12749633399" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997440" lon="81.0243019"/>
+ </modify>
+ <modify>
+  <node id="12749633402" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999431" lon="81.0242296"/>
+ </modify>
+ <modify>
+  <node id="12749633403" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000177" lon="81.0240303"/>
+ </modify>
+ <modify>
+  <node id="12749633413" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995608" lon="81.0241549"/>
+ </modify>
+ <modify>
+  <node id="12749633416" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999953" lon="81.0241479"/>
+ </modify>
+ <modify>
+  <node id="12749633423" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000173" lon="81.0240505"/>
+ </modify>
+ <modify>
+  <node id="12749633424" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995376" lon="81.0239977"/>
+ </modify>
+ <modify>
+  <node id="12749633427" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997551" lon="81.0237650"/>
+ </modify>
+ <modify>
+  <node id="12749633432" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000060" lon="81.0239508"/>
+ </modify>
+ <modify>
+  <node id="12749633436" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999739" lon="81.0238788"/>
+ </modify>
+ <modify>
+  <node id="12749633437" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999871" lon="81.0241659"/>
+ </modify>
+ <modify>
+  <node id="13702993973" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005578" lon="81.0236718"/>
+ </modify>
+ <modify>
+  <node id="13702993974" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005722" lon="81.0239842"/>
+ </modify>
+ <modify>
+  <way id="1419332183" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13042568157"/>
+   <nd ref="13042568156"/>
+   <nd ref="12749633258"/>
+   <nd ref="13042568154"/>
+   <nd ref="13042506914"/>
+   <nd ref="13042568153"/>
+   <nd ref="12749633344"/>
+   <nd ref="12749633353"/>
+   <nd ref="12749633267"/>
+   <nd ref="12749633226"/>
+   <nd ref="12749624846"/>
+   <nd ref="12749624871"/>
+   <nd ref="12749633224"/>
+   <nd ref="12749624858"/>
+   <nd ref="12749633246"/>
+   <nd ref="12749633233"/>
+   <nd ref="12749624885"/>
+   <nd ref="12749624895"/>
+   <nd ref="12749633373"/>
+   <nd ref="12749633299"/>
+   <nd ref="12749633404"/>
+   <nd ref="12749633291"/>
+   <nd ref="12749633293"/>
+   <nd ref="12749633406"/>
+   <nd ref="12749633392"/>
+   <nd ref="12749624851"/>
+   <nd ref="12749633264"/>
+   <nd ref="12749633371"/>
+   <nd ref="12749633434"/>
+   <nd ref="12749633268"/>
+   <nd ref="12749633339"/>
+   <nd ref="12749633408"/>
+   <nd ref="12749624862"/>
+   <nd ref="13042568155"/>
+   <nd ref="12749633243"/>
+   <nd ref="12749633286"/>
+   <nd ref="12749633244"/>
+   <nd ref="13707079446"/>
+   <nd ref="13707079346"/>
+   <nd ref="13042568149"/>
+   <nd ref="13042568152"/>
+   <nd ref="13042568151"/>
+   <nd ref="13042568150"/>
+   <nd ref="13042568157"/>
+   <tag k="leisure" v="park"/>
+   <tag k="name" v="WiFi Garden"/>
+  </way>
+ </modify>
+ <modify>
+  <way id="1495780432" visible="true" version="3" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="12739866046"/>
+   <nd ref="13702993973"/>
+   <nd ref="13707079402"/>
+   <nd ref="13707079427"/>
+   <nd ref="13707046985"/>
+   <nd ref="13702993974"/>
+   <nd ref="12739866068"/>
+   <nd ref="12739866046"/>
+   <tag k="indoor" v="room"/>
+   <tag k="level" v="4"/>
+   <tag k="name" v="528"/>
+   <tag k="room" v="conference"/>
+  </way>
+ </modify>
+ <modify>
+  <node id="7206371988" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995291" lon="81.0241644"/>
+ </modify>
+ <modify>
+  <node id="7206371989" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995994" lon="81.0242689"/>
+ </modify>
+ <modify>
+  <node id="7206371990" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7997016" lon="81.0243323"/>
+ </modify>
+ <modify>
+  <node id="7206371992" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998870" lon="81.0243186"/>
+ </modify>
+ <modify>
+  <node id="7206371998" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998080" lon="81.0237180"/>
+ </modify>
+ <modify>
+  <node id="7206372000" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995920" lon="81.0238013"/>
+ </modify>
+ <modify>
+  <node id="9032478502" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000588" lon="81.0240240"/>
+ </modify>
+ <modify>
+  <node id="12739861859" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005796" lon="81.0241233"/>
+ </modify>
+ <modify>
+  <node id="12739861880" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007045" lon="81.0240337"/>
+ </modify>
+ <modify>
+  <node id="12739861881" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005525" lon="81.0241245"/>
+ </modify>
+ <modify>
+  <node id="12739861884" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005658" lon="81.0246496"/>
+ </modify>
+ <modify>
+  <node id="12739866025" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005578" lon="81.0242690"/>
+ </modify>
+ <modify>
+  <node id="12739866029" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8010211" lon="81.0240505"/>
+ </modify>
+ <modify>
+  <node id="12739866037" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8007081" lon="81.0241166"/>
+ </modify>
+ <modify>
+  <node id="12739866046" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004838" lon="81.0236764"/>
+ </modify>
+ <modify>
+  <node id="12739866057" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8008583" lon="81.0241077"/>
+ </modify>
+ <modify>
+  <node id="12739866068" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004981" lon="81.0239885"/>
+ </modify>
+ <modify>
+  <node id="12739866085" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8005670" lon="81.0246803"/>
+ </modify>
+ <modify>
+  <node id="12739866088" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8010470" lon="81.0240493"/>
+ </modify>
+ <modify>
+  <node id="12749624883" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7983535" lon="81.0241860"/>
+ </modify>
+ <modify>
+  <way id="771925028" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="7206372002"/>
+   <nd ref="7206372001"/>
+   <nd ref="12749633212"/>
+   <nd ref="7206372000"/>
+   <nd ref="7206371999"/>
+   <nd ref="12749633235"/>
+   <nd ref="7206371998"/>
+   <nd ref="12749633387"/>
+   <nd ref="7206371997"/>
+   <nd ref="7206371996"/>
+   <nd ref="12749633223"/>
+   <nd ref="7206371995"/>
+   <nd ref="9032478502"/>
+   <nd ref="7206371994"/>
+   <nd ref="12749633381"/>
+   <nd ref="7206371993"/>
+   <nd ref="13707046979"/>
+   <nd ref="7206371992"/>
+   <nd ref="7206371991"/>
+   <nd ref="12749633304"/>
+   <nd ref="7206371990"/>
+   <nd ref="12749624841"/>
+   <nd ref="7206371989"/>
+   <nd ref="12749633256"/>
+   <nd ref="7206371988"/>
+   <nd ref="12749633306"/>
+   <nd ref="7206372002"/>
+   <tag k="highway" v="service"/>
+  </way>
+ </modify>
+ <delete>
+  <way id="1375951692" visible="false" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130"/>
+ </delete>
+ <modify>
+  <way id="1375951693" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="12739866046"/>
+   <nd ref="13702993973"/>
+   <nd ref="13707046965"/>
+   <nd ref="13707079334"/>
+   <nd ref="12739866035"/>
+   <nd ref="13707079327"/>
+   <nd ref="12739866065"/>
+   <nd ref="13707079373"/>
+   <nd ref="12739866054"/>
+   <nd ref="12739866073"/>
+   <nd ref="13707079416"/>
+   <nd ref="13707079301"/>
+   <nd ref="13702993974"/>
+   <nd ref="12739866068"/>
+   <nd ref="12739866046"/>
+   <tag k="building" v="yes"/>
+   <tag k="building:levels" v="5"/>
+   <tag k="name" v="Administrative Block"/>
+   <tag k="name:en" v="Administrative Block"/>
+   <tag k="name:hi" v="प्रशासनिक खंड"/>
+   <tag k="roof:shape" v="flat"/>
+  </way>
+ </modify>
+ <modify>
+  <way id="1376957808" visible="true" version="4" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130">
+   <nd ref="13042568150"/>
+   <nd ref="13042568151"/>
+   <nd ref="13042568152"/>
+   <nd ref="13042568149"/>
+   <nd ref="13707079346"/>
+   <nd ref="13707079446"/>
+   <nd ref="12749633244"/>
+   <nd ref="12749633286"/>
+   <nd ref="12749633243"/>
+   <nd ref="13042568155"/>
+   <nd ref="12749624862"/>
+   <nd ref="12749633408"/>
+   <nd ref="12749633339"/>
+   <nd ref="12749633268"/>
+   <nd ref="12749633434"/>
+   <nd ref="12749633371"/>
+   <nd ref="12749633264"/>
+   <nd ref="12749624851"/>
+   <nd ref="12749633392"/>
+   <nd ref="12749633406"/>
+   <nd ref="12749633293"/>
+   <nd ref="12749633291"/>
+   <nd ref="12749633404"/>
+   <nd ref="12749633299"/>
+   <nd ref="12749633373"/>
+   <nd ref="12749624895"/>
+   <nd ref="12749624885"/>
+   <nd ref="12749633233"/>
+   <nd ref="12749633246"/>
+   <nd ref="12749624858"/>
+   <nd ref="12749633224"/>
+   <nd ref="12749624871"/>
+   <nd ref="12749624846"/>
+   <nd ref="12749633226"/>
+   <nd ref="12749633267"/>
+   <nd ref="12749633353"/>
+   <nd ref="12749633344"/>
+   <nd ref="13042568153"/>
+   <nd ref="13042506914"/>
+   <nd ref="13042568154"/>
+   <nd ref="12749633258"/>
+   <tag k="barrier" v="hedge"/>
+  </way>
+ </modify>
+ <modify>
+  <node id="7206371991" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7998284" lon="81.0243382"/>
+ </modify>
+ <modify>
+  <node id="7206371993" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000017" lon="81.0242374"/>
+ </modify>
+ <modify>
+  <node id="7206371994" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000559" lon="81.0240878"/>
+ </modify>
+ <modify>
+  <node id="7206371995" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8000475" lon="81.0239484"/>
+ </modify>
+ <modify>
+  <node id="7206371996" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999753" lon="81.0238139"/>
+ </modify>
+ <modify>
+  <node id="7206371997" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7999265" lon="81.0237668"/>
+ </modify>
+ <modify>
+  <node id="7206371999" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7996426" lon="81.0237584"/>
+ </modify>
+ <modify>
+  <node id="7206372001" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995098" lon="81.0239354"/>
+ </modify>
+ <modify>
+  <node id="7206372002" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.7995010" lon="81.0240070"/>
+ </modify>
+ <modify>
+  <node id="9032478484" visible="true" version="5" changeset="180878396" timestamp="2026-04-05T02:30:11Z" user="contrapunctus" uid="4685130" lat="26.8004538" lon="81.0240308"/>
+ </modify>
+</osmChange>
