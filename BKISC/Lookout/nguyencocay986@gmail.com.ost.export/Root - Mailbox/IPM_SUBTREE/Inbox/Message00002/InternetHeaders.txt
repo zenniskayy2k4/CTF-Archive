@@ -1,0 +1,128 @@
+Delivered-To: nguyencocay986@gmail.com
+Received: by 2002:a05:7301:128d:b0:1c3:a16b:918d with SMTP id li13csp1693069dyb;
+        Thu, 4 Sep 2025 03:09:40 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IFUVydqKWZVguhBsATGMXheYRM2fJ/Ke8IJ8S9Kxu7jXI6RzYibuG7lrXb9iPYizIJz1oVj
+X-Received: by 2002:a17:90b:4e88:b0:327:e9f4:4de5 with SMTP id 98e67ed59e1d1-328156c95bdmr22285454a91.23.1756980579740;
+        Thu, 04 Sep 2025 03:09:39 -0700 (PDT)
+ARC-Seal: i=2; a=rsa-sha256; t=1756980579; cv=pass;
+        d=google.com; s=arc-20240605;
+        b=Ln9Da09Q9MLDa4Jyk2XOsbaRqi4AGSczz0hU3y4gyI27R7WGgy3E74IxZ01a2uPHy7
+         nCEfGxg3ZS6uOLnVsTuo/EW9b8mo50DTLOwB6jxyl5Yc17a4PFSpE52+h5O6xCgwR0xU
+         sTaMpyz0aOylBxmcPJqkqybIPRMiZeafkqAxJcBq3t39BTYcz/1gTMTYPCiWA5sn/y9W
+         +2b99uGHQLQHQS7fFBniD8ptLo9Q5KmYewQtKFT+xo+zWMpeLLT6tHj7YdyjUg5AwWXw
+         HWsijWyRTJK7xbgZFkBQrGNAJI7lPsAyeQWzHj70ZM+FG9k+LgoTB0zwNmz5xAonkMY1
+         5XpA==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=request-id:client-request-id:mime-version:date:subject:to:from
+         :dkim-signature:message-id;
+        bh=Jm347s/8LS+V1llft6ZAplANAAOGOQt/xkYywyVjFVU=;
+        fh=4nvtFdyjGn1sXOqMXk+Z9I00OMEji1yC8sPdmjKC+w8=;
+        b=RHl90FmW+WF53iV8H9voAC9N+A85xqaVW66Dj2hPM58YUSi2SPXV6RyRUUfJknXOaJ
+         V9D3ChGrEQJ2B/qEXacsKdHgAJxe1tcXBzioZIG7UW/Wsnoqo60iNGcGTDlznJp/tvVc
+         fstEoZXjPnbjS5fcx0jLwzzYd6vizSOqjl+p9bXu93ptVcPpnGR6RNFUU5FAcRTd/qVm
+         k+autfHKe6X505Wzn1xDJvHsLs18JczmcC24+hoFiMkQKSTnzFBsjVX49rvH4hQ4N58U
+         q8CJVr6iIAVisTzQKu8Mb++8vgeta7vq5+dvarYBXNplYIItzB9uVv7iri0you3S2zSs
+         rmHg==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@communication.microsoft.com header.s=s1024 header.b=Oe4oamSA;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of msa@communication.microsoft.com designates 104.47.55.178 as permitted sender) smtp.mailfrom=msa@communication.microsoft.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=microsoft.com
+Return-Path: <msa@communication.microsoft.com>
+Received: from NAM12-BN8-obe.outbound.protection.outlook.com (mail-bn8nam12acsn2178.outbound.protection.outlook.com. [104.47.55.178])
+        by mx.google.com with ESMTPS id 98e67ed59e1d1-32b623873aasi3067470a91.87.2025.09.04.03.09.39
+        for <nguyencocay986@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 04 Sep 2025 03:09:39 -0700 (PDT)
+Received-SPF: pass (google.com: domain of msa@communication.microsoft.com designates 104.47.55.178 as permitted sender) client-ip=104.47.55.178;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@communication.microsoft.com header.s=s1024 header.b=Oe4oamSA;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of msa@communication.microsoft.com designates 104.47.55.178 as permitted sender) smtp.mailfrom=msa@communication.microsoft.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=microsoft.com
+Message-ID: <68b96563.170a0220.1f0a8a.09c2SMTPIN_ADDED_BROKEN@mx.google.com>
+X-Google-Original-Message-ID: <[0d7e8435a71d4536a27b943dd3130ffe-JFZGS42DN5WW25LONFRWC5DJN5XFA3DBORTG64TNFVIHE33EFVGVOMKQPRBUI3SBIVWWC2LMKBWGC5DGN5ZG27CDIRXEC7CFPBXVG3LUOA======@microsoft.com]>
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=ukifu5MijsmPxKmowDx+iLf5Xsd/Is/Q0xmkafn0J6SKlFLYBRi5q1sOjXcoiSnRQQnQVjpMKh1Gcjg8vqkGDsRSs+2KVAuX4tSmQRGzY8ZgmEbTaEmj+RkdkLhq8vdBw+h8lVB+xAtzHHbuyU1Nx2XWw9Gp1AWoZf3BEQRtokvwuZQDUvBg70iIrzBviJ81j/bTAUDp16A0YyN5b1xa7LRuw6XF1JpqYT5+WtUX1IEneflIMm19R1nomCSEIwjmtU28AAkx6jw6Hz6OpFxS2vOQz3VWS528fzTb3ALAZXt9XZFLUQO+1d9FzHlnwpipC4bitnrdA35l7/qTci2DIA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=Jm347s/8LS+V1llft6ZAplANAAOGOQt/xkYywyVjFVU=;
+ b=ZLGVvXXOLivMOZASlUQ/100xqV4ZUd/jRtt6IyD+8641mZ1jppmEJegticZ/FqOvU551oN1LoirPWhxiCvuJvLzSFedq5wd02sIhbto+O51ygHuag7DiM60mLzmpluTpy1QwANLFb5xOYAPOWh+lcgsmpRJEZx4cr8YygPEALKDc/6gzRh1Xfq58OSr4XpwTOCEdHbqugfjOSeWdtWIPOZtgvYKqsvuPoAnHyQoUWfxp1+EBEmGN/U6Fo2X1K2DKJA4SLuJH/hd/C03PlhS9LHqlV7dnDJ0/VuuEuJTGPzDtW/pDEgfAn8FUY2/pd7p/OSjnN5iu++C5zOPzduCxwA==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=none; dmarc=none;
+ dkim=none; arc=none
+Received: from substrate.office.com (2603:10b6:a03:2cb::6) by
+ SJ0PR19MB4827.namprd19.prod.outlook.com with HTTP via
+ MN2PR15CA0064.NAMPRD15.PROD.OUTLOOK.COM; Thu, 4 Sep 2025 10:09:37 +0000
+DKIM-Signature: v=1; a=rsa-sha256; d=communication.microsoft.com; s=s1024;
+	c=relaxed/relaxed; t=1756980577; h=from:to:cc:subject:date:messageid;
+	bh=Jm347s/8LS+V1llft6ZAplANAAOGOQt/xkYywyVjFVU=;
+	b=Oe4oamSAO860b8hpA8claUW3HkdXz7spaQAVvbysEJjLHZ/o/Aounf67yySByQmaKoc6qbCmcFA
+	l9cn3KaW8chGZJ6dRJ0zWBhnEyEwexQ5Avax90dz0C0YW01q9gmoaVvkgaS2+cngaqFP3BlF3symv
+	4K4FpVd5ZLN08fftmC0=
+From: Microsoft <msa@communication.microsoft.com>
+To: nguyencocay986@gmail.com
+Subject: Updates to our terms of use
+Date: Thu, 04 Sep 2025 10:09:37 +0000
+X-MS-Iris-MetaData: =?utf-8?q?{=22Type=22=3Anull=2C=22Fields=22=3A{=22InstanceID=22=3A=220d7e8435-a71d-4536-a27b-?=
+ =?utf-8?q?943dd3130ffe=22=2C=22ActivityID=22=3A=221056fb4e-c467-4796-ad2b-d77932949?=
+ =?utf-8?q?7e8=22}}?=
+MIME-Version: 1.0
+X-TsbHttpDeliveryResponseType: Success
+Content-Type: multipart/alternative; boundary="=-RYJE72wGKj4mwyXyXip7Ew=="
+X-MS-PublicTrafficType: Email
+client-request-id: 0d7e8435-a71d-4536-a27b-943dd3130ffe
+request-id: 0d7e8435-a71d-4536-a27b-943dd3130ffe
+Return-Path: msa@communication.microsoft.com
+X-MS-TrafficTypeDiagnostic: SJ0PR19MB4827:EE_ICP
+X-MS-Exchange-SenderADCheck: 0
+X-MS-Exchange-AntiSpam-Relay: 0
+X-Microsoft-Antispam:
+	BCL:0;ARA:13230040|1032899013|376014|30082699015|61400799027|69100299015|2066899003|8096899003|4076899003|13003099007|15920700032;
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?VnZnQ3B0QTF4SEZlMVowQ1ozckY4QXZacUs3U0QyV3VHUDRVdXNzaGZVYnZ4?=
+ =?utf-8?B?THJsTnhvZzVxekdqWC9QRkMyeXZmMENxdHpvbGhsajhJVk5nNTU0RVI1ak9S?=
+ =?utf-8?B?OHFxaDJ0ZFJRcXpmazg5bUhKVkhaNC9LVDBCN3I3cU5QR2lPWFdnNjNjeXZs?=
+ =?utf-8?B?N1FxMnRNamZGcEhmeURWcU5mMmd6dXNPZEFoczRCTzE4cTVtQXJOQ0JFV2lR?=
+ =?utf-8?B?Wlg0U2RoQUYwTFd5QzAxaTNIZzFqL1JId0hEczVDQzZodG5PNUtiQlpyRHpu?=
+ =?utf-8?B?QU5OelpVQkZWejRIdDhBUjlYWk1FdjNTNU9uSVd4WUhqR2VQSitBZVVEUFdG?=
+ =?utf-8?B?UGR6RWdOaGowb29ZWjdxN3dLZTdQVlVwTzMybkhUbU9xdFRyK0RhT2NjVXhK?=
+ =?utf-8?B?a3BvUUhlTEgyMjBmbHJ5dUYydFMzeUZoQWN5L0VCV0FvbUFjTlZpMDdRWXJV?=
+ =?utf-8?B?UGViNkE3YkQrbjNXUU05UC9JSkNNdVJYaWEzcldFd0lMcWtEOEVWL3g5NUxN?=
+ =?utf-8?B?M2VEVjBuWjdkREN2SUhENG0rOEpvb0hpRlNLTG01S0QwRHRuVUJDSFlHbUFO?=
+ =?utf-8?B?dC9UakVXMG8reFowV05MV21LQ0FLa01PUFlwM2hnTjNNVldHOTNRdlM5MllE?=
+ =?utf-8?B?dnFDOXpobkpkV1NQK0s0ZEJZUG5HUUVpaG00L1p3NDJETGFDTG4xQ1Q5d1Vo?=
+ =?utf-8?B?MWMyWXNlUkk2MW1JdnZzMlAxVmk0UEN4V0o4c2JNWGtmRGR5MEhJYXYyMFN5?=
+ =?utf-8?B?N2FXNjI5T2lEcTBFZmxVMUFDVE5BY01ydUhTY3NiS3pwZFREZnVvL2pyd21S?=
+ =?utf-8?B?Ti8rdXdLKzFiVmZQT0oyQk5oeGJvRXgrRGpybld2dTJGWlZjaGJpbGpPSzFV?=
+ =?utf-8?B?QzNTNUtBcFdib3EyMkc1LzRXK3dNUklTRUVNeFJpOHlMR0RBdDBxcG1OeWEv?=
+ =?utf-8?B?dGxoQWdLcTZjTG9JQnU1N2dxZ1VlVUlRQjNXUS8xOVRPMFFjOS9sWmxqcTN4?=
+ =?utf-8?B?QldkVnplWms4OEx1RENhNjUrYTNuVXU0Lzc3THIwWnZvbWxFcThNOUFqTCs1?=
+ =?utf-8?B?QTkzY3RKaUlOa2hobXBROW0zQ3FJKzVsNjhMWGFlWjBYeXZjTnNLR3p4TWJt?=
+ =?utf-8?B?cCsybXY3MzNMTDBVWlcvMTIyVGNOVGF6YjVtZU9IbTMrSDNPZ202SkZ6aGt0?=
+ =?utf-8?B?bVZRb1N0QjR3Y2JFUkk1OWdZRkNlQjNKZUtid3dnak9xcW9MaHhtL2RMR1o1?=
+ =?utf-8?B?bEM1c3hyTUNxS2ZVR0tVUmNWUkNza1RJcHBDejFrVmNTK3hkQjlBNFA1WXBP?=
+ =?utf-8?B?QUpYWm1Iajl5TW1QZUJjVUM2bjAvbFZTZndZZkc2em5id1R0SlUxM3NkMyt2?=
+ =?utf-8?B?Q2RldDBKQTRhdUhGUDRxSnMyZjRIQURkQmQ5S0JEOE5xR1RGaUQwSElYbm51?=
+ =?utf-8?B?NjZFaG1ETmx6SGk5ZitXbTJ4SmZhcVJRckRYcXNlcjZTUTBmTEd6REhJbVo0?=
+ =?utf-8?B?MG1aUHlMMzFjZ3p5bXhtY09zNDdaOTZVeE9zc3hZdXZkUlpZTVpxeVNxakpM?=
+ =?utf-8?B?RC91cUFZcE52WjFLN0VhaDNpaXpweE1tMVlWUURSS2h5RmRMbkk5UVBnMDZa?=
+ =?utf-8?B?UFJVYVZQc1cyWkw4QitDa1IxWk9ZWjVpMS8yVDBWL0owRU15cDRMMzQxbFY1?=
+ =?utf-8?B?SGQ3aFJNY21QUmdIM2VaRTFKMXdhaHpRc3E0RDhBTjNwaEdnMk9LU0VaNW84?=
+ =?utf-8?B?VVpMaHFlQkhJODkvT0IzWTIrZDcrZlp2dnZwenMyR1BPZWVtUUhra0VwUkpS?=
+ =?utf-8?Q?mMJ8gpqoyVyKEuuPn7X4ZYUKtnR1xQplQ5XXU=3D?=
+X-Forefront-Antispam-Report:
+	CIP:255.255.255.255;CTRY:;LANG:en;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:;PTR:;CAT:NONE;SFS:(13230040)(1032899013)(376014)(30082699015)(61400799027)(69100299015)(2066899003)(8096899003)(4076899003)(13003099007)(15920700032);DIR:OUT;SFP:1020;
+X-MS-Exchange-AntiSpam-MessageData-ChunkCount: 1
+X-MS-Exchange-AntiSpam-MessageData-0:
+	tw4Ir7aX3l2IgEtdRaa63bhAgUtWUDqQuiXoNUXg3pHWjCeVEE8VCW6jLF9bJA9Bj8mZ/+Q+3bkMa5kt6zr/aAerFM/IypXE5zGJ3HYtSMH3FvYc2qZyzQI4QRAapoG2BF1g4PjBozP7zoDxjKsVSuMAotMLVEbnkj0z37eYHJxrtk3UbrdMGnhq3jfDtF/gnAZj0Nl6USyfoLP6ulHFQvPmfOjF5fReUXm8Nu7XtK1qq58OHubN8K559jr+zsaaSSNdluF9H0JO+Ae+l912yAqJRcwqmaJFxqz9gH1RPqvMWGkLlq9ZjBiwdiLV6TuW6DAgjQz6USS6vMwYGrK2gHgzQyRoOnTyeTI8d73y8KWzIoDF7WbZfE3IM5ryH4vaYv+Z3fpsyFNIiDOvKMc6Gw==
+X-OriginatorOrg: ideasprod01.microsoft.com
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: HttpSubmission-SJ0PR19MB4827
+X-MS-Exchange-CrossTenant-Id: 18c419b0-1db9-44f4-be63-47079b773f99
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 04 Sep 2025 10:09:37.2209 (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id:
+	98ab6a4d-ca16-41f1-992a-08ddeb9b27de
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: SJ0PR19MB4827
+

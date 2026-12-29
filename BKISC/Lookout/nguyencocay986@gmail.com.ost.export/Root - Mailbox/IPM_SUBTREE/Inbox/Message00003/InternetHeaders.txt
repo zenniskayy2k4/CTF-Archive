@@ -1,0 +1,83 @@
+Delivered-To: nguyencocay986@gmail.com
+Received: by 2002:a05:7301:10c4:b0:1e0:61ed:25d with SMTP id sa4csp1061193dyc;
+        Sun, 7 Sep 2025 22:35:49 -0700 (PDT)
+X-Received: by 2002:a05:6512:3d22:b0:561:6657:9731 with SMTP id 2adb3069b0e04-5625eb95731mr1973873e87.12.1757309748915;
+        Sun, 07 Sep 2025 22:35:48 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1757309748; cv=none;
+        d=google.com; s=arc-20240605;
+        b=FXe026HHkwdJLyUn4yMA2i9IwXRyWQIcgg71rxTAXvNs0k6EiYxkwq4pi2XPW6gXIB
+         2TLRZAxg/UR2Y2e/EH8JUpssJWgU0u9HRe1EVouaGQccMPXg1a25JI3y2VLOUnAn5ZR1
+         GSGnG+CF0oOXhmpUOjj/CZnZtUGVBp2qb4XD+46r41XTBJMMzxue1er0gOslJOGyQ5+m
+         uZS+zI8lbHScx8GyvtpzxqoBXT4OwoBoQyUIeVNfHI9hG3y8L1f+Nm4QKk8GKpDPFwl8
+         r1H7RW9BMrTfw08HZcjDETFHxl1DSwgl+kGHE4TpOYI08lPGa8y+UIM3NRLZbmIIi5fL
+         B++Q==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=6fURY6rXf7YPsM6KUU2Hm/G6o7Tk1ImduBuMzcVH2/g=;
+        fh=l4SC7mneBiG5Dsd+l+2aFdvc7KNMykfM+AT+n5be760=;
+        b=X2TCOBt/bDSBLIjyMQhH3vvezsHaYuWlAkF3PRJvSVfUILvMLDCKOQX12NXLKj4mVu
+         /ujGYG3RrLFK+KRD4N56OXcIsJI0v9AwvzJXzmfOOTBln++tyNji/Opaw1ikSPb+qtIR
+         2MCMiMkEKRuNPGwrvfy7ilICocnBhnVoHtLU9B8aUNY0QF6bd4cqE7FLW2Q2bbq5jMSQ
+         iXCe7Vtf9H3wYFFpKB2ttULHmc56cKPwbqPcm8GLWqce5cFTLGivt/UrdmTQorS38X8W
+         Z0OhbwRAAy3G1n0v6n8ooW9yGN3Oni/wyib4n6UIRN9XpQQP2kQiKNwZPI21Qn10w5jI
+         YVog==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=dzBbCbF+;
+       spf=pass (google.com: domain of scheybrening@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=scheybrening@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <scheybrening@gmail.com>
+Received: from mail-sor-f65.google.com (mail-sor-f65.google.com. [209.85.220.65])
+        by mx.google.com with SMTPS id 2adb3069b0e04-55f67837e75sor2461074e87.15.2025.09.07.22.35.48
+        for <nguyencocay986@gmail.com>
+        (Google Transport Security);
+        Sun, 07 Sep 2025 22:35:48 -0700 (PDT)
+Received-SPF: pass (google.com: domain of scheybrening@gmail.com designates 209.85.220.65 as permitted sender) client-ip=209.85.220.65;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=dzBbCbF+;
+       spf=pass (google.com: domain of scheybrening@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=scheybrening@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1757309748; x=1757914548; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=6fURY6rXf7YPsM6KUU2Hm/G6o7Tk1ImduBuMzcVH2/g=;
+        b=dzBbCbF+KwoFZRn4yquq0pN5tGdUDdruOzw7tG2F0QItpoufcO0d+je2vkwJoux5wP
+         1vETuKthfHLkXTmmjy9vOhbpP5IEmm4BaxR/ehGhdD6LzpIWeIwIRB30KlD5b5J0eB+8
+         4MxUh2a+vWBnIA9Dzdg2lOQ90CPbiJTaB2QM7UNbrcQ4OwAMhKSEW1QI69p0IT4hSsoR
+         o8JAInGg+NjN9AclM36vPvdRIE2d9z3TMsiwmP5QHvgQ7Pxl9nFox6/EEm+wpyJLkSXZ
+         xHMIeCkKRA72m26JXwEcAW6xI7/g6fIMPB2UZxfHfIhqzAk4Pa4z2wRYqH6KDNngOEUj
+         JLQw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1757309748; x=1757914548;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=6fURY6rXf7YPsM6KUU2Hm/G6o7Tk1ImduBuMzcVH2/g=;
+        b=TLqyXxa5WcvYON07NpyQj+8/QJIZ7J7IrDx3UyTI9xmYoh6VExcczdyXwpRI8oPGq1
+         VOV2lSGEWbpUFa3evXLn+yijRkcu2+LEdLnRhCxeIyjqQkeJXLyoJYbLLPD+Env0EMOX
+         4bS0k7+U/VzO+gy8fSyD9QWdxTDxwJxKozMLepBqQ/3CYdAw1n2Qi7g9ywvXRPxCOKHY
+         QDSOBSeLRCvOD3z9a64J5+QR5gcMZqv1uAMRQvdJkLGkPnn8/+YZHql1fLOsI8/uYSyB
+         hSUP3A1f1XX/XRthIPd7oGfEAbutcGdx/QRjN4oA0zJmzFUtfTby107v1hdW151Wbjk9
+         gXPw==
+X-Gm-Message-State: AOJu0YyLELJ97ldYAhljIlIKJk2vdlHwI0Y8i9LiCHgRpctl5QZXkcEs
+	NYkZqm8Wrtks30kmrnP7pbWgWpTE6yCWY+VgXTYyjWZDRG/oinZWh2bSL9oFkcpRrbAvaR948o7
+	OdKlyMfUOEe7uG2UenPqktmNVG3p1eR6tzqu/EBE=
+X-Gm-Gg: ASbGncvbcw4odAIgenBNsicdB7l4NUoZVh0WfQC2/twim+1lmNGLRk07LCtkNZ/KnuQ
+	JUK55kqSG5fUytbnUdR2A7xQmhuKLHG4n2cO/ZSlWmcommclLTQXLvJphgTyi+p9hHTu2PB8FIj
+	1m0rj/7wRpyC4MpevPJoNVEwl5DTaqmfv9Ks0UAmSxOxhYzwll91pLNjGDlwBy6Iq5V1ms9WvEh
+	rqofWtbtyTOncXl9hQyrZFO80UPMi/z5bBMSkRGKKXgHeYtVOg=
+X-Google-Smtp-Source: AGHT+IHU+dwrMT9kzdMnnBb39S5/pqBuA2KVsAH6ZnM4A6oG40vmj2m2iuC273k1NWGNqGEZ0HnepfZX1T0rvB8tXvU=
+X-Received: by 2002:a05:651c:41c5:10b0:336:4e4e:abf5 with SMTP id
+ 38308e7fff4ca-33b4b2334b5mr13066371fa.8.1757309747989; Sun, 07 Sep 2025
+ 22:35:47 -0700 (PDT)
+MIME-Version: 1.0
+From: Schey Brening <scheybrening@gmail.com>
+Date: Mon, 8 Sep 2025 12:35:35 +0700
+X-Gm-Features: AS18NWDT6y5U1z8quAzmi3_eevQlfBYfs7W5VFoo6oS-bYPad3Mo_fpVzn2YyPE
+Message-ID: <CAOmzp=BntaXFT6AM9bNZgQrkHGVDDuC7wk-uVqWqDNw4NMHP0A@mail.gmail.com>
+Subject: =?UTF-8?Q?Monthly_Salary_Report_=E2=80=93_September=2C_2025?=
+To: "nguyencocay986@gmail.com" <nguyencocay986@gmail.com>
+Content-Type: multipart/mixed; boundary="0000000000004a27b8063e438f4c"
+

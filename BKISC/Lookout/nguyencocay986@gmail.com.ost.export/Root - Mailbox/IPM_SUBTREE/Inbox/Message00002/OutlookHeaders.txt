@@ -1,0 +1,14 @@
+Message:
+Client submit time:			Sep 04, 2025 10:09:37.000000000 UTC
+Delivery time:				Sep 04, 2025 10:09:40.000000000 UTC
+Creation time:				Oct 01, 2025 07:08:36.448609000 UTC
+Size:					38394
+Flags:					0x00030000 (Unread, Unknown: 0x00030000)
+Conversation topic:			Updates to our terms of use
+Subject:				Updates to our terms of use
+Sender name:				Microsoft
+Sender email address:			msa@communication.microsoft.com
+Sent representing name:			Microsoft
+Sent representing email address:	msa@communication.microsoft.com
+Importance:				Normal
+

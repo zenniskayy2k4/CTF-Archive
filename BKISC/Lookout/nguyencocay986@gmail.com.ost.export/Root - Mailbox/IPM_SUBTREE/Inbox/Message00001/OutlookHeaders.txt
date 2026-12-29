@@ -1,0 +1,14 @@
+Message:
+Client submit time:			Aug 31, 2025 03:05:31.000000000 UTC
+Delivery time:				Aug 31, 2025 03:05:32.000000000 UTC
+Creation time:				Oct 01, 2025 07:08:36.370488600 UTC
+Size:					34867
+Flags:					0x00030001 (Read, Unknown: 0x00030000)
+Conversation topic:			Updates to Discord’s Policies
+Subject:				Updates to Discord’s Policies
+Sender name:				Discord
+Sender email address:			notifications@discord.com
+Sent representing name:			Discord
+Sent representing email address:	notifications@discord.com
+Importance:				Normal
+
