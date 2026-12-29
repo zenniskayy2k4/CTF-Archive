@@ -1,0 +1,10 @@
+HTTP/1.1 400 Bad Request
+X-Powered-By: Express
+Content-Type: text/plain; charset=utf-8
+Content-Length: 28
+ETag: W/"1c-6gm5vjRyjrrFhwio8linmoYbs/I"
+Date: Sat, 04 Jul 2026 13:27:34 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+captcha verification failed

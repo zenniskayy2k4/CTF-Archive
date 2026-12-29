@@ -1,0 +1,37 @@
+services:
+  agent-rce:
+    image: tea-agent-rce:latest
+    build: .
+    environment:
+      LLM_PROVIDER: ${LLM_PROVIDER:-nvidia}
+      LLM_API_BASE_URL: ${LLM_API_BASE_URL:-https://integrate.api.nvidia.com}
+      LLM_API_URL: ${LLM_API_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-minimaxai/minimax-m3}
+      LLM_STRICT_GROUNDING: ${LLM_STRICT_GROUNDING:-false}
+      LLM_MAX_TOKENS: ${LLM_MAX_TOKENS:-8192}
+      LLM_TEMPERATURE: ${LLM_TEMPERATURE:-1.0}
+      LLM_TOP_P: ${LLM_TOP_P:-0.95}
+      LLM_TIMEOUT_SECONDS: ${LLM_TIMEOUT_SECONDS:-60}
+    ports:
+      - "${PORT0}:1337"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - /tmp/${ID:-agent-rce-local}/flag:/flag:ro
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${SUBNET0}
