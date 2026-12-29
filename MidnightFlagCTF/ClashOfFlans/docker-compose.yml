@@ -1,0 +1,8 @@
+version: "3.8"
+
+services:
+  php-apache:
+    build: .
+    container_name: clash_of_flans
+    ports:
+      - "1337:80"
