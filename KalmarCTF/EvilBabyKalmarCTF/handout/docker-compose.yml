@@ -1,0 +1,57 @@
+services:
+  ctfd:
+    build: ./ctfd
+    user: root
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      - UPLOAD_FOLDER=/var/CTFd/uploads
+      - DATABASE_URL=mysql+pymysql://ctfd:ctfd@db/ctfd
+      - WORKERS=1
+      - ACCESS_LOG=-
+      - ERROR_LOG=-
+    depends_on:
+      - db
+    # Only uncomment if you want to persist data between container restarts
+    # volumes:
+    #   - ./ctfd/.data/CTFd:/var/CTFd
+    networks:
+        default:
+        internal:
+
+  db:
+    build: ./db
+    restart: always
+    # ports:
+    #   - "3306:3306"
+    environment:
+      - MARIADB_ROOT_PASSWORD=ctfd
+      - MARIADB_USER=ctfd
+      - MARIADB_PASSWORD=ctfd
+      - MARIADB_DATABASE=ctfd
+      - MARIADB_AUTO_UPGRADE=1
+    # Only uncomment if you want to persist data between container restarts
+    # volumes:
+    #   - ./db/.data/mysql:/var/lib/mysql
+    networks:
+        # default:
+        internal:
+    # This command is required to set important mariadb defaults
+    command: [mysqld, --character-set-server=utf8mb4, --collation-server=utf8mb4_unicode_ci, --wait_timeout=28800, --log-warnings=0]
+
+  scraper:
+    build: ./scraper
+    read_only: true
+    # Allow writing to /tmp
+    tmpfs:
+      - /tmp
+    depends_on:
+      - ctfd
+    networks:
+        internal:
+
+networks:
+    default:
+    internal:
+        internal: true
