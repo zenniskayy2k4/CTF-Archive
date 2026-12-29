@@ -1,0 +1,73 @@
+
+===== TEST 0 =====
+Here is a gift (stdin): 0x5c79e8dad030
+Enter input: [send] b'FSOP\n'
+FSOP
+Data: Nothing to see here ;)
+Enter input: 
+===== TEST 1 =====
+Here is a gift (stdin): 0x6034ea65c030
+Enter input: [send] b'FSOP\n'
+FSOP
+Data: Nothing to see here ;)
+Enter input: [send] b'AAAA\n'
+AAAA
+Enter input: 
+===== TEST 2 =====
+Here is a gift (stdin): 0x60c06d59e030
+Enter input: [send] b'FSOP\n'
+FSOP
+Data: Nothing to see here ;)
+Enter input: [send] b'%p.%p.%p\n'
+0x1.0x1.0x8
+Enter input: 
+===== TEST 3 =====
+Here is a gift (stdin): 0x5d2ca8581030
+Enter input: [send] b'FSOP\n'
+FSOP
+Data: Nothing to see here ;)
+Enter input: [send] b'AAAAAAAA\n'
+AAAAAAAA
+Enter input: 
+===== TEST 4 =====
+Here is a gift (stdin): 0x57b5a655e030
+Enter input: [send] b'FSOP\n'
+FSOP
+Data: Nothing to see here ;)
+Enter input: [send] b'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\n'
+AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAA
+Enter input: 
+===== TEST 5 =====
+Here is a gift (stdin): 0x63c2a6757030
+Enter input: [send] b'FSOP\n'
+FSOP
+Data: Nothing to see here ;)
+Enter input: [send] b'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\n'
+AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Enter input: AAAA
+Enter input: 
+===== TEST 6 =====
+Here is a gift (stdin): 0x6182df804030
+Enter input: [send] b'exit\n'
+exit
+Enter input: 
+===== TEST 7 =====
+Here is a gift (stdin): 0x631983b0e030
+Enter input: [send] b'quit\n'
+quit
+Enter input: 
+===== TEST 8 =====
+Here is a gift (stdin): 0x6532daf4a030
+Enter input: [send] b'Bye\n'
+Bye
+Enter input: 

