@@ -1,0 +1,9 @@
+{
+  "name": "puppeteer-bot",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "express": "^4.21.0",
+    "puppeteer": "^24.0.0"
+  }
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FlyteRadar365 - Eclipse Chaser</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', 'Roboto', sans-serif; 
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); 
+            color: #ecf0f1; 
+            display: flex; justify-content: center; padding-top: 50px; min-height: 100vh; margin: 0;
+        }
+        .container { width: 700px; height: fit-content; margin-bottom: 50px; }
+        .glass-panel {
+            background: rgba(0, 0, 0, 0.6); padding: 30px; border-radius: 15px; 
+            box-shadow: 0 0 20px rgba(253, 184, 19, 0.2); backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        h1 { color: #fdb813; text-align: center; text-transform: uppercase; letter-spacing: 4px; text-shadow: 0 0 15px rgba(253, 184, 19, 0.6); margin-bottom: 5px; }
+        .subtitle { text-align: center; color: #bdc3c7; margin-bottom: 30px; font-size: 0.9em; letter-spacing: 1px; }
+        .status-box { background: rgba(0,0,0,0.3); padding: 15px; border-radius: 4px; font-family: monospace; color: #0f0; margin-bottom: 20px; border: 1px solid #333; }
+        
+        .flight-card { background: rgba(255, 255, 255, 0.05); border-left: 4px solid #fdb813; margin-bottom: 15px; border-radius: 0 4px 4px 0; overflow: hidden; }
+        .card-header { background: rgba(0, 0, 0, 0.3); padding: 10px 15px; font-size: 0.8em; color: #fdb813; text-transform: uppercase; display: flex; justify-content: space-between; }
+        .card-body { padding: 15px; }
+        .field-row { display: flex; margin-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 8px; }
+        .label { width: 120px; color: #95a5a6; font-size: 0.9em; flex-shrink: 0; }
+        .value { color: #ecf0f1; font-weight: 500; word-break: break-all; }
+        .section-header { color: #bdc3c7; font-size: 0.85em; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="glass-panel">
+            <h1>FlyteRadar365 - Eclipse Chaser</h1>
+            <br>
+            <center><img src="./logo.png" width="400"></center>
+            <p class="subtitle">Flight Tracking</p>
+            
+            <div id="results"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_KEY = 'REPLACE_ADMIN_TOKEN';
+        const STATUS = document.getElementById('uplink-status');
+
+        window.addEventListener('DOMContentLoaded', async () => {
+            renderSection("Flights");
+            try {
+                const data = await secureFetch('*:*'); 
+                renderFlightCards(data);
+            } catch (e) {
+                STATUS.innerText = "Error loading data.";
+                STATUS.style.color = "red";
+            }
+        });
+
+        window.addEventListener("message", async (event) => {
+            if (event.origin !== window.origin) { 
+                console.error("Access denied", event.origin, window.origin);
+                return; 
+            }
+            if (!event.data || typeof event.data.q === 'undefined') {
+                return; 
+            }
+
+            try {
+                const data = await secureFetch(event.data.q);
+                
+                event.source.postMessage({
+                    status: 'success',
+                    data: data
+                }, '*'); 
+                
+            } catch (err) {
+                event.source.postMessage({ status: 'error', error: err.toString() }, '*');
+                STATUS.innerText = "Query failed.";
+            }
+        });
+
+        async function secureFetch(query) {
+            const res = await fetch(`/api/admin/search?q=${encodeURIComponent(query)}&wt=json`, {
+                headers: { 'X-Auth': API_KEY }
+            });
+            return await res.text();
+        }
+
+        function renderSection(title) {
+            const container = document.getElementById('results');
+            const header = document.createElement('div');
+            header.className = 'section-header';
+            header.innerText = title;
+            container.appendChild(header);
+        }
+
+        function renderFlightCards(jsonString) {
+            const container = document.getElementById('results');
+            try {
+                const data = JSON.parse(jsonString);
+                if (!data.response || !data.response.docs) return;
+
+                data.response.docs.forEach(doc => {
+                    const card = document.createElement('div');
+                    card.className = 'flight-card';
+                    const flightId = doc.flight_no ? doc.flight_no[0] : 'UNKNOWN';
+                    const dest = doc.destination ? doc.destination[0] : 'Unknown';
+                    const stat = doc.status ? doc.status[0] : 'N/A';
+
+                    card.innerHTML = `
+                        <div class="card-header"><span>FLIGHT</span> <span>${flightId}</span></div>
+                        <div class="card-body">
+                            <div class="field-row"><span class="label">Destination:</span><span class="value">${dest}</span></div>
+                            <div class="field-row"><span class="label">Status:</span><span class="value">${stat}</span></div>
+                        </div>`;
+                    container.appendChild(card);
+                });
+            } catch(e) { console.error(e); }
+        }
+    </script>
+</body>
+</html>
