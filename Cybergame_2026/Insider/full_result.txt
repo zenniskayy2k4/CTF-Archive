@@ -1,0 +1,145 @@
+FILE: ======== handout.dmp =======
+== LogonSession ==
+authentication_id 304974 (4a74e)
+session_id 1
+username Peter
+domainname DESKTOP-JG8RDKF
+logon_server DESKTOP-JG8RDKF
+logon_time 2026-02-08T19:45:34.552385+00:00
+sid S-1-5-21-651026828-2995092438-3424030943-1002
+luid 304974
+	== MSV ==
+		Username: Peter
+		Domain: DESKTOP-JG8RDKF
+		LM: NA
+		NT: 46b45ae514b52b4d452d6340188c196c
+		SHA1: c6376706024332551d71bbafcbf7d8b7b631ca24
+		DPAPI: c6376706024332551d71bbafcbf7d8b7b631ca24
+	== Kerberos ==
+		Username: Peter
+		Domain: DESKTOP-JG8RDKF
+	== DPAPI [4a74e]==
+		luid 304974
+		key_guid f6eb13ef-a7b8-444e-881a-8f492a1d371f
+		masterkey 65b6da8a9c84100c58bfca13aa9fc1c2e7e1b762ed531fbdac2f361270c765c424ef70ca6ac239812f662140c1b8a77ae1a512d80fa8f13887b9397c4d458d24
+		sha1_masterkey a39db97de352305b1feb43340e7eeedf1b50d010
+
+== LogonSession ==
+authentication_id 304919 (4a717)
+session_id 1
+username Peter
+domainname DESKTOP-JG8RDKF
+logon_server DESKTOP-JG8RDKF
+logon_time 2026-02-08T19:45:34.552385+00:00
+sid S-1-5-21-651026828-2995092438-3424030943-1002
+luid 304919
+	== MSV ==
+		Username: Peter
+		Domain: DESKTOP-JG8RDKF
+		LM: NA
+		NT: 46b45ae514b52b4d452d6340188c196c
+		SHA1: c6376706024332551d71bbafcbf7d8b7b631ca24
+		DPAPI: c6376706024332551d71bbafcbf7d8b7b631ca24
+	== Kerberos ==
+		Username: Peter
+		Domain: DESKTOP-JG8RDKF
+
+== LogonSession ==
+authentication_id 997 (3e5)
+session_id 0
+username LOCAL SERVICE
+domainname NT AUTHORITY
+logon_server 
+logon_time 2026-02-08T19:45:13.103463+00:00
+sid S-1-5-19
+luid 997
+	== Kerberos ==
+		Username: 
+		Domain: 
+
+== LogonSession ==
+authentication_id 74372 (12284)
+session_id 1
+username DWM-1
+domainname Window Manager
+logon_server 
+logon_time 2026-02-08T19:45:13.056526+00:00
+sid S-1-5-90-0-1
+luid 74372
+
+== LogonSession ==
+authentication_id 74328 (12258)
+session_id 1
+username DWM-1
+domainname Window Manager
+logon_server 
+logon_time 2026-02-08T19:45:13.056526+00:00
+sid S-1-5-90-0-1
+luid 74328
+
+== LogonSession ==
+authentication_id 996 (3e4)
+session_id 0
+username DESKTOP-JG8RDKF$
+domainname WORKGROUP
+logon_server 
+logon_time 2026-02-08T19:45:12.978823+00:00
+sid S-1-5-20
+luid 996
+	== Kerberos ==
+		Username: desktop-jg8rdkf$
+		Domain: WORKGROUP
+
+== LogonSession ==
+authentication_id 50279 (c467)
+session_id 1
+username UMFD-1
+domainname Font Driver Host
+logon_server 
+logon_time 2026-02-08T19:45:12.900222+00:00
+sid S-1-5-96-0-1
+luid 50279
+
+== LogonSession ==
+authentication_id 50266 (c45a)
+session_id 0
+username UMFD-0
+domainname Font Driver Host
+logon_server 
+logon_time 2026-02-08T19:45:12.900222+00:00
+sid S-1-5-96-0-0
+luid 50266
+
+== LogonSession ==
+authentication_id 49253 (c065)
+session_id 0
+username 
+domainname 
+logon_server 
+logon_time 2026-02-08T19:45:12.853461+00:00
+sid None
+luid 49253
+
+== LogonSession ==
+authentication_id 999 (3e7)
+session_id 0
+username DESKTOP-JG8RDKF$
+domainname WORKGROUP
+logon_server 
+logon_time 2026-02-08T19:45:12.837725+00:00
+sid S-1-5-18
+luid 999
+	== Kerberos ==
+		Username: desktop-jg8rdkf$
+		Domain: WORKGROUP
+	== DPAPI [3e7]==
+		luid 999
+		key_guid 991eae06-7f72-4f7a-82b1-d83ab3647eb4
+		masterkey 05de32ec6ada54e0e4caa14746a351a297253e4f8647c4017b2d2bf9ffc0f4f44325e0076867050e7156a0f0cbeae0517997b678a0c622495dab8a438764cba4
+		sha1_masterkey e4bcd904b9fe0c39287372ca1b06494732b8658f
+	== DPAPI [3e7]==
+		luid 999
+		key_guid 204e9a74-6081-49ff-ae6d-895a9495b3c6
+		masterkey 3a9065f0ae609de72e45865d7d0a2b7ae8f6cfb98ac5b0fb53964f63d08b3c57442a52090c629710ebf7900e2c966f5cb77181b0e7e5c4427a7575cd8a3f1a9b
+		sha1_masterkey 88b1cd915ae273c9c1398afcf146984a637cd116
+
