@@ -1,0 +1,3 @@
+curl "https://hackforachangemarch2026.vercel.app/api/patient-portal-leak?seed=4ea348545d29ed25a0005238bb5b733a777af51372f83fed591d46507f173be5&status=all"
+
+curl -H "X-Feature-Preview: enabled" "https://hackforachangemarch2026.vercel.app/api/patient-portal-leak?seed=4ea348545d29ed25a0005238bb5b733a777af51372f83fed591d46507f173be5&status=all"
