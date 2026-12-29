@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Poastboard</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico" />
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-name" href="/">Poastboard</a>
+
+        <div class="site-stats" aria-label="Site statistics">
+            <div class="site-stat">
+                <span class="site-stat-label">Users</span>
+                <span class="site-stat-value" id="stat-user-count">0</span>
+            </div>
+            <div class="site-stat">
+                <span class="site-stat-label">Public</span>
+                <span class="site-stat-value" id="stat-public-posts">0</span>
+            </div>
+            <div class="site-stat">
+                <span class="site-stat-label">Private</span>
+                <span class="site-stat-value" id="stat-private-posts">0</span>
+            </div>
+        </div>
+
+        <div class="profile-area">
+            <a class="profile-link logged-out-only" href="/login">Login</a>
+
+            <details class="profile-dropdown logged-in-only">
+                <summary class="profile-summary">
+                    <span class="profile-name">username</span>
+                    <span class="profile-caret" aria-hidden="true">▾</span>
+                </summary>
+                <div class="profile-menu">
+                    <form action="/api/logout" method="post">
+                        <button type="submit" class="profile-menu-item">Log out</button>
+                    </form>
+                </div>
+            </details>
+        </div>
+    </header>
+
+    <main class="page-shell page-shell-feed">
+        <div class="feed-layout">
+            <form class="new-post-form" action="javascript:void(0)" onsubmit="makePost()">
+                <div id="post-error" class="post-error" hidden></div>
+                   <h2 class="new-post-title">Make a Poast</h2>
+                    <textarea id="post-content" name="content" rows="4" placeholder="post content..." required ></textarea>
+                    <div class="post-toolbar">
+                        <div class="post-input-tabs" aria-label="Post image input type">
+                            <button type="button" class="post-input-tab post-input-tab-active">Upload File</button>
+                            <button type="button" class="post-input-tab post-input-tab-disabled" disabled aria-disabled="true">Paste URL</button>
+                        </div>
+                        <div class="visibility-toggle" aria-label="Post visibility">
+                            <input type="radio" name="visibility" id="visibility-public" value="public" checked />
+                            <label for="visibility-public">Public</label>
+                            <input type="radio" name="visibility" id="visibility-private" value="private" />
+                            <label for="visibility-private">Private</label>
+                        </div>
+                    </div>
+                    <div class="file-input-group">
+                        <input class="file-input" type="file" id="post-image" name="image" accept="image/*" required />
+                        <label for="post-image" class="file-input-label">
+                            <span class="file-input-button">Choose Image</span>
+                            <span class="file-input-text">No file selected</span>
+                        </label>
+                    </div>
+                    <div class="form-actions form-actions-single">
+                        <button id="make-post-button" type="submit" class="button button-primary" disabled >Post</button>
+                    </div>
+            </form>
+
+            <section class="post-list"></section>
+        </div>
+    </main>
+
+    <script>
+        const profileUsername = document.querySelector(".profile-name")
+        const profileArea = document.querySelector(".profile-area")
+        const postList = document.querySelector(".post-list")
+        const newPostImage = document.getElementById("post-image")
+        const fileInputText = document.querySelector(".file-input-text")
+        const makePostButton = document.querySelector("#make-post-button")
+        const postContentInput = document.querySelector("#post-content")
+        const newPostForm = document.querySelector(".new-post-form")
+        const visibilityInput = document.querySelector("#visibility-private")
+        const postError = document.querySelector("#post-error")
+        const usersStats = document.querySelector("#stat-user-count")
+        const publicStats = document.querySelector("#stat-public-posts")
+        const privateStats = document.querySelector("#stat-private-posts")
+
+        function sleep(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }
+
+        function updateFormButton() {
+            makePostButton.disabled = !newPostForm.checkValidity()
+        }
+
+        async function getProfile() {
+            fetch("/api/me").then(r => {
+                r.json().then(j => {
+                    if (j.username) {
+                        profileUsername.textContent = j.username
+                        profileArea.classList.add("logged-in")
+                    }
+                }).catch(e => {console.log(e)})
+            }).catch(e => {console.log(e)})
+        }
+
+        async function loadStats() {
+            fetch("/api/stats").then(r => {
+                r.json().then(j => {
+                    usersStats.textContent = j.user_count
+                    publicStats.textContent = j.public_posts
+                    privateStats.textContent = j.private_posts
+                }).catch(e => {console.log(e)})
+            }).catch(e => {console.log(e)})
+        }
+
+        newPostImage.addEventListener("change", () => {fileInputText.textContent = newPostImage.files.length ? newPostImage.files[0].name : "No file selected"; updateFormButton()})
+        postContentInput.addEventListener("input",  updateFormButton)
+
+        var hidePostMessageTimeout = null
+
+        function hidePostMessage() {
+            postError.hidden = true
+        }
+
+        function setPostMessage(msg, isError) {
+            if (isError) {
+                postError.classList.remove("not-error")
+            } else {
+                postError.classList.add("not-error")
+            }
+            postError.textContent = msg
+            postError.hidden = false
+
+            if (hidePostMessageTimeout) {
+                clearTimeout(hidePostMessageTimeout)
+            }
+
+            hidePostMessageTimeout = setTimeout(hidePostMessage, 5000)
+        }
+
+        async function makePost() {
+            let postText = postContentInput.value
+            let uploadedFile = newPostImage.files[0]
+            let uploadedFileUri = ""
+            let isPrivate = visibilityInput.checked
+            if (uploadedFile) {
+                let reader = new FileReader()
+                reader.readAsDataURL(uploadedFile)
+                for(let i = 0; i < 100; i++) {
+                    await sleep(10)
+                    if (reader.result) {
+                        uploadedFileUri = reader.result
+                        break
+                    }
+                }
+            }
+            fetch("/api/post", {
+                method: "POST",
+                body: JSON.stringify({
+                    content: postText,
+                    image: uploadedFileUri,
+                    is_private: isPrivate
+                })
+            }).then(r => r.json().then(j => {
+                addPostEntry(j)
+                setPostMessage("post made!", false)
+            }).catch(e => {
+                setPostMessage(e.message, true)
+            })).catch(e => {
+                setPostMessage(e.message, true)
+            })
+            console.log(postText, uploadedFileUri, isPrivate)
+        }
+
+        function addPostEntry(entry) {
+            let postCard = document.createElement("article")
+            let postMeta = document.createElement("div")
+            let postContent = document.createElement("div")
+            let postImage = document.createElement("img")
+            let postAuthor = document.createElement("span")
+            let postSeparator = document.createElement("span")
+            let postTime = document.createElement("span")
+            let postSeparator2 = document.createElement("span")
+            let postVisibility = document.createElement("span")
+
+            postCard.classList.add("post-card")
+            postMeta.classList.add("post-meta")
+            postContent.classList.add("post-content")
+            postImage.classList.add("post-image")
+            postSeparator.classList.add("post-separator")
+            postSeparator2.classList.add("post-separator")
+            postAuthor.classList.add("post-author")
+            postTime.classList.add("post-time")
+            postVisibility.classList.add("post-visibility")
+
+            postMeta.appendChild(postAuthor)
+            postMeta.appendChild(postSeparator)
+            postMeta.appendChild(postTime)
+            postMeta.appendChild(postSeparator2)
+            postMeta.appendChild(postVisibility)
+            postCard.appendChild(postMeta)
+            postCard.appendChild(postContent)
+            postCard.appendChild(postImage)
+
+            postAuthor.textContent = entry.author
+            postSeparator.textContent = "•" 
+            postSeparator2.textContent = "•" 
+            let postTimestamp = new Date(parseInt(entry.timestamp))
+            postTime.setAttribute("datetime", postTimestamp.toISOString())
+            postTime.textContent = postTimestamp.toTimeString()
+
+            postContent.textContent = entry.content
+            
+            let imageUrl = `/uploads/${entry.author}/${entry.id}/${entry.image}`
+            postImage.setAttribute("src", imageUrl)
+
+            if (entry.is_private) {
+                postVisibility.textContent = "private"
+            } else {
+                postVisibility.textContent = "public"
+            }
+
+            postList.prepend(postCard)
+        }
+
+        async function getPosts() {
+            fetch("/api/posts").then(r => {
+                r.json().then(j => {
+                    postList.innerHTML = ""
+                    j.forEach(entry => {
+                        addPostEntry(entry)
+                    })
+                }).catch(e => {console.log(e)})
+            }).catch(e => {console.log(e)})
+        }
+
+        getProfile()
+        getPosts()
+        loadStats()
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+services:
+  outer:
+    build: ./outer
+    ports:
+      - "1234:1234"
+    read_only: true
+    depends_on:
+      - inner
+    environment:
+      - FLAG=RS{fake_flag_for_meowing}
+      - SECRET=ignorethis
+
+  inner:
+    build: ./inner
+    read_only: true
+    privileged: true
