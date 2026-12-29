@@ -1,0 +1,1 @@
+THC{sqli_and_awk_sudo_is_pure_brainrot}
